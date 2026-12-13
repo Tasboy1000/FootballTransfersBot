@@ -527,6 +527,14 @@
       "status": "non_news",
       "recorded_at": 1797183227.107465,
       "expires_at": 1797269627.107465
+    },
+    {
+      "key": "48afb12c92e6c979211fc3908ba77cee0dd0184a594ab16d0df39bb9077b2273",
+      "title": "Just in: Man City appeal hearing date emerges as club disputes financial breaches ruling",
+      "summary": "",
+      "status": "duplicate",
+      "recorded_at": 1797183538.1788793,
+      "expires_at": 1797269938.1788793
     }
   ]
 }
