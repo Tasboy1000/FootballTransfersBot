@@ -592,6 +592,22 @@
       "status": "posted",
       "recorded_at": 1797186652.5660188,
       "expires_at": 1797273052.5660188
+    },
+    {
+      "key": "b210bfe2507b7fa927579d5c8c8f243e3c11c1d610c1a1c03879936a1775aae7",
+      "title": "Serie A official line-ups: Napoli vs. Milan",
+      "summary": "Napoli host Milan in Serie A at the Stadio Diego Armando Maradona, with Max Allegri facing his former club. Napoli are without several injured players and have taken one point from their last two league games, while Milan are seeking a seventh consecutive win in all competitions under Ruben Amorim. ⚽",
+      "poll": {
+        "question": "Who will win Napoli vs Milan?",
+        "options": [
+          "Napoli",
+          "Milan",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797187272.912413,
+      "expires_at": 1797273672.912413
     }
   ]
 }
