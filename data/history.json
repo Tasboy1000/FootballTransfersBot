@@ -1095,6 +1095,23 @@
       "status": "posted",
       "recorded_at": 1797200923.3471813,
       "expires_at": 1797287323.3471813
+    },
+    {
+      "key": "8bb3a103116e2c8ca179ac5bd0ddba3726da2afbd768ee4389076ded5d88a6f6",
+      "title": "Mauricio Pochettino's concerning Man Utd transfer plan as crisis club hit new low",
+      "summary": "Mauricio Pochettino said Manchester United will look to improve all areas of the squad in the January window after the 2-1 defeat at Crystal Palace. He said the club are discussing recruitment but that the priority until the window opens is improving results. United have now gone 18 games without a clean sheet and sit level on points with bottom club Palace. ⚽",
+      "poll": {
+        "question": "What should be Man United's January priority?",
+        "options": [
+          "Centre-back",
+          "Left-back",
+          "Striker",
+          "Midfielder"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797201233.6927176,
+      "expires_at": 1797287633.6927176
     }
   ]
 }
