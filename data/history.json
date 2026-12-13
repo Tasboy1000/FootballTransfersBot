@@ -1068,6 +1068,24 @@
       "status": "posted",
       "recorded_at": 1797200301.856574,
       "expires_at": 1797286701.856574
+    },
+    {
+      "key": "edc2774fd0607e3c7025d9e632e5dd0999ea017a278903da3d629f4011e9f3af",
+      "title": "Mauricio Pochettino explains Ayden Heaven decision amid concussion fears",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797200610.359946,
+      "expires_at": 1797287010.359946
+    },
+    {
+      "key": "10afd3f4aed61eb6382c050477f294acc8241b06318c01161faac37c81ad802b",
+      "title": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+      "summary": "Mauricio Pochettino said he is not surprised by the issues he has found at Manchester United and insisted the squad will keep working to improve after the 2-1 Premier League defeat at Crystal Palace. Jean-Philippe Mateta scored twice for Palace, with Bryan Mbeumo pulling one back late for United. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797200612.822908,
+      "expires_at": 1797287012.822908
     }
   ]
 }
