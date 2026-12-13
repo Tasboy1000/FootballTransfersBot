@@ -84,8 +84,8 @@ log, and the next 5-minute check continues.
 
 The workflow checks for news every 5 minutes. Because GitHub's cron scheduler
 can delay new repositories, the job also runs a self-renewing loop: it checks
-news every 5 minutes for about 5.5 hours, then triggers the next workflow run
-through the GitHub API. This keeps the bot running 24/7 without an external
+news every 5 minutes for about 5 hours, queues the next block at the start and
+again as a backup at the end, so a transient failure cannot break the chain. This keeps the bot running 24/7 without an external
 server or hosting cost. The cron schedule remains as a fallback.
 
 Keep the repository public for free standard-runner minutes. If the repository
