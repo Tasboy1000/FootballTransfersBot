@@ -703,6 +703,24 @@
       "status": "posted",
       "recorded_at": 1797189761.981431,
       "expires_at": 1797276161.981431
+    },
+    {
+      "key": "939adbba62f9a1d74edf98743437f1503f4bf184dbb83444d4d887f768f60b2a",
+      "title": "Watch Sportscene highlights of Hearts v Motherwell",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797190070.4426858,
+      "expires_at": 1797276470.4426858
+    },
+    {
+      "key": "cec64b7ea8057481096779a40a37cbedcbc20c423fac4fdf1a19ab74249855f4",
+      "title": "Harry Kane ends stellar 2026 by beating Rory McIlroy and Luke Littler to Sports Personality of the Year award",
+      "summary": "Harry Kane has been named BBC Sports Personality of the Year for 2026, becoming the first footballer to win since Mary Earps in 2023. The England captain scored 15 goals in 15 internationals, including six at the World Cup as England finished third, and won a second straight Bundesliga title with Bayern Munich. He beat Rory McIlroy and Luke Littler to the award. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797190074.7530355,
+      "expires_at": 1797276474.7530355
     }
   ]
 }
