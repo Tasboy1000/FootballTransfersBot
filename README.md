@@ -77,13 +77,17 @@ TV schedules, how/where-to-watch pieces, quizzes and giveaways are rejected.
 The image is downloaded and uploaded to Telegram directly, so hotlink
 restrictions on publisher sites do not break the post. Optional polls are
 validated (2-10 short options) before sending; a failed poll does not undo an
-already-published story. Failed feed or API calls
-are reported in the workflow log and fail that run.
+already-published story. Failed feed or API calls are reported in the workflow
+log, and the next 5-minute check continues.
 
-## GitHub Actions limitations
+## 24/7 operation and GitHub Actions
 
-This is scheduled polling, not a continuously running server. GitHub can delay
-scheduled workflows during high load, and account usage limits apply. The
-5-minute schedule is the most frequent interval GitHub Actions supports and aims
-for frequent updates without continuously running a process. GitHub may still
-delay scheduled runs during busy periods.
+The workflow checks for news every 5 minutes. Because GitHub's cron scheduler
+can delay new repositories, the job also runs a self-renewing loop: it checks
+news every 5 minutes for about 5.5 hours, then triggers the next workflow run
+through the GitHub API. This keeps the bot running 24/7 without an external
+server or hosting cost. The cron schedule remains as a fallback.
+
+Keep the repository public for free standard-runner minutes. If the repository
+is made private, long-running scheduled jobs will consume the account's included
+Actions minutes quickly.
