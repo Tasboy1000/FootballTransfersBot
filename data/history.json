@@ -1175,6 +1175,15 @@
       "status": "posted",
       "recorded_at": 1797202786.6723332,
       "expires_at": 1797289186.6723332
+    },
+    {
+      "key": "984e52cb55d143ceca7998d350882794fb3f9a8c0e457b7cb0b4de699953e67a",
+      "title": "Man Utd woes worsen as Mateta double sees bottom side Palace win",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797203094.8187706,
+      "expires_at": 1797289494.8187706
     }
   ]
 }
