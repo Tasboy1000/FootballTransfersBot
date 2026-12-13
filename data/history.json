@@ -799,6 +799,22 @@
       "status": "posted",
       "recorded_at": 1797194713.2336547,
       "expires_at": 1797281113.2336547
+    },
+    {
+      "key": "dcbeaa5107283320c7d35f7eea7cf7f364d91382ba2bb6c9d3e9152c02e84c2d",
+      "title": "Man United labelled psychologically damaged as they suffer 63-year low in damaging defeat",
+      "summary": "Crystal Palace beat Manchester United 2-1 at Selhurst Park, with Jean-Philippe Mateta scoring twice and Bryan Mbeumo pulling one back late. The defeat leaves United level on points with bottom club Palace and without a clean sheet in 18 matches in all competitions, their longest such run in almost 63 years. United could be bottom at Christmas if Palace better their result at Sunderland next Sunday. ⚽",
+      "poll": {
+        "question": "Will Manchester United be relegated this season?",
+        "options": [
+          "Yes, they're in real danger",
+          "No, they'll pull clear",
+          "Too close to call"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797195640.687622,
+      "expires_at": 1797282040.687622
     }
   ]
 }
