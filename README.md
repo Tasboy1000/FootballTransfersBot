@@ -74,7 +74,7 @@ published without an image; items with no usable image are skipped and recorded
 so they are not retried for 24 hours. Promotional lines (app downloads,
 subscriptions, newsletters and calls to action) are stripped, and betting tips,
 TV schedules, how/where-to-watch pieces, quizzes, giveaways and women's football
-content are rejected.
+content, other sports, and near-duplicate headlines are rejected.
 The image is downloaded and uploaded to Telegram directly, so hotlink
 restrictions on publisher sites do not break the post. Optional polls are
 validated (2-10 short options) before sending; a failed poll does not undo an

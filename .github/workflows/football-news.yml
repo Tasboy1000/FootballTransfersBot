@@ -30,6 +30,9 @@ jobs:
 
       - name: Check out bot and 24-hour history
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -50,7 +53,7 @@ jobs:
             if ! git diff --quiet -- data/history.json; then
               git add data/history.json
               git commit -m "Update football news history [skip ci]"
-              git push origin "HEAD:${GITHUB_REF_NAME}" || true
+              git push origin main || (git pull --rebase origin main && git push origin main) || true
             fi
             if [ "$i" -lt 60 ]; then
               sleep 300

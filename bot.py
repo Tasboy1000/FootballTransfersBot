@@ -14,6 +14,7 @@ from pathlib import Path
 import re
 import time
 import uuid
+from difflib import SequenceMatcher
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
@@ -69,6 +70,17 @@ WOMEN_FOOTBALL_PATTERN = re.compile(
     r"\b(?:women'?s?|wsl|nwsl|uwcl|ladies|matildas|lionesses)\b",
     re.I,
 )
+OTHER_SPORT_PATTERN = re.compile(
+    r"\b(?:cricket|rugby|tennis|formula ?1|f1|boxing|ufc|basketball|nba|nfl"
+    r"|baseball|golf|darts|snooker|athletics|cycling|swimming|motogp|wrestling)\b",
+    re.I,
+)
+TITLE_STOPWORDS = {
+    "a", "an", "the", "and", "or", "of", "to", "in", "for", "on", "with", "as",
+    "at", "by", "from", "is", "are", "was", "were", "be", "been", "will", "would",
+    "can", "could", "may", "might", "has", "have", "had", "new", "says", "say",
+    "report", "reports", "latest", "update", "updates", "after", "before", "over",
+}
 
 
 def load_dotenv(path: Path = Path(".env")) -> None:
@@ -142,7 +154,21 @@ def looks_like_non_news(title: str, link: str) -> bool:
         or NON_NEWS_URL_PATTERN.search(link)
         or WOMEN_FOOTBALL_PATTERN.search(title)
         or WOMEN_FOOTBALL_PATTERN.search(link)
+        or OTHER_SPORT_PATTERN.search(title)
+        or OTHER_SPORT_PATTERN.search(link)
     )
+
+
+def normalize_title(title: str) -> str:
+    words = re.findall(r"[a-z0-9]+", title.lower())
+    return " ".join(word for word in words if word not in TITLE_STOPWORDS)
+
+
+def titles_similar(first: str, second: str) -> bool:
+    left, right = normalize_title(first), normalize_title(second)
+    if not left or not right:
+        return False
+    return SequenceMatcher(None, left, right).ratio() >= 0.85
 
 
 def usable_image_url(value: str) -> bool:
@@ -565,8 +591,9 @@ def summarize_article(
                 "injuries, club, player or manager developments, results and other newsworthy "
                 "football events. Set is_news to false for promotional or sponsored content, app "
                 "or subscription pitches, betting tips or odds, TV schedules, how or where to "
-                "watch, quizzes, giveaways, shopping offers, women's football content, and "
-                "anything that is not reporting men's football news. Set duplicate to true when the item reports substantially the "
+                "watch, quizzes, giveaways, shopping offers, women's football content, other "
+                "sports, and anything that is not reporting men's football (soccer) news. "
+                "Set duplicate to true when the item reports substantially the "
                 "same story as a recent post; a materially different update about the same player "
                 "can be new. Never invent facts or present rumours as confirmed. If is_news is "
                 "true and duplicate is false, write 'summary' as 2-3 short factual sentences, "
@@ -840,6 +867,15 @@ def run() -> None:
 
     for article in candidates:
         key = str(article["key"])
+        posted_titles = [
+            str(item["title"]) for item in history if item.get("status") == "posted"
+        ]
+        if any(titles_similar(str(article["title"]), title) for title in posted_titles):
+            history.append(history_entry(article, time.time(), "duplicate"))
+            save_history(history)
+            known_keys.add(key)
+            LOG.info("Skipped similar title: %s", article["title"])
+            continue
         if looks_like_non_news(str(article["title"]), str(article["link"])):
             history.append(history_entry(article, time.time(), "non_news"))
             save_history(history)

@@ -153,9 +153,33 @@ class BotTests(unittest.TestCase):
                 "Matildas name squad for friendly", "https://news.example/matildas-squad"
             )
         )
+        self.assertTrue(
+            bot.looks_like_non_news(
+                "Cricket: England seal series win", "https://news.example/cricket-series"
+            )
+        )
+        self.assertTrue(
+            bot.looks_like_non_news(
+                "Rory McIlroy wins golf title", "https://news.example/golf-title"
+            )
+        )
         self.assertFalse(
             bot.looks_like_non_news(
                 "Arsenal agree deal for midfielder", "https://news.example/arsenal-deal"
+            )
+        )
+
+    def test_titles_similar_detects_repeat_story_from_another_outlet(self):
+        self.assertTrue(
+            bot.titles_similar(
+                "Roma director D'Amico: January won't be easy",
+                "Roma director D’Amico says January won’t be easy",
+            )
+        )
+        self.assertFalse(
+            bot.titles_similar(
+                "Arsenal agree deal for midfielder",
+                "Chelsea sack manager after defeat",
             )
         )
 
