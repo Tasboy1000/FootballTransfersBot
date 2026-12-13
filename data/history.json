@@ -659,6 +659,23 @@
       "status": "posted",
       "recorded_at": 1797188209.2613251,
       "expires_at": 1797274609.2613251
+    },
+    {
+      "key": "a3d91459f1de90b2d803a1bd656ce7fc07cd0447486fbfa6294393ffabef5f2e",
+      "title": "Hat-trick hero Jackson leads Villa to SIX goal victory at Coventry",
+      "summary": "Aston Villa won 6-0 at Coventry City, with Nicolas Jackson scoring a hat-trick. Villa's other goals came from Alysson, who struck twice, and Manzambi. The result adds to Coventry's difficult week after the delay to their previous match at Manchester United. ⚽",
+      "poll": {
+        "question": "How far can Aston Villa go this season?",
+        "options": [
+          "Title contenders",
+          "Top four",
+          "Europa League",
+          "Mid-table"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797188520.6411338,
+      "expires_at": 1797274920.6411338
     }
   ]
 }
