@@ -495,6 +495,14 @@
       "status": "non_news",
       "recorded_at": 1797181658.6414187,
       "expires_at": 1797268058.6414187
+    },
+    {
+      "key": "8e092f16ab0a3d0167a78ad6ba5fbc5295d0e6f727a76c46295a11ab4610f623",
+      "title": "Harvey Elliott update amid Liverpool January return claims",
+      "summary": "Liverpool reportedly expect Harvey Elliott to stay on loan at Valencia beyond the January window, with no contact from the Spanish club about ending the deal early. Elliott has made eight appearances in all competitions and has been an unused substitute in Valencia's last five LaLiga matches. ⚽",
+      "status": "posted",
+      "recorded_at": 1797181971.076905,
+      "expires_at": 1797268371.076905
     }
   ]
 }
