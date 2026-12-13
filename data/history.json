@@ -455,6 +455,14 @@
       "status": "posted",
       "recorded_at": 1797179804.283904,
       "expires_at": 1797266204.283904
+    },
+    {
+      "key": "575e733de2eca52656b90d3dc644db47e1c004544b182284ca76ebfda08fa50a",
+      "title": "European football: Leaders Lazio win fiery Rome derby after Zaccagni’s penalty",
+      "summary": "",
+      "status": "duplicate",
+      "recorded_at": 1797180111.8785024,
+      "expires_at": 1797266511.8785024
     }
   ]
 }
