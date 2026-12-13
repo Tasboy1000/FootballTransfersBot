@@ -519,6 +519,14 @@
       "status": "posted",
       "recorded_at": 1797182919.2258718,
       "expires_at": 1797269319.2258718
+    },
+    {
+      "key": "619f8af29cfa9a068ea12abf2f3bae91303dc56f0e9541956d9f99dad88a5c13",
+      "title": "BBC Sports Personality of the Year 2026 – live",
+      "summary": "",
+      "status": "non_news",
+      "recorded_at": 1797183227.107465,
+      "expires_at": 1797269627.107465
     }
   ]
 }
