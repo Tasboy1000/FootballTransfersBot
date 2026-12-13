@@ -878,6 +878,30 @@
       "status": "posted",
       "recorded_at": 1797195958.2333858,
       "expires_at": 1797282358.2333858
+    },
+    {
+      "key": "874ce5290870ab0110c98f077b0a6b61c3f2afa6b69af84b859bcc5afdac87f8",
+      "title": "Kane is crowned BBC's Sports Personality of the Year",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797196265.4368622,
+      "expires_at": 1797282665.4368622
+    },
+    {
+      "key": "dcee319e07d4cfb40c116679cc01ce30504813dbc5c1cc2326647a045fb9c858",
+      "title": "Milan schedule new meeting with Endrick agents ahead of January transfer window",
+      "summary": "Milan have reportedly scheduled a new round of talks with Endrick's agency, RocNation, for this coming week as they pursue a January move for the Real Madrid forward. Reports suggest Milan are optimistic on the player's side and could offer a five-year deal worth around €6m net per season, with Real Madrid said to want about €80m. No agreement has been reached and neither club has confirmed the talks.",
+      "poll": {
+        "question": "Should Endrick leave Real Madrid in January?",
+        "options": [
+          "Yes, needs minutes",
+          "No, stay and fight"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797196270.025682,
+      "expires_at": 1797282670.025682
     }
   ]
 }
