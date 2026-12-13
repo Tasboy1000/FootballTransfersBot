@@ -938,6 +938,33 @@
       "status": "posted",
       "recorded_at": 1797197200.02676,
       "expires_at": 1797283600.02676
+    },
+    {
+      "key": "541a1e45bdaded8dbaf6a03e959653ba7f8f9967d197f2faab95ca826d27cd01",
+      "title": "Arsenal thrash Bournemouth to extend lead at top of table",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797197507.6669714,
+      "expires_at": 1797283907.6669714
+    },
+    {
+      "key": "d881e98829737e8e4893ef37af1d6a336465bf79f7a7112e1fafc069d07d9af6",
+      "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797197508.5137875,
+      "expires_at": 1797283908.5137875
+    },
+    {
+      "key": "0431fd0f39345a69cd3079381ffbc17a6ce30fe7e331de98c34e46a5c48b8608",
+      "title": "Brighton end winless run with victory against Everton",
+      "summary": "Brighton ended a four-match winless run in the Premier League with a 2-1 victory over Everton. Pascal Gross and Charalampos Kostoulas were on target for the hosts in a deserved win. Everton produced a tepid display in defeat. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797197510.7605472,
+      "expires_at": 1797283910.7605472
     }
   ]
 }
