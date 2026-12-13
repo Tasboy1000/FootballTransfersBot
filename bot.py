@@ -574,11 +574,23 @@ def summarize_article(
     api_key: str,
 ) -> tuple[bool, bool, str, dict[str, object] | None]:
     """Return (is_news, duplicate, summary, poll)."""
-    recent = [
-        {"title": item.get("title", ""), "summary": item.get("summary", "")}
-        for item in recent_posts
-        if item.get("status") == "posted"
-    ][-60:]
+    recent = []
+    for item in recent_posts:
+        if item.get("status") != "posted":
+            continue
+        stored_poll = item.get("poll")
+        recent.append(
+            {
+                "title": item.get("title", ""),
+                "summary": item.get("summary", ""),
+                "poll": (
+                    stored_poll.get("question", "")
+                    if isinstance(stored_poll, dict)
+                    else ""
+                ),
+            }
+        )
+    recent = recent[-100:]
     messages = [
         {
             "role": "system",
@@ -604,8 +616,10 @@ def summarize_article(
                 "engagement for this story; do not add a poll to every post. A good poll asks "
                 "fans for a prediction or opinion in 2-4 short options (max 100 characters each) "
                 "and a question under 300 characters. Never use polls for factual quizzes, "
-                "betting, sponsored content, or leading/inflammatory questions. Otherwise set "
-                "'poll' to null. Example poll: "
+                "betting, sponsored content, or leading/inflammatory questions. Never repeat a "
+                "poll question or poll idea that already appears in recent_posts' poll field "
+                "within the last 24 hours; choose a clearly different angle or return null. "
+                "Otherwise set 'poll' to null. Example poll: "
                 '{"question": "Who should sign him?", "options": ["Arsenal", "Juventus"]}.'
             ),
         },
@@ -822,16 +836,38 @@ def fetch_feed(url: str, now: float) -> list[dict[str, str | float]]:
 
 
 def history_entry(
-    article: dict[str, str | float], now: float, status: str, summary: str = ""
+    article: dict[str, str | float],
+    now: float,
+    status: str,
+    summary: str = "",
+    poll: dict[str, object] | None = None,
 ) -> dict[str, object]:
     return {
         "key": article["key"],
         "title": article["title"],
         "summary": summary,
+        "poll": poll,
         "status": status,
         "recorded_at": now,
         "expires_at": now + HISTORY_TTL_SECONDS,
     }
+
+
+def polls_similar(first: dict[str, object], second: dict[str, object]) -> bool:
+    left = normalize_title(str(first.get("question", "")))
+    right = normalize_title(str(second.get("question", "")))
+    if not left or not right:
+        return False
+    ratio = SequenceMatcher(None, left, right).ratio()
+    if ratio >= 0.75:
+        return True
+    left_options = sorted(
+        normalize_title(str(option)) for option in first.get("options", [])
+    )
+    right_options = sorted(
+        normalize_title(str(option)) for option in second.get("options", [])
+    )
+    return bool(left_options) and left_options == right_options and ratio >= 0.5
 
 
 def run() -> None:
@@ -905,6 +941,16 @@ def run() -> None:
             LOG.info("Skipped duplicate: %s", article["title"])
             continue
 
+        if poll:
+            recent_polls = [
+                item["poll"]
+                for item in history
+                if item.get("status") == "posted" and isinstance(item.get("poll"), dict)
+            ]
+            if any(polls_similar(poll, previous) for previous in recent_polls):
+                LOG.info("Skipped repeated poll idea: %s", poll["question"])
+                poll = None
+
         telegram_post(article, summary, token, channel)
         if poll:
             try:
@@ -912,7 +958,7 @@ def run() -> None:
                 LOG.info("Poll sent: %s", poll["question"])
             except RuntimeError as error:
                 LOG.warning("Post published but poll was not sent: %s", error)
-        history.append(history_entry(article, time.time(), "posted", summary))
+        history.append(history_entry(article, time.time(), "posted", summary, poll))
         save_history(history)
         LOG.info("Published: %s", article["title"])
         return

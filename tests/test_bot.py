@@ -222,6 +222,26 @@ class BotTests(unittest.TestCase):
         self.assertIsNone(bot.validate_poll({"question": "Only one?", "options": ["A"]}))
         self.assertIsNone(bot.validate_poll({"question": "", "options": ["A", "B"]}))
 
+    def test_polls_similar_blocks_same_idea_within_a_day(self):
+        first = {"question": "Who should sign him?", "options": ["Arsenal", "Juventus"]}
+        self.assertTrue(
+            bot.polls_similar(
+                {"question": "Who should sign him now?", "options": ["Arsenal", "Juventus"]},
+                first,
+            )
+        )
+        self.assertFalse(
+            bot.polls_similar(
+                {"question": "Will City win the title?", "options": ["Yes", "No"]}, first
+            )
+        )
+
+    def test_posted_history_stores_poll_question(self):
+        article = {"key": "a", "title": "Story", "link": "https://news.example/a"}
+        poll = {"question": "Who wins?", "options": ["A", "B"]}
+        entry = bot.history_entry(article, 100, "posted", "Summary", poll)
+        self.assertEqual(entry["poll"], poll)
+
     def test_telegram_send_poll_posts_anonymous_single_choice_poll(self):
         poll = {"question": "Who wins?", "options": ["Arsenal", "Juventus"]}
         with patch.object(

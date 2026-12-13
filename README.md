@@ -77,7 +77,8 @@ TV schedules, how/where-to-watch pieces, quizzes, giveaways and women's football
 content, other sports, and near-duplicate headlines are rejected.
 The image is downloaded and uploaded to Telegram directly, so hotlink
 restrictions on publisher sites do not break the post. Optional polls are
-validated (2-10 short options) before sending; a failed poll does not undo an
+validated (2-10 short options) before sending, and a poll question or idea
+already used in the last 24 hours is skipped. A failed poll does not undo an
 already-published story. Failed feed or API calls are reported in the workflow
 log, and the next 5-minute check continues.
 
