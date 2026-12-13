@@ -772,6 +772,15 @@
       "status": "non_news",
       "recorded_at": 1797192242.873076,
       "expires_at": 1797278642.873076
+    },
+    {
+      "key": "d85ebb33dafdc1b0f85cfeeffb30a985ec36a30c9da2cf82a8f57e3b8cc282b7",
+      "title": "Man United set unwanted Premier League record after conceding at Crystal Palace",
+      "summary": "Manchester United set an unwanted club record when Jean-Philippe Mateta's opener for Crystal Palace made it 15 consecutive Premier League matches without a clean sheet. Mateta finished from close range after a move involving Yéremi Pino and Darío Osorio, with Diogo Dalot slipping in the build-up. United, without Matthijs de Ligt, started Harry Maguire and Ayden Heaven in central defence. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797192554.5808747,
+      "expires_at": 1797278954.5808747
     }
   ]
 }
