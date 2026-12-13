@@ -26,6 +26,16 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Queue the next 24/7 block
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/football-news.yml/dispatches" \
+            -d "{\"ref\":\"${GITHUB_REF_NAME}\"}"
+
       - name: Publish news every 5 minutes
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -46,14 +56,3 @@ jobs:
               sleep 300
             fi
           done
-
-      - name: Schedule the next 24/7 block
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          curl -fsS -X POST \
-            -H "Authorization: Bearer ${GH_TOKEN}" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/football-news.yml/dispatches" \
-            -d "{\"ref\":\"${GITHUB_REF_NAME}\"}"
