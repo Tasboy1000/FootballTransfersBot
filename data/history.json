@@ -781,6 +781,15 @@
       "status": "posted",
       "recorded_at": 1797192554.5808747,
       "expires_at": 1797278954.5808747
+    },
+    {
+      "key": "b5a0a40e1bbf93a0b023f7f847b5fdd5d4b2de82734d15052f2a314343a70548",
+      "title": "Kane wins inaugural Men's Footballer of the Year award",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797193785.9515631,
+      "expires_at": 1797280185.9515631
     }
   ]
 }
