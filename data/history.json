@@ -745,6 +745,24 @@
       "status": "posted",
       "recorded_at": 1797190696.007494,
       "expires_at": 1797277096.007494
+    },
+    {
+      "key": "b69f80590db0d0fcfe0e62f1424d16dd4e8bc955a0288742356757fed191b679",
+      "title": "McInnes hopes Rangers' cup final win is 'start of something'",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797191932.60368,
+      "expires_at": 1797278332.60368
+    },
+    {
+      "key": "f309dfd7c4455e53cf981926330f62fd269c27e25903ef7102881a9bc2933af2",
+      "title": "Gago scores twice as West Ham win against Aston Villa",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797191933.4293673,
+      "expires_at": 1797278333.4293673
     }
   ]
 }
