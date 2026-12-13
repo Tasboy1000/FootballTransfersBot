@@ -1209,6 +1209,15 @@
       "status": "non_news",
       "recorded_at": 1797204023.9118633,
       "expires_at": 1797290423.9118633
+    },
+    {
+      "key": "be5ec1bc66011c7531d24582417cc1744a1630d01a268e60bddefba142dda38b",
+      "title": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797204333.834548,
+      "expires_at": 1797290733.834548
     }
   ]
 }
