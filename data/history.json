@@ -1184,6 +1184,22 @@
       "status": "duplicate",
       "recorded_at": 1797203094.8187706,
       "expires_at": 1797289494.8187706
+    },
+    {
+      "key": "0c21bbec23ca37ebbf56090e9dfb976ada69df0399dc13d2a5036242352ac299",
+      "title": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
+      "summary": "Bayern Munich lost in the Bundesliga for the first time this season, beaten 3-1 at Hoffenheim. The defeat drops Bayern to fourth in the German top flight. ⚽",
+      "poll": {
+        "question": "Can Bayern still win the Bundesliga title this season?",
+        "options": [
+          "Yes, comfortably",
+          "Yes, but it will be close",
+          "No, the title is gone"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797203715.7496257,
+      "expires_at": 1797290115.7496257
     }
   ]
 }
