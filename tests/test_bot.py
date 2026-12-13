@@ -110,10 +110,13 @@ class BotTests(unittest.TestCase):
         }
         with patch.object(bot, "http_json", side_effect=[invalid, valid]) as request:
             with patch.dict(bot.os.environ, {"DEEPSEEK_MODEL": "deepseek-flash"}):
-                is_news, duplicate, summary = bot.summarize_article(article, [], "key")
+                is_news, duplicate, summary, poll = bot.summarize_article(
+                    article, [], "key"
+                )
         self.assertTrue(is_news)
         self.assertFalse(duplicate)
         self.assertEqual(summary, "Done deal ⚽")
+        self.assertIsNone(poll)
         self.assertEqual(request.call_count, 2)
         body = request.call_args_list[0].args[1]
         self.assertEqual(body["model"], "deepseek-flash")
@@ -163,15 +166,39 @@ class BotTests(unittest.TestCase):
         self.assertNotIn("DOWNLOAD THE OFFICIAL APP", result["content"])
         self.assertEqual(result["image"], "https://news.example/images/hero.jpg")
 
-    def test_caption_contains_headline_and_source_without_promotions(self):
+    def test_caption_contains_headline_without_source_link(self):
         caption = bot.build_caption(
             {"title": "United seal deal", "link": "https://news.example/a"},
             "Midfielder signs ⚽",
         )
         self.assertIn("<b>United seal deal</b>", caption)
         self.assertIn("Midfielder signs ⚽", caption)
-        self.assertIn('href="https://news.example/a"', caption)
+        self.assertNotIn("Source", caption)
+        self.assertNotIn("news.example", caption)
         self.assertLessEqual(len(caption), bot.MAX_CAPTION_LENGTH)
+
+    def test_validate_poll_accepts_clean_poll_and_rejects_invalid(self):
+        poll = bot.validate_poll(
+            {"question": " Who should sign him? ", "options": ["Arsenal", "Juventus", "Arsenal"]}
+        )
+        self.assertEqual(
+            poll, {"question": "Who should sign him?", "options": ["Arsenal", "Juventus"]}
+        )
+        self.assertIsNone(bot.validate_poll(None))
+        self.assertIsNone(bot.validate_poll({"question": "Only one?", "options": ["A"]}))
+        self.assertIsNone(bot.validate_poll({"question": "", "options": ["A", "B"]}))
+
+    def test_telegram_send_poll_posts_anonymous_single_choice_poll(self):
+        poll = {"question": "Who wins?", "options": ["Arsenal", "Juventus"]}
+        with patch.object(
+            bot, "http_json", return_value={"ok": True}
+        ) as request:
+            bot.telegram_send_poll(poll, "token", "@channel")
+        body = request.call_args.args[1]
+        self.assertEqual(body["question"], "Who wins?")
+        self.assertEqual(body["options"], ["Arsenal", "Juventus"])
+        self.assertTrue(body["is_anonymous"])
+        self.assertFalse(body["allows_multiple_answers"])
 
     def test_run_skips_articles_without_images(self):
         article = {

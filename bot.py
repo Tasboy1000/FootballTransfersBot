@@ -30,6 +30,8 @@ MAX_SUMMARY_LENGTH = 650
 MAX_CONTENT_LENGTH = 8000
 MAX_IMAGE_BYTES = 9_000_000
 MAX_CAPTION_LENGTH = 1024
+MAX_POLL_QUESTION = 300
+MAX_POLL_OPTION = 100
 USER_AGENT = "Mozilla/5.0 (compatible; FootballTransfersNewsBot/1.0; +https://github.com/)"
 DEEPSEEK_URL = "https://api.deepseek.com/chat/completions"
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid"}
@@ -535,8 +537,8 @@ def summarize_article(
     article: dict[str, str | float],
     recent_posts: list[dict[str, object]],
     api_key: str,
-) -> tuple[bool, bool, str]:
-    """Return (is_news, duplicate, summary)."""
+) -> tuple[bool, bool, str, dict[str, object] | None]:
+    """Return (is_news, duplicate, summary, poll)."""
     recent = [
         {"title": item.get("title", ""), "summary": item.get("summary", "")}
         for item in recent_posts
@@ -547,8 +549,9 @@ def summarize_article(
             "role": "system",
             "content": (
                 "You are the editor of a football news Telegram channel called Football Transfers. "
-                "Return JSON only with booleans 'is_news', 'duplicate' and string 'summary', like "
-                '{"is_news": true, "duplicate": false, "summary": "..."}. '
+                "Return JSON only with booleans 'is_news', 'duplicate', string 'summary' and "
+                "optional object 'poll', like "
+                '{"is_news": true, "duplicate": false, "summary": "...", "poll": null}. '
                 "Set is_news to true only for genuine football news: transfers, contracts, "
                 "injuries, club, player or manager developments, results and other newsworthy "
                 "football events. Set is_news to false for promotional or sponsored content, app "
@@ -560,8 +563,14 @@ def summarize_article(
                 "true and duplicate is false, write 'summary' as 2-3 short factual sentences, "
                 "maximum 600 characters, in a neutral sports-news tone. Remove all app, download, "
                 "subscription, newsletter, betting and call-to-action language. Use plain text, "
-                "no hashtags, and at most one fitting football emoji. Otherwise 'summary' may be "
-                "an empty string."
+                "no hashtags, and at most one fitting football emoji. "
+                "Set 'poll' only when a simple, relevant, neutral question would genuinely boost "
+                "engagement for this story; do not add a poll to every post. A good poll asks "
+                "fans for a prediction or opinion in 2-4 short options (max 100 characters each) "
+                "and a question under 300 characters. Never use polls for factual quizzes, "
+                "betting, sponsored content, or leading/inflammatory questions. Otherwise set "
+                "'poll' to null. Example poll: "
+                '{"question": "Who should sign him?", "options": ["Arsenal", "Juventus"]}.'
             ),
         },
         {
@@ -610,25 +619,55 @@ def summarize_article(
         raise RuntimeError("DeepSeek response must contain a string 'summary' field.")
     summary = strip_promotions(summary)
     if not decision["is_news"] or decision["duplicate"]:
-        return decision["is_news"], decision["duplicate"], ""
+        return decision["is_news"], decision["duplicate"], "", None
     if not summary or len(summary) > MAX_SUMMARY_LENGTH:
         raise RuntimeError(
             f"DeepSeek summary must be between 1 and {MAX_SUMMARY_LENGTH} characters."
         )
-    return True, False, summary
+    return True, False, summary, validate_poll(decision.get("poll"))
+
+
+def validate_poll(value: object) -> dict[str, object] | None:
+    if value is None:
+        return None
+    if not isinstance(value, dict):
+        LOG.warning("Ignoring poll because it is not a JSON object.")
+        return None
+    question = value.get("question")
+    options = value.get("options")
+    if not isinstance(question, str) or not isinstance(options, list):
+        LOG.warning("Ignoring poll without a question or options list.")
+        return None
+    question = re.sub(r"\s+", " ", question).strip()
+    cleaned_options: list[str] = []
+    for option in options:
+        if not isinstance(option, str):
+            LOG.warning("Ignoring poll with a non-text option.")
+            return None
+        option = re.sub(r"\s+", " ", option).strip()
+        if option and option not in cleaned_options:
+            cleaned_options.append(option)
+    if not 1 <= len(question) <= MAX_POLL_QUESTION:
+        LOG.warning("Ignoring poll with an invalid question length.")
+        return None
+    if not 2 <= len(cleaned_options) <= 10:
+        LOG.warning("Ignoring poll that does not have 2-10 unique options.")
+        return None
+    if any(len(option) > MAX_POLL_OPTION for option in cleaned_options):
+        LOG.warning("Ignoring poll with an option longer than %d characters.", MAX_POLL_OPTION)
+        return None
+    return {"question": question, "options": cleaned_options}
 
 
 def build_caption(article: dict[str, str | float], summary: str) -> str:
     title = html.escape(str(article["title"]))
-    link = html.escape(str(article["link"]), quote=True)
-    suffix = f'\n\n<a href="{link}">Source</a>'
     prefix = f"<b>{title}</b>\n\n"
-    budget = MAX_CAPTION_LENGTH - len(prefix) - len(suffix)
+    budget = MAX_CAPTION_LENGTH - len(prefix)
     escaped_summary = html.escape(summary)
     if len(escaped_summary) > budget:
         trimmed = summary[: max(0, budget - 1)]
         escaped_summary = html.escape(trimmed.rsplit(" ", 1)[0] + "…")
-    return f"{prefix}{escaped_summary}{suffix}"
+    return f"{prefix}{escaped_summary}"
 
 
 def download_image(url: str, referer: str) -> tuple[bytes, str, str] | None:
@@ -713,6 +752,24 @@ def telegram_post(
         raise RuntimeError(f"Telegram rejected the post: {result}")
 
 
+def telegram_send_poll(
+    poll: dict[str, object], token: str, channel: str
+) -> None:
+    result = http_json(
+        f"https://api.telegram.org/bot{token}/sendPoll",
+        {
+            "chat_id": channel,
+            "question": poll["question"],
+            "options": poll["options"],
+            "is_anonymous": True,
+            "allows_multiple_answers": False,
+        },
+        {"Content-Type": "application/json"},
+    )
+    if result.get("ok") is not True:
+        raise RuntimeError(f"Telegram rejected the poll: {result}")
+
+
 def fetch_feed(url: str, now: float) -> list[dict[str, str | float]]:
     request = Request(url, headers={"User-Agent": USER_AGENT})
     try:
@@ -789,7 +846,7 @@ def run() -> None:
             LOG.info("Skipped item without an image: %s", article["title"])
             continue
 
-        is_news, duplicate, summary = summarize_article(article, history, api_key)
+        is_news, duplicate, summary, poll = summarize_article(article, history, api_key)
         if not is_news:
             history.append(history_entry(article, time.time(), "non_news"))
             save_history(history)
@@ -804,6 +861,12 @@ def run() -> None:
             continue
 
         telegram_post(article, summary, token, channel)
+        if poll:
+            try:
+                telegram_send_poll(poll, token, channel)
+                LOG.info("Poll sent: %s", poll["question"])
+            except RuntimeError as error:
+                LOG.warning("Post published but poll was not sent: %s", error)
         history.append(history_entry(article, time.time(), "posted", summary))
         save_history(history)
         LOG.info("Published: %s", article["title"])

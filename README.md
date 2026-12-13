@@ -4,8 +4,9 @@ This standalone Python bot reads football-news RSS/Atom feeds, fetches each
 candidate's full article page, and asks DeepSeek (DeepSeek V4.1 Flash, API model
 `deepseek-flash`) to filter non-news, remove promotional text, summarize the
 story, and compare it with posts from the previous 24 hours. It then publishes at
-most one new story per run as a Telegram photo post with a headline, summary,
-and source link.
+most one new story per run as a Telegram photo post with a headline and
+summary. When a simple fan question genuinely fits the story, DeepSeek also
+adds an optional Telegram poll to boost engagement; most posts have no poll.
 
 ## Set up a dedicated GitHub repository
 
@@ -74,7 +75,9 @@ so they are not retried for 24 hours. Promotional lines (app downloads,
 subscriptions, newsletters and calls to action) are stripped, and betting tips,
 TV schedules, how/where-to-watch pieces, quizzes and giveaways are rejected.
 The image is downloaded and uploaded to Telegram directly, so hotlink
-restrictions on publisher sites do not break the post. Failed feed or API calls
+restrictions on publisher sites do not break the post. Optional polls are
+validated (2-10 short options) before sending; a failed poll does not undo an
+already-published story. Failed feed or API calls
 are reported in the workflow log and fail that run.
 
 ## GitHub Actions limitations
