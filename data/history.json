@@ -685,6 +685,15 @@
       "status": "posted",
       "recorded_at": 1797188830.5774994,
       "expires_at": 1797275230.5774994
+    },
+    {
+      "key": "76a06eb8817c6b716f5570e54f52d3a645d545c1dc3cb51583f1410c9a2bb75b",
+      "title": "Watch: Italy lift the U17 World Cup trophy for the first time",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797189140.0135603,
+      "expires_at": 1797275540.0135603
     }
   ]
 }
