@@ -143,6 +143,16 @@ class BotTests(unittest.TestCase):
                 "How to watch Arsenal vs Chelsea", "https://news.example/how-to-watch"
             )
         )
+        self.assertTrue(
+            bot.looks_like_non_news(
+                "Women's Super League: Arsenal beat Chelsea", "https://news.example/wsl-arsenal"
+            )
+        )
+        self.assertTrue(
+            bot.looks_like_non_news(
+                "Matildas name squad for friendly", "https://news.example/matildas-squad"
+            )
+        )
         self.assertFalse(
             bot.looks_like_non_news(
                 "Arsenal agree deal for midfielder", "https://news.example/arsenal-deal"

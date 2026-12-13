@@ -65,6 +65,10 @@ NON_NEWS_URL_PATTERN = re.compile(
     r"/(?:betting|tips|how-to-watch|where-to-watch|competitions?/win|shop|deals?)(?:/|$)",
     re.I,
 )
+WOMEN_FOOTBALL_PATTERN = re.compile(
+    r"\b(?:women'?s?|wsl|nwsl|uwcl|ladies|matildas|lionesses)\b",
+    re.I,
+)
 
 
 def load_dotenv(path: Path = Path(".env")) -> None:
@@ -133,7 +137,12 @@ def strip_promotions(value: str) -> str:
 
 
 def looks_like_non_news(title: str, link: str) -> bool:
-    return bool(NON_NEWS_TITLE_PATTERN.search(title) or NON_NEWS_URL_PATTERN.search(link))
+    return bool(
+        NON_NEWS_TITLE_PATTERN.search(title)
+        or NON_NEWS_URL_PATTERN.search(link)
+        or WOMEN_FOOTBALL_PATTERN.search(title)
+        or WOMEN_FOOTBALL_PATTERN.search(link)
+    )
 
 
 def usable_image_url(value: str) -> bool:
@@ -556,8 +565,8 @@ def summarize_article(
                 "injuries, club, player or manager developments, results and other newsworthy "
                 "football events. Set is_news to false for promotional or sponsored content, app "
                 "or subscription pitches, betting tips or odds, TV schedules, how or where to "
-                "watch, quizzes, giveaways, shopping offers, and anything that is not reporting "
-                "football news. Set duplicate to true when the item reports substantially the "
+                "watch, quizzes, giveaways, shopping offers, women's football content, and "
+                "anything that is not reporting men's football news. Set duplicate to true when the item reports substantially the "
                 "same story as a recent post; a materially different update about the same player "
                 "can be new. Never invent facts or present rumours as confirmed. If is_news is "
                 "true and duplicate is false, write 'summary' as 2-3 short factual sentences, "
