@@ -1790,6 +1790,31 @@
       "status": "non_news",
       "recorded_at": 1797289705.9639347,
       "expires_at": 1797376105.9639347
+    },
+    {
+      "key": "3bf69e44e9cb38e85086eb0051240ee4cd5162dfa35e3064d4650fd337f67dd1",
+      "title": "Oli McBurnie joins talkSPORT as he and Jason Cundy explain how they pulled off best Premier League prank ever",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797290015.5516546,
+      "expires_at": 1797376415.5516546
+    },
+    {
+      "key": "6fbc63484c7909ec356efa2d30302c0e22d000dd1c637a16ffefa0d66d9c91c1",
+      "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+      "summary": "Hull City's 2-0 win over Tottenham moved the promoted side into the Premier League top six and made them the only team on a run of more than one win. The league's unpredictability has prompted debate over whether the quality at the top has dropped or the rest of the division has improved. Arsenal lead by six points despite winning only one of their last five league games. ⚽",
+      "poll": {
+        "question": "What is behind the Premier League's unpredictability this season?",
+        "options": [
+          "Big clubs have declined",
+          "Smaller clubs have improved",
+          "Both equally"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797290019.3377736,
+      "expires_at": 1797376419.3377736
     }
   ]
 }
