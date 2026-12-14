@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "3eefd82b6cf7ceb6bbd4b639e2d918f81d8313594ac2c5c52b2f798a93c127b9",
-      "title": "Crystal Palace vs Manchester United LIVE updates plus early team news and how to watch",
-      "summary": "",
-      "status": "non_news",
-      "recorded_at": 1797175456.0368047,
-      "expires_at": 1797261856.0368047
-    },
-    {
       "key": "d49a534a76b1ce9507dc8dfd5dc62ffa44cbc2ff79f3a0766323b37a3be86e0d",
       "title": "Man City appeal hearing date confirmed as final outcome on 114 guilty charges nears",
       "summary": "",
@@ -1906,6 +1898,15 @@
       "status": "posted",
       "recorded_at": 1797261213.919171,
       "expires_at": 1797347613.919171
+    },
+    {
+      "key": "ab51af41098422b0ae4422f88d6ac99daa502e289398d127ff1cae5d2e2f508d",
+      "title": "Simon Jordan: I want Man City sanctioned but guilty verdict will be worst outcome for Premier League",
+      "summary": "Simon Jordan says he wants Manchester City sanctioned but fears relegation would be the worst outcome for the Premier League commercially. City deny wrongdoing and are appealing the independent commission's guilty verdict, with a decision expected in January 2027. If the appeal fails, sanctions could include fines, points deductions or expulsion. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797262141.2273104,
+      "expires_at": 1797348541.2273104
     }
   ]
 }
