@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3592ef8473ed21edeaa3b087387e0972844a0844730aa4f4ea21950f931a739d",
-      "title": "Mauricio Pochettino gives verdict on whether Man United players are good enough to stay up",
-      "summary": "Mauricio Pochettino insists Manchester United's squad is good enough to avoid relegation despite the 2-1 defeat at Crystal Palace. United are off the bottom only on goal difference and could be 20th at Christmas with a trip to Arsenal next. Pochettino said the situation is difficult for the players but that he has no doubt about their quality.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797201544.0347848,
-      "expires_at": 1797287944.0347848
-    },
-    {
       "key": "4943ffb7ce3e56497d352cfebc9b037f1da3d2fbe6a3665197306f2282ff8e8e",
       "title": "Match of the Day",
       "summary": "",
@@ -1811,6 +1802,15 @@
       "status": "duplicate",
       "recorded_at": 1797287847.2359622,
       "expires_at": 1797374247.2359622
+    },
+    {
+      "key": "9ced79b0959d4437baae6ac7ee19b33cd183eb6012693a52c836ddf3fc9263ba",
+      "title": "McKennie: ‘Juventus must take responsibility and match Monza intensity’",
+      "summary": "Weston McKennie says Juventus must take responsibility for their 2-1 home defeat to Monza, admitting they failed to match the visitors' intensity. He said Juve should have killed the game off in the first half and pointed to a missed second yellow card for Monza's Jan Ziolkowski. Juventus remain seventh in Serie A after the loss. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797288159.6170113,
+      "expires_at": 1797374559.6170113
     }
   ]
 }
