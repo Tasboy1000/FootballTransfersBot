@@ -1462,6 +1462,24 @@
       "status": "posted",
       "recorded_at": 1797237365.452672,
       "expires_at": 1797323765.452672
+    },
+    {
+      "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
+      "title": "Transfer news LIVE: Pochettino hints at Man Utd spree, Arsenal step up Nusa chase, Liverpool latest",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797237674.2161446,
+      "expires_at": 1797324074.2161446
+    },
+    {
+      "key": "8e3be1b48af429e2edf1e7eb8bde7d78f5515d81be3d232a7f4e515cd39104be",
+      "title": "Man City appeal LIVE: 114 charges updates and ‘certain’ punishment as Andy Burnham letter emerges",
+      "summary": "Manchester City's appeal against the independent commission's verdict of serious financial misconduct begins in London today. The panel found City ran a concealed funding operation using sham sponsorship arrangements over nine seasons; City deny wrongdoing and argue the ruling contains material errors of law, principle and fact. A verdict is expected within 30 days of the final hearing session. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797237679.1111486,
+      "expires_at": 1797324079.1111486
     }
   ]
 }
