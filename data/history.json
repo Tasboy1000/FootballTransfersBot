@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "575e733de2eca52656b90d3dc644db47e1c004544b182284ca76ebfda08fa50a",
-      "title": "European football: Leaders Lazio win fiery Rome derby after Zaccagni’s penalty",
-      "summary": "",
-      "status": "duplicate",
-      "recorded_at": 1797180111.8785024,
-      "expires_at": 1797266511.8785024
-    },
-    {
       "key": "fd28e4b9fb06a894bf26085745cf7cf3ecd519b300b6d3679b650bbe6f83d7a6",
       "title": "Arsenal's mood-shifting Bournemouth win prove season defining in title race",
       "summary": "Arsenal beat Bournemouth 4-1 at the Emirates, with Martin Odegaard scoring twice and Bruno Guimaraes also on target. Two Bournemouth penalties, both conceded by Tyler Adams, helped Arsenal pull away after a nervy first half. The win extends Arsenal's lead at the top of the Premier League to six points. ⚽",
@@ -1915,6 +1907,15 @@
       "status": "non_news",
       "recorded_at": 1797266470.7217813,
       "expires_at": 1797352870.7217813
+    },
+    {
+      "key": "7a67bfb2486acbc90874d2d46ad702b3f92bc8c11665759bf45e808734fac0df",
+      "title": "Roma lose Molina for Juventus clash, could give Ghilardi new role",
+      "summary": "Nahuel Molina has been ruled out of Roma's Serie A clash with Juventus on Saturday after limping off at half-time in the 2-1 derby defeat to Lazio with a flexor issue. With Devyne Rensch not fully fit, Daniele Ghilardi could again fill in as a makeshift left wing-back. Roma are also without Gianluca Mancini, Wesley and Lorenzo Pellegrini and sit six points behind the leaders after back-to-back defeats. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797266782.8197372,
+      "expires_at": 1797353182.8197372
     }
   ]
 }
