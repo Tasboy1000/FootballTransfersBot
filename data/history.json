@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "5de29678aa5cc5aa4ede853beb5519bc7e247c2961b6d450514b270fdb81f211",
-      "title": "What Arsenal players did after Real Madrid defeat to address their poor run of form",
-      "summary": "Mikel Arteta revealed Arsenal's players held their own discussion after the 4-2 defeat to Real Madrid, before a 4-1 win over Bournemouth ended a six-game winless run. Arteta said he told the squad he remained convinced of the team's direction but that certain aspects of recent performances fell below standards. He said the players recognised the drop themselves and took ownership. ⚽",
-      "status": "posted",
-      "recorded_at": 1797182919.2258718,
-      "expires_at": 1797269319.2258718
-    },
-    {
       "key": "619f8af29cfa9a068ea12abf2f3bae91303dc56f0e9541956d9f99dad88a5c13",
       "title": "BBC Sports Personality of the Year 2026 – live",
       "summary": "",
@@ -1910,6 +1902,15 @@
       "status": "posted",
       "recorded_at": 1797268327.6956592,
       "expires_at": 1797354727.6956592
+    },
+    {
+      "key": "68d46a3f2962e1a85a9918be94b3667ed60b4745ca143cb167fb4a9a1384048b",
+      "title": "Tottenham identify 23-year-old German talent as potential January statement signing",
+      "summary": "Tottenham are reportedly stepping up their interest in Eintracht Frankfurt striker Younes Ebnoutalib ahead of the January window, with Roberto De Zerbi keen to add attacking options. The 23-year-old has scored 13 goals in 16 matches this season, including a hat-trick in Frankfurt's DFB-Pokal win over Borussia Dortmund. Bayern Munich and Borussia Dortmund are also said to be admirers, and no bid has been reported. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797269560.217298,
+      "expires_at": 1797355960.217298
     }
   ]
 }
