@@ -1353,6 +1353,22 @@
       "status": "posted",
       "recorded_at": 1797234568.5688236,
       "expires_at": 1797320968.5688236
+    },
+    {
+      "key": "2b7b836ea37042ad08eb81fa88619a9d49ff492659e221470ad3f950005e214f",
+      "title": "Arsenal lead chase for €100m winger as three Premier League rivals sounded out",
+      "summary": "Arsenal are reportedly leading the Premier League chase for RB Leipzig winger Antonio Nusa, with intermediaries said to have contacted Tottenham, Chelsea and Liverpool on the player's behalf. Arsenal are reported to have carried out background checks, though Leipzig's valuation of at least €100m remains an obstacle. No bid or formal negotiations have been reported.",
+      "poll": {
+        "question": "Should Arsenal pay €100m for Antonio Nusa?",
+        "options": [
+          "Yes, sign him",
+          "No, too expensive",
+          "Look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797234881.7683792,
+      "expires_at": 1797321281.7683792
     }
   ]
 }
