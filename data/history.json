@@ -1713,6 +1713,23 @@
       "status": "posted",
       "recorded_at": 1797246973.2593265,
       "expires_at": 1797333373.2593265
+    },
+    {
+      "key": "6a13ac0ba9d339f04400daa793ca737ef7bcb112ff9e494bf463771954a8724a",
+      "title": "Man City guilty - what happens now and who decides?",
+      "summary": "Manchester City's appeal against the independent commission's guilty verdict on Premier League financial charges is being heard in London, with a decision due within 30 days of the hearing's end. A separate hearing will then determine sanctions, which could include fines, points deductions or relegation. City deny wrongdoing and argue the commission wrongly rejected evidence from Abu Dhabi. ⚽",
+      "poll": {
+        "question": "What punishment should Man City face if the guilty verdict stands?",
+        "options": [
+          "Points deduction",
+          "Relegation",
+          "Fine only",
+          "No punishment"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797247282.5389917,
+      "expires_at": 1797333682.5389917
     }
   ]
 }
