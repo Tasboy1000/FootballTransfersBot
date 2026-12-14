@@ -1272,6 +1272,33 @@
       "status": "posted",
       "recorded_at": 1797228698.9228313,
       "expires_at": 1797315098.9228313
+    },
+    {
+      "key": "f9d210d8d565096981bbac5e95dff41dfff9ce2bcf5b7a632c2d4d31f9f0e9df",
+      "title": "Man City appeal against guilty verdict to start today",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797229007.1356456,
+      "expires_at": 1797315407.1356456
+    },
+    {
+      "key": "fea825127ac0d52b7ff98807c7da233b0d6bb4d52a0ef6e9d3221b83a445395d",
+      "title": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797229008.188426,
+      "expires_at": 1797315408.188426
+    },
+    {
+      "key": "466533f8a5cb6facb4a3bfb523d2f0f4e893e50576e578d1116a0533fa9cd2a8",
+      "title": "Man Utd 'secret clause' Glazers could activate that will make fans furious",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797229008.9410572,
+      "expires_at": 1797315408.9410572
     }
   ]
 }
