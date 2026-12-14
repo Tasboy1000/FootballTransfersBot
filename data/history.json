@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "8bbd570b73b003caae7c9a3c68c98e9189119f03999261014831facaa26295a5",
-      "title": "Laura Woods gives birth to second child and shares name of baby daughter",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797188204.0958931,
-      "expires_at": 1797274604.0958931
-    },
-    {
-      "key": "6f61b81055c8a93a40e9fae9f1fa847584dd0b8550b81a2229651cca661e0779",
-      "title": "Serie A | Parma 1-0 Fiorentina: Ducali win crucial relegation battle",
-      "summary": "Parma beat Fiorentina 1-0 in a Serie A relegation battle, with Nesta Elphege heading in Emanuele Valeri's cross on 38 minutes. Fiorentina were awarded their first penalty of the season but Franco Mastantuono's chipped effort was saved by Giovanni Daffara, who also kept out the rebound. The win lifts Parma off the bottom of the table. ⚽",
-      "poll": {
-        "question": "Will Parma avoid relegation this season?",
-        "options": [
-          "Yes, they'll stay up",
-          "No, they'll go down"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797188209.2613251,
-      "expires_at": 1797274609.2613251
-    },
-    {
       "key": "a3d91459f1de90b2d803a1bd656ce7fc07cd0447486fbfa6294393ffabef5f2e",
       "title": "Hat-trick hero Jackson leads Villa to SIX goal victory at Coventry",
       "summary": "Aston Villa won 6-0 at Coventry City, with Nicolas Jackson scoring a hat-trick. Villa's other goals came from Alysson, who struck twice, and Manzambi. The result adds to Coventry's difficult week after the delay to their previous match at Manchester United. ⚽",
@@ -1929,6 +1905,15 @@
       "status": "posted",
       "recorded_at": 1797274508.466012,
       "expires_at": 1797360908.466012
+    },
+    {
+      "key": "9d70323c3c2e38d273e7f59c223b2d8c2816075ba05b6e882d0ac390d89dbd28",
+      "title": "Man Utd flop 'offering nothing' called out as 'toxic behaviour' spotted",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797274816.6114397,
+      "expires_at": 1797361216.6114397
     }
   ]
 }
