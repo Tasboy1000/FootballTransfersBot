@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "ae67aae571f0518c811fe7e07a15977dfc6aa04612093a83f22e7aaa73026806",
-      "title": "Arsenal and Chelsea “closely monitoring” €100m-rated striker with 65 goals in 89 matches",
-      "summary": "Arsenal and Chelsea are reportedly monitoring Victor Osimhen's situation at Galatasaray, according to Turkish transfer expert Ekrem Konur. Galatasaray are said to value the striker at around €100m and have little intention of selling in January. Osimhen, who has 65 goals in 89 appearances for the club, is currently recovering from a knee injury. ⚽",
-      "status": "posted",
-      "recorded_at": 1797164333.7603018,
-      "expires_at": 1797250733.7603018
-    },
-    {
       "key": "e4045532b57c861dc117475120c77ab0d1a6fa36f59cded78b40eb20c27d1ec1",
       "title": "Italy U17 boss Franceschini sends message before Spain final",
       "summary": "Italy U17 coach Daniele Franceschini says his side will look to impose their game on Spain in the U17 World Cup final in Qatar. Italy reached their first final in the competition by beating France 3-0 in the semi-finals, while Spain edged Senegal on penalties. Franceschini stressed his players should perform without pressure.",
@@ -1825,6 +1817,15 @@
       "status": "posted",
       "recorded_at": 1797250686.6852322,
       "expires_at": 1797337086.6852322
+    },
+    {
+      "key": "f1644efc08ac957b524564cc44f229b6bfbaa6fafb3842060254c4343d9f5487",
+      "title": "Arsenal ignoring table as Christos Tzolis reveals squad's separate target",
+      "summary": "Christos Tzolis says Arsenal are not looking at the Premier League table and are focused on building another winning run to defend their title. The winger called the 4-1 win over Bournemouth a big win after a seven-game wait for victory, and said Arsenal must win every game, starting with next week's trip to Manchester United. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797250994.8868127,
+      "expires_at": 1797337394.8868127
     }
   ]
 }
