@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "b210bfe2507b7fa927579d5c8c8f243e3c11c1d610c1a1c03879936a1775aae7",
-      "title": "Serie A official line-ups: Napoli vs. Milan",
-      "summary": "Napoli host Milan in Serie A at the Stadio Diego Armando Maradona, with Max Allegri facing his former club. Napoli are without several injured players and have taken one point from their last two league games, while Milan are seeking a seventh consecutive win in all competitions under Ruben Amorim. ⚽",
-      "poll": {
-        "question": "Who will win Napoli vs Milan?",
-        "options": [
-          "Napoli",
-          "Milan",
-          "Draw"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797187272.912413,
-      "expires_at": 1797273672.912413
-    },
-    {
       "key": "cbd4fd23652ed0f852c326df0d63d3711823833559e4894ca7d935dab25ce659",
       "title": "Malagò: ‘An extraordinary feat, an unforgettable chapter in Italy’s history’",
       "summary": "FIGC president Giovanni Malagò hailed Italy's 3-1 win over Spain in the U17 World Cup final in Qatar as an extraordinary feat and a first title in the competition for Italy. Goals from Jacopo Landi, Diego Perillo and Tommaso Casagrande sealed the win for Daniele Franceschini's side, who had already won the European title this year. Federico Croci took the Golden Boot and Landi the Bronze Boot. ⚽",
@@ -1928,6 +1912,24 @@
       "status": "posted",
       "recorded_at": 1797273579.5305796,
       "expires_at": 1797359979.5305796
+    },
+    {
+      "key": "84ff377258b0a264572d2d51269660c146dff815e1a16d31fcf77e3babf64901",
+      "title": "Hull City v Tottenham: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797273887.030539,
+      "expires_at": 1797360287.030539
+    },
+    {
+      "key": "baefa9d67e94745481839af4add80de87b01c261842ccf7df1040ecf71c0cbf0",
+      "title": "Hull City vs Tottenham team news LIVE!",
+      "summary": "Hull City manager Sergej Jakirovic expects Joe Gelhardt to return to full training after a thigh injury and could be available for Monday's Premier League game against Tottenham. Elliot Stroud, Hidemasa Morita and Matt Targett remain sidelined, while Tim Iroegbunam is a long-term absentee. Hull have won three and drawn one of their last four league games and sit ninth in the table. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797273889.3374996,
+      "expires_at": 1797360289.3374996
     }
   ]
 }
