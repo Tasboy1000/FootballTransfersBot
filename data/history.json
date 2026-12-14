@@ -1890,6 +1890,21 @@
       "status": "posted",
       "recorded_at": 1797257184.6595137,
       "expires_at": 1797343584.6595137
+    },
+    {
+      "key": "a45f1f47f3bb8e4d39f8589f2fa5ac4da5e39e1358dedf7cdea96591a0adb8fb",
+      "title": "Galliani wins election to become FIGC President",
+      "summary": "Adriano Galliani has won the FIGC presidential election, beating outgoing president Giovanni Malagò by 317,470 votes to 183,000. The 82-year-old former Milan and Monza director replaces Malagò, who had been in office only since June. Claudio Ranieri is expected to resign as Italy's technical director following the result. ⚽",
+      "poll": {
+        "question": "Is Galliani the right choice to lead Italian football?",
+        "options": [
+          "Yes, he brings experience",
+          "No, fresh leadership needed"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797257493.5364559,
+      "expires_at": 1797343893.5364559
     }
   ]
 }
