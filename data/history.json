@@ -1539,6 +1539,21 @@
       "status": "posted",
       "recorded_at": 1797238924.6994653,
       "expires_at": 1797325324.6994653
+    },
+    {
+      "key": "c945ac4ba6917ae3c964112439c1c2b9c8ba0d01b2b113b820138f50ccfc8605",
+      "title": "How the FIGC election works as Malagò and Galliani await outcome",
+      "summary": "Italian football's 274 delegates are voting today to elect the new FIGC president for the next two years, with Giovanni Malagò and Adriano Galliani standing. Galliani is seen as the favourite with backing from the amateur LND and the players' and coaches' associations, while Malagò has support from part of Serie A. A candidate needs an absolute majority of valid votes, with up to three rounds of secret electronic ballot.",
+      "poll": {
+        "question": "Who should lead Italian football?",
+        "options": [
+          "Giovanni Malagò",
+          "Adriano Galliani"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797239853.918446,
+      "expires_at": 1797326253.918446
     }
   ]
 }
