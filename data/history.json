@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "a914df06b6111ad0a46fe4a5e42354f5361b2fb82fd4cdb0b204ccdc4b78022b",
-      "title": "Man City appeal hearing starts TOMORROW as date for final verdict on 114 charges set",
-      "summary": "",
-      "status": "duplicate",
-      "recorded_at": 1797168363.7389662,
-      "expires_at": 1797254763.7389662
-    },
-    {
       "key": "ed9738e4336e46a36799eb4cbab5f668e0c3da88eb302dc4b1e214e9e4943a5d",
       "title": "Serie A | Lazio 2-1 Roma: Zaccagni penalty wins feisty derby for leaders",
       "summary": "Lazio beat Roma 2-1 in the Derby della Capitale, with Mattia Zaccagni scoring the winning penalty on 73 minutes after Tijjani Noslin's early opener and Donyell Malen's equaliser. The win moves Lazio six points clear at the top of Serie A. Roma had a stunning Matias Soule strike ruled out by VAR for a handball in the build-up, and Gian Piero Gasperini was sent off in protest. ⚽",
@@ -1833,6 +1825,33 @@
       "status": "posted",
       "recorded_at": 1797254697.6429574,
       "expires_at": 1797341097.6429574
+    },
+    {
+      "key": "2e893a49825e8e067fc510809cef9687eb1c019099850b1d617bef28f5cbb54c",
+      "title": "Manchester City lawyer Lord Pannick confident of winning appeal as hearing begins",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797255007.0558443,
+      "expires_at": 1797341407.0558443
+    },
+    {
+      "key": "7d92d88c214a290baf0157f0bc6a6cde418e0bddb9f1eb68c2e2e50652d30ba2",
+      "title": "WSL talking points: Olsson makes history and Earps watches thrashing from bench",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797255007.0772839,
+      "expires_at": 1797341407.0772839
+    },
+    {
+      "key": "1103b1fc8d389b7bdaf1d198c93f632f5214dcf4adc3861dde8b86fe83784792",
+      "title": "Enzo Maresca's two-word answer makes his Rayan Cherki view clear at Man City",
+      "summary": "Enzo Maresca says his relationship with Rayan Cherki is fine, with the Manchester City playmaker yet to start since being dropped for the Arsenal match last month. Cherki has played 45 minutes across three substitute appearances since, and Maresca said the Carabao Cup tie with Bradford is a chance for him and other fringe players to show what they can do. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797255010.0208762,
+      "expires_at": 1797341410.0208762
     }
   ]
 }
