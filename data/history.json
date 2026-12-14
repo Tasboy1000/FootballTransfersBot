@@ -1378,6 +1378,24 @@
       "status": "posted",
       "recorded_at": 1797235191.8512492,
       "expires_at": 1797321591.8512492
+    },
+    {
+      "key": "52150bab8370f371ddeaeea45955613fd2792b1884f4c219cbacee6befc1b913",
+      "title": "The English coaches set to battle the Lionesses in Brazil",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797235498.7632422,
+      "expires_at": 1797321898.7632422
+    },
+    {
+      "key": "d8215b64f3962b708178e036b3d84593f921ea62a8eb839ecff1483ebb529776",
+      "title": "Celtic target Dappa may go to English Championship - gossip",
+      "summary": "Southampton are reportedly leading Celtic in the race to sign Hapoel Tel Aviv striker Daniel Dappa. Rangers are also linked with Elche defender Roy Revivo and New England Revolution striker Dor Turgeman, while Derek McInnes fears Dan Neil may have broken his collarbone in the League Cup final win over Hibernian. None of the transfer links are confirmed. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797235502.6410432,
+      "expires_at": 1797321902.6410432
     }
   ]
 }
