@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "edc2774fd0607e3c7025d9e632e5dd0999ea017a278903da3d629f4011e9f3af",
-      "title": "Mauricio Pochettino explains Ayden Heaven decision amid concussion fears",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797200610.359946,
-      "expires_at": 1797287010.359946
-    },
-    {
-      "key": "10afd3f4aed61eb6382c050477f294acc8241b06318c01161faac37c81ad802b",
-      "title": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
-      "summary": "Mauricio Pochettino said he is not surprised by the issues he has found at Manchester United and insisted the squad will keep working to improve after the 2-1 Premier League defeat at Crystal Palace. Jean-Philippe Mateta scored twice for Palace, with Bryan Mbeumo pulling one back late for United. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797200612.822908,
-      "expires_at": 1797287012.822908
-    },
-    {
       "key": "9fec76080f641da23eb86995a9b420a7743ec22383c7035715b13ca12b165de3",
       "title": "Allegri furious at media, refuses to answer questions after Napoli 1-1 Milan",
       "summary": "Max Allegri refused to answer questions from DAZN after Napoli's 1-1 Serie A draw with Milan, saying he had waited 16 minutes for Ruben Amorim's translated interview and that it was a matter of respect. Christian Pulisic volleyed Milan ahead before Scott McTominay equalised from a Kevin De Bruyne through ball. Napoli lost Sam Beukema to a hamstring injury and De Bruyne went off with a knock. ⚽",
@@ -1810,6 +1792,24 @@
       "status": "posted",
       "recorded_at": 1797286918.7009704,
       "expires_at": 1797373318.7009704
+    },
+    {
+      "key": "4e0deba7d7c709a6a8ea6f9ffed4ecc36f4bc79b46daf18902430a0bf3e09b46",
+      "title": "Hull move sixth with big win over wasteful Spurs",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797287225.9026859,
+      "expires_at": 1797373625.9026859
+    },
+    {
+      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
+      "title": "Sunderland latest: Le Bris awaits Isidor and Talbi injury update",
+      "summary": "Sunderland manager Regis Le Bris says his side are ready to embrace the challenge of facing AC Milan in the Europa League on Thursday, with the Black Cats 13th after five matches and two points outside the automatic qualification places. Le Bris confirmed Granit Xhaka, Enzo Le Fee, Brian Brobbey, Habib Diarra and Dan Ballard will miss out, but suggested some could return for Sunday's Premier League game against Nottingham Forest. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797287228.850357,
+      "expires_at": 1797373628.850357
     }
   ]
 }
