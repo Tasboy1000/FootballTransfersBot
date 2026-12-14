@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "874ce5290870ab0110c98f077b0a6b61c3f2afa6b69af84b859bcc5afdac87f8",
-      "title": "Kane is crowned BBC's Sports Personality of the Year",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797196265.4368622,
-      "expires_at": 1797282665.4368622
-    },
-    {
-      "key": "dcee319e07d4cfb40c116679cc01ce30504813dbc5c1cc2326647a045fb9c858",
-      "title": "Milan schedule new meeting with Endrick agents ahead of January transfer window",
-      "summary": "Milan have reportedly scheduled a new round of talks with Endrick's agency, RocNation, for this coming week as they pursue a January move for the Real Madrid forward. Reports suggest Milan are optimistic on the player's side and could offer a five-year deal worth around €6m net per season, with Real Madrid said to want about €80m. No agreement has been reached and neither club has confirmed the talks.",
-      "poll": {
-        "question": "Should Endrick leave Real Madrid in January?",
-        "options": [
-          "Yes, needs minutes",
-          "No, stay and fight"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797196270.025682,
-      "expires_at": 1797282670.025682
-    },
-    {
       "key": "086b249adf8f71ab04bf02956775a3dea8f44f7338ace94c1db87ad7cb29f75f",
       "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
       "summary": "Andy Burnham has defended his dealings with Manchester City, saying he acted with \"full transparency\" after declaring 54 events involving the club during his time as Mayor of Greater Manchester. The prime minister insisted the meetings were routine mayoral work and that City's Premier League charges were not discussed, including at a November 2023 meeting with the club's lawyer. City deny wrongdoing and are appealing the verdict.",
@@ -1866,6 +1842,24 @@
       "status": "posted",
       "recorded_at": 1797282577.5047858,
       "expires_at": 1797368977.5047858
+    },
+    {
+      "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
+      "title": "Hull City latest: Goooood mask - Tigers mock O'Hara in goal celebrations",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797282885.515442,
+      "expires_at": 1797369285.515442
+    },
+    {
+      "key": "80a9f3f9da49f9ec769c19da32af7215f1c5c581fba6e1afd387005d1bbe2669",
+      "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+      "summary": "Paris St-Germain have reportedly joined Arsenal in the race to sign RB Leipzig winger Antonio Nusa, 21, in January. The gossip round-up also says Manchester United are unlikely to afford a January deal for Victor Osimhen, while Inter Milan are willing to let John Stones leave and are offering the defender to Premier League clubs. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797282888.666971,
+      "expires_at": 1797369288.666971
     }
   ]
 }
