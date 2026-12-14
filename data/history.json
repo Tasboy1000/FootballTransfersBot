@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "ed9738e4336e46a36799eb4cbab5f668e0c3da88eb302dc4b1e214e9e4943a5d",
-      "title": "Serie A | Lazio 2-1 Roma: Zaccagni penalty wins feisty derby for leaders",
-      "summary": "Lazio beat Roma 2-1 in the Derby della Capitale, with Mattia Zaccagni scoring the winning penalty on 73 minutes after Tijjani Noslin's early opener and Donyell Malen's equaliser. The win moves Lazio six points clear at the top of Serie A. Roma had a stunning Matias Soule strike ruled out by VAR for a handball in the build-up, and Gian Piero Gasperini was sent off in protest. ⚽",
-      "status": "posted",
-      "recorded_at": 1797168677.6318862,
-      "expires_at": 1797255077.6318862
-    },
-    {
       "key": "fdbf936637ed7b16c329975f0b5c918672aa7fb06ca42d3bc7d943c5542aa7e4",
       "title": "Lincoln vs Norwich LIVE!",
       "summary": "",
@@ -1852,6 +1844,15 @@
       "status": "posted",
       "recorded_at": 1797255010.0208762,
       "expires_at": 1797341410.0208762
+    },
+    {
+      "key": "79a26f68487ce3940714d5499332e81e0382ca026a207a72367a800bda3fc7a3",
+      "title": "Ranieri: ‘I will resign if Galliani wins’ FIGC elections",
+      "summary": "Claudio Ranieri says he will resign as FIGC technical director and Club Italia president if Adriano Galliani wins today's FIGC presidential election against Giovanni Malagò. Ranieri, appointed by Malagò in July, said there is no room for two football men. Galliani is seen as the favourite after backing from the players', coaches' and amateur leagues' associations. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797255333.8020005,
+      "expires_at": 1797341733.8020005
     }
   ]
 }
