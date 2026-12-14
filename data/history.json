@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "9133322e3a82632469cc54272a2af30497ca79a7891815dca804bc837733a2f4",
-      "title": "Glazers 'likely to sell Man Utd' if final roll of the dice at Old Trafford fails",
-      "summary": "The Times reports that the Glazers would likely consider selling Manchester United if Mauricio Pochettino cannot turn the club's fortunes around, describing his appointment as a last throw of the dice. Preliminary talks with a Middle Eastern group have reportedly taken place, though it is unclear whether a full or minority stake is involved. United, who face Crystal Palace next, have won two of Pochettino's opening matches heavily.",
-      "status": "posted",
-      "recorded_at": 1797163073.2189305,
-      "expires_at": 1797249473.2189305
-    },
-    {
       "key": "6f89cacef51a82cc53a9ce8b013a55fe5e5839711f0800346fdb5c580d35002f",
       "title": "Burnham criticised PL rules two days after meeting Man City officials",
       "summary": "Andy Burnham wrote an open letter criticising the Premier League's financial regulations 48 hours after meeting Manchester City's senior in-house lawyers in November 2023. The meeting, arranged by consultancy CT Group, took place nine months after City were charged with breaking 115 Premier League rules. Burnham's office says the charges were not discussed at the meeting. ⚽",
@@ -1826,6 +1818,21 @@
       "status": "posted",
       "recorded_at": 1797249452.564212,
       "expires_at": 1797335852.564212
+    },
+    {
+      "key": "d87abf64de5174d92aa806ce8e592cfaafe68862121986efee0488ccb244ea88",
+      "title": "Agent of Milan star Jashari ‘evaluating options’ amid Man Utd interest",
+      "summary": "Ardon Jashari's agent says he is \"evaluating all options\" for the Milan midfielder amid reported interest from Manchester United. The 24-year-old has struggled for regular minutes since joining from Club Brugge in 2025 and is reportedly keen for more playing time. No offer or agreement has been reported.",
+      "poll": {
+        "question": "Should Milan sell Jashari in January?",
+        "options": [
+          "Yes, if the price is right",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797249762.2403586,
+      "expires_at": 1797336162.2403586
     }
   ]
 }
