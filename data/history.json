@@ -1890,6 +1890,21 @@
       "status": "duplicate",
       "recorded_at": 1797265541.6768076,
       "expires_at": 1797351941.6768076
+    },
+    {
+      "key": "3be63bc3b6ae1ff266b94ad8bcbed7c5aa766616fb59848e92c34a6b5e794bc0",
+      "title": "Arsenal join Manchester United in race for highly-rated 21-year-old La Liga wide man",
+      "summary": "Arsenal are reportedly monitoring Villarreal right-back Alex Freeman, with Mikel Arteta's recruitment team tracking the 21-year-old American international. Manchester United are also interested, and the player's childhood support for United and previous relationship with Mauricio Pochettino could give them an advantage. No bid or formal negotiations have been reported.",
+      "poll": {
+        "question": "Where would Alex Freeman be a better fit?",
+        "options": [
+          "Arsenal",
+          "Manchester United"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797266160.8151574,
+      "expires_at": 1797352560.8151574
     }
   ]
 }
