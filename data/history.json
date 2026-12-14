@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9fec76080f641da23eb86995a9b420a7743ec22383c7035715b13ca12b165de3",
-      "title": "Allegri furious at media, refuses to answer questions after Napoli 1-1 Milan",
-      "summary": "Max Allegri refused to answer questions from DAZN after Napoli's 1-1 Serie A draw with Milan, saying he had waited 16 minutes for Ruben Amorim's translated interview and that it was a matter of respect. Christian Pulisic volleyed Milan ahead before Scott McTominay equalised from a Kevin De Bruyne through ball. Napoli lost Sam Beukema to a hamstring injury and De Bruyne went off with a knock. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797200923.3471813,
-      "expires_at": 1797287323.3471813
-    },
-    {
       "key": "8bb3a103116e2c8ca179ac5bd0ddba3726da2afbd768ee4389076ded5d88a6f6",
       "title": "Mauricio Pochettino's concerning Man Utd transfer plan as crisis club hit new low",
       "summary": "Mauricio Pochettino said Manchester United will look to improve all areas of the squad in the January window after the 2-1 defeat at Crystal Palace. He said the club are discussing recruitment but that the priority until the window opens is improving results. United have now gone 18 games without a clean sheet and sit level on points with bottom club Palace. ⚽",
@@ -1810,6 +1801,15 @@
       "status": "posted",
       "recorded_at": 1797287228.850357,
       "expires_at": 1797373628.850357
+    },
+    {
+      "key": "cde461ad30ead28d32bdec91a8f2b67e206c841d56dc59ba129528c0c84344f7",
+      "title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797287536.8535092,
+      "expires_at": 1797373936.8535092
     }
   ]
 }
