@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "8bb3a103116e2c8ca179ac5bd0ddba3726da2afbd768ee4389076ded5d88a6f6",
-      "title": "Mauricio Pochettino's concerning Man Utd transfer plan as crisis club hit new low",
-      "summary": "Mauricio Pochettino said Manchester United will look to improve all areas of the squad in the January window after the 2-1 defeat at Crystal Palace. He said the club are discussing recruitment but that the priority until the window opens is improving results. United have now gone 18 games without a clean sheet and sit level on points with bottom club Palace. ⚽",
-      "poll": {
-        "question": "What should be Man United's January priority?",
-        "options": [
-          "Centre-back",
-          "Left-back",
-          "Striker",
-          "Midfielder"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797201233.6927176,
-      "expires_at": 1797287633.6927176
-    },
-    {
       "key": "3592ef8473ed21edeaa3b087387e0972844a0844730aa4f4ea21950f931a739d",
       "title": "Mauricio Pochettino gives verdict on whether Man United players are good enough to stay up",
       "summary": "Mauricio Pochettino insists Manchester United's squad is good enough to avoid relegation despite the 2-1 defeat at Crystal Palace. United are off the bottom only on goal difference and could be 20th at Christmas with a trip to Arsenal next. Pochettino said the situation is difficult for the players but that he has no doubt about their quality.",
@@ -1810,6 +1793,24 @@
       "status": "duplicate",
       "recorded_at": 1797287536.8535092,
       "expires_at": 1797373936.8535092
+    },
+    {
+      "key": "495b9df565db9e2d585b4a2daac78d0b4832b3ea8cc47fc64d1ad9162c56d87d",
+      "title": "Hull punish Spurs' early errors to extend unbeaten run",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797287846.0834885,
+      "expires_at": 1797374246.0834885
+    },
+    {
+      "key": "b8fd90160dac81916e3150cddaa3fa85f5f003deabf49ac92641a565787975b5",
+      "title": "'O'Hara's never looked so good!' - McBurnie explains Hull's hilarious mask celebration!",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797287847.2359622,
+      "expires_at": 1797374247.2359622
     }
   ]
 }
