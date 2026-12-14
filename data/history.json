@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "68cfa18db884b5c6da9a561e64fdc2233af6ccfe4eace4399fafeaf90dfe9e18",
-      "title": "Coventry vs Aston Villa team news LIVE!",
-      "summary": "Coventry City are compiling a dossier for the Premier League about the 95-minute delay to last Saturday's match at Manchester United, caused by protests blocking the road out of Carrington. Frank Lampard said the disruption affected his side's preparation but he has moved on, with the club handling the matter with the league. United won the game 3-1.",
-      "status": "posted",
-      "recorded_at": 1797174529.8271463,
-      "expires_at": 1797260929.8271463
-    },
-    {
       "key": "5a3bd54918866d946445d2fa2a55ced2d759ee1c4bab16f5679c7c0a1999960d",
       "title": "‘Just fell asleep’: Arsenal pundit calls out defender after Bournemouth equaliser",
       "summary": "",
@@ -1929,6 +1921,15 @@
       "status": "duplicate",
       "recorded_at": 1797260286.9642642,
       "expires_at": 1797346686.9642642
+    },
+    {
+      "key": "c2bc02aa9e15fdb2957ee01dd21d8a960c37f43d698bae1b9f5c2b30f277ac34",
+      "title": "Rangers and Hibs face pyro sanctions as SPFL aware of sectarian chants",
+      "summary": "Rangers and Hibernian are likely to face SPFL sanctions over pyrotechnics used by fans before the League Cup final, which Rangers won 3-1. Rangers, already under a suspended punishment, could have 800 fans banned from their next Hampden appearance in the competition, while Hibs were previously cautioned over an organised display at Easter Road. The SPFL is also aware of widespread sectarian singing at the final and will assess the match delegate's report. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797261213.919171,
+      "expires_at": 1797347613.919171
     }
   ]
 }
