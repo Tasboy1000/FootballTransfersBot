@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e9003b62f840cb063bdf60e6fa02a903f583f923522e2cc39f090af0f71e84d7",
-      "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
-      "summary": "Sunderland drew 2-2 with Nottingham Forest in an entertaining Premier League encounter between the two strugglers. Centre-back Luke O'Nien scored his first Premier League goal to earn a point for the hosts. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797197819.2665868,
-      "expires_at": 1797284219.2665868
-    },
-    {
       "key": "726e55e2d79f6299474877baa73496b74c7b28b44deb5a6413b3369ab85005cf",
       "title": "Serie A | Napoli 1-1 Milan: Allegri pumps brakes on winning streak",
       "summary": "Napoli drew 1-1 with Milan in Serie A, Scott McTominay cancelling out Christian Pulisic's volley. Kevin De Bruyne set up McTominay's equaliser before going off with a knock, and Milan's winning run in all competitions came to an end. Napoli lost Sam Beukema to a hamstring injury early on. ⚽",
@@ -1832,6 +1823,21 @@
       "status": "non_news",
       "recorded_at": 1797283818.525566,
       "expires_at": 1797370218.525566
+    },
+    {
+      "key": "48f581967b165244f5ae7ff5d501e5d51ea4f4712ad99a4b9e96fbeb32d181d6",
+      "title": "Serie A | Juventus 1-2 Monza: Unexpected collapse for Old Lady",
+      "summary": "Juventus fell to a shock 2-1 home defeat to Monza in Serie A, despite Nick Woltemade's opener. Idrissa Touré equalised with a volley before Federico Gatti's late own goal handed Monza the win. Kenan Yildiz returned from injury as a substitute for Juventus. ⚽",
+      "poll": {
+        "question": "Can Juventus still finish in the top four?",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797284439.318089,
+      "expires_at": 1797370839.318089
     }
   ]
 }
