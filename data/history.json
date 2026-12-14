@@ -1790,6 +1790,30 @@
       "status": "posted",
       "recorded_at": 1797253768.192606,
       "expires_at": 1797340168.192606
+    },
+    {
+      "key": "36c7b4c84ef5111e5357101cb65581208f1085007986864d31eaf5fbfbe8f80e",
+      "title": "Stones offered to Premier League clubs as Inter seek January exit",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797254076.3600607,
+      "expires_at": 1797340476.3600607
+    },
+    {
+      "key": "569ebb5d42ce143ac0fa3aafaabe149dbfcfe04629417bf736a02bb7ded578f7",
+      "title": "Euro giants’ director refuses to deny flying to Liverpool amid interest in ‘game-changer’ Reds star",
+      "summary": "Bayern Munich sporting director Max Eberl declined to deny a report that he flew to Liverpool during the week amid the club's interest in Rio Ngumoha. Bayern have reportedly tracked the 18-year-old winger for months after a failed attempt to sign him last summer. Liverpool are working to agree an improved long-term contract with Ngumoha, whose current deal runs to 2028. ⚽",
+      "poll": {
+        "question": "Should Rio Ngumoha stay at Liverpool or move to Bayern?",
+        "options": [
+          "Stay at Liverpool",
+          "Join Bayern"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797254079.1222854,
+      "expires_at": 1797340479.1222854
     }
   ]
 }
