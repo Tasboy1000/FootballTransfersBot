@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f74d8a8792340bf347518ceef25dcb5f4d7045ff282f1a7aae5f59c5bbaa8e5e",
-      "title": "Bundesliga",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797199059.9520671,
-      "expires_at": 1797285459.9520671
-    },
-    {
       "key": "6fa0b5e56a0b5dc845ed03fb8d9228eccea9763ccaa6aaad21a09b4a98d3b7d7",
       "title": "Premiership progress the priority after cup glory eludes Hibs",
       "summary": "Hibernian are bottom of the Scottish Premiership after losing 3-1 to Rangers in the League Cup final at Hampden, with Miguel Chaiwa sent off early in the second half. Former players John Collins and Andy Halliday said Hibs lacked quality and composure and that the January transfer window will be crucial to their survival hopes. ⚽",
@@ -1796,6 +1787,22 @@
       "status": "posted",
       "recorded_at": 1797284439.318089,
       "expires_at": 1797370839.318089
+    },
+    {
+      "key": "6f485129de954ef931a1de6edd0307dc6789e9a53bd6b0d1b2d11d711b090505",
+      "title": "Chelsea and Arsenal battle for €50m-rated La Liga defender",
+      "summary": "Chelsea, Arsenal and Fulham are reportedly interested in Sevilla defender Kike Salas ahead of the January window. Sevilla could demand between €35m and €50m for the 24-year-old academy graduate, who has a €50m release clause and a contract to 2029. No bid or formal negotiations have been reported. ⚽",
+      "poll": {
+        "question": "Which club would be the best move for Kike Salas?",
+        "options": [
+          "Arsenal",
+          "Chelsea",
+          "Fulham"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797285674.976357,
+      "expires_at": 1797372074.976357
     }
   ]
 }
