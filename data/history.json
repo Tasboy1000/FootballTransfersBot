@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2a4c6c8b080702e3f4c6f24503ce27cb3bb385d9b7e166beb660932e21108442",
-      "title": "'Nobody puts ideas in my head' - Burnham met City ahead of Premier League open letter",
-      "summary": "The Financial Reporting Council has opened investigations into BDO LLP's audits of Manchester City's financial statements from 2010 to 2018 and into the conduct of four individual accountants over the club's funding arrangements. BDO said it will co-operate fully. City deny wrongdoing and are appealing the Premier League commission's findings. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797202164.6073158,
-      "expires_at": 1797288564.6073158
-    },
-    {
       "key": "0922f5e89d702f79e03b39c13ca19c69287af5c9655a9849256d65709dfcd621",
       "title": "Allegri on ‘hasty’ Napoli, De Bruyne injury update and 1-1 with Milan",
       "summary": "Max Allegri said Napoli's problem is dropping points against smaller sides rather than drawing 1-1 with Milan, and called for less haste in front of goal. Kevin De Bruyne, who assisted Scott McTominay's equaliser, went off with an ankle knock and will be assessed. Allegri also said the Coppa Italia and Champions League remain objectives. ⚽",
@@ -1784,6 +1775,21 @@
       "status": "posted",
       "recorded_at": 1797288159.6170113,
       "expires_at": 1797374559.6170113
+    },
+    {
+      "key": "031652bac3b7d1545fbe8ec389018f5a0c42adbae9352c5e05889a7063d027e2",
+      "title": "Report Oosterwolde targeted by Juventus after failed Roma move",
+      "summary": "Juventus are reportedly pushing to sign Fenerbahce defender Jayden Oosterwolde in January, according to Dutch reports. Oosterwolde had agreed a loan move to Roma in August with a potential €18m obligation to buy, but the deal collapsed after problems were flagged in his medical and he underwent surgery. The 25-year-old, who can play left-back or centre-back, is closing in on a return to fitness.",
+      "poll": {
+        "question": "Would Oosterwolde be a good signing for Juventus?",
+        "options": [
+          "Yes, good squad option",
+          "No, injury risk too high"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797288779.892086,
+      "expires_at": 1797375179.892086
     }
   ]
 }
