@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "449927887c542a49edc1aeb0075c49e13b50f5dec1f12e371c824bdf7dcfa560",
-      "title": "Unusual Jose Mourinho U-turn has created ‘unsustainable’ Trent Alexander-Arnold situation",
-      "summary": "Jose Mourinho has reversed his stance on Federico Valverde, using the Real Madrid captain at right-back in recent wins over Barcelona and Arsenal. The Athletic reports that Valverde's new role has created an 'unsustainable' situation for Trent Alexander-Arnold and Denzel Dumfries, though neither is expected to leave in January. Valverde previously said he disliked playing full-back.",
-      "status": "posted",
-      "recorded_at": 1797178873.7265582,
-      "expires_at": 1797265273.7265582
-    },
-    {
       "key": "5d452bb7899421421e3b99637b178117f44faace44e60e6d7ef6d2aeaee8154f",
       "title": "Tottenham could face Man United competition for two Champions League defenders",
       "summary": "Tottenham are reportedly monitoring Club Brugge defenders Kyriani Sabbe and Joaquin Seys as they assess options at right-back and left-back. Manchester United are also said to be watching both players, according to TEAMtalk. No offers have been reported and neither club has commented.",
@@ -1888,6 +1880,24 @@
       "status": "posted",
       "recorded_at": 1797265234.0699723,
       "expires_at": 1797351634.0699723
+    },
+    {
+      "key": "79e06a4f37ce3d811f784758a3d16017ef6fa01c6c1b2f01a29ea99042815885",
+      "title": "Premier League odds changes: Man Utd 7/2 to be RELEGATED plus shake up in manager market",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797265540.074633,
+      "expires_at": 1797351940.074633
+    },
+    {
+      "key": "0cc6a7387875c87b1c9bc7313040fc01b3527609015062ba9ab9573a1cb673db",
+      "title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797265541.6768076,
+      "expires_at": 1797351941.6768076
     }
   ]
 }
