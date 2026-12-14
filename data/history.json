@@ -1853,6 +1853,33 @@
       "status": "posted",
       "recorded_at": 1797255333.8020005,
       "expires_at": 1797341733.8020005
+    },
+    {
+      "key": "5f936eb64fb73380f7440520fb65387a7ff8bdd1dd3533d49514c24f79c8cea5",
+      "title": "Man City appeal latest: Enzo Maresca not wasting energy as club lawyer confident of result",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797255641.4109597,
+      "expires_at": 1797342041.4109597
+    },
+    {
+      "key": "02e69c33ef746b88aa7a0e8c25d69bbd7c3d25db26d26fdfd43140cbea8df5a7",
+      "title": "Is Rangers' Scottish League Cup triumph the start of a new era?",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797255642.6247246,
+      "expires_at": 1797342042.6247246
+    },
+    {
+      "key": "1f0c8b875b91cc4aae579596f3947c15ea34c3ec30a7f871a6932eceddba4e67",
+      "title": "Sports Direct scraps 'junior boys' boot signs after Rob Beckett's daughter ask why girls are left out",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797255643.8408506,
+      "expires_at": 1797342043.8408506
     }
   ]
 }
