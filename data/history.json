@@ -1505,6 +1505,24 @@
       "status": "posted",
       "recorded_at": 1797238299.58964,
       "expires_at": 1797324699.58964
+    },
+    {
+      "key": "51b197f91c300d54f7350f61099cd58d41e15a4076178b443f0e1ebd290e2e99",
+      "title": "Today’s Papers – Italy’s U17s rule the world, Lazio fly",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797238609.2307022,
+      "expires_at": 1797325009.2307022
+    },
+    {
+      "key": "4fa39ca2522a603aef3252254241868462bc958329839f314a4863972ddf0db2",
+      "title": "Man City appeal against financial breaches verdict under way",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797238610.3211484,
+      "expires_at": 1797325010.3211484
     }
   ]
 }
