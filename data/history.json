@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8178a5195041428cc61f92cf8f1e129e9c81da584454c87acb80d93fdbfba4be",
-      "title": "Mauricio Pochettino sets record straight on Ayden Heaven controversy after Crystal Palace loss",
-      "summary": "Mauricio Pochettino said Manchester United's medical staff cleared Ayden Heaven to continue after a clash of heads with Harry Maguire in the 2-1 defeat at Crystal Palace, and that his substitution was a tactical decision. Heaven was beaten by Dario Osorio in the build-up to Jean-Philippe Mateta's second goal before being replaced. United are level on points with bottom club Palace ahead of next weekend's trip to Arsenal.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797199681.2889478,
-      "expires_at": 1797286081.2889478
-    },
-    {
       "key": "598f1612a6ed556ba1e6583c6088d2ffc9cbb232953a0389d54023f299853e51",
       "title": "Arsenal lift the mood at the Emirates as Villa finally flex their muscles",
       "summary": "Arsenal beat Bournemouth 4-1 at the Emirates, with Martin Odegaard scoring twice and Bruno Guimaraes also on target, restoring a six-point lead at the top of the Premier League. Aston Villa won 6-0 at Coventry, Nicolas Jackson scoring a hat-trick, while Manchester United's 2-1 defeat at Crystal Palace left Mauricio Pochettino's side level on points with the bottom club. ⚽",
@@ -1809,6 +1800,32 @@
       "status": "posted",
       "recorded_at": 1797285987.328987,
       "expires_at": 1797372387.328987
+    },
+    {
+      "key": "ffa668acca1dfae7ac876efe5c7f78ba5d51f3ae1de5bd1bafa99311c027f582",
+      "title": "Kenan Yildiz comeback after 5 months ruined by Juventus defeat",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797286296.803193,
+      "expires_at": 1797372696.803193
+    },
+    {
+      "key": "cbb53a1d5fc9a8e2759e5426c71c30d80dbda084695bc663a9c1b1681e131e01",
+      "title": "Toothless Tottenham gift Hull win as Tigers move up to sixth",
+      "summary": "Hull City moved up to sixth in the Premier League with a 2-0 home win over Tottenham. Antonin Kinsky's own goal gave Hull a 10th-minute lead, and Oli McBurnie converted a penalty after Mohammed Kudus handballed at a corner. Tottenham had 80 per cent possession and 21 shots but failed to score, while Hull's McBurnie went off injured early in the second half. ⚽",
+      "poll": {
+        "question": "Where will Tottenham finish this season?",
+        "options": [
+          "Top four",
+          "5th-8th",
+          "9th-12th",
+          "Bottom half"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797286300.3986764,
+      "expires_at": 1797372700.3986764
     }
   ]
 }
