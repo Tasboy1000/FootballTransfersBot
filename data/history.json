@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "d49a534a76b1ce9507dc8dfd5dc62ffa44cbc2ff79f3a0766323b37a3be86e0d",
-      "title": "Man City appeal hearing date confirmed as final outcome on 114 guilty charges nears",
-      "summary": "",
-      "status": "duplicate",
-      "recorded_at": 1797176072.0152514,
-      "expires_at": 1797262472.0152514
-    },
-    {
-      "key": "7e75e66d815d8fcc4f3a0b54965deece8977432c0e3105fb66914e1c24c3b9ba",
-      "title": "Why Soule screamer was ruled out in Roma’s 2-1 derby defeat against Lazio",
-      "summary": "",
-      "status": "duplicate",
-      "recorded_at": 1797176074.684798,
-      "expires_at": 1797262474.684798
-    },
-    {
       "key": "38688d2977b367020b7685c377b8674d93081f35733635fd8e370e4ed2eb4627",
       "title": "Fabrizio Romano cools talk of January double swoop by Man United",
       "summary": "Fabrizio Romano has played down reports linking Manchester United with January moves for Espanyol striker Roberto Fernández and RB Leipzig left-back David Raum. He said United's priority is players already proven in the Premier League, and that agents are offering forwards to the club. Romano added he was not aware of advanced negotiations for Fernández, while Leipzig's contract extension offer is the only formal proposal for Raum.",
@@ -1916,6 +1900,30 @@
       "status": "posted",
       "recorded_at": 1797262451.0377588,
       "expires_at": 1797348851.0377588
+    },
+    {
+      "key": "585b4b011abb451557e4797c8d1049a1f5b8c2f4e3e66ee244bcbb62576e8ca4",
+      "title": "Paul Merson adamant he could keep Man Utd in Premier League and says 'I'd do it for free'",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797262758.2095332,
+      "expires_at": 1797349158.2095332
+    },
+    {
+      "key": "8faf0687d7817c7a2e5463679980f05aa55a6a8ce80f74e267bc6fea53a013c5",
+      "title": "Gary Neville: Man City players must be affected by guilty verdict",
+      "summary": "Gary Neville says Manchester City's players must be affected by the uncertainty surrounding the club's Premier League charges case. City were found guilty of serious financial rule breaches and their appeal began in London on Monday. Neville pointed to City's run of one win in seven league games since the verdict, while Enzo Maresca insists his players have not been impacted. ⚽",
+      "poll": {
+        "question": "Has the Man City charges case affected their form?",
+        "options": [
+          "Yes, clearly",
+          "No, just a bad run"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797262761.541023,
+      "expires_at": 1797349161.541023
     }
   ]
 }
