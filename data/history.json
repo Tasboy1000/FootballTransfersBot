@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "6e03b5c15eb47333d8df4944f79fb0c21b07a0da356b8e75d05563779819ad02",
-      "title": "Mateta double deepens Pochettino’s woe as Crystal Palace beat Manchester United",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797196887.3009517,
-      "expires_at": 1797283287.3009517
-    },
-    {
-      "key": "b90155b775b9da5ec5c0a6961c5cbf12aef2ba47c05f8e7e50b4ebbd404e6d26",
-      "title": "Villa thrashing can't define Coventry - Lampard",
-      "summary": "Coventry City head coach Frank Lampard said his side's 6-0 home defeat to Aston Villa cannot define the rest of their season. Nicolas Jackson scored a hat-trick and Alysson added two in the Premier League loss. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797196889.9364383,
-      "expires_at": 1797283289.9364383
-    },
-    {
       "key": "b2d4f12321eb896082738c4dd8159d70b9e92995a87916c1a3cdef3f979a323f",
       "title": "What Mauricio Pochettino did immediately after Man United loss vs Palace is a cause for concern",
       "summary": "Crystal Palace beat Manchester United 2-1 at Selhurst Park, with Jean-Philippe Mateta scoring twice and Bryan Mbeumo pulling one back late. Ayden Heaven, who had clashed heads with Harry Maguire, was at fault for the second goal before being replaced. The defeat leaves United in the relegation zone with one win in seven games under Mauricio Pochettino. ⚽",
@@ -1868,6 +1850,15 @@
       "status": "posted",
       "recorded_at": 1797283201.712647,
       "expires_at": 1797369601.712647
+    },
+    {
+      "key": "af73ac786b6c2a45a121f1269e6e0864f75c9ff3029a180e828dfa952d58b43d",
+      "title": "Ipswich and Ed Sheeran to build brand new venue next to Portman Road",
+      "summary": "Ipswich Town have unveiled plans for a new 6,000-capacity arena next to Portman Road, backed by a consortium including minority shareholder Ed Sheeran. The venue would host live music and indoor sporting events behind the West Stand, with a public consultation on Wednesday and a planning application expected next month. The club say the project would create 200 jobs. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797283512.1504347,
+      "expires_at": 1797369912.1504347
     }
   ]
 }
