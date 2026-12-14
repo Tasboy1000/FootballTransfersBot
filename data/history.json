@@ -1645,6 +1645,23 @@
       "status": "posted",
       "recorded_at": 1797245731.2857516,
       "expires_at": 1797332131.2857516
+    },
+    {
+      "key": "f82bd5204d186491c2c69dbe6072126641886a04ba6f2aec729ff22c26f52beb",
+      "title": "Mauricio Pochettino told to follow Alex Ferguson advice for January transfer window to save Man United’s season",
+      "summary": "Alan Pardew has urged Mauricio Pochettino to sign a centre-back in January, saying Manchester United's defence is a major problem after their 2-1 defeat at Crystal Palace. Pardew cited Sir Alex Ferguson's advice that United centre-halves must be quick, strong and able to defend one-on-one. United have conceded 16 goals in Pochettino's first seven games and are yet to keep a clean sheet. ⚽",
+      "poll": {
+        "question": "Which centre-back should Man United prioritise in January?",
+        "options": [
+          "Jarrad Branthwaite",
+          "Nathan Collins",
+          "Calvin Bassey",
+          "Someone else"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797246041.8403318,
+      "expires_at": 1797332441.8403318
     }
   ]
 }
