@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "086b249adf8f71ab04bf02956775a3dea8f44f7338ace94c1db87ad7cb29f75f",
-      "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
-      "summary": "Andy Burnham has defended his dealings with Manchester City, saying he acted with \"full transparency\" after declaring 54 events involving the club during his time as Mayor of Greater Manchester. The prime minister insisted the meetings were routine mayoral work and that City's Premier League charges were not discussed, including at a November 2023 meeting with the club's lawyer. City deny wrongdoing and are appealing the verdict.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797196578.9264343,
-      "expires_at": 1797282978.9264343
-    },
-    {
       "key": "6e03b5c15eb47333d8df4944f79fb0c21b07a0da356b8e75d05563779819ad02",
       "title": "Mateta double deepens Pochettino’s woe as Crystal Palace beat Manchester United",
       "summary": "",
@@ -1860,6 +1851,23 @@
       "status": "posted",
       "recorded_at": 1797282888.666971,
       "expires_at": 1797369288.666971
+    },
+    {
+      "key": "9b86a53a47c2c0be3b998e7f1a9dc0589c1023024cf4e3fa1a5cb00274aedf4d",
+      "title": "Chelsea lead race for €60m-rated PSG sensation on Arsenal and Tottenham radar",
+      "summary": "Chelsea are reportedly leading the race to sign Paris Saint-Germain midfielder Senny Mayulu, with Arsenal, Manchester City, Tottenham, Aston Villa, Newcastle, Bayern Munich and Real Madrid also monitoring him. The 20-year-old has five goals and three assists in 14 appearances this season and is valued at around €60m, though PSG are said to want €80m-€90m. No bid or formal negotiations have been reported.",
+      "poll": {
+        "question": "Where would Senny Mayulu be the best fit?",
+        "options": [
+          "Chelsea",
+          "Arsenal",
+          "Real Madrid",
+          "Bayern Munich"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797283201.712647,
+      "expires_at": 1797369601.712647
     }
   ]
 }
