@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "984e52cb55d143ceca7998d350882794fb3f9a8c0e457b7cb0b4de699953e67a",
-      "title": "Man Utd woes worsen as Mateta double sees bottom side Palace win",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797203094.8187706,
-      "expires_at": 1797289494.8187706
-    },
-    {
       "key": "0c21bbec23ca37ebbf56090e9dfb976ada69df0399dc13d2a5036242352ac299",
       "title": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
       "summary": "Bayern Munich lost in the Bundesliga for the first time this season, beaten 3-1 at Hoffenheim. The defeat drops Bayern to fourth in the German top flight. ⚽",
@@ -1781,6 +1772,24 @@
       "status": "non_news",
       "recorded_at": 1797289086.0915513,
       "expires_at": 1797375486.0915513
+    },
+    {
+      "key": "8db745bc4d03c2ee1d0cded453796a5a48880655e430ef20fcb675fe190575e2",
+      "title": "'Two big mistakes' cost Spurs in defeat to Hull - De Zerbi",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797289704.8119743,
+      "expires_at": 1797376104.8119743
+    },
+    {
+      "key": "605f6c9beea1f91219a7fa728e778f1df72e4988826b028869ab19e7f5234806",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797289705.9639347,
+      "expires_at": 1797376105.9639347
     }
   ]
 }
