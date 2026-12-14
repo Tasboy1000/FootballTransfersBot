@@ -1612,6 +1612,15 @@
       "status": "non_news",
       "recorded_at": 1797241725.5288975,
       "expires_at": 1797328125.5288975
+    },
+    {
+      "key": "e43252870e5e8f54ccce3fd10f811f1c9bd61e4be6fb12373e7a4349310abf3a",
+      "title": "talkSPORT tips – Best football bets and expert advice for Monday 14 December",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797242033.1125176,
+      "expires_at": 1797328433.1125176
     }
   ]
 }
