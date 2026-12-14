@@ -1523,6 +1523,22 @@
       "status": "duplicate",
       "recorded_at": 1797238610.3211484,
       "expires_at": 1797325010.3211484
+    },
+    {
+      "key": "fcf3921f912517b5240115829c7220de796c09b3a3340ad08cc4013533dc719f",
+      "title": "Man United told to raid relegation rivals in January for key transfer to avoid the drop",
+      "summary": "Jeff Stelling has urged Manchester United to sign Crystal Palace striker Jean-Philippe Mateta in January to boost their survival bid. Mateta scored twice in Palace's 2-1 win over United on Sunday, a result that left United above the bottom club only on goal difference. Palace boss Thomas Frank said Mateta is going nowhere in January.",
+      "poll": {
+        "question": "Should Man United try to sign Mateta in January?",
+        "options": [
+          "Yes, they need a striker",
+          "No, Palace won't sell",
+          "No, he's not good enough"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797238924.6994653,
+      "expires_at": 1797325324.6994653
     }
   ]
 }
