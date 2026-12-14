@@ -1620,6 +1620,22 @@
       "status": "posted",
       "recorded_at": 1797245115.70338,
       "expires_at": 1797331515.70338
+    },
+    {
+      "key": "db96af799564d349a87f61b54f516e1f9eefce33dc33d2f2a0153c2973c151a4",
+      "title": "Arsenal weigh January move for forward averaging a goal every 108 league minutes",
+      "summary": "Arsenal are reportedly preparing a January move for Inter Milan striker Marcus Thuram, with journalist Sébastien Vidal saying the Gunners have already made enquiries. Inter would reportedly consider a sale if they received at least €60m, though no offer or agreement has been reported. Thuram has scored nine goals in 13 Serie A appearances this season. ⚽",
+      "poll": {
+        "question": "Should Arsenal sign Marcus Thuram in January?",
+        "options": [
+          "Yes, he fits perfectly",
+          "No, too expensive",
+          "Only if Gyökeres is injured"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797245423.7865567,
+      "expires_at": 1797331823.7865567
     }
   ]
 }
