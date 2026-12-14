@@ -1,69 +1,6 @@
 {
   "entries": [
     {
-      "key": "9870b06545d449779bd293678c0a7ae23aa1f6209cca98c44cf8bb727146c295",
-      "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797195949.7616134,
-      "expires_at": 1797282349.7616134
-    },
-    {
-      "key": "5b92df8ef3098a7bb670a3de5ab1a2d3dde83aec0eb795933737ac922d7f2834",
-      "title": "Crystal Palace 2-1 Manchester United: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797195950.8849006,
-      "expires_at": 1797282350.8849006
-    },
-    {
-      "key": "e2ddc7e4af2d3dd7ba4573b604cd04776188aac4e5c5b7a58a6206507d7827d5",
-      "title": "Man Utd sink deeper into trouble after damaging defeat at bottom club Palace",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797195951.9329536,
-      "expires_at": 1797282351.9329536
-    },
-    {
-      "key": "6a0344ce9a99ae9c83403187d508239105b794d122b40773095d11151c6b7d5a",
-      "title": "Man Utd relegation fears deepen as Mauricio Pochettino's men LOSE Crystal Palace six-pointer",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797195952.563924,
-      "expires_at": 1797282352.563924
-    },
-    {
-      "key": "67f545e3c14b407703a7388e4e5c4062a8367b6cacf3b1035a7cad8f96502900",
-      "title": "Manchester United player ratings vs Crystal Palace as two get 4/10 but Rashford and Lacey good",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797195953.8853498,
-      "expires_at": 1797282353.8853498
-    },
-    {
-      "key": "8e30087cafadba9f66a9849c0162a29ba457eb8c8de52f8c5210e00b046f6794",
-      "title": "Luke Shaw’s neck marks explained as Man United fans all left asking the same question",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797195955.365788,
-      "expires_at": 1797282355.365788
-    },
-    {
-      "key": "da3bd6f6311063275507f8c7623d98be55e024acd7e3c65a9adadacf6a8df72d",
-      "title": "Ayden Heaven decision immediately backfires as Man United 'absolute calamity' slammed",
-      "summary": "Crystal Palace beat Manchester United 2-1 at Selhurst Park, with Jean-Philippe Mateta scoring twice. Ayden Heaven was at fault for the second goal shortly after a head clash with Harry Maguire, and was later replaced by Patrick Dorgu. Bryan Mbeumo pulled one back late for United. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797195958.2333858,
-      "expires_at": 1797282358.2333858
-    },
-    {
       "key": "874ce5290870ab0110c98f077b0a6b61c3f2afa6b69af84b859bcc5afdac87f8",
       "title": "Kane is crowned BBC's Sports Personality of the Year",
       "summary": "",
@@ -1914,6 +1851,21 @@
       "status": "posted",
       "recorded_at": 1797282264.9840634,
       "expires_at": 1797368664.9840634
+    },
+    {
+      "key": "bd6fcc4e105520f269bf78d3df879ef14d8ecd0cd382bec5c5ec3cf513a36879",
+      "title": "Francisco Conceicao ‘very happy at Juventus, but they need to decide’ warns agent",
+      "summary": "Jorge Mendes says Francisco Conceicao is very happy at Juventus but that the club must decide his future amid reported interest from Manchester United, Newcastle and Liverpool. The winger, who turned 24 on Monday, is under contract in Turin until June 2030 and has two goals and five assists in 14 games this season. Reports suggest Juventus could consider a sale around €65m.",
+      "poll": {
+        "question": "Should Juventus keep or sell Francisco Conceicao?",
+        "options": [
+          "Keep him",
+          "Sell for €65m"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797282577.5047858,
+      "expires_at": 1797368977.5047858
     }
   ]
 }
