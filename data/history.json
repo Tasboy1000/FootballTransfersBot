@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "07a99b6e96178da11a33d310cd1dcd9fef569a1d6b9b64c4193d45b5a533682e",
-      "title": "Chawinga voted BBC Women's Footballer of the Year",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797187892.087247,
-      "expires_at": 1797274292.087247
-    },
-    {
-      "key": "b574de7dc92273575b81000565b32c4b61f49eedd146d66f7ec8ea10338df833",
-      "title": "'Special moment' - Lincoln and Norwich unite for Clement",
-      "summary": "Norwich City and Lincoln City paused their 2-2 Championship draw in the 52nd minute so players and fans could applaud Philippe Clement, who is undergoing chemotherapy and surgery after being diagnosed with pancreatic cancer. Both sides warmed up in t-shirts reading 'Grinta, Philippe', and interim boss Ryan Garry thanked Lincoln for an outstanding tribute. Anthony Musaba equalised for Norwich after Lincoln had led at half-time. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797187894.9196212,
-      "expires_at": 1797274294.9196212
-    },
-    {
       "key": "8bbd570b73b003caae7c9a3c68c98e9189119f03999261014831facaa26295a5",
       "title": "Laura Woods gives birth to second child and shares name of baby daughter",
       "summary": "",
@@ -1930,6 +1912,23 @@
       "status": "posted",
       "recorded_at": 1797274198.9977663,
       "expires_at": 1797360598.9977663
+    },
+    {
+      "key": "0a419a2273c18e6554c2e3ffde7b8f3a535d961eecbc6a1fa34d4ff66a7e8c72",
+      "title": "Acerbi announces retirement at age 38: ‘Time has come to say goodbye’",
+      "summary": "Former Italy defender Francesco Acerbi has announced his retirement from football at the age of 38. The centre-back, who won two Serie A titles and three Coppa Italia trophies with Inter and was part of Italy's Euro 2020 winning squad, had been a free agent since his Inter contract expired on June 30. Acerbi said the moment had come to say goodbye after a career in which he twice overcame testicular cancer. ⚽",
+      "poll": {
+        "question": "What was Acerbi's defining moment?",
+        "options": [
+          "Euro 2020 triumph",
+          "Inter's 2025 Champions League run",
+          "His comeback from cancer",
+          "Serie A title wins"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797274508.466012,
+      "expires_at": 1797360908.466012
     }
   ]
 }
