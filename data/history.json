@@ -1917,6 +1917,24 @@
       "status": "posted",
       "recorded_at": 1797263378.2149556,
       "expires_at": 1797349778.2149556
+    },
+    {
+      "key": "b65ce2a796a0b47fb81844de37b991da1780451728f45645fb7bcab04424a0df",
+      "title": "POLL: Do you think Man City can win their appeal in 115 charges case?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797263685.1426141,
+      "expires_at": 1797350085.1426141
+    },
+    {
+      "key": "bda5954998c91a9e3827a82649fe4ee5fd3c6a6ef53acf69b67554c6281c2818",
+      "title": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797263686.1735113,
+      "expires_at": 1797350086.1735113
     }
   ]
 }
