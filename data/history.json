@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7fa0994b796e4a5cfd2b3a16e97e12f02df388c0357429f2f1209fbc61708803",
-      "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
-      "summary": "Wayne Rooney says Manchester United have problems at both ends of the pitch and are in a relegation fight after their 2-1 Premier League defeat at bottom club Crystal Palace. Jean-Philippe Mateta scored twice for Palace, with Bryan Mbeumo pulling one back late for Mauricio Pochettino's side. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797205892.9793305,
-      "expires_at": 1797292292.9793305
-    },
-    {
       "key": "237c5b3dfcc639f95cce7c5e831bc1153f33eef73fcb338035776a01388b064a",
       "title": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
       "summary": "",
@@ -1796,6 +1787,22 @@
       "status": "duplicate",
       "recorded_at": 1797290965.5893266,
       "expires_at": 1797377365.5893266
+    },
+    {
+      "key": "76bcb0fc284504f929fa4437456c391e94e351475429732f67ffa65691cae9f9",
+      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "summary": "Tottenham's 2-0 defeat at Hull left them with 16 goals in 15 league games, the fourth-worst record in the Premier League, and Roberto De Zerbi has said Spurs must be \"smart\" in the January window. Dominic Solanke is their top scorer with three goals in 16 matches, while Richarlison is omitted from the league squad. Spurs have been linked with Eintracht Frankfurt's Younes Ebnoutalib and Monza's Gustavo Varela. ⚽",
+      "poll": {
+        "question": "Should Tottenham prioritise signing a striker in January?",
+        "options": [
+          "Yes, a new No.9 is essential",
+          "No, the squad is good enough",
+          "Only if the right deal appears"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797292507.7225997,
+      "expires_at": 1797378907.7225997
     }
   ]
 }
