@@ -1245,6 +1245,15 @@
       "status": "non_news",
       "recorded_at": 1797210506.6882563,
       "expires_at": 1797296906.6882563
+    },
+    {
+      "key": "eb039ada531f644ceca607db7a19623fb890f87531314bd4a1226daac092ab78",
+      "title": "Manchester United stance on Ayden Heaven sub as Mauricio Pochettino defends player",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797221595.8273718,
+      "expires_at": 1797307995.8273718
     }
   ]
 }
