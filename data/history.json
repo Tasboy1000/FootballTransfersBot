@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d072a87386131e0ce810f0897cf6ab48e9c3541b7ee71a8c3abcbc54f656d721",
-      "title": "Kane named BBC Men's Footballer of the Year",
-      "summary": "Harry Kane has been named BBC Men's Footballer of the Year 2026 after a prolific year for club and country. The England captain won the Ballon d'Or in October and scored 61 goals in 51 matches for Bayern Munich last season, plus six goals at the World Cup as England finished third. Fans voted from a five-player shortlist that also included Jude Bellingham, Kylian Mbappe, Rodri and Lamine Yamal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797188830.5774994,
-      "expires_at": 1797275230.5774994
-    },
-    {
       "key": "76a06eb8817c6b716f5570e54f52d3a645d545c1dc3cb51583f1410c9a2bb75b",
       "title": "Watch: Italy lift the U17 World Cup trophy for the first time",
       "summary": "",
@@ -1906,6 +1897,15 @@
       "status": "posted",
       "recorded_at": 1797275129.0766196,
       "expires_at": 1797361529.0766196
+    },
+    {
+      "key": "dd8537f80d017da0d11112fac08543acc3c8f1bda67b56d5e99544ad734d01e5",
+      "title": "Arsenal join PL rivals in the race for €20m-rated Brazilian defensive sensation",
+      "summary": "Arsenal are reportedly among the clubs tracking Atletico Mineiro defender Vitao, with Brighton and Ipswich also monitoring the 18-year-old. Como have had a €16m offer rejected and are said to be leading the race, while Atletico are now reportedly open to a deal around €18m. No bid from Arsenal has been reported. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797275438.2246103,
+      "expires_at": 1797361838.2246103
     }
   ]
 }
