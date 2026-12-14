@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b5a0a40e1bbf93a0b023f7f847b5fdd5d4b2de82734d15052f2a314343a70548",
-      "title": "Kane wins inaugural Men's Footballer of the Year award",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797193785.9515631,
-      "expires_at": 1797280185.9515631
-    },
-    {
       "key": "6e876b136a15283ef823ada97b317b6d7bd96f3fe3028f2523871bf24dad134e",
       "title": "Bayern want Spurs winger Moore - Monday's gossip",
       "summary": "Bayern Munich are reportedly planning a move for Tottenham winger Mikey Moore, who is currently on loan at Cologne. The gossip round-up also includes reports that Real Madrid will not sell Trent Alexander-Arnold and that Liverpool have ruled out a January exit for Ryan Gravenberch. None of the moves are confirmed. ⚽",
@@ -1882,6 +1873,30 @@
       "status": "posted",
       "recorded_at": 1797280095.1245432,
       "expires_at": 1797366495.1245432
+    },
+    {
+      "key": "9305bd50976fb598fb880aafd563dbcc845dff16fe42b1cd1448205f82c776a4",
+      "title": "Sarri ‘can finally feel Atalanta are my team’ after 3-0 victory",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797280405.1865253,
+      "expires_at": 1797366805.1865253
+    },
+    {
+      "key": "0168d776e027430d4f6bea2963f3d2e639905484ce4d0f498732fd1e97c601cd",
+      "title": "Bayern Munich plot Kai Havertz transfer swoop as Arsenal faced with ultimatum",
+      "summary": "Bayern Munich are reportedly considering a January move for Arsenal forward Kai Havertz, with Bild reporting they believe he could be available for around €60m. Bayern want attacking cover after Harry Kane's serious ankle injury, which is expected to keep him out until March. Havertz's Arsenal contract runs to 2028 and no formal extension talks have taken place, though no bid has been reported. ⚽",
+      "poll": {
+        "question": "Should Arsenal sell Kai Havertz to Bayern?",
+        "options": [
+          "Yes, for €60m",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797280408.3566089,
+      "expires_at": 1797366808.3566089
     }
   ]
 }
