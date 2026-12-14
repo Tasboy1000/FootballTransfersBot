@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6e876b136a15283ef823ada97b317b6d7bd96f3fe3028f2523871bf24dad134e",
-      "title": "Bayern want Spurs winger Moore - Monday's gossip",
-      "summary": "Bayern Munich are reportedly planning a move for Tottenham winger Mikey Moore, who is currently on loan at Cologne. The gossip round-up also includes reports that Real Madrid will not sell Trent Alexander-Arnold and that Liverpool have ruled out a January exit for Ryan Gravenberch. None of the moves are confirmed. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797194713.2336547,
-      "expires_at": 1797281113.2336547
-    },
-    {
       "key": "dcbeaa5107283320c7d35f7eea7cf7f364d91382ba2bb6c9d3e9152c02e84c2d",
       "title": "Man United labelled psychologically damaged as they suffer 63-year low in damaging defeat",
       "summary": "Crystal Palace beat Manchester United 2-1 at Selhurst Park, with Jean-Philippe Mateta scoring twice and Bryan Mbeumo pulling one back late. The defeat leaves United level on points with bottom club Palace and without a clean sheet in 18 matches in all competitions, their longest such run in almost 63 years. United could be bottom at Christmas if Palace better their result at Sunderland next Sunday. ⚽",
@@ -1915,6 +1906,15 @@
       "status": "posted",
       "recorded_at": 1797281029.353384,
       "expires_at": 1797367429.353384
+    },
+    {
+      "key": "a722ca8b540e92f8439d4c2cf49d50805e3bf840fdb7cbda7be3997d371089af",
+      "title": "Nightmare for Spurs! McBurnie doubles Hull's lead after Kudus handball",
+      "summary": "Hull City doubled their lead against Tottenham at the MKM Stadium after Oli McBurnie converted a penalty, awarded for a handball by Mohammed Kudus. Hull had already gone ahead through an Antonin Kinsky error. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797281339.768505,
+      "expires_at": 1797367739.768505
     }
   ]
 }
