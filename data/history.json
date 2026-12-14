@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "7dd42a61e746c308aa3348e24c907ba481eabbe6de049f53f39387b889be6ca0",
-      "title": "Brighton latest: 'We outplayed Everton for 70 minutes,' says Hurzeler",
-      "summary": "",
-      "status": "non_news",
-      "recorded_at": 1797181658.6414187,
-      "expires_at": 1797268058.6414187
-    },
-    {
       "key": "8e092f16ab0a3d0167a78ad6ba5fbc5295d0e6f727a76c46295a11ab4610f623",
       "title": "Harvey Elliott update amid Liverpool January return claims",
       "summary": "Liverpool reportedly expect Harvey Elliott to stay on loan at Valencia beyond the January window, with no contact from the Spanish club about ending the deal early. Elliott has made eight appearances in all competitions and has been an unused substitute in Valencia's last five LaLiga matches. ⚽",
@@ -1925,6 +1917,15 @@
       "status": "posted",
       "recorded_at": 1797268018.990363,
       "expires_at": 1797354418.990363
+    },
+    {
+      "key": "5dd330b04ef423fae2b7899a05f82a938fe28ae2033eab6e1c53488c61ee3b2c",
+      "title": "Marotta: ‘Italian football has different positions, Galliani a strong FIGC President’",
+      "summary": "Inter president Beppe Marotta says there are \"two different positions\" within Lega Serie A after losing his FIGC federal council seat, but welcomed Adriano Galliani as the new FIGC president. Marotta said Galliani is an experienced figure who will do well for Italian football, and called for Serie A clubs to find balance between big, medium and small clubs. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797268327.6956592,
+      "expires_at": 1797354727.6956592
     }
   ]
 }
