@@ -1326,6 +1326,15 @@
       "status": "duplicate",
       "recorded_at": 1797229631.6615183,
       "expires_at": 1797316031.6615183
+    },
+    {
+      "key": "d2ea4c51b110344dbc525770b6cf65effdb94226ed8753b5dd7c2eb8b73bb0e0",
+      "title": "'Brain team & the professor' - how Hull City are defying the odds",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797230865.7715716,
+      "expires_at": 1797317265.7715716
     }
   ]
 }
