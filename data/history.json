@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "358a28e22a54da4d126c29d7e2ce1c5caaf6d1fd1ccec6819b8c74f29067d26a",
-      "title": "De Zerbi uses PlayStation comparison to explain Tottenham transfer plans",
-      "summary": "Roberto De Zerbi says Tottenham must act decisively in January if the right player becomes available, but will not settle for a signing that does not fit his side. He compared the process to Football Manager or PlayStation, stressing that identifying a position to strengthen and finding a suitable player are different things. De Zerbi also backed Dominic Solanke, saying injuries have affected the striker's confidence and fitness. ⚽",
-      "status": "posted",
-      "recorded_at": 1797173602.0429323,
-      "expires_at": 1797260002.0429323
-    },
-    {
       "key": "5c25b56b2697dc6553d20da611d3fe84b1f8280f99bd054f749d02bb843a2750",
       "title": "Gabriel’s telling message to William Saliba after ‘rank bad’ defending from Arsenal star",
       "summary": "Bournemouth equalised at Arsenal when James Hill headed in a Justin Kluivert free kick, with William Saliba beaten in behind. Gabriel appeared to tell Saliba to pay attention after the goal. Saliba is making just his second Premier League appearance of the season after a back injury. ⚽",
@@ -1952,6 +1944,15 @@
       "status": "non_news",
       "recorded_at": 1797259669.0751922,
       "expires_at": 1797346069.0751922
+    },
+    {
+      "key": "c397ae1e0e6786ad451954084ad28fd5bee46e480785a6021cc5bbf38e392c2d",
+      "title": "Rangers Cup Winners' Cup hero Willie Johnston dies aged 79",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797260286.9642642,
+      "expires_at": 1797346686.9642642
     }
   ]
 }
