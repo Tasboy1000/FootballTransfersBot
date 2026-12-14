@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "dcbeaa5107283320c7d35f7eea7cf7f364d91382ba2bb6c9d3e9152c02e84c2d",
-      "title": "Man United labelled psychologically damaged as they suffer 63-year low in damaging defeat",
-      "summary": "Crystal Palace beat Manchester United 2-1 at Selhurst Park, with Jean-Philippe Mateta scoring twice and Bryan Mbeumo pulling one back late. The defeat leaves United level on points with bottom club Palace and without a clean sheet in 18 matches in all competitions, their longest such run in almost 63 years. United could be bottom at Christmas if Palace better their result at Sunderland next Sunday. ⚽",
-      "poll": {
-        "question": "Will Manchester United be relegated this season?",
-        "options": [
-          "Yes, they're in real danger",
-          "No, they'll pull clear",
-          "Too close to call"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797195640.687622,
-      "expires_at": 1797282040.687622
-    },
-    {
       "key": "9870b06545d449779bd293678c0a7ae23aa1f6209cca98c44cf8bb727146c295",
       "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
       "summary": "",
@@ -1915,6 +1899,21 @@
       "status": "posted",
       "recorded_at": 1797281339.768505,
       "expires_at": 1797367739.768505
+    },
+    {
+      "key": "00e6bd77672641c1979991814464cfe71e6c81be116d6d12c56977749e35e938",
+      "title": "Carra: Man Utd must stop trying to play like a top team away from home",
+      "summary": "Jamie Carragher says Manchester United must stop playing like a top team away from home and instead adopt a relegation-fight mentality. He criticised Pochettino's high line and United's shot selection, noting they are the only Premier League side without an away win this season. United remain 19th after the 2-1 defeat at Crystal Palace. ⚽",
+      "poll": {
+        "question": "Should Pochettino change United's approach away from home?",
+        "options": [
+          "Yes, defend deeper",
+          "No, keep his style"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797282264.9840634,
+      "expires_at": 1797368664.9840634
     }
   ]
 }
