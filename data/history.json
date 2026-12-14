@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "fea993916cc048af4ef7060c56fad54199f270f91b1e42f4af9ec7cb2c6c5491",
-      "title": "Gasperini: ‘Roma defeated by unacceptable VAR, but Lazio a strong team’",
-      "summary": "Roma coach Gian Piero Gasperini criticised the referee and VAR after his side's 2-1 derby defeat to Lazio, calling the decisions \"incomprehensible\" and \"against all logic\". Matias Soule had a stunning strike ruled out for a Paulo Dybala handball in the build-up, while Gasperini also felt Donyell Malen should have had a penalty. Mattia Zaccagni's penalty won it for Lazio, who move six points clear at the top of Serie A. ⚽",
-      "status": "posted",
-      "recorded_at": 1797172058.4879217,
-      "expires_at": 1797258458.4879217
-    },
-    {
       "key": "1e8f7f4f83b8e021dc03a86f7c52a2204a45f88955c3002f73d165eaa9f1da91",
       "title": "Gattuso: ‘Lazio showed courage against Roma, we have set the path now’",
       "summary": "Lazio coach Gennaro Gattuso praised his side's courage after their 2-1 derby win over Roma, saying the team has set a path and must keep going. He declined to discuss a Scudetto challenge, noting Lazio are one point from securing Serie A safety. Gattuso also said he still believes in the good faith of referees despite the disallowed Roma goal. ⚽",
@@ -1932,6 +1924,15 @@
       "status": "posted",
       "recorded_at": 1797258416.8450289,
       "expires_at": 1797344816.8450289
+    },
+    {
+      "key": "f128e836e4c8496293c5cfcdb6ba0d9f26fa8adfd30a7e337a71fa679b54892a",
+      "title": "What’s next for Italy U17 after World Cup: New coach already known",
+      "summary": "Manuel Pasqual will continue as Italy Under-17 head coach after the team's World Cup win, with Daniele Franceschini having led the squad that triumphed in Qatar. Franceschini had already won the Under-17 European Championship in June before the players moved up to the Under-18 category for the 2026-27 season. Italy's Under-17 side will now play friendlies and European qualifiers under Pasqual. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797258726.4017012,
+      "expires_at": 1797345126.4017012
     }
   ]
 }
