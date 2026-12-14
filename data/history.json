@@ -1730,6 +1730,39 @@
       "status": "posted",
       "recorded_at": 1797247282.5389917,
       "expires_at": 1797333682.5389917
+    },
+    {
+      "key": "9d61ce3b3dcfd3862b7a94eac95cd39d48e63bed8b06bba3eb81597d675ca059",
+      "title": "Man City lawyer issues defiant three-word message outside court as appeal hearing starts",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797247589.5563529,
+      "expires_at": 1797333989.5563529
+    },
+    {
+      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
+      "title": "Southampton's problem & Derby on the rise - Championship talking points",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797247590.8564126,
+      "expires_at": 1797333990.8564126
+    },
+    {
+      "key": "5ebe124083049c496353b14163761fe3438f2845db497eb4ea2461d5458873ac",
+      "title": "Güler inspires Real Madrid’s 5-0 rout of Osasuna as Mourinho reaches 100 LaLiga wins",
+      "summary": "Real Madrid beat Osasuna 5-0 at the Santiago Bernabéu, with Arda Güler scoring once and assisting another. Kylian Mbappé opened the scoring from the penalty spot, while Bernardo Silva, Jude Bellingham, Vinícius Júnior and Carlos Espí also netted. The win keeps Madrid second in LaLiga, eight points behind leaders Barcelona. ⚽",
+      "poll": {
+        "question": "Can Real Madrid catch Barcelona in the LaLiga title race?",
+        "options": [
+          "Yes, they will win the title",
+          "No, Barcelona will hold on"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797247594.5149868,
+      "expires_at": 1797333994.5149868
     }
   ]
 }
