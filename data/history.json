@@ -1588,6 +1588,21 @@
       "status": "posted",
       "recorded_at": 1797241401.70134,
       "expires_at": 1797327801.70134
+    },
+    {
+      "key": "c45a3889159a3633a0be34e4ca67c8a6d3df7082f02ebbbb6a5f7f2c8df49633",
+      "title": "Is Johansson already in danger at Motherwell?",
+      "summary": "Motherwell manager Alfred Johansson is under pressure after a 3-0 defeat at Hearts left the club 11th in the Scottish Premiership, above bottom side Hibernian only on head-to-head record. Johansson has a 28% win rate and Motherwell have failed to score from open play in their last three games. He insists he can turn things around ahead of next weekend's match against Dundee. ⚽",
+      "poll": {
+        "question": "Should Motherwell stick with Alfred Johansson?",
+        "options": [
+          "Yes, give him time",
+          "No, change now"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797241419.6775546,
+      "expires_at": 1797327819.6775546
     }
   ]
 }
