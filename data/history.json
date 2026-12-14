@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "0bbf346b7b17457ba54d6dbb18d5f7586655866e254d70dc4b159cfecfb9cf1c",
-      "title": "Le Tissier scores at both ends as Man Utd are held by Brighton",
-      "summary": "",
-      "status": "non_news",
-      "recorded_at": 1797185396.424832,
-      "expires_at": 1797271796.424832
-    },
-    {
-      "key": "c4f49d7eeb92039ec5a590ff17ab6886dfbf764172ee2243c6116f0360728800",
-      "title": "Crystal Palace hold defending champions Man City in entertaining draw",
-      "summary": "",
-      "status": "non_news",
-      "recorded_at": 1797185397.253383,
-      "expires_at": 1797271797.253383
-    },
-    {
       "key": "9c7c24826a3fb63524edc642b1bc8dad92eec072c07e0cc6e6ed8aaa401686a0",
       "title": "Two Man United starters miss Palace trip with ‘small issues’ but could return against Arsenal",
       "summary": "Matthijs de Ligt and Matheus Cunha were left out of Manchester United's squad for Sunday's Premier League trip to Crystal Palace, with journalist Samuel Luckhurst describing their absences as \"small issues\". United hope both will be available for next Sunday's visit to Arsenal, though neither has been confirmed fit and no return timetable has been given. Ayden Heaven partnered Harry Maguire in defence, with Joshua Zirkzee leading the line.",
@@ -1906,6 +1890,15 @@
       "status": "posted",
       "recorded_at": 1797271719.987826,
       "expires_at": 1797358119.987826
+    },
+    {
+      "key": "0ceafa220456c51b905ef6e6734a50066455ab358dd8fd945ba87f3cc059da37",
+      "title": "Arsenal chief defends major transfer as he claims goals 'not enough to guarantee victory'",
+      "summary": "Arsenal sporting director Andrea Berta has defended the signing of Viktor Gyokeres, saying his overall contribution justifies the £64m investment. Gyokeres scored 20 goals in all competitions last season but has netted four times this term, none in the league. Berta said balance and the team come before individual scoring numbers. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797272031.5730395,
+      "expires_at": 1797358431.5730395
     }
   ]
 }
