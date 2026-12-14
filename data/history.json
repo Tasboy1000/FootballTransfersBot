@@ -1909,6 +1909,21 @@
       "status": "non_news",
       "recorded_at": 1797267397.4751887,
       "expires_at": 1797353797.4751887
+    },
+    {
+      "key": "69c787679ad63b1473f9e87244bcd76d1e30bcdd380b1bbf54b85e13575ca605",
+      "title": "Man United receive major boost with 69-goal European forward keen on Old Trafford move",
+      "summary": "Manchester United are reportedly interested in signing Galatasaray striker Victor Osimhen, with the Nigeria international said to be keen on a move to Old Trafford. A January deal appears unlikely given his valuation and wages, but a summer move is seen as a realistic possibility. No agreement has been reached and United are said to be prioritising defensive reinforcements first. ⚽",
+      "poll": {
+        "question": "Should Man United prioritise signing Osimhen next summer?",
+        "options": [
+          "Yes, sign him",
+          "No, strengthen defence first"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797267709.912333,
+      "expires_at": 1797354109.912333
     }
   ]
 }
