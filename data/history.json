@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "d2f6c681755cea371fd4315fa82a225d852da40ac89b11cd3ed6d0b634f3145f",
-      "title": "Roma director D’Amico: “January won’t be easy”",
-      "summary": "Roma sporting director Tony D'Amico said the January transfer window will not be easy but the club will look to take any opportunities to strengthen Gian Piero Gasperini's squad. He spoke before the Derby della Capitale, where Roma were without Gianluca Mancini, Wesley, Devyne Rensch and Lorenzo Pellegrini. Mancini has a second-grade ligament lesion in his left ankle with no return timeline set. ⚽",
-      "status": "posted",
-      "recorded_at": 1797162457.4376483,
-      "expires_at": 1797248857.4376483
-    },
-    {
       "key": "fb416046e88dbce0c0554785fb4b08fb6533f2d51789c86d038f555f16f78ae3",
       "title": "WSL: No Hemp for Man City at Crystal Palace LIVE!",
       "summary": "Manchester City face Crystal Palace in the WSL without Lauren Hemp, Vivianne Miedema and Iman Benney, who are absent from the squad. Palace boss Jo Potter made four changes, while City manager Andree Jeglertz made three alterations to the side that lost to Tottenham. ⚽",
@@ -1806,6 +1798,24 @@
       "status": "posted",
       "recorded_at": 1797248830.6849313,
       "expires_at": 1797335230.6849313
+    },
+    {
+      "key": "70b93e8ec05cc5b8580d9ca2f4abb2eefc532cc1e8ae111b34bb069502ac27dc",
+      "title": "Man Utd under scrutiny over Ayden Heaven decision after head clash with Harry Maguire",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797249137.969357,
+      "expires_at": 1797335537.969357
+    },
+    {
+      "key": "8ca67885c2e8a97f6b8eb8c811cea542ee5d659dd9bc7b375fd98af3e44cf2e4",
+      "title": "The Hotspot | Power to the people: how Udinese’s stadium became a renewable energy community hub",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797249138.9052336,
+      "expires_at": 1797335538.9052336
     }
   ]
 }
