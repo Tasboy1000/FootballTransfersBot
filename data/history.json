@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "a3d91459f1de90b2d803a1bd656ce7fc07cd0447486fbfa6294393ffabef5f2e",
-      "title": "Hat-trick hero Jackson leads Villa to SIX goal victory at Coventry",
-      "summary": "Aston Villa won 6-0 at Coventry City, with Nicolas Jackson scoring a hat-trick. Villa's other goals came from Alysson, who struck twice, and Manzambi. The result adds to Coventry's difficult week after the delay to their previous match at Manchester United. ⚽",
-      "poll": {
-        "question": "How far can Aston Villa go this season?",
-        "options": [
-          "Title contenders",
-          "Top four",
-          "Europa League",
-          "Mid-table"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797188520.6411338,
-      "expires_at": 1797274920.6411338
-    },
-    {
       "key": "d072a87386131e0ce810f0897cf6ab48e9c3541b7ee71a8c3abcbc54f656d721",
       "title": "Kane named BBC Men's Footballer of the Year",
       "summary": "Harry Kane has been named BBC Men's Footballer of the Year 2026 after a prolific year for club and country. The England captain won the Ballon d'Or in October and scored 61 goals in 51 matches for Bayern Munich last season, plus six goals at the World Cup as England finished third. Fans voted from a five-player shortlist that also included Jude Bellingham, Kylian Mbappe, Rodri and Lamine Yamal. ⚽",
@@ -1914,6 +1897,15 @@
       "status": "duplicate",
       "recorded_at": 1797274816.6114397,
       "expires_at": 1797361216.6114397
+    },
+    {
+      "key": "13c246cd9521d7a796d65097a0b3075d02ade98c0b0a19d636c9ac7bb968b3fb",
+      "title": "Official: Ferguson out for 6-8 weeks after Bologna injury",
+      "summary": "Bologna have confirmed that Lewis Ferguson will be out for six to eight weeks with a Grade Two tear to the rectus femoris in his right thigh. The midfielder scored in the 2-1 Serie A defeat at Como before limping off. Ferguson, 27, had played all 15 league games this season and recently signed a new contract to June 2029. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797275129.0766196,
+      "expires_at": 1797361529.0766196
     }
   ]
 }
