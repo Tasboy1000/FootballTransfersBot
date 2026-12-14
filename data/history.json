@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "30801215dfdccff776aec42c695890ac498c9ff1520bd6daccf5032592c73f9d",
-      "title": "Amorim: ‘If Milan were real contenders, we’d win, but give credit to De Bruyne’",
-      "summary": "Ruben Amorim said Milan should have beaten Napoli if they were genuine Scudetto contenders, after the 1-1 Serie A draw at the Stadio Maradona. Christian Pulisic put Milan ahead before Scott McTominay equalised from a Kevin De Bruyne through ball. Amorim praised De Bruyne's timing and said Milan must keep improving to close the gap on leaders Lazio. ⚽",
-      "poll": {
-        "question": "Can Milan win the Serie A title this season?",
-        "options": [
-          "Yes, they're contenders",
-          "No, Lazio will hold on",
-          "Neither, another club wins"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797200301.856574,
-      "expires_at": 1797286701.856574
-    },
-    {
       "key": "edc2774fd0607e3c7025d9e632e5dd0999ea017a278903da3d629f4011e9f3af",
       "title": "Mauricio Pochettino explains Ayden Heaven decision amid concussion fears",
       "summary": "",
@@ -1817,6 +1801,15 @@
       "status": "posted",
       "recorded_at": 1797286300.3986764,
       "expires_at": 1797372700.3986764
+    },
+    {
+      "key": "3d890ce7708e653a5757dd8cef424ce3d2359d6ac719873d0cd84f6c62ec9efa",
+      "title": "Spalletti: ‘Juventus so sluggish, difficult to explain, but there was a red card’",
+      "summary": "Luciano Spalletti said it was \"hard to explain\" why Juventus were so sluggish in their 2-1 home defeat to Monza, admitting his side dropped their tempo after Nick Woltemade's opener. He also pointed to a missed red card for Jan Ziolkowski at 0-0 as a key moment. Kenan Yildiz returned from injury as a late substitute. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797286918.7009704,
+      "expires_at": 1797373318.7009704
     }
   ]
 }
