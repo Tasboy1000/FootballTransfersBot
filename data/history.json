@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "key": "5877d4b17634055f0886a6d35c5baf779f512c4045115720cfcda5f88cfc51fa",
-      "title": "Odegaard double leads Arsenal to victory over Bournemouth",
-      "summary": "Martin Odegaard scored twice as Arsenal beat Bournemouth, including a penalty awarded after a VAR review, and Bruno Guimaraes also netted in the win. The result continues Arsenal's strong run at the top of the Premier League. ⚽",
-      "status": "posted",
-      "recorded_at": 1797178562.8972373,
-      "expires_at": 1797264962.8972373
-    },
-    {
       "key": "449927887c542a49edc1aeb0075c49e13b50f5dec1f12e371c824bdf7dcfa560",
       "title": "Unusual Jose Mourinho U-turn has created ‘unsustainable’ Trent Alexander-Arnold situation",
       "summary": "Jose Mourinho has reversed his stance on Federico Valverde, using the Real Madrid captain at right-back in recent wins over Barcelona and Arsenal. The Athletic reports that Valverde's new role has created an 'unsustainable' situation for Trent Alexander-Arnold and Denzel Dumfries, though neither is expected to leave in January. Valverde previously said he disliked playing full-back.",
@@ -1881,6 +1873,21 @@
       "status": "posted",
       "recorded_at": 1797264307.948097,
       "expires_at": 1797350707.948097
+    },
+    {
+      "key": "1d2ddf55f2404b048c7ac2e5b81a23339ded33d1507e8fe6afcb3c952b312af7",
+      "title": "Real Madrid and Vinicius Jr heading for ‘amicable divorce’ as Arsenal told new price tag",
+      "summary": "European football expert Andy Brassell says Real Madrid and Vinicius Junior could be heading for an \"amicable divorce\" next summer, though not in January. Brassell suggested a fee of around £100m-£108m could be enough and that Arsenal might revisit their interest. Vinicius has four goals and three assists in 18 appearances this season.",
+      "poll": {
+        "question": "Should Real Madrid sell Vinicius Junior next summer?",
+        "options": [
+          "Yes, cash in",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797265234.0699723,
+      "expires_at": 1797351634.0699723
     }
   ]
 }
