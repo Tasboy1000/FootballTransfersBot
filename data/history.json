@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "4e0deba7d7c709a6a8ea6f9ffed4ecc36f4bc79b46daf18902430a0bf3e09b46",
-      "title": "Hull move sixth with big win over wasteful Spurs",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797287225.9026859,
-      "expires_at": 1797373625.9026859
-    },
-    {
-      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
-      "title": "Sunderland latest: Le Bris awaits Isidor and Talbi injury update",
-      "summary": "Sunderland manager Regis Le Bris says his side are ready to embrace the challenge of facing AC Milan in the Europa League on Thursday, with the Black Cats 13th after five matches and two points outside the automatic qualification places. Le Bris confirmed Granit Xhaka, Enzo Le Fee, Brian Brobbey, Habib Diarra and Dan Ballard will miss out, but suggested some could return for Sunday's Premier League game against Nottingham Forest. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797287228.850357,
-      "expires_at": 1797373628.850357
-    },
-    {
       "key": "cde461ad30ead28d32bdec91a8f2b67e206c841d56dc59ba129528c0c84344f7",
       "title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
       "summary": "",
@@ -1774,6 +1756,15 @@
       "status": "posted",
       "recorded_at": 1797373499.3528497,
       "expires_at": 1797459899.3528497
+    },
+    {
+      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
+      "title": "Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final",
+      "summary": "Sunderland head coach Regis Le Bris says Granit Xhaka, Enzo Le Fee, Brian Brobbey, Habib Diarra and Dan Ballard will miss Thursday's Europa League match against AC Milan. Le Bris hopes some of the injured players could return for Sunday's Premier League game against Nottingham Forest. Sunderland are 13th in the Europa League table, two points outside the automatic qualification places. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797373810.3838384,
+      "expires_at": 1797460210.3838384
     }
   ]
 }
