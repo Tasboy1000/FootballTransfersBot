@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d3b3868a7c57bff9effecd6c3c7a37a7d56bf8a568c7c829d20a5adff648a96f",
-      "title": "Mauricio Pochettino eyes first Man Utd signing amid competition from Premier League rivals",
-      "summary": "Manchester United and Everton are reportedly among several Premier League clubs to have checked on Viktoria Plzen full-back Amar Memic. The 25-year-old Bosnia and Herzegovina international, who can play right-back, wing-back or further forward, impressed scouts in Plzen's 3-2 Europa League win over Bournemouth. Plzen may be willing to sell in January for around £10m, with no bid reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797263997.6405065,
-      "expires_at": 1797350397.6405065
-    },
-    {
       "key": "e5e3aa948e574e31f6e145761ecee1d9811b9e5bd123cbdfd43b2c5aa2323a36",
       "title": "New FIGC federal council adds Lotito and Sticchi Damiani, loses Marotta and Chiellini",
       "summary": "The FIGC's new federal council has been confirmed alongside president Adriano Galliani, with Lazio's Claudio Lotito and Lecce's Saverio Sticchi Damiani elected to Serie A's three seats. Inter president Beppe Marotta and Juventus director Giorgio Chiellini lose their places, while Udinese's Stefano Campoccia remains. ⚽",
@@ -1690,6 +1681,15 @@
       "status": "posted",
       "recorded_at": 1797350171.8493683,
       "expires_at": 1797436571.8493683
+    },
+    {
+      "key": "bbd1368b6357d0aeb30f847c6cc96a2aaa571e5cd2536c5919de75fab4c53704",
+      "title": "Jamaal Lascelles retires from professional football and walks into new job",
+      "summary": "Former Newcastle United captain Jamaal Lascelles has announced his retirement from football at the age of 33. Lascelles, who was released by Leicester City in the summer, has taken a role as an adviser with sports agency Legacie Sports Group. He made 253 appearances for Newcastle and captained the club for eight years. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797350483.3204854,
+      "expires_at": 1797436883.3204854
     }
   ]
 }
