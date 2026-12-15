@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5dd330b04ef423fae2b7899a05f82a938fe28ae2033eab6e1c53488c61ee3b2c",
-      "title": "Marotta: ‘Italian football has different positions, Galliani a strong FIGC President’",
-      "summary": "Inter president Beppe Marotta says there are \"two different positions\" within Lega Serie A after losing his FIGC federal council seat, but welcomed Adriano Galliani as the new FIGC president. Marotta said Galliani is an experienced figure who will do well for Italian football, and called for Serie A clubs to find balance between big, medium and small clubs. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797268327.6956592,
-      "expires_at": 1797354727.6956592
-    },
-    {
       "key": "68d46a3f2962e1a85a9918be94b3667ed60b4745ca143cb167fb4a9a1384048b",
       "title": "Tottenham identify 23-year-old German talent as potential January statement signing",
       "summary": "Tottenham are reportedly stepping up their interest in Eintracht Frankfurt striker Younes Ebnoutalib ahead of the January window, with Roberto De Zerbi keen to add attacking options. The 23-year-old has scored 13 goals in 16 matches this season, including a hat-trick in Frankfurt's DFB-Pokal win over Borussia Dortmund. Bayern Munich and Borussia Dortmund are also said to be admirers, and no bid has been reported. ⚽",
@@ -1684,6 +1675,15 @@
       "status": "posted",
       "recorded_at": 1797354536.5521357,
       "expires_at": 1797440936.5521357
+    },
+    {
+      "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
+      "title": "Chelsea latest: 'Palmer goal shows the value of having VAR'",
+      "summary": "Xabi Alonso says Chelsea's focus is on beating Manchester City rather than facing former head coach Enzo Maresca and former midfielder Enzo Fernandez. It will be Chelsea's first meeting with City since Maresca took charge at the Etihad Stadium and since Fernandez's £125m departure in September. Chelsea go into the game after a 3-0 win over Liverpool. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797354846.8873098,
+      "expires_at": 1797441246.8873098
     }
   ]
 }
