@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "1d2ddf55f2404b048c7ac2e5b81a23339ded33d1507e8fe6afcb3c952b312af7",
-      "title": "Real Madrid and Vinicius Jr heading for ‘amicable divorce’ as Arsenal told new price tag",
-      "summary": "European football expert Andy Brassell says Real Madrid and Vinicius Junior could be heading for an \"amicable divorce\" next summer, though not in January. Brassell suggested a fee of around £100m-£108m could be enough and that Arsenal might revisit their interest. Vinicius has four goals and three assists in 18 appearances this season.",
-      "poll": {
-        "question": "Should Real Madrid sell Vinicius Junior next summer?",
-        "options": [
-          "Yes, cash in",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797265234.0699723,
-      "expires_at": 1797351634.0699723
-    },
-    {
       "key": "79e06a4f37ce3d811f784758a3d16017ef6fa01c6c1b2f01a29ea99042815885",
       "title": "Premier League odds changes: Man Utd 7/2 to be RELEGATED plus shake up in manager market",
       "summary": "",
@@ -1690,6 +1675,15 @@
       "status": "duplicate",
       "recorded_at": 1797351099.4448833,
       "expires_at": 1797437499.4448833
+    },
+    {
+      "key": "bc11ec35a709d7126029799edfd1c6c33ab933a80533ef324d91b8fd9f527de4",
+      "title": "Man United eye prolific 16-goal striker as Sesko injury creates attacking concern",
+      "summary": "Manchester United are reportedly considering a January move for Middlesbrough striker Will Lankshear, with Benjamin Šeško currently sidelined by injury. The 21-year-old has scored 16 goals in 18 Championship appearances this season. Brighton, Bournemouth and several Bundesliga clubs are also said to be monitoring him, while Middlesbrough want to keep him. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797351740.2332132,
+      "expires_at": 1797438140.2332132
     }
   ]
 }
