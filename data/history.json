@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
-      "title": "Spurs latest: Maddison backs 'magical' Williams-Barnett to continue rise",
-      "summary": "James Maddison has backed Tottenham team-mate Luca Williams-Barnett to handle the pressure of Monday's Premier League trip to Hull. The 18-year-old has had a breakthrough few weeks with a full debut, his first Spurs goal and a new long-term contract, and impressed in the draw with Arsenal. Maddison praised his ability and personality, saying senior players must help nurture him. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797235191.8512492,
-      "expires_at": 1797321591.8512492
-    },
-    {
       "key": "52150bab8370f371ddeaeea45955613fd2792b1884f4c219cbacee6befc1b913",
       "title": "The English coaches set to battle the Lionesses in Brazil",
       "summary": "",
@@ -1869,6 +1860,15 @@
       "status": "posted",
       "recorded_at": 1797321305.4345863,
       "expires_at": 1797407705.4345863
+    },
+    {
+      "key": "7fe9d3cbe56fae4f0c6c26b1d51a38d67352cdb17dc54eb14237d8a55072c645",
+      "title": "Man City appeal LIVE: New investigation launched as fresh conspiracy theory circles",
+      "summary": "The Financial Reporting Council has opened a new investigation into BDO's audits of Manchester City's financial statements between 2010 and 2018, and the conduct of four accountants linked to the club's funding arrangements. BDO said it will fully cooperate, while the FRC stressed the investigation does not mean any findings of breach or misconduct have been made. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797321616.0310073,
+      "expires_at": 1797408016.0310073
     }
   ]
 }
