@@ -1743,6 +1743,21 @@
       "status": "posted",
       "recorded_at": 1797370390.5079017,
       "expires_at": 1797456790.5079017
+    },
+    {
+      "key": "11fc4045b639c7f05a4c9b93c4a4730b1861635106ae68674e84484f4f6d2ef1",
+      "title": "Liverpool want player Iraola is a ‘huge fan’ of as two familiar names emerge on transfer shortlist",
+      "summary": "Liverpool are reportedly planning midfield reinforcements for 2027, with Monaco's Lamine Camara and Bournemouth's Alex Scott emerging as targets. Andoni Iraola is said to be a huge admirer of Scott, having worked with him at Bournemouth, though the Cherries are reluctant to sell in January. Camara remains a name to watch, with a January or summer approach possible. ⚽",
+      "poll": {
+        "question": "Which midfielder should Liverpool prioritise?",
+        "options": [
+          "Lamine Camara",
+          "Alex Scott"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797370701.3684304,
+      "expires_at": 1797457101.3684304
     }
   ]
 }
