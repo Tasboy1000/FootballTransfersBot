@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "a45f1f47f3bb8e4d39f8589f2fa5ac4da5e39e1358dedf7cdea96591a0adb8fb",
-      "title": "Galliani wins election to become FIGC President",
-      "summary": "Adriano Galliani has won the FIGC presidential election, beating outgoing president Giovanni Malagò by 317,470 votes to 183,000. The 82-year-old former Milan and Monza director replaces Malagò, who had been in office only since June. Claudio Ranieri is expected to resign as Italy's technical director following the result. ⚽",
-      "poll": {
-        "question": "Is Galliani the right choice to lead Italian football?",
-        "options": [
-          "Yes, he brings experience",
-          "No, fresh leadership needed"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797257493.5364559,
-      "expires_at": 1797343893.5364559
-    },
-    {
       "key": "f69b777699d6c0ffa3205ac8573e9791a2740dd87bd7675006cc9ea23783b4d2",
       "title": "Carabao Cup talking points: Man City must be aware of Bradford cupset",
       "summary": "",
@@ -1734,6 +1719,15 @@
       "status": "posted",
       "recorded_at": 1797343667.868889,
       "expires_at": 1797430067.868889
+    },
+    {
+      "key": "2af975e65d410d2f0ceee5a6e50cfc868360859c2c922a97b1542d5e1537e30f",
+      "title": "Scaroni: Krösche ‘another step’ forward for Milan, Italy national team ‘top of the list’ for Galliani,",
+      "summary": "Milan president Paolo Scaroni has welcomed Markus Krösche's appointment to the club's board of directors, saying the new CEO of Football brings strong expertise and a proven track record. Scaroni also backed new FIGC president Adriano Galliani, saying the Italy national team must be the top priority alongside youth development. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797343977.7680492,
+      "expires_at": 1797430377.7680492
     }
   ]
 }
