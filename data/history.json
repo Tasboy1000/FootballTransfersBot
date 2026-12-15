@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "23ae0c41f3b60b011f469909c2adf17059b44c28e22e2e338644dd72d033c7f1",
-      "title": "Iraola wants midfield reinforcements but Liverpool plan to keep 24-year-old player",
-      "summary": "Liverpool reportedly have no plans to sell Ryan Gravenberch in January, even as Andoni Iraola looks to add another central midfielder. The 24-year-old, who signed a long-term contract in March, has been sidelined since early November. Liverpool are said to want more midfield depth rather than make room by selling him. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797245731.2857516,
-      "expires_at": 1797332131.2857516
-    },
-    {
       "key": "f82bd5204d186491c2c69dbe6072126641886a04ba6f2aec729ff22c26f52beb",
       "title": "Mauricio Pochettino told to follow Alex Ferguson advice for January transfer window to save Man United’s season",
       "summary": "Alan Pardew has urged Mauricio Pochettino to sign a centre-back in January, saying Manchester United's defence is a major problem after their 2-1 defeat at Crystal Palace. Pardew cited Sir Alex Ferguson's advice that United centre-halves must be quick, strong and able to defend one-on-one. United have conceded 16 goals in Pochettino's first seven games and are yet to keep a clean sheet. ⚽",
@@ -1833,6 +1824,24 @@
       "status": "posted",
       "recorded_at": 1797331876.9894938,
       "expires_at": 1797418276.9894938
+    },
+    {
+      "key": "5a461736697c544d8649a90c20e23aabb665ed7fb9c71098b1f9293d8e083f07",
+      "title": "Sports Bar masks and phrases explained as Jamie O’Hara and Jason Cundy go viral",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797332186.7023869,
+      "expires_at": 1797418586.7023869
+    },
+    {
+      "key": "58ed299d9cf1a4f43148e59695c4ef4b7bca2369d07189c1a6351e97c5a6ba67",
+      "title": "Wayne Rooney tells Bruno Fernandes and three others to QUIT Man Utd in astonishing rant",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797332188.1497433,
+      "expires_at": 1797418588.1497433
     }
   ]
 }
