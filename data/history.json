@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "903df3a88e485bbe2ea1a37fae860b444f9426fd404f00646043f2ae68b86f2a",
-      "title": "Man United legend Rooney singles out the problem Palace exposed at Selhurst Park",
-      "summary": "Wayne Rooney said Jean-Philippe Mateta showed Manchester United what they lack after the striker scored twice in Crystal Palace's 2-1 win at Selhurst Park. Rooney argued United have no natural centre-forward, with Bryan Mbeumo and Matheus Cunha not specialists and Benjamin Sesko injured. He also questioned United's recent recruitment and warned January exits could complicate strengthening the squad. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797228698.9228313,
-      "expires_at": 1797315098.9228313
-    },
-    {
       "key": "f9d210d8d565096981bbac5e95dff41dfff9ce2bcf5b7a632c2d4d31f9f0e9df",
       "title": "Man City appeal against guilty verdict to start today",
       "summary": "",
@@ -1839,6 +1830,22 @@
       "status": "duplicate",
       "recorded_at": 1797315086.4547403,
       "expires_at": 1797401486.4547403
+    },
+    {
+      "key": "f9196c25aa92b6c3415d3a2a1c87c0a528ff5ede0957c3f5a14df07719fd0dd8",
+      "title": "Report: Haaland’s camp prepares for possible Man City departure next summer",
+      "summary": "Erling Haaland's representatives are reportedly preparing for a possible Manchester City exit in summer 2027 and have contacted Real Madrid and Barcelona, according to Spanish journalist Jorge C. Picon. The report says no decision has been made, no bid has been submitted and City have not agreed to sell. Haaland signed a contract extension in January 2025 running to 2034. ⚽",
+      "poll": {
+        "question": "Where would Haaland be the best fit if he left Man City?",
+        "options": [
+          "Real Madrid",
+          "Barcelona",
+          "Stay at Man City"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797315399.6456025,
+      "expires_at": 1797401799.6456025
     }
   ]
 }
