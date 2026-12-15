@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "f69b777699d6c0ffa3205ac8573e9791a2740dd87bd7675006cc9ea23783b4d2",
-      "title": "Carabao Cup talking points: Man City must be aware of Bradford cupset",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797257800.155393,
-      "expires_at": 1797344200.155393
-    },
-    {
-      "key": "9fb353c6446aaf0eceff9f02240a18d88986479576f96156f1d6a17fc9d66c3b",
-      "title": "Rangers lose £14.7m despite profit on player sales",
-      "summary": "Rangers have reported a loss of £14.7m for the year ending in June, despite making a £10.9m profit on player sales. Revenue fell from £94.1m to £92.9m, with the club citing lower European prize money, while shareholders invested a further £16m. Rangers say they invested £44.7m in the men's first-team squad during the year. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797257802.2630987,
-      "expires_at": 1797344202.2630987
-    },
-    {
       "key": "3a95443d4643bfa54b58f0a27e512f4090d7e6eebdc7360bec43d1b19d824f16",
       "title": "Galliani: ‘Malagò wished me luck’ I’ll leave in two years",
       "summary": "Adriano Galliani has been elected FIGC president after beating Giovanni Malagò by 317,470 votes to 183,000. Galliani said Malagò, a friend of 40 years, wished him luck and that he will serve only a single 24-month term and not seek re-election. He added that he will begin work immediately and put his abilities at the service of Italian football. ⚽",
@@ -1728,6 +1710,15 @@
       "status": "posted",
       "recorded_at": 1797343977.7680492,
       "expires_at": 1797430377.7680492
+    },
+    {
+      "key": "fb5fc5ac6e13ccda545a932ab49cb23f61ff57f8d9a1b6e24cf28a8f43b8c1f8",
+      "title": "Could Man City face criminal investigation? Financial expert reveals possible tax offences",
+      "summary": "Tax expert Dan Neidle has claimed Manchester City may have failed to pay an estimated £47m-£58m in tax across eight seasons, suggesting HMRC could open a criminal investigation. Neidle said the Premier League commission's findings of dishonesty and false accounts raise serious questions, though no criminal findings have been made. City's appeal against the commission's verdict is under way. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797344287.6657584,
+      "expires_at": 1797430687.6657584
     }
   ]
 }
