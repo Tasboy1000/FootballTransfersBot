@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "509f5c9086e39e6f63072d60025fb6b1f85db4469925c238410aa568e3636bb2",
-      "title": "Premier League club plan ambitious £200m stadium project that will raise capacity to 53,000",
-      "summary": "Leeds United are reportedly close to the next stage of their Elland Road redevelopment, with talks over the John Charles West Stand reaching the final phase. The club plan to expand capacity from 37,663 to 53,000, with the work estimated to cost more than £200m and be completed by late 2030. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797278859.96606,
-      "expires_at": 1797365259.96606
-    },
-    {
       "key": "e663f458c56432c6dfe545fc9875160b07024ec2a32ec1a3bcf80e75731471c9",
       "title": "Man United target €45m-rated Argentine midfielder as January transfer battle intensifies",
       "summary": "Manchester United are reportedly among several clubs monitoring Porto midfielder Alan Varela ahead of the January window, along with Newcastle, Nottingham Forest, Atletico Madrid, Roma and Milan. The 25-year-old has started just 13 games this season and is said to be frustrated by limited playing time. Porto could now consider offers in the €35-45m range, though no bid has been reported.",
@@ -1742,6 +1733,22 @@
       "status": "non_news",
       "recorded_at": 1797364780.9430966,
       "expires_at": 1797451180.9430966
+    },
+    {
+      "key": "2244a37bb2c881c8e63228855a2ec17a4bc0bc1e301b70fa817e03b2c8cd4e98",
+      "title": "Lionel Messi makes MLS history with feat David Beckham and Zlatan Ibrahimovic never got close to",
+      "summary": "Lionel Messi has been named MLS Most Valuable Player for a third successive season, becoming the first player to win the award three times. The Inter Miami forward claimed 79.11 per cent of the vote after scoring 26 goals and providing 17 assists in the 2026 season. ⚽",
+      "poll": {
+        "question": "Is Messi the greatest MLS signing ever?",
+        "options": [
+          "Yes, clearly",
+          "No, Beckham was bigger",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797365407.8320966,
+      "expires_at": 1797451807.8320966
     }
   ]
 }
