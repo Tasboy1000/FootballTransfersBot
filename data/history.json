@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cd60d2834362473cc9fa0af752e8b523c58ca536a0d8cb86059454a569507d0e",
-      "title": "Hull stars booked for brutal trolling of Jamie O’Hara with mask celebrations after goals against Tottenham",
-      "summary": "Hull City players Matt Crooks and Oli McBurnie were both booked after celebrating goals against Tottenham by wearing Jamie O'Hara masks. Crooks opened the scoring after Antonin Kinsky's own goal, and McBurnie doubled Hull's lead from the penalty spot. The celebration was reportedly arranged with McBurnie and Aaron Ramsdale. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797280719.0116127,
-      "expires_at": 1797367119.0116127
-    },
-    {
       "key": "1995427d60bb0c2110bf28afa0312d8b288f8c1504f2aca55ba01e38fd993eb2",
       "title": "Chelsea lead Premier League interest in striker after remarkable 36-goal youth campaign",
       "summary": "Chelsea, Brighton and Bournemouth are reportedly among the clubs interested in signing 17-year-old Bosnian striker Matej Deket. Deket has made 50 senior appearances for Borac Banja Luka, scoring 15 goals, and has also been included in Bosnia and Herzegovina's senior setup. No bid or formal negotiations have been reported.",
@@ -1758,6 +1749,22 @@
       "status": "posted",
       "recorded_at": 1797366957.188648,
       "expires_at": 1797453357.188648
+    },
+    {
+      "key": "b7a547d5e89e5371e85ccb6658225af12bc849a8ae141ca80a782100be2dc803",
+      "title": "Rabiot on Milan teammate Modrić: “I don’t know how to explain it”",
+      "summary": "Adrien Rabiot says Milan have closed the gap on Serie A's other big clubs and believes they can win the Scudetto, though he noted they are a young group with a new coach. The midfielder, who won the Gazzetta Awards goal of the year for his strike in the 3-1 derby win over Inter, also praised coach Ruben Amorim and teammate Luka Modric. Milan are level on points with Inter and five behind leaders Lazio after their 1-1 draw at Napoli. ⚽",
+      "poll": {
+        "question": "Can Milan win the Scudetto this season?",
+        "options": [
+          "Yes, they're contenders",
+          "No, Lazio will hold on",
+          "Inter will overtake them"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797367268.6349287,
+      "expires_at": 1797453668.6349287
     }
   ]
 }
