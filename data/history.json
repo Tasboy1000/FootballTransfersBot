@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
-      "title": "Transfer news LIVE: Pochettino hints at Man Utd spree, Arsenal step up Nusa chase, Liverpool latest",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797237674.2161446,
-      "expires_at": 1797324074.2161446
-    },
-    {
-      "key": "8e3be1b48af429e2edf1e7eb8bde7d78f5515d81be3d232a7f4e515cd39104be",
-      "title": "Man City appeal LIVE: 114 charges updates and ‘certain’ punishment as Andy Burnham letter emerges",
-      "summary": "Manchester City's appeal against the independent commission's verdict of serious financial misconduct begins in London today. The panel found City ran a concealed funding operation using sham sponsorship arrangements over nine seasons; City deny wrongdoing and argue the ruling contains material errors of law, principle and fact. A verdict is expected within 30 days of the final hearing session. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797237679.1111486,
-      "expires_at": 1797324079.1111486
-    },
-    {
       "key": "993970d042fed6e202e4542fbe17422eaff5aa07701f12547703b84460063e6b",
       "title": "Pochettino impressed by €65m Champions League midfielder as he eyes new signings",
       "summary": "Reports suggest Manchester United manager Mauricio Pochettino was impressed by RB Leipzig midfielder Ezechiel Banzuzi during their 1-1 Champions League draw at Old Trafford. The 21-year-old reportedly has a €65m release clause, though United have not been identified among the clubs to have enquired about him. No bid or formal negotiations have been reported.",
@@ -1864,6 +1846,24 @@
       "status": "non_news",
       "recorded_at": 1797323790.7036936,
       "expires_at": 1797410190.7036936
+    },
+    {
+      "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
+      "title": "Transfer news LIVE: Bayern plot £50m Havertz move, Man Utd eye defender, Arsenal step up Nusa chase",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797324102.2584465,
+      "expires_at": 1797410502.2584465
+    },
+    {
+      "key": "8e3be1b48af429e2edf1e7eb8bde7d78f5515d81be3d232a7f4e515cd39104be",
+      "title": "Man City appeal news: Lawyer and Maresca speak, 'certain punishment' and Andy Burnham letter",
+      "summary": "The first day of Manchester City's appeal against the independent commission's verdict on the club's Premier League financial charges has concluded, with the hearing due to run until December 18 and a decision expected within 30 days. City argue the disputed sponsorship payments included Abu Dhabi government funds and that the commission's ruling contains material errors of law, principle and fact. Enzo Maresca said he does not believe the case is affecting his players. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797324106.4348295,
+      "expires_at": 1797410506.4348295
     }
   ]
 }
