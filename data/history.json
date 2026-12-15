@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "144cc23cd41f5b439234b86cb5786c7ca545a013d93a1ee2d03e1dc871642697",
-      "title": "Inter’s Diouf suffers muscle problem in Torino draw",
-      "summary": "Inter wing-back Andy Diouf came off at half-time in Sunday's 3-3 draw with Torino with a suspected muscle problem. The extent of the injury is not yet known, with tests expected in the coming hours. Inter are already without Alessandro Bastoni and Carlos Augusto and travel to Lecce on Friday. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797247903.971902,
-      "expires_at": 1797334303.971902
-    },
-    {
       "key": "0decfa34ca809a225252ac9e6ac03a142d416beec04c95483d45bd582347ce9c",
       "title": "Man City lawyer's defiant message outside court as 114-charge appeal begins",
       "summary": "Manchester City's appeal against the independent commission's verdict on 114 Premier League financial charges began in London on Monday. City's lawyer, Lord Pannick KC, said outside the hearing that he is \"always confident\" the verdict will be overturned. A decision is expected within 30 days of the final session. ⚽",
@@ -1760,6 +1751,33 @@
       "status": "posted",
       "recorded_at": 1797334067.0112193,
       "expires_at": 1797420467.0112193
+    },
+    {
+      "key": "43d64f352573f282d1a075fa5de41016d46c130d4a992bbd4ec7d67f37fcb877",
+      "title": "Scottish Premiership manager steps down with immediate effect",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797334376.167971,
+      "expires_at": 1797420776.167971
+    },
+    {
+      "key": "ef8302c8f21efbb4430bb812673e9411b1aacb751b9c3f17267c6181bcff4d2e",
+      "title": "Six Man United transfer targets ranked as only one gets unanimous verdict",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797334378.640604,
+      "expires_at": 1797420778.640604
+    },
+    {
+      "key": "8938c2c2279aa0d11436cc8ae4bbf6f679ffc06dd95c87a55cdeefe1a7702261",
+      "title": "David Squires on … a football journeyman serving up a Christmas classic",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797334379.7106388,
+      "expires_at": 1797420779.7106388
     }
   ]
 }
