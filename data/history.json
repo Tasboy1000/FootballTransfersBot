@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ab51af41098422b0ae4422f88d6ac99daa502e289398d127ff1cae5d2e2f508d",
-      "title": "Simon Jordan: I want Man City sanctioned but guilty verdict will be worst outcome for Premier League",
-      "summary": "Simon Jordan says he wants Manchester City sanctioned but fears relegation would be the worst outcome for the Premier League commercially. City deny wrongdoing and are appealing the independent commission's guilty verdict, with a decision expected in January 2027. If the appeal fails, sanctions could include fines, points deductions or expulsion. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797262141.2273104,
-      "expires_at": 1797348541.2273104
-    },
-    {
       "key": "04108a6a1fa862484f6acff35fe35cb1d6d5e31960ccd35ea8a30d09d4764cec",
       "title": "Galliani: ‘Mancini will remain Italy coach, Ranieri resignation accepted’",
       "summary": "New FIGC president Adriano Galliani says Roberto Mancini will remain Italy coach, adding that Mancini has his \"total faith and admiration.\" Galliani also confirmed Claudio Ranieri's resignation as technical director will be accepted, saying it was Ranieri's own decision to leave. Galliani declined to comment on reports linking Paolo Maldini with the role. ⚽",
@@ -1741,6 +1732,15 @@
       "status": "posted",
       "recorded_at": 1797348316.8594596,
       "expires_at": 1797434716.8594596
+    },
+    {
+      "key": "fd046851d166386116a2aedf68b26b3f20807d6a40a0a83df73c705e58af328c",
+      "title": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797348624.3308918,
+      "expires_at": 1797435024.3308918
     }
   ]
 }
