@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0c4c16cc0fa89f00792f03233ef52acb040818306b1723c0e847e32250c66834",
-      "title": "Serie A | Atalanta 3-0 Genoa: Krstovic can’t stop and Dea leapfrog Napoli",
-      "summary": "Atalanta beat Genoa 3-0 in Serie A, with Eljif Elmas, Nikola Krstovic and Gianluca Scamacca scoring to move La Dea above Napoli into ninth. Franck Kessie went off with a thigh injury. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797276364.2748048,
-      "expires_at": 1797362764.2748048
-    },
-    {
       "key": "acc0b8d1f36bc57cf2f3b0b889e9f3bd37c95f549b1c69363fa7f714a9ffde99",
       "title": "Chelsea send transfer chief to Portugal again amid growing interest in 22-year-old talent",
       "summary": "Chelsea reportedly sent a transfer official to watch Porto for the second time in under a week, with Samu Aghehowa, Victor Froholdt and Diogo Costa among the players attracting attention. The 22-year-old striker Samu, returning from an ACL injury, scored a late winner against Estrela da Amadora. No bid or formal negotiations have been reported. ⚽",
@@ -1742,6 +1733,15 @@
       "status": "posted",
       "recorded_at": 1797362620.6319275,
       "expires_at": 1797449020.6319275
+    },
+    {
+      "key": "e9a8d4c69d0a263aa8fa21d695fc85c309d900f8aaf93c04886a797943177602",
+      "title": "Howard Webb explains why Viktor Gyokeres handball error was made as VAR audio released",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797362929.8239017,
+      "expires_at": 1797449329.8239017
     }
   ]
 }
