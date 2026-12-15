@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "0a419a2273c18e6554c2e3ffde7b8f3a535d961eecbc6a1fa34d4ff66a7e8c72",
-      "title": "Acerbi announces retirement at age 38: ‘Time has come to say goodbye’",
-      "summary": "Former Italy defender Francesco Acerbi has announced his retirement from football at the age of 38. The centre-back, who won two Serie A titles and three Coppa Italia trophies with Inter and was part of Italy's Euro 2020 winning squad, had been a free agent since his Inter contract expired on June 30. Acerbi said the moment had come to say goodbye after a career in which he twice overcame testicular cancer. ⚽",
-      "poll": {
-        "question": "What was Acerbi's defining moment?",
-        "options": [
-          "Euro 2020 triumph",
-          "Inter's 2025 Champions League run",
-          "His comeback from cancer",
-          "Serie A title wins"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797274508.466012,
-      "expires_at": 1797360908.466012
-    },
-    {
       "key": "9d70323c3c2e38d273e7f59c223b2d8c2816075ba05b6e882d0ac390d89dbd28",
       "title": "Man Utd flop 'offering nothing' called out as 'toxic behaviour' spotted",
       "summary": "",
@@ -1751,6 +1734,15 @@
       "status": "non_news",
       "recorded_at": 1797360448.344894,
       "expires_at": 1797446848.344894
+    },
+    {
+      "key": "b2369b47cc7dbaed417649a59dc8413ea530e2572b8279b980cedc286a7901c2",
+      "title": "Manchester City v Bradford City: Carabao Cup quarter-final – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797361066.3327208,
+      "expires_at": 1797447466.3327208
     }
   ]
 }
