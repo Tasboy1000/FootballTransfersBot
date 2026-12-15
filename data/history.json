@@ -1,32 +1,6 @@
 {
   "entries": [
     {
-      "key": "ffa668acca1dfae7ac876efe5c7f78ba5d51f3ae1de5bd1bafa99311c027f582",
-      "title": "Kenan Yildiz comeback after 5 months ruined by Juventus defeat",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797286296.803193,
-      "expires_at": 1797372696.803193
-    },
-    {
-      "key": "cbb53a1d5fc9a8e2759e5426c71c30d80dbda084695bc663a9c1b1681e131e01",
-      "title": "Toothless Tottenham gift Hull win as Tigers move up to sixth",
-      "summary": "Hull City moved up to sixth in the Premier League with a 2-0 home win over Tottenham. Antonin Kinsky's own goal gave Hull a 10th-minute lead, and Oli McBurnie converted a penalty after Mohammed Kudus handballed at a corner. Tottenham had 80 per cent possession and 21 shots but failed to score, while Hull's McBurnie went off injured early in the second half. ⚽",
-      "poll": {
-        "question": "Where will Tottenham finish this season?",
-        "options": [
-          "Top four",
-          "5th-8th",
-          "9th-12th",
-          "Bottom half"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797286300.3986764,
-      "expires_at": 1797372700.3986764
-    },
-    {
       "key": "3d890ce7708e653a5757dd8cef424ce3d2359d6ac719873d0cd84f6c62ec9efa",
       "title": "Spalletti: ‘Juventus so sluggish, difficult to explain, but there was a red card’",
       "summary": "Luciano Spalletti said it was \"hard to explain\" why Juventus were so sluggish in their 2-1 home defeat to Monza, admitting his side dropped their tempo after Nick Woltemade's opener. He also pointed to a missed red card for Jan Ziolkowski at 0-0 as a key moment. Kenan Yildiz returned from injury as a late substitute. ⚽",
@@ -1766,6 +1740,22 @@
       "status": "posted",
       "recorded_at": 1797372565.0592864,
       "expires_at": 1797458965.0592864
+    },
+    {
+      "key": "e1225682b8ee5448fc7fa240458fbf02f6dfb6cf6e9316053d5ddec99e05f0e0",
+      "title": "Man Utd legend Patrice Evra admits he wants old club to be RELEGATED this season",
+      "summary": "Patrice Evra has said he wants Manchester United to be relegated this season, arguing a drop to the Championship could force the Glazers to sell and allow the club to start from zero. United sit second bottom of the Premier League, level on points with Crystal Palace after Sunday's 2-1 defeat. Evra, who won five league titles and the Champions League at Old Trafford, said he still believes in Mauricio Pochettino. ⚽",
+      "poll": {
+        "question": "Would relegation actually force the Glazers to sell Manchester United?",
+        "options": [
+          "Yes, it would force a sale",
+          "No, they would stay",
+          "It would make no difference"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797372877.030237,
+      "expires_at": 1797459277.030237
     }
   ]
 }
