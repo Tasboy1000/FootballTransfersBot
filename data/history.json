@@ -1675,6 +1675,30 @@
       "status": "posted",
       "recorded_at": 1797352052.6587846,
       "expires_at": 1797438452.6587846
+    },
+    {
+      "key": "06ed6616b5bc0f698a3f3457e269d092188179e190c091b2e525dc7af46ae3b0",
+      "title": "Where to watch Arsenal vs Manchester United plus kick-off time and team news",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797352359.7871952,
+      "expires_at": 1797438759.7871952
+    },
+    {
+      "key": "9caf8954c3c5833be3f44f9ce155e912d1569dd6c3dd4795092479224c9aabf1",
+      "title": "De Zerbi considers ambitious move to sign former player he knows “very well” for Tottenham",
+      "summary": "Tottenham are reportedly considering a move for Brighton goalkeeper Bart Verbruggen ahead of the 2027 summer window, with Roberto De Zerbi keen to reunite with the Dutchman he previously coached at Brighton. Reports suggest Spurs believe an upgrade on Antonin Kinsky may be needed, while Manchester United are also monitoring Verbruggen and Brighton want to extend his contract. No bid has been reported. ⚽",
+      "poll": {
+        "question": "Should Tottenham sign Bart Verbruggen?",
+        "options": [
+          "Yes, upgrade on Kinsky",
+          "No, back Kinsky"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797352364.0445554,
+      "expires_at": 1797438764.0445554
     }
   ]
 }
