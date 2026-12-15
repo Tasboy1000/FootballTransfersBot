@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6cc073f8b66ed8214bbe00924cb5e4229a4247d23588ac2c83d143462449542a",
-      "title": "Can Man Utd find an answer to their defensive mess?",
-      "summary": "Manchester United have conceded 16 goals in Mauricio Pochettino's seven games in charge and gone 18 matches without a clean sheet, their longest run since 1964. Pochettino has made 14 defensive changes across seven team selections and has never named the same back four in successive games. United sit level on points with bottom club Crystal Palace ahead of their trip to Arsenal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797253768.192606,
-      "expires_at": 1797340168.192606
-    },
-    {
       "key": "36c7b4c84ef5111e5357101cb65581208f1085007986864d31eaf5fbfbe8f80e",
       "title": "Stones offered to Premier League clubs as Inter seek January exit",
       "summary": "",
@@ -1778,6 +1769,15 @@
       "status": "duplicate",
       "recorded_at": 1797339643.467393,
       "expires_at": 1797426043.467393
+    },
+    {
+      "key": "29bd589c5d4e34481fc438b079dea1b2d11a064b5b5e267d4e9eda1d094617b9",
+      "title": "Malagò: ‘Difficult to do better, none of this matters to some people’",
+      "summary": "Giovanni Malagò has spoken out after losing the FIGC presidential election to Adriano Galliani, saying he leaves with peace of mind and that objectively it would have been difficult to do better. Malagò, who won 68.5% of the vote in June but only 35.7% in the new election, defended his record on the national team, youth sides and the federation's finances. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797340263.1146166,
+      "expires_at": 1797426663.1146166
     }
   ]
 }
