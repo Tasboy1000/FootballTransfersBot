@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "bd6fcc4e105520f269bf78d3df879ef14d8ecd0cd382bec5c5ec3cf513a36879",
-      "title": "Francisco Conceicao ‘very happy at Juventus, but they need to decide’ warns agent",
-      "summary": "Jorge Mendes says Francisco Conceicao is very happy at Juventus but that the club must decide his future amid reported interest from Manchester United, Newcastle and Liverpool. The winger, who turned 24 on Monday, is under contract in Turin until June 2030 and has two goals and five assists in 14 games this season. Reports suggest Juventus could consider a sale around €65m.",
-      "poll": {
-        "question": "Should Juventus keep or sell Francisco Conceicao?",
-        "options": [
-          "Keep him",
-          "Sell for €65m"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797282577.5047858,
-      "expires_at": 1797368977.5047858
-    },
-    {
       "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
       "title": "Hull City latest: Goooood mask - Tigers mock O'Hara in goal celebrations",
       "summary": "",
@@ -1775,6 +1760,15 @@
       "status": "posted",
       "recorded_at": 1797368821.2376418,
       "expires_at": 1797455221.2376418
+    },
+    {
+      "key": "9c4b201a08266c48b2365de0c9fbd9f5975fdcb75e5cebfc26d3e3fc9fd4d513",
+      "title": "Wayne Rooney exposes Man Utd’s £200m transfer disaster that could lead to relegation",
+      "summary": "Wayne Rooney has questioned whether Manchester United's attacking signings Bryan Mbeumo, Matheus Cunha and Benjamin Šeško are good enough to take the club where it wants to be. United have scored 19 league goals this season, with Mbeumo and Bruno Fernandes their top scorers on five each, and sit 19th in the Premier League. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797369131.907548,
+      "expires_at": 1797455531.907548
     }
   ]
 }
