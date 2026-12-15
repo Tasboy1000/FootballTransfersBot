@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "af73ac786b6c2a45a121f1269e6e0864f75c9ff3029a180e828dfa952d58b43d",
-      "title": "Ipswich and Ed Sheeran to build brand new venue next to Portman Road",
-      "summary": "Ipswich Town have unveiled plans for a new 6,000-capacity arena next to Portman Road, backed by a consortium including minority shareholder Ed Sheeran. The venue would host live music and indoor sporting events behind the West Stand, with a public consultation on Wednesday and a planning application expected next month. The club say the project would create 200 jobs. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797283512.1504347,
-      "expires_at": 1797369912.1504347
-    },
-    {
       "key": "c17925f2ee16a3c71cd97d67dfff0c8672f582abbd2d7b09fc5acc7dc50fa8b3",
       "title": "Jamie O'Hara reacts as Hull ace Matt Crooks mocks ex-Tottenham star in goal celebration",
       "summary": "",
@@ -1743,6 +1734,15 @@
       "status": "posted",
       "recorded_at": 1797369769.2195513,
       "expires_at": 1797456169.2195513
+    },
+    {
+      "key": "b21010bbcdae132a9c7237a13c20c9129d6884113913cc85e7fb7a1887ca9607",
+      "title": "'What a goal!' - Cherki scores stunner to move Man City out of sight",
+      "summary": "Rayan Cherki scored a stunning goal as Manchester City moved out of sight against Bradford City in their Carabao Cup quarter-final. City had already led through Nico O'Reilly's early strike and Rico Lewis's finish, with Bradford reduced to 10 men after seven minutes. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797370079.771682,
+      "expires_at": 1797456479.771682
     }
   ]
 }
