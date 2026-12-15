@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "5cdf0549ec432b3e40e11591cd9b8a3850ce74511c3315e77a79b162aee443d8",
-      "title": "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernandes replacement",
-      "summary": "Patrice Evra has urged Manchester United to strip Bruno Fernandes of the captaincy and hand the armband back to Harry Maguire. Evra criticised Fernandes' leadership and said Maguire is the most solid player in the squad. United sit level on points with bottom club Crystal Palace after their 2-1 defeat at Selhurst Park. ⚽",
-      "poll": {
-        "question": "Who should captain Manchester United?",
-        "options": [
-          "Bruno Fernandes",
-          "Harry Maguire"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797290655.8311572,
-      "expires_at": 1797377055.8311572
-    },
-    {
       "key": "321b7c564c3151b65bcb3ace11b9f04f69bc8bc19a2c0c4aa31ed848dc145f1d",
       "title": "De Zerbi: We gave Hull a 'big gift for Christmas'",
       "summary": "",
@@ -1741,6 +1726,15 @@
       "status": "posted",
       "recorded_at": 1797376919.8569775,
       "expires_at": 1797463319.8569775
+    },
+    {
+      "key": "49252a2b0167594dfeb7d39949cc1d1620936cafda069e78770031b0899bbc91",
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797377228.8687794,
+      "expires_at": 1797463628.8687794
     }
   ]
 }
