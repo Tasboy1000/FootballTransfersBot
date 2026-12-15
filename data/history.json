@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "49df8f00e43549ad7096be6717c367826195c6ef401cbd0f618fad90a1e990d3",
-      "title": "Wayne Rooney criticises Arsenal tactic despite thumping win - 'I don't get it'",
-      "summary": "Wayne Rooney questioned Arsenal's decision to switch penalty takers mid-game during their 4-1 win over Bournemouth. Kai Havertz scored the first spot kick before Martin Odegaard converted the second, and Rooney said he believes a team should have one designated penalty taker. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797246349.8993762,
-      "expires_at": 1797332749.8993762
-    },
-    {
       "key": "14efe0721f3b6e03ca9a62de3c66aca105505b900fb1100995469262f2c95704",
       "title": "Adani slams Napoli coach Allegri: ‘His football is finished’",
       "summary": "Daniele Adani criticised Napoli coach Massimiliano Allegri after the 1-1 Serie A draw with Milan, saying his football \"is finished\" and comparing Napoli's 5-5-5 record to the fictional Longobarda. Adani said the blame should be shared between club, coach and players, warning of economic consequences. Napoli sit ninth on 20 points.",
@@ -1825,6 +1816,15 @@
       "status": "duplicate",
       "recorded_at": 1797332188.1497433,
       "expires_at": 1797418588.1497433
+    },
+    {
+      "key": "a1197e7f600119bb7c833448397bee141edf4caa1e781d21f65620ef8ccb669d",
+      "title": "What furious Allegri shouted during Amorim’s post-match interview",
+      "summary": "Massimiliano Allegri refused to give a post-match interview to DAZN after Napoli's 1-1 draw with Milan, saying he had waited 16 minutes while Ruben Amorim answered questions. Off-camera shouts heard during Amorim's interview were reported by Italian outlets, with Allegri saying he had won 18 Scudetti and could complain. The draw extended Napoli's winless Serie A run to three games; they sit 10th, 19 points behind leaders Lazio. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797332810.7175097,
+      "expires_at": 1797419210.7175097
     }
   ]
 }
