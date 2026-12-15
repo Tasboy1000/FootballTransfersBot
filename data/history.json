@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1d496b556b15c226290366ab9a27d358996fbadd0106b920216a48d9e3390b0e",
-      "title": "Man United news LIVE: Bryan Mbeumo's accusation at teammates as Pochettino confirms transfer talks",
-      "summary": "Bryan Mbeumo said Manchester United's players are \"too nice\" to each other and too accepting of their situation after the 2-1 defeat at Crystal Palace. The forward, who scored United's late consolation, called for a better mentality and for players to push each other forward. United remain in the relegation zone ahead of their trip to Arsenal.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797237053.612466,
-      "expires_at": 1797323453.612466
-    },
-    {
       "key": "e3324d3b38af59ac1b5b29423276a02e543565f3e1aa3e2c108ddccc87bdfcd0",
       "title": "Report: Ben Jacobs names Bournemouth star that Tottenham ‘really like’",
       "summary": "Tottenham are reportedly interested in Bournemouth left-back Adrien Truffert, according to journalist Ben Jacobs, who says Spurs \"really like\" the France international. Jacobs also named RB Leipzig's David Raum as another left-back Tottenham have looked at, though Leipzig want to keep him. No bid or formal negotiations have been reported, and Bournemouth signed Truffert from Rennes in 2025 on a five-year contract.",
@@ -1863,6 +1854,22 @@
       "status": "non_news",
       "recorded_at": 1797323167.2400122,
       "expires_at": 1797409567.2400122
+    },
+    {
+      "key": "1d496b556b15c226290366ab9a27d358996fbadd0106b920216a48d9e3390b0e",
+      "title": "Man United news LIVE: Bryan Mbeumo's accusation at teammates as Pochettino confirms transfer talks",
+      "summary": "A Manchester United Supporters' Trust survey of 10,700 fans found only 24 per cent back plans to leave Old Trafford for a new 100,000-seater stadium, down from 47 per cent in June. United fans have aired anti-stadium chants this season, with the club carrying over £1bn in debt and the project estimated at more than £2bn. ⚽",
+      "poll": {
+        "question": "Should Manchester United build a new stadium or stay at Old Trafford?",
+        "options": [
+          "Build a new stadium",
+          "Stay at Old Trafford",
+          "Redevelop Old Trafford"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797323480.763284,
+      "expires_at": 1797409880.763284
     }
   ]
 }
