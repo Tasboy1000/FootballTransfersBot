@@ -1752,6 +1752,24 @@
       "status": "posted",
       "recorded_at": 1797371321.2871366,
       "expires_at": 1797457721.2871366
+    },
+    {
+      "key": "63ee4168f3104840c6773b560ac93d2e4335c4ebe07a28c5ea2ca19a362588c0",
+      "title": "POLL: Is Prince William right - are Premier League spending rules unfair?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797371629.3422027,
+      "expires_at": 1797458029.3422027
+    },
+    {
+      "key": "31f5d4a340bbd4abc2c9051d822192059bfe96ea72a758628cad70276b0951ac",
+      "title": "Chelsea and Man Utd monitor Quansah",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797371630.7063591,
+      "expires_at": 1797458030.7063591
     }
   ]
 }
