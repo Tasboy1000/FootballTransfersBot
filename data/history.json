@@ -1749,6 +1749,24 @@
       "status": "posted",
       "recorded_at": 1797365718.95519,
       "expires_at": 1797452118.95519
+    },
+    {
+      "key": "162c52a1aed16baa324d24e5c6b93679c0f9c412ddb4b3d58afc07d93a90e391",
+      "title": "'That's really harsh!' - Pennington sent off for denying goal scoring opportunity",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797366334.4458473,
+      "expires_at": 1797452734.4458473
+    },
+    {
+      "key": "42203b981b5ccb125ed8a570f3fee92a143191161dbf78130db29e99312d13b6",
+      "title": "O'Reilly puts Man City ahead inside opening three minutes!",
+      "summary": "Manchester City took an early lead against Bradford City in their Carabao Cup quarter-final when Nico O'Reilly scored inside the opening three minutes. Bradford were reduced to 10 men after seven minutes. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797366337.3325531,
+      "expires_at": 1797452737.3325531
     }
   ]
 }
