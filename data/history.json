@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "69c787679ad63b1473f9e87244bcd76d1e30bcdd380b1bbf54b85e13575ca605",
-      "title": "Man United receive major boost with 69-goal European forward keen on Old Trafford move",
-      "summary": "Manchester United are reportedly interested in signing Galatasaray striker Victor Osimhen, with the Nigeria international said to be keen on a move to Old Trafford. A January deal appears unlikely given his valuation and wages, but a summer move is seen as a realistic possibility. No agreement has been reached and United are said to be prioritising defensive reinforcements first. ⚽",
-      "poll": {
-        "question": "Should Man United prioritise signing Osimhen next summer?",
-        "options": [
-          "Yes, sign him",
-          "No, strengthen defence first"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797267709.912333,
-      "expires_at": 1797354109.912333
-    },
-    {
       "key": "d5b85d9a0b25289a4cb2882361a2e102517a156c4a9676237d9de014f3676a3f",
       "title": "Ex-EFL star and Arsenal youth player set for first international call-up after obtaining new passport",
       "summary": "Former Arsenal academy defender Dominic Thompson is set to switch his international allegiance to Cyprus after obtaining a Cypriot passport. The 27-year-old left-back, now at Belgian club Beveren, is in line for a first call-up in 2027. Cyprus face North Macedonia in the Nations League play-offs in March. ⚽",
@@ -1675,6 +1660,30 @@
       "status": "posted",
       "recorded_at": 1797353912.8715045,
       "expires_at": 1797440312.8715045
+    },
+    {
+      "key": "6d0ef64321721da965ac73b097e2746f7e86f102063e1fb96ee6a482e79d4842",
+      "title": "Listen in! VAR audio from Gyokeres controversial handball against Man City",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797354221.1384046,
+      "expires_at": 1797440621.1384046
+    },
+    {
+      "key": "f75e4897369dca409bef933ffa5a06c6d2b6771052bea5969096152cb3f7aec4",
+      "title": "'Natural position': VAR audio for Gyokeres handball released",
+      "summary": "VAR audio has revealed Darren England repeatedly judged Viktor Gyokeres' arms to be in a \"natural position\" when he backed the decision not to award Manchester City a late penalty against Arsenal. Referees' chief Howard Webb admitted the call was wrong, saying Gyokeres' right arm was in an unjustifiable position and a spot-kick should have been given. The KMI Panel was unanimous that referee John Brooks made a clear and obvious error. ⚽",
+      "poll": {
+        "question": "Should VAR have awarded Man City a penalty?",
+        "options": [
+          "Yes, clear handball",
+          "No, natural position"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797354225.4327197,
+      "expires_at": 1797440625.4327197
     }
   ]
 }
