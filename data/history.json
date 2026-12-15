@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9d70323c3c2e38d273e7f59c223b2d8c2816075ba05b6e882d0ac390d89dbd28",
-      "title": "Man Utd flop 'offering nothing' called out as 'toxic behaviour' spotted",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797274816.6114397,
-      "expires_at": 1797361216.6114397
-    },
-    {
       "key": "13c246cd9521d7a796d65097a0b3075d02ade98c0b0a19d636c9ac7bb968b3fb",
       "title": "Official: Ferguson out for 6-8 weeks after Bologna injury",
       "summary": "Bologna have confirmed that Lewis Ferguson will be out for six to eight weeks with a Grade Two tear to the rectus femoris in his right thigh. The midfielder scored in the 2-1 Serie A defeat at Como before limping off. Ferguson, 27, had played all 15 league games this season and recently signed a new contract to June 2029. ⚽",
@@ -1743,6 +1734,23 @@
       "status": "non_news",
       "recorded_at": 1797361066.3327208,
       "expires_at": 1797447466.3327208
+    },
+    {
+      "key": "da30bfd374954939654434a3461e3281e198a2883fa1d4f83f661ccdfca34fd7",
+      "title": "Chelsea target Premier League trio after Joe Shields reopens connections with former club",
+      "summary": "Chelsea have reportedly contacted representatives of Manchester City trio Phil Foden, Nico O'Reilly and Rayan Cherki as they explore attacking reinforcements. Sporting director Joe Shields, who previously worked at City, is said to have used his connections to assess their situations. No bid or formal approach has been reported. ⚽",
+      "poll": {
+        "question": "Which Manchester City player would Chelsea most benefit from signing?",
+        "options": [
+          "Phil Foden",
+          "Rayan Cherki",
+          "Nico O'Reilly",
+          "None of them"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797361379.6758049,
+      "expires_at": 1797447779.6758049
     }
   ]
 }
