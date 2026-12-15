@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c6bbda8cb81fcc649c244be5691d0f9c7d161c073a9647564792bea3267d9f26",
-      "title": "Former West Ham star Peter Butler dies at 60 after losing cancer battle",
-      "summary": "Former West Ham midfielder Peter Butler has died at the age of 60 after being diagnosed with cancer last month. Butler made 78 appearances for the Hammers between 1992 and 1994 and was part of the squad that won promotion to the Premier League for the first time. West Ham said they are deeply saddened and passed on condolences to his family. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797228387.9030182,
-      "expires_at": 1797314787.9030182
-    },
-    {
       "key": "903df3a88e485bbe2ea1a37fae860b444f9426fd404f00646043f2ae68b86f2a",
       "title": "Man United legend Rooney singles out the problem Palace exposed at Selhurst Park",
       "summary": "Wayne Rooney said Jean-Philippe Mateta showed Manchester United what they lack after the striker scored twice in Crystal Palace's 2-1 win at Selhurst Park. Rooney argued United have no natural centre-forward, with Bryan Mbeumo and Matheus Cunha not specialists and Benjamin Sesko injured. He also questioned United's recent recruitment and warned January exits could complicate strengthening the squad. ⚽",
@@ -1839,6 +1830,15 @@
       "status": "posted",
       "recorded_at": 1797314776.3633256,
       "expires_at": 1797401176.3633256
+    },
+    {
+      "key": "c88fa5b05466772e563161b103d614784718925ddfab3dc8c445377b62739630",
+      "title": "‘Considering all options’: Agent speaks as Man United enquire about 24-year-old midfielder",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797315086.4547403,
+      "expires_at": 1797401486.4547403
     }
   ]
 }
