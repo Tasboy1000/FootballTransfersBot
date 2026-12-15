@@ -1,39 +1,6 @@
 {
   "entries": [
     {
-      "key": "9d61ce3b3dcfd3862b7a94eac95cd39d48e63bed8b06bba3eb81597d675ca059",
-      "title": "Man City lawyer issues defiant three-word message outside court as appeal hearing starts",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797247589.5563529,
-      "expires_at": 1797333989.5563529
-    },
-    {
-      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
-      "title": "Southampton's problem & Derby on the rise - Championship talking points",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797247590.8564126,
-      "expires_at": 1797333990.8564126
-    },
-    {
-      "key": "5ebe124083049c496353b14163761fe3438f2845db497eb4ea2461d5458873ac",
-      "title": "Güler inspires Real Madrid’s 5-0 rout of Osasuna as Mourinho reaches 100 LaLiga wins",
-      "summary": "Real Madrid beat Osasuna 5-0 at the Santiago Bernabéu, with Arda Güler scoring once and assisting another. Kylian Mbappé opened the scoring from the penalty spot, while Bernardo Silva, Jude Bellingham, Vinícius Júnior and Carlos Espí also netted. The win keeps Madrid second in LaLiga, eight points behind leaders Barcelona. ⚽",
-      "poll": {
-        "question": "Can Real Madrid catch Barcelona in the LaLiga title race?",
-        "options": [
-          "Yes, they will win the title",
-          "No, Barcelona will hold on"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797247594.5149868,
-      "expires_at": 1797333994.5149868
-    },
-    {
       "key": "144cc23cd41f5b439234b86cb5786c7ca545a013d93a1ee2d03e1dc871642697",
       "title": "Inter’s Diouf suffers muscle problem in Torino draw",
       "summary": "Inter wing-back Andy Diouf came off at half-time in Sunday's 3-3 draw with Torino with a suspected muscle problem. The extent of the injury is not yet known, with tests expected in the coming hours. Inter are already without Alessandro Bastoni and Carlos Augusto and travel to Lecce on Friday. ⚽",
@@ -1784,6 +1751,15 @@
       "status": "non_news",
       "recorded_at": 1797333447.593005,
       "expires_at": 1797419847.593005
+    },
+    {
+      "key": "24520106d698767e1ea2052a74cfb7da3d3132629ec4fad322d4be2f6bf33593",
+      "title": "Serie A clubs on alert as Hojbjerg release clause revealed",
+      "summary": "Fabrizio Romano reports that Marseille midfielder Pierre-Emile Højbjerg has a €1m release clause valid from summer 2027, when his final contract year begins. The 31-year-old has been linked with several Serie A clubs, including Inter, Roma, Juventus and Fiorentina. Any January move would require negotiating a higher fee with Marseille. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797334067.0112193,
+      "expires_at": 1797420467.0112193
     }
   ]
 }
