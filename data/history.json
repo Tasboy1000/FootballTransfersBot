@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "79e06a4f37ce3d811f784758a3d16017ef6fa01c6c1b2f01a29ea99042815885",
-      "title": "Premier League odds changes: Man Utd 7/2 to be RELEGATED plus shake up in manager market",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797265540.074633,
-      "expires_at": 1797351940.074633
-    },
-    {
-      "key": "0cc6a7387875c87b1c9bc7313040fc01b3527609015062ba9ab9573a1cb673db",
-      "title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797265541.6768076,
-      "expires_at": 1797351941.6768076
-    },
-    {
       "key": "3be63bc3b6ae1ff266b94ad8bcbed7c5aa766616fb59848e92c34a6b5e794bc0",
       "title": "Arsenal join Manchester United in race for highly-rated 21-year-old La Liga wide man",
       "summary": "Arsenal are reportedly monitoring Villarreal right-back Alex Freeman, with Mikel Arteta's recruitment team tracking the 21-year-old American international. Manchester United are also interested, and the player's childhood support for United and previous relationship with Mauricio Pochettino could give them an advantage. No bid or formal negotiations have been reported.",
@@ -1684,6 +1666,15 @@
       "status": "posted",
       "recorded_at": 1797351740.2332132,
       "expires_at": 1797438140.2332132
+    },
+    {
+      "key": "c874301302bbdceafb9a3bcc97e203d7dc2d211935a1cbbfac5080df2094183b",
+      "title": "Manchester United announce signing of 16-year-old England youth international",
+      "summary": "Manchester United have confirmed the signing of 16-year-old forward Tyler Adjei, who joins after leaving Reading. Adjei scored five goals in 16 Under-18 Premier League appearances for the Royals last season and has been capped six times by England at Under-15 level. He becomes United's first signing under manager Mauricio Pochettino and has already linked up with the club's Under-21 side. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797352052.6587846,
+      "expires_at": 1797438452.6587846
     }
   ]
 }
