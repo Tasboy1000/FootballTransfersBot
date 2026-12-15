@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "aebebc662476b996ecce28df077edc3b3533d08307a7d3d5307b498c184d32ab",
-      "title": "#AskKaveh: Your questions answered on Man Utd, Man City and Arsenal",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797267397.4751887,
-      "expires_at": 1797353797.4751887
-    },
-    {
       "key": "69c787679ad63b1473f9e87244bcd76d1e30bcdd380b1bbf54b85e13575ca605",
       "title": "Man United receive major boost with 69-goal European forward keen on Old Trafford move",
       "summary": "Manchester United are reportedly interested in signing Galatasaray striker Victor Osimhen, with the Nigeria international said to be keen on a move to Old Trafford. A January deal appears unlikely given his valuation and wages, but a summer move is seen as a realistic possibility. No agreement has been reached and United are said to be prioritising defensive reinforcements first. ⚽",
@@ -1675,6 +1666,15 @@
       "status": "posted",
       "recorded_at": 1797353294.1383188,
       "expires_at": 1797439694.1383188
+    },
+    {
+      "key": "d38a78d3a4763c0b474f8ae286f31d5797285b6768cbc5bf33ff766af5ce583d",
+      "title": "Liverpool explore bargain move for 27-year-old rival midfielder ahead of summer window",
+      "summary": "Liverpool are reportedly exploring a move for Newcastle midfielder Joe Willock ahead of the 2027 summer window, with the 27-year-old approaching the final months of his contract. Newcastle have yet to decide whether to offer him a new deal, while Besiktas are also interested. No bid or agreement has been reported. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797353912.8715045,
+      "expires_at": 1797440312.8715045
     }
   ]
 }
