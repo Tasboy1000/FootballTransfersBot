@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c397ae1e0e6786ad451954084ad28fd5bee46e480785a6021cc5bbf38e392c2d",
-      "title": "Rangers Cup Winners' Cup hero Willie Johnston dies aged 79",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797260286.9642642,
-      "expires_at": 1797346686.9642642
-    },
-    {
       "key": "c2bc02aa9e15fdb2957ee01dd21d8a960c37f43d698bae1b9f5c2b30f277ac34",
       "title": "Rangers and Hibs face pyro sanctions as SPFL aware of sectarian chants",
       "summary": "Rangers and Hibernian are likely to face SPFL sanctions over pyrotechnics used by fans before the League Cup final, which Rangers won 3-1. Rangers, already under a suspended punishment, could have 800 fans banned from their next Hampden appearance in the competition, while Hibs were previously cautioned over an organised display at Easter Road. The SPFL is also aware of widespread sectarian singing at the final and will assess the match delegate's report. ⚽",
@@ -1698,6 +1689,15 @@
       "status": "posted",
       "recorded_at": 1797346451.0775442,
       "expires_at": 1797432851.0775442
+    },
+    {
+      "key": "848c86162336c425e5040d684489b7b622b31c39b02901dd7b007372e4cd65cc",
+      "title": "Why Jones’ slow progress is the most concerning for Inter and Chivu",
+      "summary": "Gazzetta dello Sport reports Inter still have faith in their English trio of John Stones, Djed Spence and Curtis Jones, but Curtis Jones' slow adaptation is the most concerning for Cristian Chivu. Jones, signed from Liverpool for around €30m, has started just three Serie A matches and provided one assist in 11 appearances. Stones has struggled with injuries and Inter have reportedly offered him to Premier League clubs ahead of January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797346763.3076391,
+      "expires_at": 1797433163.3076391
     }
   ]
 }
