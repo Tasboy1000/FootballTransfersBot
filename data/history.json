@@ -1723,6 +1723,15 @@
       "status": "non_news",
       "recorded_at": 1797347384.7869494,
       "expires_at": 1797433784.7869494
+    },
+    {
+      "key": "83c24968333d889b94a20091cb8e990b67530239e090ecc84f442d39abe3aed3",
+      "title": "De Bruyne and Beukema suffer fresh injuries at Napoli",
+      "summary": "Napoli have confirmed Kevin De Bruyne suffered a right ankle sprain against Milan and trained separately on Tuesday, making him a major doubt for Wednesday's Coppa Italia tie with Fiorentina. Sam Beukema has a moderate-grade strain of the biceps femoris in his right thigh and is expected to be out for around a month. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797348006.3872342,
+      "expires_at": 1797434406.3872342
     }
   ]
 }
