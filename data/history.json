@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "db96af799564d349a87f61b54f516e1f9eefce33dc33d2f2a0153c2973c151a4",
-      "title": "Arsenal weigh January move for forward averaging a goal every 108 league minutes",
-      "summary": "Arsenal are reportedly preparing a January move for Inter Milan striker Marcus Thuram, with journalist Sébastien Vidal saying the Gunners have already made enquiries. Inter would reportedly consider a sale if they received at least €60m, though no offer or agreement has been reported. Thuram has scored nine goals in 13 Serie A appearances this season. ⚽",
-      "poll": {
-        "question": "Should Arsenal sign Marcus Thuram in January?",
-        "options": [
-          "Yes, he fits perfectly",
-          "No, too expensive",
-          "Only if Gyökeres is injured"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797245423.7865567,
-      "expires_at": 1797331823.7865567
-    },
-    {
       "key": "23ae0c41f3b60b011f469909c2adf17059b44c28e22e2e338644dd72d033c7f1",
       "title": "Iraola wants midfield reinforcements but Liverpool plan to keep 24-year-old player",
       "summary": "Liverpool reportedly have no plans to sell Ryan Gravenberch in January, even as Andoni Iraola looks to add another central midfielder. The 24-year-old, who signed a long-term contract in March, has been sidelined since early November. Liverpool are said to want more midfield depth rather than make room by selling him. ⚽",
@@ -1840,6 +1824,15 @@
       "status": "non_news",
       "recorded_at": 1797331564.300718,
       "expires_at": 1797417964.300718
+    },
+    {
+      "key": "37346cc4d103871e4316e4a5776ecf9ca745167d8ac750a4fad52aa494ca8f59",
+      "title": "European football agrees deal to protect player welfare",
+      "summary": "Uefa, the European Club Association, European Leagues and Fifpro Europe have agreed a joint resolution on player welfare for men's professional football. It sets out at least one rest day per week and a change from a 72-hour rest period to two full days between matches, including across different competitions. The bodies will now develop detailed standards on workload.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797331876.9894938,
+      "expires_at": 1797418276.9894938
     }
   ]
 }
