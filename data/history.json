@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "92650b29398947d9bbcf8ba7f08cfcc61791915d2644a3c8cfda9665c940b4c2",
-      "title": "$200m stadium project underway after loss-making franchise’s ‘forever home’ hit by delay",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797249448.159862,
-      "expires_at": 1797335848.159862
-    },
-    {
-      "key": "622b29f625cdd54ee690a91b32a7cc558f2719faa62231651120970384c4acd5",
-      "title": "37-cap England man warned he’s ‘miles off’ being recalled to Thomas Tuchel’s squad",
-      "summary": "Ally McCoist says Trent Alexander-Arnold is \"miles off\" an England recall while he is not playing regularly at Real Madrid. Alexander-Arnold has started just six matches this season, with Denzel Dumfries and Federico Valverde ahead of him at right-back. McCoist suggested the defender could leave Real Madrid soon, though he does not expect a return to England.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797249452.564212,
-      "expires_at": 1797335852.564212
-    },
-    {
       "key": "d87abf64de5174d92aa806ce8e592cfaafe68862121986efee0488ccb244ea88",
       "title": "Agent of Milan star Jashari ‘evaluating options’ amid Man Utd interest",
       "summary": "Ardon Jashari's agent says he is \"evaluating all options\" for the Milan midfielder amid reported interest from Manchester United. The 24-year-old has struggled for regular minutes since joining from Club Brugge in 2025 and is reportedly keen for more playing time. No offer or agreement has been reported.",
@@ -1726,6 +1708,22 @@
       "status": "non_news",
       "recorded_at": 1797334379.7106388,
       "expires_at": 1797420779.7106388
+    },
+    {
+      "key": "e6f73dedfe020ad2234ac0469d88f3cb297e1e40029338865f143543fa44486c",
+      "title": "Giovanni van Bronckhorst resigns and gets replaced by ex-Liverpool assistant",
+      "summary": "Giovanni van Bronckhorst has stepped down as Feyenoord head coach with immediate effect, saying he is leaving in the club's best interests. Assistant Sipke Hulshoff will take charge for at least the next two matches before the winter break. Feyenoord are sixth in the Eredivisie and winless in their last 11 matches after losing 6-5 to Groningen. ⚽",
+      "poll": {
+        "question": "Who should Feyenoord appoint as their next head coach?",
+        "options": [
+          "Sipke Hulshoff",
+          "A former Feyenoord player",
+          "An external coach"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797335925.5671093,
+      "expires_at": 1797422325.5671093
     }
   ]
 }
