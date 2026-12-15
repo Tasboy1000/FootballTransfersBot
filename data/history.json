@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "2b7b836ea37042ad08eb81fa88619a9d49ff492659e221470ad3f950005e214f",
-      "title": "Arsenal lead chase for €100m winger as three Premier League rivals sounded out",
-      "summary": "Arsenal are reportedly leading the Premier League chase for RB Leipzig winger Antonio Nusa, with intermediaries said to have contacted Tottenham, Chelsea and Liverpool on the player's behalf. Arsenal are reported to have carried out background checks, though Leipzig's valuation of at least €100m remains an obstacle. No bid or formal negotiations have been reported.",
-      "poll": {
-        "question": "Should Arsenal pay €100m for Antonio Nusa?",
-        "options": [
-          "Yes, sign him",
-          "No, too expensive",
-          "Look elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797234881.7683792,
-      "expires_at": 1797321281.7683792
-    },
-    {
       "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
       "title": "Spurs latest: Maddison backs 'magical' Williams-Barnett to continue rise",
       "summary": "James Maddison has backed Tottenham team-mate Luca Williams-Barnett to handle the pressure of Monday's Premier League trip to Hull. The 18-year-old has had a breakthrough few weeks with a full debut, his first Spurs goal and a new long-term contract, and impressed in the draw with Arsenal. Maddison praised his ability and personality, saying senior players must help nurture him. ⚽",
@@ -1876,6 +1860,15 @@
       "status": "posted",
       "recorded_at": 1797320995.0179043,
       "expires_at": 1797407395.0179043
+    },
+    {
+      "key": "14fe46a9a15520c96f789de828b0e893c6d982dd93af2ecd5bd1d53cfe63f99f",
+      "title": "The Irishman thriving in Norway after leaving Liverpool",
+      "summary": "Former Liverpool winger Trent Kone-Doherty has scored seven goals in his first season at Molde, including a hat-trick, after leaving Anfield for €750,000. Liverpool negotiated a sell-on clause and a buy-back clause for the 20-year-old, who says he wanted regular first-team football. He is targeting a senior Republic of Ireland debut. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797321305.4345863,
+      "expires_at": 1797407705.4345863
     }
   ]
 }
