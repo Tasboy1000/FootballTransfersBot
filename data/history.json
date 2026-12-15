@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e3a9d696f825f21285dfc9bb1a090e4cfbd5c8df813c2bdef9825b867daff6df",
-      "title": "Ex-EFL striker spared deportation after lengthy jail sentence over laughing gas offences",
-      "summary": "Former Norwich striker Jamar Loza has avoided deportation to Jamaica after a tribunal ruled it would be disproportionate given his family ties in the UK. Loza, 32, was jailed for 28 months in October 2025 for possessing and supplying nitrous oxide. The judge cited his five British children and his rehabilitation in allowing him to remain. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797270486.4583266,
-      "expires_at": 1797356886.4583266
-    },
-    {
       "key": "cea6a025226dec675ba3a3f41b4a89a873bc0602fccfd86aad10634fcb36a608",
       "title": "Chelsea target U17 WC Golden Boot winner as Man United and Spurs circle exciting teenager",
       "summary": "Chelsea are reportedly pushing to sign Senegalese striker Sega Mbodji, with Manchester United and Tottenham also interested. The 17-year-old finished as top scorer at the Under-17 World Cup in Qatar and plays for academy Generation Foot. FIFA rules mean he cannot complete a move to Europe until January 2028. ⚽",
@@ -1756,6 +1747,31 @@
       "status": "posted",
       "recorded_at": 1797356714.1489747,
       "expires_at": 1797443114.1489747
+    },
+    {
+      "key": "3496533731293fa80a9cb7f88cbc278f4f5979c749084fb4824f9dd602c0f789",
+      "title": "What now as Dundee search for eighth manager in eight years?",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797357029.4809175,
+      "expires_at": 1797443429.4809175
+    },
+    {
+      "key": "71b9164ba6f79dad32bfbe6d1a60c452231950ab66565168114ca0ec63557fa5",
+      "title": "Prince William's 'frustration' over football spending rules 'not fit for purpose'",
+      "summary": "Prince William has said football's spending rules are \"not fit for purpose,\" arguing they should protect clubs without stifling ambition. The Aston Villa-supporting Prince of Wales said he hopes the Premier League and UEFA review the regulations, adding that the rules restrict owners' desire to invest. ⚽",
+      "poll": {
+        "question": "Are football's spending rules fit for purpose?",
+        "options": [
+          "Yes, they protect clubs",
+          "No, they stifle ambition",
+          "Need reform"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797357033.239673,
+      "expires_at": 1797443433.239673
     }
   ]
 }
