@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "39480cebb317154775710b37be6193ae591af4d7a38ebc38d5e9117e46462561",
-      "title": "‘I can keep this team up’: Paul Merson launches scathing attack on Mauricio Pochettino after Man United defeat",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797266468.946024,
-      "expires_at": 1797352868.946024
-    },
-    {
-      "key": "950c6721f2fb65257c0682f7dd8b1e67e293030e5f2bb4355ca41a73f1840461",
-      "title": "Serie A Week 15 Liveblog: Juventus vs. Monza and Atalanta vs. Genoa",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797266470.7217813,
-      "expires_at": 1797352870.7217813
-    },
-    {
       "key": "7a67bfb2486acbc90874d2d46ad702b3f92bc8c11665759bf45e808734fac0df",
       "title": "Roma lose Molina for Juventus clash, could give Ghilardi new role",
       "summary": "Nahuel Molina has been ruled out of Roma's Serie A clash with Juventus on Saturday after limping off at half-time in the 2-1 derby defeat to Lazio with a flexor issue. With Devyne Rensch not fully fit, Daniele Ghilardi could again fill in as a makeshift left wing-back. Roma are also without Gianluca Mancini, Wesley and Lorenzo Pellegrini and sit six points behind the leaders after back-to-back defeats. ⚽",
@@ -1684,6 +1666,15 @@
       "status": "posted",
       "recorded_at": 1797352364.0445554,
       "expires_at": 1797438764.0445554
+    },
+    {
+      "key": "ee6fae191d82342fe1f224846b83aa45538e125e29412d14135cbfc63977cdb2",
+      "title": "QPR boss wants VAR in Championship for specific scenarios",
+      "summary": "QPR head coach Julien Stephan has called for VAR to be used in the Championship for \"specific situations\" after feeling his side were denied penalties in recent matches. Stephan said he would not want VAR used to check possible fouls in build-up play, warning it could break up games for three or four minutes. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797352982.5941558,
+      "expires_at": 1797439382.5941558
     }
   ]
 }
