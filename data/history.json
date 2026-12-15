@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "acc0b8d1f36bc57cf2f3b0b889e9f3bd37c95f549b1c69363fa7f714a9ffde99",
-      "title": "Chelsea send transfer chief to Portugal again amid growing interest in 22-year-old talent",
-      "summary": "Chelsea reportedly sent a transfer official to watch Porto for the second time in under a week, with Samu Aghehowa, Victor Froholdt and Diogo Costa among the players attracting attention. The 22-year-old striker Samu, returning from an ACL injury, scored a late winner against Estrela da Amadora. No bid or formal negotiations have been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797276674.0167367,
-      "expires_at": 1797363074.0167367
-    },
-    {
       "key": "e9ba95c28c05e080f19e6c3e40ab433e78fd984388f9651d3a68eb280a9f2b57",
       "title": "Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’",
       "summary": "Luciano Spalletti says it will be a pleasure to have Kenan Yildiz back on the Juventus bench for the Serie A clash with Monza, though the forward can play at most 20 minutes after 112 days out with a foot fracture. Spalletti said Juventus have recovered key players and possess attacking potential that is not usual for all teams. ⚽",
@@ -1742,6 +1733,15 @@
       "status": "duplicate",
       "recorded_at": 1797362929.8239017,
       "expires_at": 1797449329.8239017
+    },
+    {
+      "key": "0cdeed6e71b78a548e959b1eed4f561c4a1d7f48b5bb1d2b7fcc6005e9622c01",
+      "title": "Balde agent Mendes on Barcelona exit as Milan, Juventus and Roma circle",
+      "summary": "Jorge Mendes has said Alejandro Balde's future depends on Barcelona, with Milan, Juventus and Roma monitoring the left-back ahead of January. The 23-year-old has fallen behind Gerard Martín and is yet to start a La Liga game this season. Balde, under contract until June 2028, is said to want regular playing time.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797363241.960348,
+      "expires_at": 1797449641.960348
     }
   ]
 }
