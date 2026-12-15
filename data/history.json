@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "e0855124824b508d12f275a2ee06de7e43ac6df4ef760fe5ba4a8f96f38b104d",
-      "title": "Latest: Liverpool ready to move early for defender as European rivals take notice",
-      "summary": "Liverpool reportedly want to make Ronald Araujo's loan from Barcelona permanent in January, though the defender is in no rush to decide his future. TEAMtalk reports Liverpool hold an option to buy but are under no obligation to use it, while Bayern Munich, Paris Saint-Germain and Inter Milan are said to be monitoring him. No bid has been reported and Araujo remains happy at Anfield.",
-      "poll": {
-        "question": "Should Liverpool sign Araujo permanently in January?",
-        "options": [
-          "Yes, move now",
-          "Wait until summer",
-          "No, send him back"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797238299.58964,
-      "expires_at": 1797324699.58964
-    },
-    {
       "key": "51b197f91c300d54f7350f61099cd58d41e15a4076178b443f0e1ebd290e2e99",
       "title": "Today’s Papers – Italy’s U17s rule the world, Lazio fly",
       "summary": "",
@@ -1855,6 +1839,21 @@
       "status": "posted",
       "recorded_at": 1797324106.4348295,
       "expires_at": 1797410506.4348295
+    },
+    {
+      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
+      "title": "Transfer Centre LIVE! Nusa, Stones, Man Utd latest ahead of January window",
+      "summary": "Rangers are two points clear at the top of the Scottish Premiership after beating Hibernian in Sunday's Premier Sports Cup final, extending their unbeaten run to 18 matches. Former Celtic defender Charlie Mulgrew says Rangers' form under Derek McInnes \"feels a wee bit different\" and expects Celtic to back manager Martin O'Neill in January. ⚽",
+      "poll": {
+        "question": "Who will win the Scottish Premiership title?",
+        "options": [
+          "Rangers",
+          "Celtic"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797324728.9086614,
+      "expires_at": 1797411128.9086614
     }
   ]
 }
