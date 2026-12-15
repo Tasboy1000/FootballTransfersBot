@@ -1684,6 +1684,33 @@
       "status": "posted",
       "recorded_at": 1797354846.8873098,
       "expires_at": 1797441246.8873098
+    },
+    {
+      "key": "461b5afa0989d135baf006f30308ce212fa4d36eb7a6d583ee7fbfccb5802f4c",
+      "title": "VAR audio for Viktor Gyokeres handball released as Howard Webb admits Man City were wronged",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797355155.9203475,
+      "expires_at": 1797441555.9203475
+    },
+    {
+      "key": "ae65cc5c2cc39874b0a2818e447dafdf6fc602fae2409ff1c1e47fdab754acb8",
+      "title": "Man City vs Bradford City LIVE early team news and how to watch Carabao Cup quarter-final",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797355155.9401898,
+      "expires_at": 1797441555.9401898
+    },
+    {
+      "key": "e3d30b089be72259797ae41cd69e869b56b95bcd13112f3d6db1f7e9d0302557",
+      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+      "summary": "Liverpool have failed to score in four Premier League home games at Anfield this season, their worst home scoring run at this stage since 2015-16. Manager Andoni Iraola has changed matchday travel arrangements and faces Bournemouth in the Carabao Cup quarter-final before Tottenham visit in the league. Cody Gakpo said expectations at the club are high and the team's ceiling is very high. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797355158.9163487,
+      "expires_at": 1797441558.9163487
     }
   ]
 }
