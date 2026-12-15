@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f1644efc08ac957b524564cc44f229b6bfbaa6fafb3842060254c4343d9f5487",
-      "title": "Arsenal ignoring table as Christos Tzolis reveals squad's separate target",
-      "summary": "Christos Tzolis says Arsenal are not looking at the Premier League table and are focused on building another winning run to defend their title. The winger called the 4-1 win over Bournemouth a big win after a seven-game wait for victory, and said Arsenal must win every game, starting with next week's trip to Manchester United. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797250994.8868127,
-      "expires_at": 1797337394.8868127
-    },
-    {
       "key": "259b00e6c7e9dd4af14c4323ce692fb4f244910902846b19b1e9dc1d1d7d3360",
       "title": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
       "summary": "",
@@ -1735,6 +1726,15 @@
       "status": "posted",
       "recorded_at": 1797337171.2025728,
       "expires_at": 1797423571.2025728
+    },
+    {
+      "key": "17fa9cd2207ce9fad4481bed9338dd557e4923a5732f1168fe377a88dd23c4b0",
+      "title": "Man Utd news: Bombshell 'transfer request' made as approach for £58m England star snubbed",
+      "summary": "Amad Diallo is reportedly seeking to leave Manchester United and would prefer a January move, with Aston Villa and Atletico Madrid mentioned as possible destinations. United have also reportedly been rebuffed by Bayer Leverkusen over defender Jarell Quansah, who is not for sale this winter. Liverpool hold a £58m buy-back clause for Quansah that can be activated in the summer. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797337480.5722282,
+      "expires_at": 1797423880.5722282
     }
   ]
 }
