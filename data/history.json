@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e663f458c56432c6dfe545fc9875160b07024ec2a32ec1a3bcf80e75731471c9",
-      "title": "Man United target €45m-rated Argentine midfielder as January transfer battle intensifies",
-      "summary": "Manchester United are reportedly among several clubs monitoring Porto midfielder Alan Varela ahead of the January window, along with Newcastle, Nottingham Forest, Atletico Madrid, Roma and Milan. The 25-year-old has started just 13 games this season and is said to be frustrated by limited playing time. Porto could now consider offers in the €35-45m range, though no bid has been reported.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797279169.5102801,
-      "expires_at": 1797365569.5102801
-    },
-    {
       "key": "048bd26311d0db57241a62fb289d1da0a0f4e5a19ccea82c5418f2beb25330b9",
       "title": "Kinsky howler gifts Hull early lead - with a surprise mask celeb!",
       "summary": "Tottenham goalkeeper Antonin Kinsky's error gifted Hull City an early lead in Monday's Premier League match at the MKM Stadium. The mistake put Spurs behind as they looked to respond in their league fixture.",
@@ -1749,6 +1740,15 @@
       "status": "posted",
       "recorded_at": 1797365407.8320966,
       "expires_at": 1797451807.8320966
+    },
+    {
+      "key": "e037b8e2790d308409327a41309a345e5553328970699df821aa4cd3c1f1e9fc",
+      "title": "Lazio look to accelerate Frattesi buyout from Inter",
+      "summary": "Lazio are reportedly looking to bring forward the permanent signing of Davide Frattesi from Inter during the January window rather than wait until the 30 June deadline. The midfielder has scored five goals in 16 games for Gennaro Gattuso's unbeaten side. Inter are said to consider the deal closed and would welcome the cash injection. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797365718.95519,
+      "expires_at": 1797452118.95519
     }
   ]
 }
