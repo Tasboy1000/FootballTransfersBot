@@ -1769,6 +1769,15 @@
       "status": "non_news",
       "recorded_at": 1797338719.8872886,
       "expires_at": 1797425119.8872886
+    },
+    {
+      "key": "cee96c4fcfcd76474f332263d9d710087227d8c461c6089a554801a17239cb10",
+      "title": "The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797339334.056368,
+      "expires_at": 1797425734.056368
     }
   ]
 }
