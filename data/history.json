@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "36c7b4c84ef5111e5357101cb65581208f1085007986864d31eaf5fbfbe8f80e",
-      "title": "Stones offered to Premier League clubs as Inter seek January exit",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797254076.3600607,
-      "expires_at": 1797340476.3600607
-    },
-    {
-      "key": "569ebb5d42ce143ac0fa3aafaabe149dbfcfe04629417bf736a02bb7ded578f7",
-      "title": "Euro giants’ director refuses to deny flying to Liverpool amid interest in ‘game-changer’ Reds star",
-      "summary": "Bayern Munich sporting director Max Eberl declined to deny a report that he flew to Liverpool during the week amid the club's interest in Rio Ngumoha. Bayern have reportedly tracked the 18-year-old winger for months after a failed attempt to sign him last summer. Liverpool are working to agree an improved long-term contract with Ngumoha, whose current deal runs to 2028. ⚽",
-      "poll": {
-        "question": "Should Rio Ngumoha stay at Liverpool or move to Bayern?",
-        "options": [
-          "Stay at Liverpool",
-          "Join Bayern"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797254079.1222854,
-      "expires_at": 1797340479.1222854
-    },
-    {
       "key": "22bad58ce9597a8f4e77b1acceff373040c4ca088c990db8965bdb0531ef5fc2",
       "title": "Carabao Cup semi-final draw date, time, ball numbers and how to follow",
       "summary": "",
@@ -1778,6 +1754,33 @@
       "status": "posted",
       "recorded_at": 1797340263.1146166,
       "expires_at": 1797426663.1146166
+    },
+    {
+      "key": "bfbfac391a24b0eb2f1ce57415e5d3315937ba02082b0ddc6047177d9a901131",
+      "title": "Ryan Reynolds mocks Wrexham rivals before trolling Rob Mac with Racecourse Ground reveal",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797340571.761794,
+      "expires_at": 1797426971.761794
+    },
+    {
+      "key": "0ff690ec9665f72a817ea82a7252a46f323bb4c9fd6c453ff45ff2d24e18919b",
+      "title": "Andoni Iraola has the same problem as Jurgen Klopp - now a chance to win over Anfield awaits",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797340572.8016353,
+      "expires_at": 1797426972.8016353
+    },
+    {
+      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
+      "title": "Spurs latest: O'Hara fearful Tottenham could be relegated",
+      "summary": "James Maddison has backed Tottenham teenager Luca Williams-Barnett to handle the pressure of Premier League football after his rapid rise, which included a full debut, a first Spurs goal and a new long-term contract within two months of turning 18. Roberto De Zerbi has hinted the winger could start at Hull City, where Spurs are looking to respond after their 2-0 defeat.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797340576.0571172,
+      "expires_at": 1797426976.0571172
     }
   ]
 }
