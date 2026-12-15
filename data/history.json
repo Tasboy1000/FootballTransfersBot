@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e9ba95c28c05e080f19e6c3e40ab433e78fd984388f9651d3a68eb280a9f2b57",
-      "title": "Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’",
-      "summary": "Luciano Spalletti says it will be a pleasure to have Kenan Yildiz back on the Juventus bench for the Serie A clash with Monza, though the forward can play at most 20 minutes after 112 days out with a foot fracture. Spalletti said Juventus have recovered key players and possess attacking potential that is not usual for all teams. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797277598.5263665,
-      "expires_at": 1797363998.5263665
-    },
-    {
       "key": "12630ba07037102ac66f5929287196738976280ad057f33399c2d1060649233b",
       "title": "Why Italy international Tonali is out of Tottenham’s Premier League match tonight",
       "summary": "Sandro Tonali was left out of Tottenham's squad for the Premier League match at Hull City. Roberto De Zerbi said the midfielder felt pain at the end of the game against Arsenal and could not play 90 minutes, so he did not want to take any risks. Tonali has started 13 of Tottenham's 14 league games this season. ⚽",
@@ -1742,6 +1733,15 @@
       "status": "posted",
       "recorded_at": 1797363241.960348,
       "expires_at": 1797449641.960348
+    },
+    {
+      "key": "dc541ef6e1bab3e8a3e665002ae065ba8aa10a1c23b059d0ae7839cbb540e242",
+      "title": "Liverpool target 23-year-old La Liga star after renewed talks with influential agent",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797364167.1699996,
+      "expires_at": 1797450567.1699996
     }
   ]
 }
