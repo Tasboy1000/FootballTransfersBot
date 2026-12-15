@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9e398c11bf4f32e0f3722d73302c09e99191e95f28fc6fadf9185611063f5da8",
-      "title": "Worse under Poch? Man Utd's stats are declining as problems ramp up",
-      "summary": "Manchester United's form has declined since Mauricio Pochettino replaced Michael Carrick, with just three points from his first five Premier League games. United sit joint-bottom of the table, with shot conversion, big chance creation and defensive numbers all worsening under the new manager. Pochettino's side face leaders Arsenal next. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797243575.3986871,
-      "expires_at": 1797329975.3986871
-    },
-    {
       "key": "7bf1597a1387fae237e7e0384dbaaddd14252453806d8a1d3c82665bd17b1333",
       "title": "Former referee chief Rocchi: ‘Right to disallow Soulé goal’ in Lazio 2-1 Roma",
       "summary": "Former Serie A referee chief Gianluca Rocchi said VAR was right to disallow Matias Soule's goal in Roma's 2-1 derby defeat to Lazio because of a Paulo Dybala handball in the build-up. Rocchi, speaking as a DAZN pundit, agreed with Gian Piero Gasperini that Roma should have had a penalty for Reda Belahyane's hold on Donyell Malen. Mattia Zaccagni's second-half penalty won the game for Lazio. ⚽",
@@ -1849,6 +1840,15 @@
       "status": "posted",
       "recorded_at": 1797329704.5013099,
       "expires_at": 1797416104.5013099
+    },
+    {
+      "key": "f620dfe76639b9d0d64d04a6c611f7b323f048e78c8ae48c6154c9ed74945f30",
+      "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
+      "summary": "Steven Pressley has resigned as Dundee head coach with immediate effect, saying a different voice and fresh energy are needed to take the club forward. The former Scotland defender leaves Dundee seventh in the Scottish Premiership, three points off the bottom after six defeats in their past seven matches. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797330015.167089,
+      "expires_at": 1797416415.167089
     }
   ]
 }
