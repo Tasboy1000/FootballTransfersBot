@@ -1825,6 +1825,15 @@
       "status": "posted",
       "recorded_at": 1797332810.7175097,
       "expires_at": 1797419210.7175097
+    },
+    {
+      "key": "f667a664ad72406932f777154cef26e4c2e154750aa2c6addae5e441cb0abad2",
+      "title": "'Dundee need a different voice' - Pressley's shock resignation as head coach",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797332829.7364507,
+      "expires_at": 1797419229.7364507
     }
   ]
 }
