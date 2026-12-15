@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "00e6bd77672641c1979991814464cfe71e6c81be116d6d12c56977749e35e938",
-      "title": "Carra: Man Utd must stop trying to play like a top team away from home",
-      "summary": "Jamie Carragher says Manchester United must stop playing like a top team away from home and instead adopt a relegation-fight mentality. He criticised Pochettino's high line and United's shot selection, noting they are the only Premier League side without an away win this season. United remain 19th after the 2-1 defeat at Crystal Palace. ⚽",
-      "poll": {
-        "question": "Should Pochettino change United's approach away from home?",
-        "options": [
-          "Yes, defend deeper",
-          "No, keep his style"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797282264.9840634,
-      "expires_at": 1797368664.9840634
-    },
-    {
       "key": "bd6fcc4e105520f269bf78d3df879ef14d8ecd0cd382bec5c5ec3cf513a36879",
       "title": "Francisco Conceicao ‘very happy at Juventus, but they need to decide’ warns agent",
       "summary": "Jorge Mendes says Francisco Conceicao is very happy at Juventus but that the club must decide his future amid reported interest from Manchester United, Newcastle and Liverpool. The winger, who turned 24 on Monday, is under contract in Turin until June 2030 and has two goals and five assists in 14 games this season. Reports suggest Juventus could consider a sale around €65m.",
@@ -1781,6 +1766,15 @@
       "status": "posted",
       "recorded_at": 1797368510.068556,
       "expires_at": 1797454910.068556
+    },
+    {
+      "key": "e15685b7e0fd71999737a5d921d0c6b96359fb2efb63a379907e6f7736eddb86",
+      "title": "Nico Paz: ‘Best choice to stay at Como’ amid interest from Real Madrid and Inter",
+      "summary": "Nico Paz says staying at Como was the right decision for his career despite summer interest from Real Madrid and Inter. The midfielder, named revelation of the year at the Gazzetta Awards, said he can grow under Cesc Fàbregas and that Como, fifth in Serie A, are improving game by game. Real Madrid agreed a new deal allowing them to bring him back for the 2027-28 season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797368821.2376418,
+      "expires_at": 1797455221.2376418
     }
   ]
 }
