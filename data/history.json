@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3d890ce7708e653a5757dd8cef424ce3d2359d6ac719873d0cd84f6c62ec9efa",
-      "title": "Spalletti: ‘Juventus so sluggish, difficult to explain, but there was a red card’",
-      "summary": "Luciano Spalletti said it was \"hard to explain\" why Juventus were so sluggish in their 2-1 home defeat to Monza, admitting his side dropped their tempo after Nick Woltemade's opener. He also pointed to a missed red card for Jan Ziolkowski at 0-0 as a key moment. Kenan Yildiz returned from injury as a late substitute. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797286918.7009704,
-      "expires_at": 1797373318.7009704
-    },
-    {
       "key": "4e0deba7d7c709a6a8ea6f9ffed4ecc36f4bc79b46daf18902430a0bf3e09b46",
       "title": "Hull move sixth with big win over wasteful Spurs",
       "summary": "",
@@ -1765,6 +1756,24 @@
       "status": "posted",
       "recorded_at": 1797373187.9516416,
       "expires_at": 1797459587.9516416
+    },
+    {
+      "key": "5a3c6e4d4e2feddd0253dae3f206265f6653a360f80f56e49ea780e4de67649a",
+      "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semi-finals",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797373497.1304033,
+      "expires_at": 1797459897.1304033
+    },
+    {
+      "key": "7d4c338f22ee0a5f5086477a06c3e44bc0750d06245f60b8c9a9a9b146319264",
+      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+      "summary": "West Ham co-owner David Sullivan faces fresh sexual misconduct allegations, with 12 more women accusing him of abuse or predatory behaviour in a BBC and Times investigation. Sullivan, who stood down as joint chairman earlier this year after earlier claims, denies all the allegations and is suing the BBC for libel. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797373499.3528497,
+      "expires_at": 1797459899.3528497
     }
   ]
 }
