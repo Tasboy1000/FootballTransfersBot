@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "004e8cef72c25a6499132d1a3b4ba2f98d8470565705b787bcf1447624d8fa8c",
-      "title": "Man City-bound teenager makes USMNT history after being ‘blown away’ by Rayan Cherki endorsement",
-      "summary": "Cavan Sullivan became the youngest player in USMNT history to score a brace, netting twice in a 4-0 friendly win over Jamaica at 17 years and 76 days old, surpassing Christian Pulisic's record. The Philadelphia Union midfielder, named 2026 MLS Young Player of the Year, is set to join Manchester City when he turns 18 in September. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797256876.0936756,
-      "expires_at": 1797343276.0936756
-    },
-    {
       "key": "6d50167b35b9cd02dc6d7942f0a18932c9cf5d30d83bf2fc941326a077a790e9",
       "title": "Martin on Leicester's young stars",
       "summary": "Leicester manager Russell Martin says the club's young players are developing well and that keeping Louis Page was a sign of the board's support. Page, 18, was linked with Manchester United in the summer and is expected to attract renewed interest in January. Martin said Leicester are building a new team and connection with fans after a difficult start to the League One season. ⚽",
@@ -1718,6 +1709,15 @@
       "status": "posted",
       "recorded_at": 1797343046.8761542,
       "expires_at": 1797429446.8761542
+    },
+    {
+      "key": "400b2bded14cc4ce11343d286db30053ecef58214009c6c3440a4643ae8f8ae1",
+      "title": "Man Utd identify two flops to sell in January in order to sign new striker",
+      "summary": "Manchester United could look to sell Joshua Zirkzee and Ayden Heaven in January to raise funds for reinforcements, with the club 19th in the Premier League. Pochettino wants a striker, left-back and centre-back, and United have reportedly spoken to Victor Osimhen's representatives. Zirkzee is currently the only senior specialist striker available with Benjamin Sesko injured. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797343355.5800467,
+      "expires_at": 1797429755.5800467
     }
   ]
 }
