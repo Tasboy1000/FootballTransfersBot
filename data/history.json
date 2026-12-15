@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "9305bd50976fb598fb880aafd563dbcc845dff16fe42b1cd1448205f82c776a4",
-      "title": "Sarri ‘can finally feel Atalanta are my team’ after 3-0 victory",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797280405.1865253,
-      "expires_at": 1797366805.1865253
-    },
-    {
-      "key": "0168d776e027430d4f6bea2963f3d2e639905484ce4d0f498732fd1e97c601cd",
-      "title": "Bayern Munich plot Kai Havertz transfer swoop as Arsenal faced with ultimatum",
-      "summary": "Bayern Munich are reportedly considering a January move for Arsenal forward Kai Havertz, with Bild reporting they believe he could be available for around €60m. Bayern want attacking cover after Harry Kane's serious ankle injury, which is expected to keep him out until March. Havertz's Arsenal contract runs to 2028 and no formal extension talks have taken place, though no bid has been reported. ⚽",
-      "poll": {
-        "question": "Should Arsenal sell Kai Havertz to Bayern?",
-        "options": [
-          "Yes, for €60m",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797280408.3566089,
-      "expires_at": 1797366808.3566089
-    },
-    {
       "key": "cd60d2834362473cc9fa0af752e8b523c58ca536a0d8cb86059454a569507d0e",
       "title": "Hull stars booked for brutal trolling of Jamie O’Hara with mask celebrations after goals against Tottenham",
       "summary": "Hull City players Matt Crooks and Oli McBurnie were both booked after celebrating goals against Tottenham by wearing Jamie O'Hara masks. Crooks opened the scoring after Antonin Kinsky's own goal, and McBurnie doubled Hull's lead from the penalty spot. The celebration was reportedly arranged with McBurnie and Aaron Ramsdale. ⚽",
@@ -1767,6 +1743,21 @@
       "status": "non_news",
       "recorded_at": 1797366644.367416,
       "expires_at": 1797453044.367416
+    },
+    {
+      "key": "42c84929671dee64180da602c400e46dc01104c2c93479b3fe9e4bde79600e8a",
+      "title": "Arsenal step up transfer planning after direct discussions with Euro giants for £67m star",
+      "summary": "Arsenal have reportedly held direct discussions with Atletico Madrid over a potential move for Alex Baena, with sporting director Andrea Berta making enquiries about the midfielder. The 25-year-old has seven goals and six assists in 22 appearances this season and has an €80m (£67m) release clause. Atletico are reluctant to sell, and Baena is not currently Arsenal's leading attacking target. ⚽",
+      "poll": {
+        "question": "Should Arsenal prioritise Alex Baena this summer?",
+        "options": [
+          "Yes, sign Baena",
+          "No, target a winger instead"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797366957.188648,
+      "expires_at": 1797453357.188648
     }
   ]
 }
