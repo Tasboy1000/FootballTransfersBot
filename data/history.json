@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b0e4faff78113a4653a20729638840ebe8aef9a0dc3efd09f707eaac33f23749",
-      "title": "Athekame says no to January Milan return after shining on Lyon loan",
-      "summary": "Zachary Athekame has ruled out returning to Milan in January, saying he wants to see out his loan spell at Lyon. Milan had considered recalling the right-back to cover an injury crisis, with Alexis Saelemaekers facing a long spell out. The loan agreed in August includes no option or obligation to buy, so Athekame is set to return to Milan next summer. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797245115.70338,
-      "expires_at": 1797331515.70338
-    },
-    {
       "key": "db96af799564d349a87f61b54f516e1f9eefce33dc33d2f2a0153c2973c151a4",
       "title": "Arsenal weigh January move for forward averaging a goal every 108 league minutes",
       "summary": "Arsenal are reportedly preparing a January move for Inter Milan striker Marcus Thuram, with journalist Sébastien Vidal saying the Gunners have already made enquiries. Inter would reportedly consider a sale if they received at least €60m, though no offer or agreement has been reported. Thuram has scored nine goals in 13 Serie A appearances this season. ⚽",
@@ -1840,6 +1831,15 @@
       "status": "posted",
       "recorded_at": 1797330636.9372454,
       "expires_at": 1797417036.9372454
+    },
+    {
+      "key": "41db4df0c98198f73f3617ea24b005efb530207d617dd7c3ac2bf8e4393e2645",
+      "title": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797331564.300718,
+      "expires_at": 1797417964.300718
     }
   ]
 }
