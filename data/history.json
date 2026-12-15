@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "6f485129de954ef931a1de6edd0307dc6789e9a53bd6b0d1b2d11d711b090505",
-      "title": "Chelsea and Arsenal battle for €50m-rated La Liga defender",
-      "summary": "Chelsea, Arsenal and Fulham are reportedly interested in Sevilla defender Kike Salas ahead of the January window. Sevilla could demand between €35m and €50m for the 24-year-old academy graduate, who has a €50m release clause and a contract to 2029. No bid or formal negotiations have been reported. ⚽",
-      "poll": {
-        "question": "Which club would be the best move for Kike Salas?",
-        "options": [
-          "Arsenal",
-          "Chelsea",
-          "Fulham"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797285674.976357,
-      "expires_at": 1797372074.976357
-    },
-    {
       "key": "d4109e419f971eaf6bbbf2a29759c20b5f114b84c6abb1845885e36d92bd3bcd",
       "title": "Arsenal told to consider re-signing former star as January transfer priority named",
       "summary": "Darren Bent has urged Arsenal to prioritise signing a left winger in January, suggesting they should not have sold Gabriel Martinelli. Martinelli joined Al Hilal for £55m in September and has scored nine goals in 13 appearances. Arsenal allowed both Martinelli and Leandro Trossard to leave in the summer, leaving Christos Tzolis as their only recognised left winger. ⚽",
@@ -1779,6 +1763,15 @@
       "status": "posted",
       "recorded_at": 1797371944.4389532,
       "expires_at": 1797458344.4389532
+    },
+    {
+      "key": "fd5d0b2f85089a9a85186279b4aa92b3b055e00562a5a462b70939e250d49bb2",
+      "title": "Swansea City stronger after Matos exit - Gorringe",
+      "summary": "Swansea City chief executive Tom Gorringe says the Championship club has emerged stronger from the departure of former head coach Vitor Matos. He praised new head coach Freyr Alexandersson for raising training standards and said the club is working on stadium ownership, transport and a bid to regain Category One academy status. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797372253.5821347,
+      "expires_at": 1797458653.5821347
     }
   ]
 }
