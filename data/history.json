@@ -1766,6 +1766,15 @@
       "status": "posted",
       "recorded_at": 1797375680.4517267,
       "expires_at": 1797462080.4517267
+    },
+    {
+      "key": "a1fce99f4e75e3e25d4885a14797cc93e1e26fd605437b62032f34439a183e1f",
+      "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797375989.2137904,
+      "expires_at": 1797462389.2137904
     }
   ]
 }
