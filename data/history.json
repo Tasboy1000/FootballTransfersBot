@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cea6a025226dec675ba3a3f41b4a89a873bc0602fccfd86aad10634fcb36a608",
-      "title": "Chelsea target U17 WC Golden Boot winner as Man United and Spurs circle exciting teenager",
-      "summary": "Chelsea are reportedly pushing to sign Senegalese striker Sega Mbodji, with Manchester United and Tottenham also interested. The 17-year-old finished as top scorer at the Under-17 World Cup in Qatar and plays for academy Generation Foot. FIFA rules mean he cannot complete a move to Europe until January 2028. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797271409.9289815,
-      "expires_at": 1797357809.9289815
-    },
-    {
       "key": "17d1028f1e2eb4bb03714b25004e9ff714eb478c5475adcee991c9a39225016f",
       "title": "Man United's 'toxic behaviours' called out with finger pointed at struggling star",
       "summary": "Steven Gerrard criticised Manchester United's \"toxic\" on-pitch behaviour after their 2-1 defeat at Crystal Palace, pointing to finger-pointing and a lack of organisation. He also singled out Joshua Zirkzee, who was substituted at half-time, for offering little in attack. United remain 19th, level on points with Palace, and face Arsenal next. ⚽",
@@ -1790,6 +1781,21 @@
       "status": "posted",
       "recorded_at": 1797357652.8410063,
       "expires_at": 1797444052.8410063
+    },
+    {
+      "key": "a24682f0664533c5c8c17f580c243725e4c008fd79220904478e64075ff1806e",
+      "title": "Milan satisfied with Hutchinson: How much Nottingham Forest could earn from sale",
+      "summary": "Milan are reportedly pleased with Omari Hutchinson's performances and the winger is keen to stay at San Siro beyond his season-long loan from Nottingham Forest. Milan hold an option to buy valued at around €42m and will not make a final decision until the spring. If the move is completed, Forest would receive around €46m in total for the 23-year-old. ⚽",
+      "poll": {
+        "question": "Should Milan sign Omari Hutchinson permanently?",
+        "options": [
+          "Yes, activate the option",
+          "No, send him back"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797357966.3563538,
+      "expires_at": 1797444366.3563538
     }
   ]
 }
