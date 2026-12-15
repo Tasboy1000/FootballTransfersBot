@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8637b1700ac50225110a84817fc233a7c756e19b5bb3c8011db1fde3f6ad68f6",
-      "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797289086.0915513,
-      "expires_at": 1797375486.0915513
-    },
-    {
       "key": "8db745bc4d03c2ee1d0cded453796a5a48880655e430ef20fcb675fe190575e2",
       "title": "'Two big mistakes' cost Spurs in defeat to Hull - De Zerbi",
       "summary": "",
@@ -1750,6 +1741,31 @@
       "status": "posted",
       "recorded_at": 1797375055.7569163,
       "expires_at": 1797461455.7569163
+    },
+    {
+      "key": "bdbea0ee83ca0c262fb949e2a25bc7362da635f6061f6255461d39c32baba959",
+      "title": "Wayne Rooney says liability Bruno Fernandes should be sold and demands brutal clearout of senior Man United stars",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797375676.4368546,
+      "expires_at": 1797462076.4368546
+    },
+    {
+      "key": "a4077c83368985a5a086e7ded63c09e7454ce0070486fbff3026da93e4222bde",
+      "title": "'Easy' - Enzo Maresca outlines Man City transfer stance with Rayan Ait-Nouri",
+      "summary": "Enzo Maresca says no Manchester City player has asked to leave in January, but acknowledged that Rayan Ait-Nouri is behind Joško Gvardiol and Nico O'Reilly at left-back. Ait-Nouri has yet to play a minute in the Premier League this season, and Maresca said those not playing regularly are probably thinking about a move. ⚽",
+      "poll": {
+        "question": "Should Man City let Rayan Ait-Nouri leave in January?",
+        "options": [
+          "Yes, loan him out",
+          "Yes, sell him",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797375680.4517267,
+      "expires_at": 1797462080.4517267
     }
   ]
 }
