@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c17925f2ee16a3c71cd97d67dfff0c8672f582abbd2d7b09fc5acc7dc50fa8b3",
-      "title": "Jamie O'Hara reacts as Hull ace Matt Crooks mocks ex-Tottenham star in goal celebration",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797283818.525566,
-      "expires_at": 1797370218.525566
-    },
-    {
       "key": "48f581967b165244f5ae7ff5d501e5d51ea4f4712ad99a4b9e96fbeb32d181d6",
       "title": "Serie A | Juventus 1-2 Monza: Unexpected collapse for Old Lady",
       "summary": "Juventus fell to a shock 2-1 home defeat to Monza in Serie A, despite Nick Woltemade's opener. Idrissa Touré equalised with a volley before Federico Gatti's late own goal handed Monza the win. Kenan Yildiz returned from injury as a substitute for Juventus. ⚽",
@@ -1743,6 +1734,15 @@
       "status": "posted",
       "recorded_at": 1797370079.771682,
       "expires_at": 1797456479.771682
+    },
+    {
+      "key": "34438bea45ca2857c34a9617884d4037f6b3730eb49dbc5b492c461b1d0cdcbd",
+      "title": "Ait-Nouri scores 90 seconds into second half to put Man City 3-0 up!",
+      "summary": "Manchester City extended their lead over Bradford City in the Carabao Cup quarter-final, with Rayan Cherki scoring a stunning goal to move them out of sight. City had already led through Nico O'Reilly's early strike and Rico Lewis's finish, with Bradford reduced to 10 men after seven minutes. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797370390.5079017,
+      "expires_at": 1797456790.5079017
     }
   ]
 }
