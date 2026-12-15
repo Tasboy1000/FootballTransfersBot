@@ -1,39 +1,6 @@
 {
   "entries": [
     {
-      "key": "797bc46ea5ce8dc06461a458c25e354b157892af25cf8c5d896ba8fecc033c8f",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797236738.1281257,
-      "expires_at": 1797323138.1281257
-    },
-    {
-      "key": "92ed660c975115424632690b89a995204f4c2af22b7b404f8d4bd8157da420ae",
-      "title": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797236739.2450535,
-      "expires_at": 1797323139.2450535
-    },
-    {
-      "key": "d36ab663a783107c8061a541998893e37c3d5bd7b1c17ef2ecc65e6482e5aa12",
-      "title": "Liverpool urged to make major change after pundit calls midfielder a ‘hindrance’",
-      "summary": "Jermaine Pennant has urged Liverpool boss Andoni Iraola to move Dominik Szoboszlai to right-back, calling him \"more of a hindrance\" in central midfield after the goalless draw with Leeds at Anfield. Pennant argued Szoboszlai drifts out of position and plays sideways too often, and said Florian Wirtz is currently Liverpool's best player. Jamie O'Hara disagreed, calling Szoboszlai Liverpool's best performer.",
-      "poll": {
-        "question": "Where should Szoboszlai play for Liverpool?",
-        "options": [
-          "Central midfield",
-          "Right-back"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797236742.8262258,
-      "expires_at": 1797323142.8262258
-    },
-    {
       "key": "1d496b556b15c226290366ab9a27d358996fbadd0106b920216a48d9e3390b0e",
       "title": "Man United news LIVE: Bryan Mbeumo's accusation at teammates as Pochettino confirms transfer talks",
       "summary": "Bryan Mbeumo said Manchester United's players are \"too nice\" to each other and too accepting of their situation after the 2-1 defeat at Crystal Palace. The forward, who scored United's late consolation, called for a better mentality and for players to push each other forward. United remain in the relegation zone ahead of their trip to Arsenal.",
@@ -1878,6 +1845,24 @@
       "status": "posted",
       "recorded_at": 1797322857.0776777,
       "expires_at": 1797409257.0776777
+    },
+    {
+      "key": "1f25500715d10727dff142ba63497a7d873dff0935f54f6d5e77f4dd20e53e4f",
+      "title": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797323166.0479298,
+      "expires_at": 1797409566.0479298
+    },
+    {
+      "key": "94642a6a6284db03877a71ca8369e20b3e3d9bc3b654765f3a9efd880600d45d",
+      "title": "SPFL Naughty List: Who Needs to Do Better?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797323167.2400122,
+      "expires_at": 1797409567.2400122
     }
   ]
 }
