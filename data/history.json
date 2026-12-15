@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f128e836e4c8496293c5cfcdb6ba0d9f26fa8adfd30a7e337a71fa679b54892a",
-      "title": "What’s next for Italy U17 after World Cup: New coach already known",
-      "summary": "Manuel Pasqual will continue as Italy Under-17 head coach after the team's World Cup win, with Daniele Franceschini having led the squad that triumphed in Qatar. Franceschini had already won the Under-17 European Championship in June before the players moved up to the Under-18 category for the 2026-27 season. Italy's Under-17 side will now play friendlies and European qualifiers under Pasqual. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797258726.4017012,
-      "expires_at": 1797345126.4017012
-    },
-    {
       "key": "245cf6f1482218ab654c93688049863c6c7f68db1da3177aed21e2c7886dbc50",
       "title": "Official: Yildiz back in Juventus squad, but seven miss Monza clash",
       "summary": "Kenan Yildiz has returned to Juventus's squad for the first time in four months and will be on the bench against Monza. The 21-year-old has made only one competitive appearance this season after surgery on a fractured fifth metatarsal in August. Seven Juventus players remain unavailable, including injured Khephren Thuram, Manuel Locatelli, Kamil Grabara, Juan Cabal and Carlo Pinsoglio, with Arkadiusz Milik not on the Serie A list and Randal Kolo Muani serving the second game of a ban. ⚽",
@@ -1710,6 +1701,21 @@
       "status": "posted",
       "recorded_at": 1797344287.6657584,
       "expires_at": 1797430687.6657584
+    },
+    {
+      "key": "b1faa57e2febc6b6112652284bb80396e5e2dba9ed3ceaab42d86d18db79dab3",
+      "title": "Juventus’ record against teams fighting for survival deepens concerns",
+      "summary": "Juventus' 2-1 home defeat to Monza has deepened concerns, leaving them nine points off the top four and 15 behind the Serie A leaders. Their 24 points from 15 games is their worst start in the three-point era, and they have dropped points against several sides in the bottom half. Spalletti's side face Roma, Bologna and Inter away plus Torino at home in their remaining first-half fixtures. ⚽",
+      "poll": {
+        "question": "Will Juventus finish in the top four this season?",
+        "options": [
+          "Yes, they'll recover",
+          "No, too far behind"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797345216.1448417,
+      "expires_at": 1797431616.1448417
     }
   ]
 }
