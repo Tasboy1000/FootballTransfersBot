@@ -1681,6 +1681,15 @@
       "status": "posted",
       "recorded_at": 1797350483.3204854,
       "expires_at": 1797436883.3204854
+    },
+    {
+      "key": "d9b32ef62d4c0a1f76c19acb6401b87d1c3866e3397923855da2f1df39ef892d",
+      "title": "Chelsea and Man United battle for €70m-rated defender but Liverpool hold key advantage",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797351099.4448833,
+      "expires_at": 1797437499.4448833
     }
   ]
 }
