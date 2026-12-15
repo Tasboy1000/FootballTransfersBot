@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "0cbe1417e40fb7087307f39a541826f06351130cc9f747618f667cc6431f14ed",
-      "title": "Inter willing to let Stones leave after just six months",
-      "summary": "Inter Milan are reportedly willing to let John Stones leave in January, just six months after he joined on a free transfer from Manchester City. Sky Sports News says the 32-year-old centre-back is being offered to Premier League clubs. Stones has made only six Serie A appearances after a hamstring injury and is looking to regain his England place. ⚽",
-      "poll": {
-        "question": "Should John Stones return to the Premier League in January?",
-        "options": [
-          "Yes, he needs regular football",
-          "No, he should stay at Inter"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797250071.4413612,
-      "expires_at": 1797336471.4413612
-    },
-    {
       "key": "33df3c9b894229cdfc61f5b372c2dd054f5bd1a6261f28cb7a720d1b9375199a",
       "title": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
       "summary": "Mauricio Pochettino has introduced a series of changes at Manchester United's Carrington training ground, including a crackdown on players missing team meetings, mandatory pre-match meals and body fat tests. Injured players now attend team meetings after Lisandro Martinez asked Pochettino to allow it, and days off after matches have been scrapped. United lost 2-1 at Crystal Palace on Sunday and remain in the relegation zone. ⚽",
@@ -1709,6 +1694,22 @@
       "status": "posted",
       "recorded_at": 1797335925.5671093,
       "expires_at": 1797422325.5671093
+    },
+    {
+      "key": "89ce032cb9ff78f6be5af6cc7a74ed2403e9a10ca284256661025c17e711b061",
+      "title": "Two main Serie A candidates emerge for Chiesa’s January move from Liverpool",
+      "summary": "Federico Chiesa is struggling for playing time at Liverpool, having played just two minutes in the Premier League this season. Reports suggest Lazio and Roma are the leading Serie A contenders to sign the winger in January, with a loan move seen as the most likely option for Roma. ⚽",
+      "poll": {
+        "question": "Where should Federico Chiesa move in January?",
+        "options": [
+          "Roma",
+          "Lazio",
+          "Stay at Liverpool"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797336547.9913554,
+      "expires_at": 1797422947.9913554
     }
   ]
 }
