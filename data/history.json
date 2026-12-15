@@ -1846,6 +1846,21 @@
       "status": "posted",
       "recorded_at": 1797320063.0325959,
       "expires_at": 1797406463.0325959
+    },
+    {
+      "key": "36c0258a2bcfb4d06a57f413b17a9ee995985f554acb15d07900dc510942d992",
+      "title": "Just in: Arsenal face fresh January interest in defender they would prefer to keep",
+      "summary": "Inter Milan are reportedly considering a January move for Arsenal centre-back Cristhian Mosquera, with a loan including an obligation to buy among the options explored. Arsenal value the 22-year-old at around €40m and would prefer to keep him for the rest of the season. No formal offer has been reported. ⚽",
+      "poll": {
+        "question": "Should Arsenal keep or sell Cristhian Mosquera in January?",
+        "options": [
+          "Keep him",
+          "Sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797320373.225136,
+      "expires_at": 1797406773.225136
     }
   ]
 }
