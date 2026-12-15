@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "68d46a3f2962e1a85a9918be94b3667ed60b4745ca143cb167fb4a9a1384048b",
-      "title": "Tottenham identify 23-year-old German talent as potential January statement signing",
-      "summary": "Tottenham are reportedly stepping up their interest in Eintracht Frankfurt striker Younes Ebnoutalib ahead of the January window, with Roberto De Zerbi keen to add attacking options. The 23-year-old has scored 13 goals in 16 matches this season, including a hat-trick in Frankfurt's DFB-Pokal win over Borussia Dortmund. Bayern Munich and Borussia Dortmund are also said to be admirers, and no bid has been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797269560.217298,
-      "expires_at": 1797355960.217298
-    },
-    {
       "key": "e3a9d696f825f21285dfc9bb1a090e4cfbd5c8df813c2bdef9825b867daff6df",
       "title": "Ex-EFL striker spared deportation after lengthy jail sentence over laughing gas offences",
       "summary": "Former Norwich striker Jamar Loza has avoided deportation to Jamaica after a tribunal ruled it would be disproportionate given his family ties in the UK. Loza, 32, was jailed for 28 months in October 2025 for possessing and supplying nitrous oxide. The judge cited his five British children and his rehabilitation in allowing him to remain. ⚽",
@@ -1738,6 +1729,15 @@
       "status": "posted",
       "recorded_at": 1797355781.0269787,
       "expires_at": 1797442181.0269787
+    },
+    {
+      "key": "a2228ee150608758cea8a29bad0ec8eae3ee80dd7c76047cc7fab814899fe533",
+      "title": "Ralf Rangnick tried to sound the Man Utd alarm - his exit accelerated their demise",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797356088.883313,
+      "expires_at": 1797442488.883313
     }
   ]
 }
