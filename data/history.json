@@ -1837,6 +1837,15 @@
       "status": "non_news",
       "recorded_at": 1797318496.3551772,
       "expires_at": 1797404896.3551772
+    },
+    {
+      "key": "9b805cc878f811f7b71bfbde46eb9eab56795adee420f7cd0e0ae4a15aa64be8",
+      "title": "'A lot of confusion' - why isn't Earps starting for London City?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797319134.672324,
+      "expires_at": 1797405534.672324
     }
   ]
 }
