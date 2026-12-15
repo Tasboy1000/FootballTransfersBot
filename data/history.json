@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6d50167b35b9cd02dc6d7942f0a18932c9cf5d30d83bf2fc941326a077a790e9",
-      "title": "Martin on Leicester's young stars",
-      "summary": "Leicester manager Russell Martin says the club's young players are developing well and that keeping Louis Page was a sign of the board's support. Page, 18, was linked with Manchester United in the summer and is expected to attract renewed interest in January. Martin said Leicester are building a new team and connection with fans after a difficult start to the League One season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797257184.6595137,
-      "expires_at": 1797343584.6595137
-    },
-    {
       "key": "a45f1f47f3bb8e4d39f8589f2fa5ac4da5e39e1358dedf7cdea96591a0adb8fb",
       "title": "Galliani wins election to become FIGC President",
       "summary": "Adriano Galliani has won the FIGC presidential election, beating outgoing president Giovanni Malagò by 317,470 votes to 183,000. The 82-year-old former Milan and Monza director replaces Malagò, who had been in office only since June. Claudio Ranieri is expected to resign as Italy's technical director following the result. ⚽",
@@ -1718,6 +1709,31 @@
       "status": "posted",
       "recorded_at": 1797343355.5800467,
       "expires_at": 1797429755.5800467
+    },
+    {
+      "key": "f1de153c6e6684e7f4ba4105d686e35a566044407521a4655e290d17dbdf607f",
+      "title": "The clubs that have never been relegated from Premier League",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797343662.6920671,
+      "expires_at": 1797430062.6920671
+    },
+    {
+      "key": "763702afad51f5031f5a9559fb3c82a07e4320ed6c3132df4f463d2e340752be",
+      "title": "Transfer Notebook: Liverpool hold big advantage over Man United in race to sign top January target",
+      "summary": "Liverpool are reportedly competing with Manchester United for Barcelona left-back Alejandro Balde, with the player's camp said to have contacted Liverpool. Barcelona are willing to sell the 23-year-old to fund their own defensive signings. Separately, United are said to be open to selling Joshua Zirkzee, with Como, Napoli, Juventus and Everton linked. ⚽",
+      "poll": {
+        "question": "Who should sign Alejandro Balde?",
+        "options": [
+          "Liverpool",
+          "Man United",
+          "Stay at Barcelona"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797343667.868889,
+      "expires_at": 1797430067.868889
     }
   ]
 }
