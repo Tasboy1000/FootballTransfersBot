@@ -1698,6 +1698,22 @@
       "status": "posted",
       "recorded_at": 1797346763.3076391,
       "expires_at": 1797433163.3076391
+    },
+    {
+      "key": "8e2145b6a06847e36f698efb46208776d2516dd53edc914b35a68210939d6fac",
+      "title": "West Ham enquire about signing out-of-favour Arsenal loanee",
+      "summary": "West Ham have enquired about signing Arsenal's Ethan Nwaneri on loan, with the 19-year-old currently struggling for playing time on loan at Borussia Dortmund. Nwaneri has yet to complete 90 minutes this season and has not started a Bundesliga game since October 17. Any move would likely require Arsenal to terminate his Dortmund loan, which could carry a financial penalty. ⚽",
+      "poll": {
+        "question": "Should Arsenal recall Nwaneri from Dortmund in January?",
+        "options": [
+          "Yes, send him to West Ham",
+          "Yes, but keep him at Arsenal",
+          "No, let him stay at Dortmund"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797347075.5802956,
+      "expires_at": 1797433475.5802956
     }
   ]
 }
