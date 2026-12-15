@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7ad1b9d5524bc431d9836e0fa4a5f1ef60d61ac4329e9b37887d15e80d8f4fc6",
-      "title": "Malagò: ‘Results have proved me right’ over Italy coach Mancini",
-      "summary": "FIGC special commissioner Giovanni Malagò has defended his record ahead of Monday's presidential election, saying results have proved him right over the appointment of Roberto Mancini as Italy coach. Malagò, who faces Adriano Galliani, called for the courage to do things differently and said he agreed to act as his own commissioner to protect the federation's autonomy. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797253152.5613592,
-      "expires_at": 1797339552.5613592
-    },
-    {
       "key": "6cc073f8b66ed8214bbe00924cb5e4229a4247d23588ac2c83d143462449542a",
       "title": "Can Man Utd find an answer to their defensive mess?",
       "summary": "Manchester United have conceded 16 goals in Mauricio Pochettino's seven games in charge and gone 18 matches without a clean sheet, their longest run since 1964. Pochettino has made 14 defensive changes across seven team selections and has never named the same back four in successive games. United sit level on points with bottom club Crystal Palace ahead of their trip to Arsenal. ⚽",
@@ -1778,6 +1769,15 @@
       "status": "non_news",
       "recorded_at": 1797339334.056368,
       "expires_at": 1797425734.056368
+    },
+    {
+      "key": "24ff70d7de5bd190aca957f9e0f2063dc38fa14c1afebe50a50d2ab3a85b33d5",
+      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797339643.467393,
+      "expires_at": 1797426043.467393
     }
   ]
 }
