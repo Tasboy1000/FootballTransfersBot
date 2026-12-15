@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b65ce2a796a0b47fb81844de37b991da1780451728f45645fb7bcab04424a0df",
-      "title": "POLL: Do you think Man City can win their appeal in 115 charges case?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797263685.1426141,
-      "expires_at": 1797350085.1426141
-    },
-    {
-      "key": "bda5954998c91a9e3827a82649fe4ee5fd3c6a6ef53acf69b67554c6281c2818",
-      "title": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797263686.1735113,
-      "expires_at": 1797350086.1735113
-    },
-    {
       "key": "d3b3868a7c57bff9effecd6c3c7a37a7d56bf8a568c7c829d20a5adff648a96f",
       "title": "Mauricio Pochettino eyes first Man Utd signing amid competition from Premier League rivals",
       "summary": "Manchester United and Everton are reportedly among several Premier League clubs to have checked on Viktoria Plzen full-back Amar Memic. The 25-year-old Bosnia and Herzegovina international, who can play right-back, wing-back or further forward, impressed scouts in Plzen's 3-2 Europa League win over Bournemouth. Plzen may be willing to sell in January for around £10m, with no bid reported. ⚽",
@@ -1699,6 +1681,15 @@
       "status": "non_news",
       "recorded_at": 1797348624.3308918,
       "expires_at": 1797435024.3308918
+    },
+    {
+      "key": "09a4d8cabe290893c468bc19b641655cfdff63b8908b449fb3ba30b5c57097fb",
+      "title": "Investigation opened into alleged bugging of Malagò’s office",
+      "summary": "Rome prosecutors have opened an investigation into unlawful interception after recording devices were found in Giovanni Malagò's office. The case is against unknown persons and has been assigned to the Carabinieri's cybercrime unit. Malagò, who lost the FIGC presidential election to Adriano Galliani, said searches found audio and video devices spying on his office. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797350171.8493683,
+      "expires_at": 1797436571.8493683
     }
   ]
 }
