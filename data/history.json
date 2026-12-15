@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0ceafa220456c51b905ef6e6734a50066455ab358dd8fd945ba87f3cc059da37",
-      "title": "Arsenal chief defends major transfer as he claims goals 'not enough to guarantee victory'",
-      "summary": "Arsenal sporting director Andrea Berta has defended the signing of Viktor Gyokeres, saying his overall contribution justifies the £64m investment. Gyokeres scored 20 goals in all competitions last season but has netted four times this term, none in the league. Berta said balance and the team come before individual scoring numbers. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797272031.5730395,
-      "expires_at": 1797358431.5730395
-    },
-    {
       "key": "aef11d061852f6d2703a3aaeae51489fd9676502176e3b2b5fb7d12fd706b86d",
       "title": "‘Silly little boys’ – Simon Jordan slams ‘imbecilic’ Cole Palmer and Morgan Rogers in scathing rant",
       "summary": "",
@@ -1796,6 +1787,24 @@
       "status": "non_news",
       "recorded_at": 1797358275.4114513,
       "expires_at": 1797444675.4114513
+    },
+    {
+      "key": "9ed1839ae8fb3f312a86f705e2bf79dc84aa5185da965dfbc4a7106e2579267d",
+      "title": "Glazers sale timeline grows clearer as Man United owners face £800million loss",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797358587.45468,
+      "expires_at": 1797444987.45468
+    },
+    {
+      "key": "eddbe7b412e334cfb04fc1b7f99fd77ab96c690e104ebebc1bb94352a977df59",
+      "title": "Man Utd make shock transfer plan for £70m-rated Championship striker",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797358588.560608,
+      "expires_at": 1797444988.560608
     }
   ]
 }
