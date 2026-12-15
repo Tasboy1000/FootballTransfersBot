@@ -1735,6 +1735,22 @@
       "status": "non_news",
       "recorded_at": 1797338098.1539488,
       "expires_at": 1797424498.1539488
+    },
+    {
+      "key": "be430d72dc4aeb91d38fd9eaa958995f7f2ce2f2b474267532453ba81f6f4da3",
+      "title": "De Bruyne already held talks with PSV coach Bosz: ‘Perfectly normal’",
+      "summary": "PSV coach Peter Bosz has confirmed he has already spoken to Kevin De Bruyne about a possible move, calling it normal before signing a player. Bosz said the club handles transfer decisions and that he does not know whether a deal with Napoli can be agreed before Christmas. Reports say De Bruyne wants to leave Napoli before his contract expires in June 2027, and that Napoli have rejected a €2m PSV offer. ⚽",
+      "poll": {
+        "question": "Should De Bruyne leave Napoli in January?",
+        "options": [
+          "Yes, join PSV now",
+          "No, stay until summer",
+          "Wait for a bigger club"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797338411.5866134,
+      "expires_at": 1797424811.5866134
     }
   ]
 }
