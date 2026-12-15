@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "33df3c9b894229cdfc61f5b372c2dd054f5bd1a6261f28cb7a720d1b9375199a",
-      "title": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
-      "summary": "Mauricio Pochettino has introduced a series of changes at Manchester United's Carrington training ground, including a crackdown on players missing team meetings, mandatory pre-match meals and body fat tests. Injured players now attend team meetings after Lisandro Martinez asked Pochettino to allow it, and days off after matches have been scrapped. United lost 2-1 at Crystal Palace on Sunday and remain in the relegation zone. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797250686.6852322,
-      "expires_at": 1797337086.6852322
-    },
-    {
       "key": "f1644efc08ac957b524564cc44f229b6bfbaa6fafb3842060254c4343d9f5487",
       "title": "Arsenal ignoring table as Christos Tzolis reveals squad's separate target",
       "summary": "Christos Tzolis says Arsenal are not looking at the Premier League table and are focused on building another winning run to defend their title. The winger called the 4-1 win over Bournemouth a big win after a seven-game wait for victory, and said Arsenal must win every game, starting with next week's trip to Manchester United. ⚽",
@@ -1728,6 +1719,22 @@
       "status": "non_news",
       "recorded_at": 1797336857.448902,
       "expires_at": 1797423257.448902
+    },
+    {
+      "key": "8a4f9abf846f4c8d80b3a56cf0d78fbf069f11a3a4ad574a45fa4ab895b929c7",
+      "title": "Tottenham told ex-Liverpool hero would suit them well in audacious swap deal",
+      "summary": "Pedro Porro has said he would like to return to Spain in the future, though he remains under contract at Tottenham until 2031. European football expert Andy Brassell has suggested a swap deal involving Porro and Real Madrid's Trent Alexander-Arnold could make sense for Spurs. No talks or agreement between the clubs have been reported. ⚽",
+      "poll": {
+        "question": "Would a Porro-Alexander-Arnold swap suit Tottenham?",
+        "options": [
+          "Yes, good deal for Spurs",
+          "No, keep Porro",
+          "Only if Trent is fit"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797337171.2025728,
+      "expires_at": 1797423571.2025728
     }
   ]
 }
