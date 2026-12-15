@@ -1837,6 +1837,22 @@
       "status": "posted",
       "recorded_at": 1797325351.5844681,
       "expires_at": 1797411751.5844681
+    },
+    {
+      "key": "eccbcc9c908cf64883dd4d1a4eea28d7c9fe47d324c15dcdedb7d889a9077b02",
+      "title": "Man United and Arsenal face uphill battle for striker who could cost €85m",
+      "summary": "Manchester United and Arsenal have contacted Donyell Malen's representatives to assess whether the Roma striker could be available, according to the Daily Briefing. Neither club has made a formal offer and Roma are understood to have no intention of selling, with €80m-€85m floated as a possible valuation. Barcelona, Bayern Munich, Tottenham, Newcastle and PSG are also monitoring the 27-year-old. ⚽",
+      "poll": {
+        "question": "Would Donyell Malen be a good signing for Arsenal or Man United?",
+        "options": [
+          "Arsenal",
+          "Man United",
+          "Neither"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797325661.9967043,
+      "expires_at": 1797412061.9967043
     }
   ]
 }
