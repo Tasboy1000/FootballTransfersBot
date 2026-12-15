@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "81f6498f3235876a1e668bac8f5ab18f29bab4d5d6feabd165ddd73610111cb3",
-      "title": "Inter captain Lautaro: ‘No excuse but the pitch was awful’",
-      "summary": "Inter captain Lautaro Martinez said there were \"no excuses\" for the 3-3 draw with Torino but blamed the San Siro pitch, which he called \"a disaster\" after being re-laid. Lautaro scored twice, including an 89th-minute equaliser, and admitted he missed easy chances. He also said Yann Bisseck apologised after being left out of the squad following a car accident. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797242649.3420892,
-      "expires_at": 1797329049.3420892
-    },
-    {
       "key": "96f01b3e096b81614ab30a631d3b07948a01be5a5980798abe1cdc6266f89a02",
       "title": "Wayne Rooney urges Man Utd to sign Jean-Philippe Mateta and sticks boot into Red Devils flops",
       "summary": "Wayne Rooney has urged Manchester United to sign Crystal Palace striker Jean-Philippe Mateta in January, calling him exactly the natural number nine the club is missing. Mateta scored twice in Palace's 2-1 win over United, who are above the bottom only on goal difference. Rooney also criticised United's recent recruitment and said Mauricio Pochettino needs to strengthen in January. ⚽",
@@ -1840,6 +1831,15 @@
       "status": "posted",
       "recorded_at": 1797328768.6057901,
       "expires_at": 1797415168.6057901
+    },
+    {
+      "key": "3314f46ab6b99b129f6c95d6674a43e0714df7716a00afb65e4b2d42be5d6aa2",
+      "title": "European governing bodies outline new rest and recovery principles",
+      "summary": "The EFL has confirmed that the Football Video Support trial will be used from the Round of 16 of the Jersey Mike's Trophy on January 11. Each team will have two challenges during the 90 minutes, with the fourth official checking every goal on a pitch-side monitor. The IFAB-approved system differs from VAR, as the on-field referee reviews incidents alone without a video assistant referee.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797329079.0385425,
+      "expires_at": 1797415479.0385425
     }
   ]
 }
