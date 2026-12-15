@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e43252870e5e8f54ccce3fd10f811f1c9bd61e4be6fb12373e7a4349310abf3a",
-      "title": "talkSPORT tips – Best football bets and expert advice for Monday 14 December",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797242033.1125176,
-      "expires_at": 1797328433.1125176
-    },
-    {
       "key": "81f6498f3235876a1e668bac8f5ab18f29bab4d5d6feabd165ddd73610111cb3",
       "title": "Inter captain Lautaro: ‘No excuse but the pitch was awful’",
       "summary": "Inter captain Lautaro Martinez said there were \"no excuses\" for the 3-3 draw with Torino but blamed the San Siro pitch, which he called \"a disaster\" after being re-laid. Lautaro scored twice, including an 89th-minute equaliser, and admitted he missed easy chances. He also said Yann Bisseck apologised after being left out of the squad following a car accident. ⚽",
@@ -1825,6 +1816,21 @@
       "status": "posted",
       "recorded_at": 1797328147.3252141,
       "expires_at": 1797414547.3252141
+    },
+    {
+      "key": "dfaff655c92d3ac56fbc03b5ca1c32d718b5654dd52ab936d92e836601bc6b49",
+      "title": "“Stop being nice”: Man United star issues blunt warning after Palace defeat",
+      "summary": "Bryan Mbeumo has urged his Manchester United teammates to be less accepting of defeat after the 2-1 loss at Crystal Palace left them level on points with the bottom club. Mbeumo, who scored United's goal, said the squad is \"too nice\" and must push each other forward. United face Arsenal next and could be bottom at Christmas if results go against them. ⚽",
+      "poll": {
+        "question": "Will Manchester United be bottom at Christmas?",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797328458.2160945,
+      "expires_at": 1797414858.2160945
     }
   ]
 }
