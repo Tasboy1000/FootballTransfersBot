@@ -1765,6 +1765,22 @@
       "status": "posted",
       "recorded_at": 1797368198.5089517,
       "expires_at": 1797454598.5089517
+    },
+    {
+      "key": "92d39a2ee6275a9a2efd3bde907763355caf48bbada3b5c5a0eff05e1c2c468d",
+      "title": "Chelsea could use Strasbourg connection to gain advantage in race for €40m star",
+      "summary": "Chelsea are reportedly monitoring Racing Strasbourg defender Karim Coulibaly ahead of the January window, with their existing relationship with the French club seen as a possible advantage. The 19-year-old, who joined Strasbourg from Werder Bremen last summer, is valued at around €40m and is also attracting interest from PSG, Real Madrid, Borussia Dortmund, Aston Villa, Newcastle, Juventus and Napoli. No formal offer has been reported. ⚽",
+      "poll": {
+        "question": "Would Karim Coulibaly be a good signing for Chelsea?",
+        "options": [
+          "Yes, sign him",
+          "No, too expensive",
+          "Wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797368510.068556,
+      "expires_at": 1797454910.068556
     }
   ]
 }
