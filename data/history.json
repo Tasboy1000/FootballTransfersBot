@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "e3324d3b38af59ac1b5b29423276a02e543565f3e1aa3e2c108ddccc87bdfcd0",
-      "title": "Report: Ben Jacobs names Bournemouth star that Tottenham ‘really like’",
-      "summary": "Tottenham are reportedly interested in Bournemouth left-back Adrien Truffert, according to journalist Ben Jacobs, who says Spurs \"really like\" the France international. Jacobs also named RB Leipzig's David Raum as another left-back Tottenham have looked at, though Leipzig want to keep him. No bid or formal negotiations have been reported, and Bournemouth signed Truffert from Rennes in 2025 on a five-year contract.",
-      "poll": {
-        "question": "Should Tottenham sign a left-back in January?",
-        "options": [
-          "Yes, strengthen now",
-          "No, wait until summer"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797237365.452672,
-      "expires_at": 1797323765.452672
-    },
-    {
       "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
       "title": "Transfer news LIVE: Pochettino hints at Man Utd spree, Arsenal step up Nusa chase, Liverpool latest",
       "summary": "",
@@ -1870,6 +1855,15 @@
       "status": "posted",
       "recorded_at": 1797323480.763284,
       "expires_at": 1797409880.763284
+    },
+    {
+      "key": "261d3187181481aa9ad9fa7ac74dd4d2dc21bdebefde6fc976f33a0fbb2a072d",
+      "title": "Today’s Papers – Juventus collapse, Galliani’s promise",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797323790.7036936,
+      "expires_at": 1797410190.7036936
     }
   ]
 }
