@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "da30bfd374954939654434a3461e3281e198a2883fa1d4f83f661ccdfca34fd7",
-      "title": "Chelsea target Premier League trio after Joe Shields reopens connections with former club",
-      "summary": "Chelsea have reportedly contacted representatives of Manchester City trio Phil Foden, Nico O'Reilly and Rayan Cherki as they explore attacking reinforcements. Sporting director Joe Shields, who previously worked at City, is said to have used his connections to assess their situations. No bid or formal approach has been reported. ⚽",
-      "poll": {
-        "question": "Which Manchester City player would Chelsea most benefit from signing?",
-        "options": [
-          "Phil Foden",
-          "Rayan Cherki",
-          "Nico O'Reilly",
-          "None of them"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797361379.6758049,
-      "expires_at": 1797447779.6758049
-    },
-    {
       "key": "cf51ff62319c761e3629b1cec8bf3af24ea873a613940fba5de1b8859317cfa9",
       "title": "Coppa Italia official line-ups: Bologna vs. Palermo",
       "summary": "Bologna host Palermo in the Coppa Italia round of 16 at the Stadio Renato Dall'Ara, with the winners facing Inter at San Siro. Bologna are without the suspended Raffaele Palladino, Lewis Ferguson, Holm and Enem, while Palermo are missing Jesse Joronen, Mattia Bani and several others. Palermo, top of Serie B, are in the round of 16 for the first time in 15 years. ⚽",
@@ -1839,6 +1822,15 @@
       "status": "posted",
       "recorded_at": 1797447641.1307895,
       "expires_at": 1797534041.1307895
+    },
+    {
+      "key": "209e78a174b45c5fda118f7643935025fc70d16bb9839e9729bd97f83b3a961a",
+      "title": "Coppa Italia R16 line-ups: Napoli vs. Fiorentina",
+      "summary": "Napoli host Fiorentina in the Coppa Italia round of 16 on Wednesday, with Lorenzo Lucca starting up front and Stanislav Lobotka returning to midfield. Fiorentina field Wilfried Gnonto and Beto in attack. The tie goes straight to penalties if level after 90 minutes, with the winner facing Atalanta or Udinese in the quarter-finals. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797447951.3841786,
+      "expires_at": 1797534351.3841786
     }
   ]
 }
