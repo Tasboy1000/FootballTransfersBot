@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "49252a2b0167594dfeb7d39949cc1d1620936cafda069e78770031b0899bbc91",
-      "title": "Cherki's perfect response serves as reminder of magical talent",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797377228.8687794,
-      "expires_at": 1797463628.8687794
-    },
-    {
       "key": "dfe9cc13b5844896f71fe631e5bc35801068590184101a1b69ade9c746455071",
       "title": "Ex-Chelsea youngster could switch international allegiance from England",
       "summary": "The Republic of Ireland have reportedly approached England Under-20s forward Jimmy-Jay Morgan about switching international allegiance. The 20-year-old West Brom striker, who joined from Chelsea in the summer, has scored nine goals in 21 appearances this season and is eligible for Ireland through his grandparents. ⚽",
@@ -1845,6 +1836,15 @@
       "status": "duplicate",
       "recorded_at": 1797462540.4363616,
       "expires_at": 1797548940.4363616
+    },
+    {
+      "key": "3314f46ab6b99b129f6c95d6674a43e0714df7716a00afb65e4b2d42be5d6aa2",
+      "title": "Barca suffer Bayern defeat for first time since 2025 WCL final",
+      "summary": "The EFL has confirmed that the Football Video Support trial will be used from the Round of 16 of the Jersey Mike's Trophy, scheduled for January 11. Each team will have two challenges during 90 minutes, with the fourth official checking every goal on a pitch-side monitor. The IFAB-approved system will be monitored by EFL clubs, especially in the Championship, as a possible future alternative to VAR. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797463771.184192,
+      "expires_at": 1797550171.184192
     }
   ]
 }
