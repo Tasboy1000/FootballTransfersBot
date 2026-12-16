@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f620dfe76639b9d0d64d04a6c611f7b323f048e78c8ae48c6154c9ed74945f30",
-      "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
-      "summary": "Steven Pressley has resigned as Dundee head coach with immediate effect, saying a different voice and fresh energy are needed to take the club forward. The former Scotland defender leaves Dundee seventh in the Scottish Premiership, three points off the bottom after six defeats in their past seven matches. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797330015.167089,
-      "expires_at": 1797416415.167089
-    },
-    {
       "key": "25d8f31f29991c6605bec5fcd9a423fe4362cb5c16e97357791a1d58bac85e1a",
       "title": "Official: Krosche appointed to Milan Board of Directors",
       "summary": "AC Milan have confirmed that Markus Krösche has been appointed to the club's board of directors with immediate effect, as he officially takes up his role as CEO of Football. Krösche joined from Eintracht Frankfurt, having been announced on December 1, as part of Milan's restructuring of its football operations. Milan sit second in Serie A, level on points with Inter and five behind leaders Lazio. ⚽",
@@ -1616,6 +1607,15 @@
       "status": "non_news",
       "recorded_at": 1797416209.8992836,
       "expires_at": 1797502609.8992836
+    },
+    {
+      "key": "94504320320b35cbe3c903212cdfb7818cd999c002940aede9d5c2df8d541f82",
+      "title": "Chelsea make risky transfer decision ahead of January",
+      "summary": "Chelsea are reportedly unlikely to sign a new midfielder in January despite links with Bournemouth's Alex Scott, with the club said to view the fit-again Romeo Lavia as being like a new signing. Chelsea have conceded 27 goals in 15 Premier League games and may prioritise defensive reinforcements instead. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797416523.2248259,
+      "expires_at": 1797502923.2248259
     }
   ]
 }
