@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0a773ed73a16a36e129c1055a2dca2ca020ff6a5ad91fdecdba5766223d554eb",
-      "title": "'Football is back!' O'Hara delights in Hull's viral mask celebrations",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797341194.201858,
-      "expires_at": 1797427594.201858
-    },
-    {
       "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
       "title": "Liverpool latest: Van Dijk and Gravenberch not ready to return vs Bournemouth",
       "summary": "Liverpool are without Virgil van Dijk and Ryan Gravenberch for their match against Bournemouth, with both not yet ready to return. Steven Gerrard said Liverpool lack enough \"killers\" in attack to mount a title charge, citing injuries to Hugo Ekitike and Conor Bradley and Alexis Mac Allister's suspension. Liverpool sit fourth, eight points behind leaders Arsenal after one win in their past four league games. ⚽",
@@ -1637,6 +1628,21 @@
       "status": "posted",
       "recorded_at": 1797427402.8881319,
       "expires_at": 1797513802.8881319
+    },
+    {
+      "key": "4862379592cf3d7f2a8300689820501c65a4fcc9b06e7de0842a75e4d2063f1c",
+      "title": "Man City will still qualify for Europe if they win EFL Cup",
+      "summary": "Manchester City will qualify for next season's Conference League if they win the Carabao Cup, even though they have been found guilty of breaching financial rules. The FA allocates the EFL Cup's European place under Uefa regulations, and sources say there is no mechanism to reallocate it to the Premier League if City lift the trophy. City reached the semi-finals by beating Bradford City 5-0, with their appeal against the commission's verdict ongoing. ⚽",
+      "poll": {
+        "question": "Should a cup winner be allowed into Europe if they face sanctions?",
+        "options": [
+          "Yes, cup rules are clear",
+          "No, sanctions should block it"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797427713.057554,
+      "expires_at": 1797514113.057554
     }
   ]
 }
