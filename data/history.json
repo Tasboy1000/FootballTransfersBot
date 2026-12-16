@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "e1225682b8ee5448fc7fa240458fbf02f6dfb6cf6e9316053d5ddec99e05f0e0",
-      "title": "Man Utd legend Patrice Evra admits he wants old club to be RELEGATED this season",
-      "summary": "Patrice Evra has said he wants Manchester United to be relegated this season, arguing a drop to the Championship could force the Glazers to sell and allow the club to start from zero. United sit second bottom of the Premier League, level on points with Crystal Palace after Sunday's 2-1 defeat. Evra, who won five league titles and the Champions League at Old Trafford, said he still believes in Mauricio Pochettino. ⚽",
-      "poll": {
-        "question": "Would relegation actually force the Glazers to sell Manchester United?",
-        "options": [
-          "Yes, it would force a sale",
-          "No, they would stay",
-          "It would make no difference"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797372877.030237,
-      "expires_at": 1797459277.030237
-    },
-    {
       "key": "c4ab792a9295a07c9a3a4a0faab2269d96df692ed236ba0056477c792a312de0",
       "title": "Man City thrash 10-player Bradford to ease into semis",
       "summary": "Manchester City eased into the Carabao Cup semi-finals with a dominant win over 10-man Bradford City. Nico O'Reilly scored inside three minutes, Rico Lewis added a second and Rayan Cherki curled in a stunning goal, with Rayan Ait-Nouri also on target. Bradford were reduced to 10 men after seven minutes. ⚽",
@@ -1842,6 +1826,23 @@
       "status": "non_news",
       "recorded_at": 1797459107.1184797,
       "expires_at": 1797545507.1184797
+    },
+    {
+      "key": "6073f5d2b084582a66771d23e2edf8847d101b2c886bc723a22608460d234766",
+      "title": "Coppa Italia | Napoli 1-1 Fiorentina (4-5 pens): Sudden death penalties stun Allegri",
+      "summary": "Fiorentina knocked Napoli out of the Coppa Italia on sudden-death penalties after a 1-1 draw in Naples. Alieu Njie put Fiorentina ahead and Costantino Favasuli equalised for Napoli, while Scott McTominay and Viery were sent off after a brawl. Fiorentina will face Atalanta or Udinese in the quarter-finals. ⚽",
+      "poll": {
+        "question": "Who will win the Coppa Italia this season?",
+        "options": [
+          "Fiorentina",
+          "Atalanta",
+          "Udinese",
+          "Another club"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797459421.4092717,
+      "expires_at": 1797545821.4092717
     }
   ]
 }
