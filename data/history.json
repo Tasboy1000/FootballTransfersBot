@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "f1de153c6e6684e7f4ba4105d686e35a566044407521a4655e290d17dbdf607f",
-      "title": "The clubs that have never been relegated from Premier League",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797343662.6920671,
-      "expires_at": 1797430062.6920671
-    },
-    {
-      "key": "763702afad51f5031f5a9559fb3c82a07e4320ed6c3132df4f463d2e340752be",
-      "title": "Transfer Notebook: Liverpool hold big advantage over Man United in race to sign top January target",
-      "summary": "Liverpool are reportedly competing with Manchester United for Barcelona left-back Alejandro Balde, with the player's camp said to have contacted Liverpool. Barcelona are willing to sell the 23-year-old to fund their own defensive signings. Separately, United are said to be open to selling Joshua Zirkzee, with Como, Napoli, Juventus and Everton linked. ⚽",
-      "poll": {
-        "question": "Who should sign Alejandro Balde?",
-        "options": [
-          "Liverpool",
-          "Man United",
-          "Stay at Barcelona"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797343667.868889,
-      "expires_at": 1797430067.868889
-    },
-    {
       "key": "2af975e65d410d2f0ceee5a6e50cfc868360859c2c922a97b1542d5e1537e30f",
       "title": "Scaroni: Krösche ‘another step’ forward for Milan, Italy national team ‘top of the list’ for Galliani,",
       "summary": "Milan president Paolo Scaroni has welcomed Markus Krösche's appointment to the club's board of directors, saying the new CEO of Football brings strong expertise and a proven track record. Scaroni also backed new FIGC president Adriano Galliani, saying the Italy national team must be the top priority alongside youth development. ⚽",
@@ -1711,6 +1686,21 @@
       "status": "posted",
       "recorded_at": 1797429893.9851594,
       "expires_at": 1797516293.9851594
+    },
+    {
+      "key": "74e0c3e07e417c6a66a8922079a652e7de22692b4c76622f0ec247777595b71d",
+      "title": "No move yet but Arsenal star open to transfer to Champions League giants",
+      "summary": "Kai Havertz is reportedly unlikely to leave Arsenal in January, but the forward would be open to a move to Bayern Munich in the future. TEAMtalk reports no contract talks have taken place, with his current deal running until 2028 and Bayern long-term admirers. ⚽",
+      "poll": {
+        "question": "Should Arsenal keep or sell Kai Havertz?",
+        "options": [
+          "Keep him",
+          "Sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797430205.3901575,
+      "expires_at": 1797516605.3901575
     }
   ]
 }
