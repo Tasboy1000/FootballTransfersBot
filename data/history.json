@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "34b36e5ee61e1730631e84dded87782d8107d036a7b6377acc43e3c50e7e9638",
-      "title": "Arsenal and Newcastle track €20m-rated teenager after impressive breakthrough in Brazil",
-      "summary": "Arsenal and Newcastle are reportedly monitoring Cruzeiro midfielder Ze Lucas, 18, after his breakthrough in Brazil. Cruzeiro are said to be unwilling to sell in January, with the player under contract until June 2031. No official bid has been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797359830.8351753,
-      "expires_at": 1797446230.8351753
-    },
-    {
       "key": "eee4ad4384c878fcbfbec8606762c14afd559ac0588e3a0a42c63dd2c4529be0",
       "title": "Man City vs Bradford LIVE!",
       "summary": "",
@@ -1764,6 +1755,15 @@
       "status": "posted",
       "recorded_at": 1797445767.462841,
       "expires_at": 1797532167.462841
+    },
+    {
+      "key": "87ea99f1c2638780aa8cef5d03417817571b5eb469ecea00f5071825a3511951",
+      "title": "‘That is concerning’ – Ex-VAR official confirms referee mistakes impact financial bonus",
+      "summary": "Former VAR official Dan Robathan has confirmed that Premier League referees can lose end-of-season bonus payments if too many of their decisions are overturned. The system has come under scrutiny after the KMI Panel ruled Manchester City should have been awarded a stoppage-time penalty at Arsenal in November, with VAR official Darren England opting not to intervene. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797446390.1799965,
+      "expires_at": 1797532790.1799965
     }
   ]
 }
