@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "14fe46a9a15520c96f789de828b0e893c6d982dd93af2ecd5bd1d53cfe63f99f",
-      "title": "The Irishman thriving in Norway after leaving Liverpool",
-      "summary": "Former Liverpool winger Trent Kone-Doherty has scored seven goals in his first season at Molde, including a hat-trick, after leaving Anfield for €750,000. Liverpool negotiated a sell-on clause and a buy-back clause for the 20-year-old, who says he wanted regular first-team football. He is targeting a senior Republic of Ireland debut. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797321305.4345863,
-      "expires_at": 1797407705.4345863
-    },
-    {
       "key": "7fe9d3cbe56fae4f0c6c26b1d51a38d67352cdb17dc54eb14237d8a55072c645",
       "title": "Man City appeal LIVE: New investigation launched as fresh conspiracy theory circles",
       "summary": "The Financial Reporting Council has opened a new investigation into BDO's audits of Manchester City's financial statements between 2010 and 2018, and the conduct of four accountants linked to the club's funding arrangements. BDO said it will fully cooperate, while the FRC stressed the investigation does not mean any findings of breach or misconduct have been made. ⚽",
@@ -1681,6 +1672,15 @@
       "status": "posted",
       "recorded_at": 1797407524.1285272,
       "expires_at": 1797493924.1285272
+    },
+    {
+      "key": "a0cced4f98afacf14d563d327b385b1b1291d3e44e9c09e4f251aed945775520",
+      "title": "How Man Utd youngsters can help first-team situation",
+      "summary": "Manchester United Under-21s boss Adam Lawrence has urged the club's young players to push for first-team places rather than just make up numbers in Mauricio Pochettino's squad. Dan Armer, Reece Munro, Harry Amass and Jim Thwaites have been on senior benches recently, while Shea Lacey and Tyler Fletcher have played. Lawrence also praised 17-year-old midfielder Jaume Camacho-Sidos, who has scored 14 goals in 15 Under-18 games. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797407833.9707966,
+      "expires_at": 1797494233.9707966
     }
   ]
 }
