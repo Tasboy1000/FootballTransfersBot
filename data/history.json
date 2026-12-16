@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2002e415a32d0422e569c125eb48def4a313efef37989ed39249477d741dd6ff",
-      "title": "Borussia Dortmund urged to hijack Man United move for 75-goal Premier League striker",
-      "summary": "European football expert Andy Brassell has suggested Borussia Dortmund should rival Manchester United for Tottenham forward Richarlison in January. Richarlison has been left out of Spurs' Premier League squad and was linked with a deadline-day return to Everton that fell through. talkSPORT understands United have been offered the 29-year-old, who is out of contract in the summer. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797348316.8594596,
-      "expires_at": 1797434716.8594596
-    },
-    {
       "key": "fd046851d166386116a2aedf68b26b3f20807d6a40a0a83df73c705e58af328c",
       "title": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
       "summary": "",
@@ -1769,6 +1760,15 @@
       "status": "posted",
       "recorded_at": 1797434581.5194354,
       "expires_at": 1797520981.5194354
+    },
+    {
+      "key": "0c469a1904dc77dc94bc6479de5acf3d1d4f01e0db8ef4b759b47a5917a38ab0",
+      "title": "Hall and Robinson among Man Utd January targets but not Balogun",
+      "summary": "Manchester United are targeting Lewis Hall or Antonee Robinson to solve their left-back problems in January, though Newcastle and Fulham are reluctant to sell. Robinson appears the more attainable option with 18 months left on his contract, but Fulham sit just above United in the table. United are also prioritising a left-footed centre-back and a striker, with Folarin Balogun not currently on their list. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797434893.6921904,
+      "expires_at": 1797521293.6921904
     }
   ]
 }
