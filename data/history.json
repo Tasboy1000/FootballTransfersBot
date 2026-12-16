@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "01d0d956d3a8eb7bfc8c93014418357cc883604d6479f74b5cca8b3ec8eec1a2",
-      "title": "Paul Scholes accuses Man Utd of 'throwing Ayden Heaven to the lions' after Palace nightmare",
-      "summary": "Paul Scholes has criticised Manchester United's recruitment after Ayden Heaven's error in the 2-1 defeat at Crystal Palace, saying the young defender was \"thrown to the lions\". Scholes said Heaven lacks concentration and was exposed against Jean-Philippe Mateta. Nicky Butt added that Heaven and Leny Yoro were promoted too soon into a struggling United side. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797329704.5013099,
-      "expires_at": 1797416104.5013099
-    },
-    {
       "key": "f620dfe76639b9d0d64d04a6c611f7b323f048e78c8ae48c6154c9ed74945f30",
       "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
       "summary": "Steven Pressley has resigned as Dundee head coach with immediate effect, saying a different voice and fresh energy are needed to take the club forward. The former Scotland defender leaves Dundee seventh in the Scottish Premiership, three points off the bottom after six defeats in their past seven matches. ⚽",
@@ -1616,6 +1607,15 @@
       "status": "posted",
       "recorded_at": 1797415902.8400438,
       "expires_at": 1797502302.8400438
+    },
+    {
+      "key": "9df79a6bfadd9f1f58c0f82a999c9576181a8160969c9da13fed22a0016667d1",
+      "title": "Premier League Boxing Day and New Year fixtures 2026/27 – full schedule with kick-off times, radio and television picks",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797416209.8992836,
+      "expires_at": 1797502609.8992836
     }
   ]
 }
