@@ -1677,6 +1677,22 @@
       "status": "duplicate",
       "recorded_at": 1797428643.933284,
       "expires_at": 1797515043.933284
+    },
+    {
+      "key": "c88287de06216eaa2edcdec6bebc267f0d114b23c14c75d71f82d0a36c765759",
+      "title": "“There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target",
+      "summary": "Fabrizio Romano says Club Brugge want Nicolo Tresoldi to stay until the end of the season before a possible summer sale. Bayern Munich have asked for information on the striker, who has 17 goals in 22 games this season, while Manchester United and Chelsea have also been linked. No bids or proposals have been reported. ⚽",
+      "poll": {
+        "question": "Which club needs Nicolo Tresoldi most?",
+        "options": [
+          "Bayern Munich",
+          "Manchester United",
+          "Chelsea"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797428957.8163958,
+      "expires_at": 1797515357.8163958
     }
   ]
 }
