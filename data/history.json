@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "10455494a47438b5e2f8623a1d08dddfbcf63d8d9439463f64de5fb8d9a4343f",
-      "title": "Man United and Spurs track Chelsea winger as reports of €60 million offer emerge",
-      "summary": "PSG are reportedly prepared to offer €60m for Chelsea winger Estêvão in January, with Manchester United, Tottenham and Bayern Munich also said to be tracking the 19-year-old. The report does not say a formal offer has been submitted, and Chelsea have given no indication they would sell. PSG are said to be seeking attacking cover after ACL injuries to Khvicha Kvaratskhelia and Désiré Doué. ⚽",
-      "poll": {
-        "question": "Should Chelsea sell Estêvão to PSG for €60m?",
-        "options": [
-          "Yes, sell him",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797320995.0179043,
-      "expires_at": 1797407395.0179043
-    },
-    {
       "key": "14fe46a9a15520c96f789de828b0e893c6d982dd93af2ecd5bd1d53cfe63f99f",
       "title": "The Irishman thriving in Norway after leaving Liverpool",
       "summary": "Former Liverpool winger Trent Kone-Doherty has scored seven goals in his first season at Molde, including a hat-trick, after leaving Anfield for €750,000. Liverpool negotiated a sell-on clause and a buy-back clause for the 20-year-old, who says he wanted regular first-team football. He is targeting a senior Republic of Ireland debut. ⚽",
@@ -1687,6 +1672,15 @@
       "status": "duplicate",
       "recorded_at": 1797406905.0478501,
       "expires_at": 1797493305.0478501
+    },
+    {
+      "key": "bb365db6d9f922074993b07d00580a3ab2ec711a679fd26e6ad1e15158e8f858",
+      "title": "Man United news LIVE: Glazers takeover refusal emerges as Pochettino's first transfer announced",
+      "summary": "The Glazers are reportedly unwilling to consider a full sale of Manchester United until after February 20, when a drag-along clause guaranteeing $33 per share to minority owner Sir Jim Ratcliffe expires. The report suggests the Glazers view Mauricio Pochettino's appointment as a last attempt at a revival, with a sale possible if results do not improve. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797407524.1285272,
+      "expires_at": 1797493924.1285272
     }
   ]
 }
