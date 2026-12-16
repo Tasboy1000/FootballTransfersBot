@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "06ed6616b5bc0f698a3f3457e269d092188179e190c091b2e525dc7af46ae3b0",
-      "title": "Where to watch Arsenal vs Manchester United plus kick-off time and team news",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797352359.7871952,
-      "expires_at": 1797438759.7871952
-    },
-    {
-      "key": "9caf8954c3c5833be3f44f9ce155e912d1569dd6c3dd4795092479224c9aabf1",
-      "title": "De Zerbi considers ambitious move to sign former player he knows “very well” for Tottenham",
-      "summary": "Tottenham are reportedly considering a move for Brighton goalkeeper Bart Verbruggen ahead of the 2027 summer window, with Roberto De Zerbi keen to reunite with the Dutchman he previously coached at Brighton. Reports suggest Spurs believe an upgrade on Antonin Kinsky may be needed, while Manchester United are also monitoring Verbruggen and Brighton want to extend his contract. No bid has been reported. ⚽",
-      "poll": {
-        "question": "Should Tottenham sign Bart Verbruggen?",
-        "options": [
-          "Yes, upgrade on Kinsky",
-          "No, back Kinsky"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797352364.0445554,
-      "expires_at": 1797438764.0445554
-    },
-    {
       "key": "ee6fae191d82342fe1f224846b83aa45538e125e29412d14135cbfc63977cdb2",
       "title": "QPR boss wants VAR in Championship for specific scenarios",
       "summary": "QPR head coach Julien Stephan has called for VAR to be used in the Championship for \"specific situations\" after feeling his side were denied penalties in recent matches. Stephan said he would not want VAR used to check possible fouls in build-up play, warning it could break up games for three or four minutes. ⚽",
@@ -1805,6 +1781,15 @@
       "status": "non_news",
       "recorded_at": 1797438606.817572,
       "expires_at": 1797525006.817572
+    },
+    {
+      "key": "85ad3558f46b0edac751149baea52f6fe5563965bfac9c4f3a294a8875f39969",
+      "title": "Malagò and Buonfiglio argue over bugged office allegations: ‘I’d already reported it to the police’",
+      "summary": "Former FIGC president Giovanni Malagò and CONI president Luciano Buonfiglio have clashed over allegations that listening devices were planted in Malagò's office during his time in charge of the Italian football federation. Buonfiglio said he would have reported it immediately, while Malagò said he had already reported it to police and criticised CONI for staying silent on the case. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797438919.5484118,
+      "expires_at": 1797525319.5484118
     }
   ]
 }
