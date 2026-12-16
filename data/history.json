@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a1fce99f4e75e3e25d4885a14797cc93e1e26fd605437b62032f34439a183e1f",
-      "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797375989.2137904,
-      "expires_at": 1797462389.2137904
-    },
-    {
       "key": "c3db6069237a58d18c1076a883bc535b1deba6c79942d85f44ce357943f4625d",
       "title": "Euro latest: Barca bus attacked ahead of cup match at Zaragoza",
       "summary": "Barcelona's team bus was reportedly attacked ahead of their cup match at Real Zaragoza. The incident comes as Barcelona continue their strong run of form. ⚽",
@@ -1845,6 +1836,24 @@
       "status": "posted",
       "recorded_at": 1797462230.6180978,
       "expires_at": 1797548630.6180978
+    },
+    {
+      "key": "cfa92c32f3dff1ba9f48b3960e555399c5037dc35493e26c224518810183572c",
+      "title": "Cristiano Ronaldo breaks all-time football record as 1,000-goal milestone edges nearer",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797462538.3937285,
+      "expires_at": 1797548938.3937285
+    },
+    {
+      "key": "269ec003c06d875110a8eb26e080759061f9c11bfa6849d4b21f21aaf2b50d18",
+      "title": "Vanoli had ‘no doubts’ on Fiorentina success after knocking Napoli out",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797462540.4363616,
+      "expires_at": 1797548940.4363616
     }
   ]
 }
