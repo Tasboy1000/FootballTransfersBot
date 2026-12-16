@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c4ab792a9295a07c9a3a4a0faab2269d96df692ed236ba0056477c792a312de0",
-      "title": "Man City thrash 10-player Bradford to ease into semis",
-      "summary": "Manchester City eased into the Carabao Cup semi-finals with a dominant win over 10-man Bradford City. Nico O'Reilly scored inside three minutes, Rico Lewis added a second and Rayan Cherki curled in a stunning goal, with Rayan Ait-Nouri also on target. Bradford were reduced to 10 men after seven minutes. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797373187.9516416,
-      "expires_at": 1797459587.9516416
-    },
-    {
       "key": "5a3c6e4d4e2feddd0253dae3f206265f6653a360f80f56e49ea780e4de67649a",
       "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semi-finals",
       "summary": "",
@@ -1843,6 +1834,15 @@
       "status": "posted",
       "recorded_at": 1797459421.4092717,
       "expires_at": 1797545821.4092717
+    },
+    {
+      "key": "5b5297cce3ef3eb509ef088ed27e68b9ae1c41b260ab29d636f4356a325f2e84",
+      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797459727.635192,
+      "expires_at": 1797546127.635192
     }
   ]
 }
