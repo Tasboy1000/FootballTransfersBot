@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bc11ec35a709d7126029799edfd1c6c33ab933a80533ef324d91b8fd9f527de4",
-      "title": "Man United eye prolific 16-goal striker as Sesko injury creates attacking concern",
-      "summary": "Manchester United are reportedly considering a January move for Middlesbrough striker Will Lankshear, with Benjamin Šeško currently sidelined by injury. The 21-year-old has scored 16 goals in 18 Championship appearances this season. Brighton, Bournemouth and several Bundesliga clubs are also said to be monitoring him, while Middlesbrough want to keep him. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797351740.2332132,
-      "expires_at": 1797438140.2332132
-    },
-    {
       "key": "c874301302bbdceafb9a3bcc97e203d7dc2d211935a1cbbfac5080df2094183b",
       "title": "Manchester United announce signing of 16-year-old England youth international",
       "summary": "Manchester United have confirmed the signing of 16-year-old forward Tyler Adjei, who joins after leaving Reading. Adjei scored five goals in 16 Under-18 Premier League appearances for the Royals last season and has been capped six times by England at Under-15 level. He becomes United's first signing under manager Mauricio Pochettino and has already linked up with the club's Under-21 side. ⚽",
@@ -1796,6 +1787,15 @@
       "status": "posted",
       "recorded_at": 1797437988.5094101,
       "expires_at": 1797524388.5094101
+    },
+    {
+      "key": "9c25154fc3dd134f417ac3b07eb9657861ceffc2a891ef962e81c5ae84d71036",
+      "title": "Man City are two wins away from giving the Premier League a problem as appeal battle rages",
+      "summary": "Manchester City have reached the Carabao Cup semi-finals and are two wins from retaining the trophy, which would guarantee them Conference League football next season. Their appeal against the Premier League's financial rules findings is under way in London, with City denying wrongdoing. There is no clear mechanism to deny City a European place if they qualify through the cup.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797438298.6171732,
+      "expires_at": 1797524698.6171732
     }
   ]
 }
