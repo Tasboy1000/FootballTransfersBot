@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cf51ff62319c761e3629b1cec8bf3af24ea873a613940fba5de1b8859317cfa9",
-      "title": "Coppa Italia official line-ups: Bologna vs. Palermo",
-      "summary": "Bologna host Palermo in the Coppa Italia round of 16 at the Stadio Renato Dall'Ara, with the winners facing Inter at San Siro. Bologna are without the suspended Raffaele Palladino, Lewis Ferguson, Holm and Enem, while Palermo are missing Jesse Joronen, Mattia Bani and several others. Palermo, top of Serie B, are in the round of 16 for the first time in 15 years. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797361690.2914128,
-      "expires_at": 1797448090.2914128
-    },
-    {
       "key": "40534cdfefce39d929e69ca8cfb80287e3e8bd231ff5282ed222945d01087a82",
       "title": "Simon Jordan outlines full ramifications of Man United relegation",
       "summary": "Simon Jordan has warned that Manchester United's relegation would have major commercial and broadcasting consequences for the Premier League. United sit 19th, level on points with bottom club Crystal Palace after losing 2-1 at Selhurst Park, and could be bottom at Christmas if they fail to win at Arsenal. Jordan said a top flight without United and Manchester City would be worse commercially and for broadcast rights.",
@@ -1831,6 +1822,15 @@
       "status": "posted",
       "recorded_at": 1797447951.3841786,
       "expires_at": 1797534351.3841786
+    },
+    {
+      "key": "b4f77824065d9ce21eb6fff126a4ccbad69bb01c76609b7dd792cc6a831d8c46",
+      "title": "WCL LIVE! Arsenal, Chelsea, Man City aiming for top-four spot in final league phase games",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797448258.1192966,
+      "expires_at": 1797534658.1192966
     }
   ]
 }
