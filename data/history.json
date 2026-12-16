@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "1f25500715d10727dff142ba63497a7d873dff0935f54f6d5e77f4dd20e53e4f",
-      "title": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797323166.0479298,
-      "expires_at": 1797409566.0479298
-    },
-    {
-      "key": "94642a6a6284db03877a71ca8369e20b3e3d9bc3b654765f3a9efd880600d45d",
-      "title": "SPFL Naughty List: Who Needs to Do Better?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797323167.2400122,
-      "expires_at": 1797409567.2400122
-    },
-    {
       "key": "1d496b556b15c226290366ab9a27d358996fbadd0106b920216a48d9e3390b0e",
       "title": "Man United news LIVE: Bryan Mbeumo's accusation at teammates as Pochettino confirms transfer talks",
       "summary": "A Manchester United Supporters' Trust survey of 10,700 fans found only 24 per cent back plans to leave Old Trafford for a new 100,000-seater stadium, down from 47 per cent in June. United fans have aired anti-stadium chants this season, with the club carrying over £1bn in debt and the project estimated at more than £2bn. ⚽",
@@ -1663,6 +1645,15 @@
       "status": "posted",
       "recorded_at": 1797409383.933365,
       "expires_at": 1797495783.933365
+    },
+    {
+      "key": "f2763b694fba4354bdaca6cfc3766a37dadbdf906bb9c50fc110e691b28762b0",
+      "title": "Elvis quits Dundee: Who could replace him?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797409692.5966978,
+      "expires_at": 1797496092.5966978
     }
   ]
 }
