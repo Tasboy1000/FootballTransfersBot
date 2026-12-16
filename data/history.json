@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fd5d0b2f85089a9a85186279b4aa92b3b055e00562a5a462b70939e250d49bb2",
-      "title": "Swansea City stronger after Matos exit - Gorringe",
-      "summary": "Swansea City chief executive Tom Gorringe says the Championship club has emerged stronger from the departure of former head coach Vitor Matos. He praised new head coach Freyr Alexandersson for raising training standards and said the club is working on stadium ownership, transport and a bid to regain Category One academy status. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797372253.5821347,
-      "expires_at": 1797458653.5821347
-    },
-    {
       "key": "d24d38d674e8ca4f44925faeda354ae6e0e228fd4ca42a7244d0dc465bfe3e8a",
       "title": "Coppa Italia | Bologna 1-1 Palermo (2-1 pens): Skorupski the hero as Inter await",
       "summary": "Bologna beat Palermo 2-1 on penalties after a 1-1 draw to reach the Coppa Italia quarter-finals, with Łukasz Skorupski saving four spot-kicks. Samuel Mbangula scored for Bologna and Alessandro Gabrielloni equalised for the Serie B leaders. Bologna will face Inter at San Siro in the last eight. ⚽",
@@ -1825,6 +1816,32 @@
       "status": "posted",
       "recorded_at": 1797458487.832448,
       "expires_at": 1797544887.832448
+    },
+    {
+      "key": "5e2b4b817e9bde283a242271da7b980cc46207356f2fa5d7bf70c5cdab7e4bfd",
+      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797458795.1630723,
+      "expires_at": 1797545195.1630723
+    },
+    {
+      "key": "63850860d4628d551d009c0d6196381f44d5d1fa672616b1de99187d4f6c1b2f",
+      "title": "Munoz brace helps Liverpool into Carabao Cup semi-final",
+      "summary": "Liverpool beat Bournemouth 4-2 at Anfield to reach the Carabao Cup semi-finals, with Victor Munoz scoring twice. Academy graduates James McConnell and Trey Nyoni also struck as Andoni Iraola's much-changed side led 4-0 before Bournemouth replied through Bafode Diakite and Amine Adli. ⚽",
+      "poll": {
+        "question": "Who will win the Carabao Cup this season?",
+        "options": [
+          "Liverpool",
+          "Manchester City",
+          "Crystal Palace",
+          "Another club"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797458799.2262852,
+      "expires_at": 1797545199.2262852
     }
   ]
 }
