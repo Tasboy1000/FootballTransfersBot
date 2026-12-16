@@ -1647,6 +1647,24 @@
       "status": "posted",
       "recorded_at": 1797419933.8730621,
       "expires_at": 1797506333.8730621
+    },
+    {
+      "key": "48ec091172539667853011ac3ef21bb182782f3f6bdfa701a486a32e9d238da4",
+      "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797420242.049458,
+      "expires_at": 1797506642.049458
+    },
+    {
+      "key": "d2ad26f4cd9bc81f7d9fc1d54c205c45d593f19e423e5aaf02531cae46df5ad5",
+      "title": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797420242.9570365,
+      "expires_at": 1797506642.9570365
     }
   ]
 }
