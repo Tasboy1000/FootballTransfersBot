@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "bdbea0ee83ca0c262fb949e2a25bc7362da635f6061f6255461d39c32baba959",
-      "title": "Wayne Rooney says liability Bruno Fernandes should be sold and demands brutal clearout of senior Man United stars",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797375676.4368546,
-      "expires_at": 1797462076.4368546
-    },
-    {
-      "key": "a4077c83368985a5a086e7ded63c09e7454ce0070486fbff3026da93e4222bde",
-      "title": "'Easy' - Enzo Maresca outlines Man City transfer stance with Rayan Ait-Nouri",
-      "summary": "Enzo Maresca says no Manchester City player has asked to leave in January, but acknowledged that Rayan Ait-Nouri is behind Joško Gvardiol and Nico O'Reilly at left-back. Ait-Nouri has yet to play a minute in the Premier League this season, and Maresca said those not playing regularly are probably thinking about a move. ⚽",
-      "poll": {
-        "question": "Should Man City let Rayan Ait-Nouri leave in January?",
-        "options": [
-          "Yes, loan him out",
-          "Yes, sell him",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797375680.4517267,
-      "expires_at": 1797462080.4517267
-    },
-    {
       "key": "a1fce99f4e75e3e25d4885a14797cc93e1e26fd605437b62032f34439a183e1f",
       "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
       "summary": "",
@@ -1852,6 +1827,24 @@
       "status": "posted",
       "recorded_at": 1797461307.0403397,
       "expires_at": 1797547707.0403397
+    },
+    {
+      "key": "15b1faad590c15ee2047100113dfe9ce75cc28b5c04a1cbb2e0ac20cc8265d5b",
+      "title": "Papers: Man Utd make Dortmund defender prime January target",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797462227.3574634,
+      "expires_at": 1797548627.3574634
+    },
+    {
+      "key": "d1c524a02a517baa94b0c1f1205d24fc6e26fe7870e101e487e1978e8316e05f",
+      "title": "Allegri: ‘Many reasons for bad Napoli season, McTominay not fully fit’",
+      "summary": "Massimiliano Allegri said there are \"many reasons\" for Napoli's poor season after they were knocked out of the Coppa Italia by Fiorentina on sudden-death penalties following a 1-1 draw. Allegri explained his selection, saying he was unsure whether Scott McTominay could feature due to a flexor issue and that Rasmus Hojlund had played every minute in Serie A and the Champions League. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797462230.6180978,
+      "expires_at": 1797548630.6180978
     }
   ]
 }
