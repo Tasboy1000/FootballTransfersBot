@@ -1616,6 +1616,21 @@
       "status": "posted",
       "recorded_at": 1797416523.2248259,
       "expires_at": 1797502923.2248259
+    },
+    {
+      "key": "e4214e33f2d3715465c31c4b4611a9e4249cc2a4933bb0b14cec854dbcf44daf",
+      "title": "De Laurentiis calls Allegri as Napoli coach asks for three January signings",
+      "summary": "Napoli president Aurelio De Laurentiis reportedly called Massimiliano Allegri to reaffirm his backing and discuss January plans. Allegri is said to have requested three or four reinforcements, including a back-up striker for Rasmus Højlund and a central midfielder, with Kevin De Bruyne expected to join PSV. Napoli are reportedly targeting Monza's Gustavo Varela, with Sassuolo's Sebastiano Esposito an alternative. ⚽",
+      "poll": {
+        "question": "Should Napoli keep faith in Allegri?",
+        "options": [
+          "Yes, back him in January",
+          "No, change coach now"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797416835.682297,
+      "expires_at": 1797503235.682297
     }
   ]
 }
