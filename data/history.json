@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1a766ddaa56dd935b28d404a1ad73700223270926aac3b6f8839d2155d0fc375",
-      "title": "Man Utd legend joins Wayne Rooney in Man City conspiracy theory - 'The biggest robbery'",
-      "summary": "Patrice Evra has backed Wayne Rooney's claim that QPR \"100 per cent\" threw their 2011/12 final-day game against Manchester City, saying QPR relaxed after learning they were safe from relegation. City won 3-2 through Sergio Aguero's stoppage-time goal to take the title from Manchester United on goal difference. Former QPR striker Djibril Cisse has previously rejected the accusation. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797322857.0776777,
-      "expires_at": 1797409257.0776777
-    },
-    {
       "key": "1f25500715d10727dff142ba63497a7d873dff0935f54f6d5e77f4dd20e53e4f",
       "title": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
       "summary": "",
@@ -1663,6 +1654,15 @@
       "status": "duplicate",
       "recorded_at": 1797408454.0427701,
       "expires_at": 1797494854.0427701
+    },
+    {
+      "key": "fb93ff21c35f85b42367c5812f0b5dc040f0e597e1c61aa389faab6936cc40cf",
+      "title": "Today’s Papers – Chivu wants more from Inter, Juventus are alone",
+      "summary": "Italian newspapers report growing pressure on Luciano Spalletti after Juventus' 2-1 home defeat to Monza, with Tuttosport saying the dressing room is divided and the club backing the coach for now. Corriere dello Sport says Juventus sit seventh and face Roma on Saturday. Inter coach Cristian Chivu has called for more from his side and said Pio Esposito must be protected from too much pressure. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797409383.933365,
+      "expires_at": 1797495783.933365
     }
   ]
 }
