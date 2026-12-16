@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bbd1368b6357d0aeb30f847c6cc96a2aaa571e5cd2536c5919de75fab4c53704",
-      "title": "Jamaal Lascelles retires from professional football and walks into new job",
-      "summary": "Former Newcastle United captain Jamaal Lascelles has announced his retirement from football at the age of 33. Lascelles, who was released by Leicester City in the summer, has taken a role as an adviser with sports agency Legacie Sports Group. He made 253 appearances for Newcastle and captained the club for eight years. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797350483.3204854,
-      "expires_at": 1797436883.3204854
-    },
-    {
       "key": "d9b32ef62d4c0a1f76c19acb6401b87d1c3866e3397923855da2f1df39ef892d",
       "title": "Chelsea and Man United battle for €70m-rated defender but Liverpool hold key advantage",
       "summary": "",
@@ -1778,6 +1769,15 @@
       "status": "posted",
       "recorded_at": 1797436747.058148,
       "expires_at": 1797523147.058148
+    },
+    {
+      "key": "324987ba7f64bc3c50d9c0cf723f04038b7f82a25c29b3345f79a881f65cecf8",
+      "title": "Liverpool's trio of January transfers that transformed club's fortunes - take note Man Utd",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797437055.2679427,
+      "expires_at": 1797523455.2679427
     }
   ]
 }
