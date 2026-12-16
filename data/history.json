@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ee6fae191d82342fe1f224846b83aa45538e125e29412d14135cbfc63977cdb2",
-      "title": "QPR boss wants VAR in Championship for specific scenarios",
-      "summary": "QPR head coach Julien Stephan has called for VAR to be used in the Championship for \"specific situations\" after feeling his side were denied penalties in recent matches. Stephan said he would not want VAR used to check possible fouls in build-up play, warning it could break up games for three or four minutes. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797352982.5941558,
-      "expires_at": 1797439382.5941558
-    },
-    {
       "key": "98f9078fc464e016a29a1d3b360da7008baf4c1b53128fa95faee051f756f802",
       "title": "Premier League winner Christian Fuchs lands surprise new job in League One",
       "summary": "Barnsley have appointed Christian Fuchs as assistant head coach until the end of the season. The former Leicester Premier League title winner joins Daniel Stendel's staff with the Tykes bottom of League One and without a league win since September 2. Fuchs has been out of work since leaving Newport County in June. ⚽",
@@ -1799,6 +1790,21 @@
       "status": "posted",
       "recorded_at": 1797439228.688177,
       "expires_at": 1797525628.688177
+    },
+    {
+      "key": "f669ec31585c95fd283e121bbfe2d28004b9984d702f23e2fe569385a0d1b4e5",
+      "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
+      "summary": "Only two of the last 14 Scottish Premiership sides bottom at Christmas have avoided relegation, with St Johnstone and Ross County both needing play-offs to survive. Motherwell and Hibernian are currently level on points at the bottom, while Aberdeen could drop to last if they fail to beat Celtic on Sunday. Nine clubs are separated by just nine points in the top flight. ⚽",
+      "poll": {
+        "question": "Will the team bottom of the Scottish Premiership at Christmas stay up?",
+        "options": [
+          "Yes, they'll survive",
+          "No, they'll be relegated"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797439541.9381137,
+      "expires_at": 1797525941.9381137
     }
   ]
 }
