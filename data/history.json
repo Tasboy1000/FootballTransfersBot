@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0cdeed6e71b78a548e959b1eed4f561c4a1d7f48b5bb1d2b7fcc6005e9622c01",
-      "title": "Balde agent Mendes on Barcelona exit as Milan, Juventus and Roma circle",
-      "summary": "Jorge Mendes has said Alejandro Balde's future depends on Barcelona, with Milan, Juventus and Roma monitoring the left-back ahead of January. The 23-year-old has fallen behind Gerard Martín and is yet to start a La Liga game this season. Balde, under contract until June 2028, is said to want regular playing time.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797363241.960348,
-      "expires_at": 1797449641.960348
-    },
-    {
       "key": "dc541ef6e1bab3e8a3e665002ae065ba8aa10a1c23b059d0ae7839cbb540e242",
       "title": "Liverpool target 23-year-old La Liga star after renewed talks with influential agent",
       "summary": "",
@@ -1838,6 +1829,15 @@
       "status": "posted",
       "recorded_at": 1797449498.7866998,
       "expires_at": 1797535898.7866998
+    },
+    {
+      "key": "e0191eb519633595523ecd5b39d52e9fa984e57c9ea7fcf83bb040f95b38169d",
+      "title": "Sarri: ‘Atalanta battle to avoid play-offs, club has faith in me’",
+      "summary": "Atalanta coach Maurizio Sarri says his side must beat Mjallby to avoid a Conference League play-off and secure direct entry to the Round of 16. Atalanta have 10 points after five league-phase games, three more than the Swedish side. Sarri thanked the club for its backing during difficult moments and said he feels this is finally his team. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797449810.247859,
+      "expires_at": 1797536210.247859
     }
   ]
 }
