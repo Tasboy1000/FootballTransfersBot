@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "24ff70d7de5bd190aca957f9e0f2063dc38fa14c1afebe50a50d2ab3a85b33d5",
-      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797339643.467393,
-      "expires_at": 1797426043.467393
-    },
-    {
       "key": "29bd589c5d4e34481fc438b079dea1b2d11a064b5b5e267d4e9eda1d094617b9",
       "title": "Malagò: ‘Difficult to do better, none of this matters to some people’",
       "summary": "Giovanni Malagò has spoken out after losing the FIGC presidential election to Adriano Galliani, saying he leaves with peace of mind and that objectively it would have been difficult to do better. Malagò, who won 68.5% of the vote in June but only 35.7% in the new election, defended his record on the national team, youth sides and the federation's finances. ⚽",
@@ -1631,6 +1622,15 @@
       "status": "posted",
       "recorded_at": 1797425541.2643719,
       "expires_at": 1797511941.2643719
+    },
+    {
+      "key": "0a847ababcc200204f75821ffae63808045b21bdb7c2c10011b0a94a36302593",
+      "title": "“My understanding…” – Fabrizio Romano reveals truth about potential Man United swap deal",
+      "summary": "Fabrizio Romano says there are currently no talks over a swap deal that would send Lisandro Martinez to Barcelona and Alejandro Balde to Manchester United. Romano added that Barcelona are not working on a move for Martinez, though United previously considered Balde, who was deemed too expensive in the summer. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797426159.5700123,
+      "expires_at": 1797512559.5700123
     }
   ]
 }
