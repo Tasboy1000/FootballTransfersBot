@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3314f46ab6b99b129f6c95d6674a43e0714df7716a00afb65e4b2d42be5d6aa2",
-      "title": "European governing bodies outline new rest and recovery principles",
-      "summary": "The EFL has confirmed that the Football Video Support trial will be used from the Round of 16 of the Jersey Mike's Trophy on January 11. Each team will have two challenges during the 90 minutes, with the fourth official checking every goal on a pitch-side monitor. The IFAB-approved system differs from VAR, as the on-field referee reviews incidents alone without a video assistant referee.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797329079.0385425,
-      "expires_at": 1797415479.0385425
-    },
-    {
       "key": "91ea094648f4ad3de59929a52540edb82d4a7bf5cca9ad801e5f210236da2d5e",
       "title": "Chelsea scout Como star Ramon as Real Madrid buy-back fee revealed",
       "summary": "",
@@ -1617,6 +1608,15 @@
       "status": "posted",
       "recorded_at": 1797415282.235273,
       "expires_at": 1797501682.235273
+    },
+    {
+      "key": "7754963f3e2bce4de4d3f6cf78f5e5cba23bc74cc4a0dde8bb8620d080e04c0c",
+      "title": "Timber signs new Arsenal contract",
+      "summary": "Jurrien Timber has signed a new Arsenal contract running until 2031, extending his previous deal that was due to expire in 2028. The 25-year-old Dutch defender joined from Ajax in 2023 and made 30 league appearances in Arsenal's title-winning season last term. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797415592.0893154,
+      "expires_at": 1797501992.0893154
     }
   ]
 }
