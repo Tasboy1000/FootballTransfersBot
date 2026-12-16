@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c755c931634895f2295ee86551ce7692b360890db04fd42737e1a996d4152046",
-      "title": "Icardi agent reveals: “Contact with Lazio all summer”",
-      "summary": "Mauro Icardi's agent says the striker was in contact with Lazio throughout the summer but did not feel ready to sign at the time. Lazio moved on to sign Andrea Pinamonti instead. Icardi, a free agent since leaving Galatasaray in June, remains keen on a return to Italy. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797356714.1489747,
-      "expires_at": 1797443114.1489747
-    },
-    {
       "key": "3496533731293fa80a9cb7f88cbc278f4f5979c749084fb4824f9dd602c0f789",
       "title": "What now as Dundee search for eighth manager in eight years?",
       "summary": "",
@@ -1813,6 +1804,15 @@
       "status": "posted",
       "recorded_at": 1797442653.4290452,
       "expires_at": 1797529053.4290452
+    },
+    {
+      "key": "39b44e862d97896986c63752f3fe59133de3dfe49950837637cb9562685a1adb",
+      "title": "Liverpool target cut-price £25m deal for 27-year-old South American star",
+      "summary": "Liverpool are reportedly hoping to negotiate a permanent deal for Barcelona defender Ronald Araujo at a reduced fee of around €30m (£25m), below their €55m option. The Uruguayan has impressed since arriving at Anfield and has also filled in at right-back. Barcelona's willingness to lower the price is unclear. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797443291.1471817,
+      "expires_at": 1797529691.1471817
     }
   ]
 }
