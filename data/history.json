@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b21010bbcdae132a9c7237a13c20c9129d6884113913cc85e7fb7a1887ca9607",
-      "title": "'What a goal!' - Cherki scores stunner to move Man City out of sight",
-      "summary": "Rayan Cherki scored a stunning goal as Manchester City moved out of sight against Bradford City in their Carabao Cup quarter-final. City had already led through Nico O'Reilly's early strike and Rico Lewis's finish, with Bradford reduced to 10 men after seven minutes. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797370079.771682,
-      "expires_at": 1797456479.771682
-    },
-    {
       "key": "34438bea45ca2857c34a9617884d4037f6b3730eb49dbc5b492c461b1d0cdcbd",
       "title": "Ait-Nouri scores 90 seconds into second half to put Man City 3-0 up!",
       "summary": "Manchester City extended their lead over Bradford City in the Carabao Cup quarter-final, with Rayan Cherki scoring a stunning goal to move them out of sight. City had already led through Nico O'Reilly's early strike and Rico Lewis's finish, with Bradford reduced to 10 men after seven minutes. ⚽",
@@ -1787,6 +1778,21 @@
       "status": "posted",
       "recorded_at": 1797456311.683739,
       "expires_at": 1797542711.683739
+    },
+    {
+      "key": "87620dd247bec4d564856413fb21b07c97195891f92bf065ea1b93896894e22f",
+      "title": "Watch: Goal of the season! Trey Nyoni dribbles past six players to score outrageous solo goal for Liverpool",
+      "summary": "Trey Nyoni scored a stunning solo goal as Liverpool beat Bournemouth in their Carabao Cup quarter-final at Anfield. The 19-year-old midfielder dribbled past several defenders before finishing to make it 4-0. ⚽",
+      "poll": {
+        "question": "Was Trey Nyoni's solo goal the best of the season so far?",
+        "options": [
+          "Yes, easily",
+          "No, better ones out there"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797456621.759451,
+      "expires_at": 1797543021.759451
     }
   ]
 }
