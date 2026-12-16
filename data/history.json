@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fb5fc5ac6e13ccda545a932ab49cb23f61ff57f8d9a1b6e24cf28a8f43b8c1f8",
-      "title": "Could Man City face criminal investigation? Financial expert reveals possible tax offences",
-      "summary": "Tax expert Dan Neidle has claimed Manchester City may have failed to pay an estimated £47m-£58m in tax across eight seasons, suggesting HMRC could open a criminal investigation. Neidle said the Premier League commission's findings of dishonesty and false accounts raise serious questions, though no criminal findings have been made. City's appeal against the commission's verdict is under way. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797344287.6657584,
-      "expires_at": 1797430687.6657584
-    },
-    {
       "key": "b1faa57e2febc6b6112652284bb80396e5e2dba9ed3ceaab42d86d18db79dab3",
       "title": "Juventus’ record against teams fighting for survival deepens concerns",
       "summary": "Juventus' 2-1 home defeat to Monza has deepened concerns, leaving them nine points off the top four and 15 behind the Serie A leaders. Their 24 points from 15 games is their worst start in the three-point era, and they have dropped points against several sides in the bottom half. Spalletti's side face Roma, Bologna and Inter away plus Torino at home in their remaining first-half fixtures. ⚽",
@@ -1708,6 +1699,15 @@
       "status": "posted",
       "recorded_at": 1797430520.3917463,
       "expires_at": 1797516920.3917463
+    },
+    {
+      "key": "91a706b1d03cad0874d838645671d8f845809a7d9f33d9405930271d6b55a34b",
+      "title": "When is the EFL Cup semi-final draw?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797430828.2363338,
+      "expires_at": 1797517228.2363338
     }
   ]
 }
