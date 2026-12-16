@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "8a4f9abf846f4c8d80b3a56cf0d78fbf069f11a3a4ad574a45fa4ab895b929c7",
-      "title": "Tottenham told ex-Liverpool hero would suit them well in audacious swap deal",
-      "summary": "Pedro Porro has said he would like to return to Spain in the future, though he remains under contract at Tottenham until 2031. European football expert Andy Brassell has suggested a swap deal involving Porro and Real Madrid's Trent Alexander-Arnold could make sense for Spurs. No talks or agreement between the clubs have been reported. ⚽",
-      "poll": {
-        "question": "Would a Porro-Alexander-Arnold swap suit Tottenham?",
-        "options": [
-          "Yes, good deal for Spurs",
-          "No, keep Porro",
-          "Only if Trent is fit"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797337171.2025728,
-      "expires_at": 1797423571.2025728
-    },
-    {
       "key": "17fa9cd2207ce9fad4481bed9338dd557e4923a5732f1168fe377a88dd23c4b0",
       "title": "Man Utd news: Bombshell 'transfer request' made as approach for £58m England star snubbed",
       "summary": "Amad Diallo is reportedly seeking to leave Manchester United and would prefer a January move, with Aston Villa and Atletico Madrid mentioned as possible destinations. United have also reportedly been rebuffed by Bayer Leverkusen over defender Jarell Quansah, who is not for sale this winter. Liverpool hold a £58m buy-back clause for Quansah that can be activated in the summer. ⚽",
@@ -1663,6 +1647,15 @@
       "status": "duplicate",
       "recorded_at": 1797423032.288678,
       "expires_at": 1797509432.288678
+    },
+    {
+      "key": "61f06f06447e3a3fdf7e27462b7b2e792f06aa2336b089238eb17c8e9ae72adf",
+      "title": "Napoli make contact with Ranieri after resignation from Italy role",
+      "summary": "Napoli have reportedly made initial contact with Claudio Ranieri after his resignation as the FIGC's technical director and Club Italia president earlier this week. Sky Sport Italia says exploratory talks have taken place, though Ranieri's potential role is unclear. Massimiliano Allegri retains the trust of president Aurelio De Laurentiis for now, but his long-term future is tied to improved results. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797423654.2680948,
+      "expires_at": 1797510054.2680948
     }
   ]
 }
