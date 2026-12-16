@@ -1843,6 +1843,15 @@
       "status": "posted",
       "recorded_at": 1797460973.0515656,
       "expires_at": 1797547373.0515656
+    },
+    {
+      "key": "ecbbb6ea6e59379f9fa8e376b2028a0cc33ee012599a2e3c5c860c070911b56a",
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797460996.2569818,
+      "expires_at": 1797547396.2569818
     }
   ]
 }
