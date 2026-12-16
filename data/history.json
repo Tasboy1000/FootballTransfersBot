@@ -1708,6 +1708,15 @@
       "status": "non_news",
       "recorded_at": 1797430828.2363338,
       "expires_at": 1797517228.2363338
+    },
+    {
+      "key": "bbd6f1d6c8e21fa9968241a9aa39c3066cc2b5c5e876723a083e1e0348f10747",
+      "title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797431138.9450786,
+      "expires_at": 1797517538.9450786
     }
   ]
 }
