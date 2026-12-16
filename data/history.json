@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7c12c81d3177b3e7079aed3c97e74bb1bf0b55283d7e50cb2fb0083c6508940e",
-      "title": "Galliani has already made his stance on Maldini clear after FIGC election victory",
-      "summary": "New FIGC president Adriano Galliani says he has \"never thought about\" Paolo Maldini as a candidate to become Italy's technical director. Claudio Ranieri is set to resign from the role, and Galliani has confirmed his trust in coach Roberto Mancini. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797327526.04453,
-      "expires_at": 1797413926.04453
-    },
-    {
       "key": "768f287005d0ed2ec593cffca1869e85a8eb178f70ceb41060f790100a2a20d0",
       "title": "Barcelona hit Málaga for six as Raphinha, Yamal and Fermín all reach double figures",
       "summary": "Barcelona won 6-0 at bottom side Málaga for their seventh straight LaLiga win, with Fermín López scoring twice and Raphinha and Gabriel Jesus also on target. Real Madrid then beat Osasuna 5-0, with Kylian Mbappé scoring from the penalty spot, to stay eight points behind the leaders. Barcelona's Raphinha, Lamine Yamal and Fermín have all reached double figures in league goals this season. ⚽",
@@ -1641,6 +1632,15 @@
       "status": "non_news",
       "recorded_at": 1797413423.0810325,
       "expires_at": 1797499823.0810325
+    },
+    {
+      "key": "ade0baf984d90fa2ddf4236277b7b260e823f8ad67af79da3f2c8e2dce23e30b",
+      "title": "Man United step up interest in €25m star also eyed by Arsenal, Liverpool & Chelsea",
+      "summary": "Manchester United are reportedly stepping up their interest in Fenerbahce left-back Archie Brown ahead of the January window. The 24-year-old England Under-20 international has a reported €25m release clause, with Arsenal, Liverpool and Chelsea also said to be monitoring him. No bid has been reported. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797414041.3184707,
+      "expires_at": 1797500441.3184707
     }
   ]
 }
