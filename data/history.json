@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "46972d22dce67c63b15203fa0dd7eddf60450b3c04f798904e0d2e17627efa02",
-      "title": "Five goals from centre-back: Chelsea scout watches Arsenal-linked defender",
-      "summary": "Chelsea reportedly sent a scout to watch Como centre-back Jacobo Ramón score in Saturday's 2-1 win over Bologna, with Arsenal also tracking the 21-year-old. Ramón, who joined Como from Real Madrid in 2025, has five goals this season. Real Madrid reportedly hold a €9m buyback option for summer 2027, and no bid has been made. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797321925.3495457,
-      "expires_at": 1797408325.3495457
-    },
-    {
       "key": "4426b68f0269c33c624d848caed68369a07a6d82316d52196ee6cc095e931e5d",
       "title": "Jamie Carragher slams Harry Maguire for bad habit that could cost Man Utd - 'I'd be furious'",
       "summary": "Jamie Carragher criticised Harry Maguire for repeatedly attempting long-range shots, saying Manchester United team-mates should be furious with the habit. He argued the shots offer little value and inflate United's shot count without creating real chances. Carragher also said Mauricio Pochettino's side must adopt a relegation-fight mentality away from home after the 2-1 defeat at Crystal Palace left them 19th. ⚽",
@@ -1681,6 +1672,15 @@
       "status": "posted",
       "recorded_at": 1797408144.692968,
       "expires_at": 1797494544.692968
+    },
+    {
+      "key": "7fe9d3cbe56fae4f0c6c26b1d51a38d67352cdb17dc54eb14237d8a55072c645",
+      "title": "Man City appeal LIVE: Gigantic points deduction proposed as players ‘worried’",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797408454.0427701,
+      "expires_at": 1797494854.0427701
     }
   ]
 }
