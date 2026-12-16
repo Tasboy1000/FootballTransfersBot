@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
-      "title": "Chelsea latest: 'Palmer goal shows the value of having VAR'",
-      "summary": "Xabi Alonso says Chelsea's focus is on beating Manchester City rather than facing former head coach Enzo Maresca and former midfielder Enzo Fernandez. It will be Chelsea's first meeting with City since Maresca took charge at the Etihad Stadium and since Fernandez's £125m departure in September. Chelsea go into the game after a 3-0 win over Liverpool. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797354846.8873098,
-      "expires_at": 1797441246.8873098
-    },
-    {
       "key": "461b5afa0989d135baf006f30308ce212fa4d36eb7a6d583ee7fbfccb5802f4c",
       "title": "VAR audio for Viktor Gyokeres handball released as Howard Webb admits Man City were wronged",
       "summary": "",
@@ -1824,6 +1815,33 @@
       "status": "posted",
       "recorded_at": 1797441099.9106789,
       "expires_at": 1797527499.9106789
+    },
+    {
+      "key": "18cf55ad753bdd8ca5c0fc16f3df91dabafc73eea6e597d5240902231f1f6a7f",
+      "title": "How to watch Liverpool vs Bournemouth for free - TV channel, live stream, kick-off time",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797441406.8935742,
+      "expires_at": 1797527806.8935742
+    },
+    {
+      "key": "f9da39dc67573b1f7eaf901fd5ebba0c0ac4382a5628b7cd8df673e41af53d66",
+      "title": "Newcastle latest: Have your say as reasons behind new stadium revealed",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797441408.2860422,
+      "expires_at": 1797527808.2860422
+    },
+    {
+      "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
+      "title": "Chelsea latest: Blues unlikely to sign midfielder in January",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797441409.506739,
+      "expires_at": 1797527809.506739
     }
   ]
 }
