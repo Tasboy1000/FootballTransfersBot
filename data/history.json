@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "92d39a2ee6275a9a2efd3bde907763355caf48bbada3b5c5a0eff05e1c2c468d",
-      "title": "Chelsea could use Strasbourg connection to gain advantage in race for €40m star",
-      "summary": "Chelsea are reportedly monitoring Racing Strasbourg defender Karim Coulibaly ahead of the January window, with their existing relationship with the French club seen as a possible advantage. The 19-year-old, who joined Strasbourg from Werder Bremen last summer, is valued at around €40m and is also attracting interest from PSG, Real Madrid, Borussia Dortmund, Aston Villa, Newcastle, Juventus and Napoli. No formal offer has been reported. ⚽",
-      "poll": {
-        "question": "Would Karim Coulibaly be a good signing for Chelsea?",
-        "options": [
-          "Yes, sign him",
-          "No, too expensive",
-          "Wait until summer"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797368510.068556,
-      "expires_at": 1797454910.068556
-    },
-    {
       "key": "e15685b7e0fd71999737a5d921d0c6b96359fb2efb63a379907e6f7736eddb86",
       "title": "Nico Paz: ‘Best choice to stay at Como’ amid interest from Real Madrid and Inter",
       "summary": "Nico Paz says staying at Como was the right decision for his career despite summer interest from Real Madrid and Inter. The midfielder, named revelation of the year at the Gazzetta Awards, said he can grow under Cesc Fàbregas and that Como, fifth in Serie A, are improving game by game. Real Madrid agreed a new deal allowing them to bring him back for the 2027-28 season. ⚽",
@@ -1797,6 +1781,15 @@
       "status": "posted",
       "recorded_at": 1797454454.8899577,
       "expires_at": 1797540854.8899577
+    },
+    {
+      "key": "bb15aa845b0054b5e973c394ddf84e92dae57187ccf0c1ae0617b2271733a471",
+      "title": "Napoli suffer new injury setback as Giovane stretchered off",
+      "summary": "Napoli forward Giovane was stretchered off in tears with a suspected right hamstring strain during the Coppa Italia tie against Fiorentina. The injury came with Napoli already trailing 1-0 and adds to a growing list of absentees, including Kevin De Bruyne, David Neres and Alex Meret. The extent of the damage is not yet known. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797455074.8721862,
+      "expires_at": 1797541474.8721862
     }
   ]
 }
