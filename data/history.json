@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "261d3187181481aa9ad9fa7ac74dd4d2dc21bdebefde6fc976f33a0fbb2a072d",
-      "title": "Today’s Papers – Juventus collapse, Galliani’s promise",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797323790.7036936,
-      "expires_at": 1797410190.7036936
-    },
-    {
       "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
       "title": "Transfer news LIVE: Bayern plot £50m Havertz move, Man Utd eye defender, Arsenal step up Nusa chase",
       "summary": "",
@@ -1638,6 +1629,21 @@
       "status": "non_news",
       "recorded_at": 1797409692.5966978,
       "expires_at": 1797496092.5966978
+    },
+    {
+      "key": "6d0847a749e9207dbe02ae5fef177f5da8d31a8d4f3fb80758d22eb115c0bebc",
+      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
+      "summary": "Ipswich Town's winless run has extended to nine Premier League games after a 3-0 home defeat to Newcastle, leaving them 18th and a point from safety. Manager Gary O'Neil faces mounting pressure, with fans chanting against him at Portman Road, though the club has no immediate plans to change coach. Ipswich have conceded in 34 successive top-flight games and face Brighton, Brentford, Chelsea and Arsenal next. ⚽",
+      "poll": {
+        "question": "Will Ipswich stay up this season?",
+        "options": [
+          "Yes, they'll survive",
+          "No, they'll be relegated"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797410314.7521362,
+      "expires_at": 1797496714.7521362
     }
   ]
 }
