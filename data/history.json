@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "b1faa57e2febc6b6112652284bb80396e5e2dba9ed3ceaab42d86d18db79dab3",
-      "title": "Juventus’ record against teams fighting for survival deepens concerns",
-      "summary": "Juventus' 2-1 home defeat to Monza has deepened concerns, leaving them nine points off the top four and 15 behind the Serie A leaders. Their 24 points from 15 games is their worst start in the three-point era, and they have dropped points against several sides in the bottom half. Spalletti's side face Roma, Bologna and Inter away plus Torino at home in their remaining first-half fixtures. ⚽",
-      "poll": {
-        "question": "Will Juventus finish in the top four this season?",
-        "options": [
-          "Yes, they'll recover",
-          "No, too far behind"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797345216.1448417,
-      "expires_at": 1797431616.1448417
-    },
-    {
       "key": "098c40013445efce5760540a03ccd057ae3e0f65baba3e7f635488399d807918",
       "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
       "summary": "Manchester City's appeal against the independent commission's ruling on 114 of 115 Premier League financial charges began on Monday at the International Dispute Resolution Centre in London. The five-day hearing is due to conclude by Friday, with the appeal board required to give its decision within 30 days. If City lose or only partially win, a separate sanctions hearing would follow, with points deductions, fines, transfer embargoes and expulsion all possible. ⚽",
@@ -1726,6 +1711,21 @@
       "status": "posted",
       "recorded_at": 1797431458.5703294,
       "expires_at": 1797517858.5703294
+    },
+    {
+      "key": "a99b2a4fc00e6bdf610722e33a64e4cba30df5c7547d8335f87abb2167151468",
+      "title": "Agent of €40m Man City star set to meet two Premier League clubs this week, Liverpool mentioned – report",
+      "summary": "Rayan Ait-Nouri's agent is reportedly set to meet two Premier League clubs this week, with Liverpool mentioned as a possible destination. The Manchester City left-back has yet to play in the Premier League this season under Enzo Maresca. No move has been confirmed and City's stance on selling to a rival is unclear. ⚽",
+      "poll": {
+        "question": "Should Liverpool sign Rayan Ait-Nouri in January?",
+        "options": [
+          "Yes, they need a left-back",
+          "No, City won't sell to a rival"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797431770.7890563,
+      "expires_at": 1797518170.7890563
     }
   ]
 }
