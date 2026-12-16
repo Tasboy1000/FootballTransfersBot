@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "91ea094648f4ad3de59929a52540edb82d4a7bf5cca9ad801e5f210236da2d5e",
-      "title": "Chelsea scout Como star Ramon as Real Madrid buy-back fee revealed",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797329389.5515544,
-      "expires_at": 1797415789.5515544
-    },
-    {
-      "key": "920d2d443e0799adfcd8fe655a648533b5553d97372fe97f8c120d3c3e155761",
-      "title": "Kai Rooney caught up in Man United protests as fuming dad speaks out on Glazers and Ineos",
-      "summary": "Wayne Rooney has revealed his son Kai, a Manchester United academy player, was caught up in fan protests that delayed the first-team bus and pushed back kick-off against Coventry by 95 minutes. Rooney said he understands supporters' frustration and blamed the Glazers and Sir Jim Ratcliffe for the club's decline. United won 3-1 and sit 19th in the Premier League. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797329392.820667,
-      "expires_at": 1797415792.820667
-    },
-    {
       "key": "01d0d956d3a8eb7bfc8c93014418357cc883604d6479f74b5cca8b3ec8eec1a2",
       "title": "Paul Scholes accuses Man Utd of 'throwing Ayden Heaven to the lions' after Palace nightmare",
       "summary": "Paul Scholes has criticised Manchester United's recruitment after Ayden Heaven's error in the 2-1 defeat at Crystal Palace, saying the young defender was \"thrown to the lions\". Scholes said Heaven lacks concentration and was exposed against Jean-Philippe Mateta. Nicky Butt added that Heaven and Leny Yoro were promoted too soon into a struggling United side. ⚽",
@@ -1617,6 +1599,23 @@
       "status": "posted",
       "recorded_at": 1797415592.0893154,
       "expires_at": 1797501992.0893154
+    },
+    {
+      "key": "cb95cb690d1a0b5762ef724b3c3f3e7fe5fd4e07086ec1e5a2f7dceca2606c07",
+      "title": "Fer Pérez save sends Antequera past Villarreal into first Copa del Rey last 16",
+      "summary": "Antequera beat Villarreal 4-2 on penalties after a 1-1 draw to reach the Copa del Rey last 16 for the first time in their history. Goalkeeper Fer Pérez saved Alberto Moleiro's spot-kick after Pape Gueye had missed for Villarreal, and Antequera converted all four of their penalties. Villarreal had led through Moreno and missed a penalty through Ilias Akhomach in normal time. ⚽",
+      "poll": {
+        "question": "How far can Antequera go in the Copa del Rey?",
+        "options": [
+          "Quarter-finals",
+          "Semi-finals",
+          "Final",
+          "Win it"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797415902.8400438,
+      "expires_at": 1797502302.8400438
     }
   ]
 }
