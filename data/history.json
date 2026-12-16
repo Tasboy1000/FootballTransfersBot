@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "29bd589c5d4e34481fc438b079dea1b2d11a064b5b5e267d4e9eda1d094617b9",
-      "title": "Malagò: ‘Difficult to do better, none of this matters to some people’",
-      "summary": "Giovanni Malagò has spoken out after losing the FIGC presidential election to Adriano Galliani, saying he leaves with peace of mind and that objectively it would have been difficult to do better. Malagò, who won 68.5% of the vote in June but only 35.7% in the new election, defended his record on the national team, youth sides and the federation's finances. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797340263.1146166,
-      "expires_at": 1797426663.1146166
-    },
-    {
       "key": "bfbfac391a24b0eb2f1ce57415e5d3315937ba02082b0ddc6047177d9a901131",
       "title": "Ryan Reynolds mocks Wrexham rivals before trolling Rob Mac with Racecourse Ground reveal",
       "summary": "",
@@ -1640,6 +1631,30 @@
       "status": "posted",
       "recorded_at": 1797426470.8684545,
       "expires_at": 1797512870.8684545
+    },
+    {
+      "key": "104dd4b0f5105b25ddab547ffee5dc7cb5df010237ae82edc2093c376ba806fe",
+      "title": "Newcastle Utd new stadium: Location, name and why they are leaving St James' Park",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797426780.7603955,
+      "expires_at": 1797513180.7603955
+    },
+    {
+      "key": "54e2bb07ae733e9e08df769c97f1453848744e04a00cc5865b9be1e82f66b74d",
+      "title": "Man City have Rayan Cherki headache after Enzo Maresca verdict",
+      "summary": "Enzo Maresca said he \"loves\" Rayan Cherki after the playmaker scored and provided three assists in Manchester City's 5-0 Carabao Cup quarter-final win over 10-man Bradford City. Cherki had been dropped for the Arsenal match over his training performances, and Maresca said the decision was about respecting the whole squad. Cherki's display raises the question of whether he starts against Hull City on Saturday. ⚽",
+      "poll": {
+        "question": "Should Rayan Cherki start for Man City against Hull City?",
+        "options": [
+          "Yes, he's earned it",
+          "No, keep the same midfield"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797426784.6876893,
+      "expires_at": 1797513184.6876893
     }
   ]
 }
