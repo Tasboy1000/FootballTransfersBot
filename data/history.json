@@ -1643,6 +1643,22 @@
       "status": "posted",
       "recorded_at": 1797427713.057554,
       "expires_at": 1797514113.057554
+    },
+    {
+      "key": "88e54db450995c74ac01d6b4edbec7683aaa30f2033492f24636bbac921d44f7",
+      "title": "Sorrow & joy - why Notts' new badge ideas are causing a stir",
+      "summary": "Notts County have proposed two new crest designs, both featuring a single magpie perched on the club's founding year, 1862, replacing the current shield badge used since 2010. The proposals have drawn a strong reaction from supporters, and chief executive Joe Palmer said a public survey will influence the final decision. ⚽",
+      "poll": {
+        "question": "Which Notts County badge design do you prefer?",
+        "options": [
+          "Keep the current badge",
+          "New design with football",
+          "New design without football"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797428025.069997,
+      "expires_at": 1797514425.069997
     }
   ]
 }
