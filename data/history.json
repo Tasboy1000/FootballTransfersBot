@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7fe9d3cbe56fae4f0c6c26b1d51a38d67352cdb17dc54eb14237d8a55072c645",
-      "title": "Man City appeal LIVE: New investigation launched as fresh conspiracy theory circles",
-      "summary": "The Financial Reporting Council has opened a new investigation into BDO's audits of Manchester City's financial statements between 2010 and 2018, and the conduct of four accountants linked to the club's funding arrangements. BDO said it will fully cooperate, while the FRC stressed the investigation does not mean any findings of breach or misconduct have been made. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797321616.0310073,
-      "expires_at": 1797408016.0310073
-    },
-    {
       "key": "46972d22dce67c63b15203fa0dd7eddf60450b3c04f798904e0d2e17627efa02",
       "title": "Five goals from centre-back: Chelsea scout watches Arsenal-linked defender",
       "summary": "Chelsea reportedly sent a scout to watch Como centre-back Jacobo Ramón score in Saturday's 2-1 win over Bologna, with Arsenal also tracking the 21-year-old. Ramón, who joined Como from Real Madrid in 2025, has five goals this season. Real Madrid reportedly hold a €9m buyback option for summer 2027, and no bid has been made. ⚽",
@@ -1681,6 +1672,15 @@
       "status": "posted",
       "recorded_at": 1797407833.9707966,
       "expires_at": 1797494233.9707966
+    },
+    {
+      "key": "3374c06cead1850206feaa517e83433e6b4eb1d23e298dd0fbe5168432a3e72f",
+      "title": "Rangers midfielder Neil faces two months out - gossip",
+      "summary": "Rangers midfielder Dan Neil is set to miss around two months after breaking his collarbone in Sunday's Premier Sports Cup final win over Hibernian. Leeds United are reportedly undeterred by Celtic forward Camilo Duran's £30m price tag ahead of next summer. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797408144.692968,
+      "expires_at": 1797494544.692968
     }
   ]
 }
