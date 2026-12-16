@@ -1778,6 +1778,15 @@
       "status": "non_news",
       "recorded_at": 1797437055.2679427,
       "expires_at": 1797523455.2679427
+    },
+    {
+      "key": "c88dc0512eecece8c892ebacaf515ce15e02e5b4c72beec250f8cd43830b0427",
+      "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+      "summary": "Celtic manager Martin O'Neill has been cited by the Scottish FA over comments about referee Nick Walsh following his side's 3-1 defeat at Hearts in November. The SFA complaint relates to criticism of Walsh's decision not to award Celtic a penalty, with a hearing set for 21 January. O'Neill could face a touchline ban. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797437366.6200795,
+      "expires_at": 1797523766.6200795
     }
   ]
 }
