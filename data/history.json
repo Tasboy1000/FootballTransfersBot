@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "9ed1839ae8fb3f312a86f705e2bf79dc84aa5185da965dfbc4a7106e2579267d",
-      "title": "Glazers sale timeline grows clearer as Man United owners face £800million loss",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797358587.45468,
-      "expires_at": 1797444987.45468
-    },
-    {
-      "key": "eddbe7b412e334cfb04fc1b7f99fd77ab96c690e104ebebc1bb94352a977df59",
-      "title": "Man Utd make shock transfer plan for £70m-rated Championship striker",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797358588.560608,
-      "expires_at": 1797444988.560608
-    },
-    {
       "key": "7f18893745f99bf80401b765a4ad6c38b6f58f59592dd56d00c1a07571cd141f",
       "title": "Adani: ‘Allegri cannot stay at Napoli, where people bleed for football’",
       "summary": "Lele Adani has criticised Massimiliano Allegri, saying the Napoli coach cannot stay at a club where fans \"bleed football\". Adani questioned Allegri's commitment after Napoli's 1-1 draw with Milan left the champions 10th in Serie A, 19 points behind leaders Lazio. Napoli have dismissed reports of a meeting to discuss Allegri's contract as \"fake news\". ⚽",
@@ -1773,6 +1755,15 @@
       "status": "posted",
       "recorded_at": 1797444222.865592,
       "expires_at": 1797530622.865592
+    },
+    {
+      "key": "a5a815005b926a16c032e930656897af8048800f10dfa21398f7423e4a07c09e",
+      "title": "Crystal Palace vs Sunderland team news LIVE!",
+      "summary": "Sunderland head coach Regis Le Bris has confirmed Enzo Le Fee and Granit Xhaka will miss Wednesday's Carabao Cup quarter-final against Crystal Palace. Chemsdine Talbi and Wilson Isidor also picked up apparent hamstring injuries in Sunday's 2-2 draw with Nottingham Forest. Le Bris said he hopes to rotate his squad for the cup tie before the sides meet again in the Premier League on Sunday. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797445149.7525744,
+      "expires_at": 1797531549.7525744
     }
   ]
 }
