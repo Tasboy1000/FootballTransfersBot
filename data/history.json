@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "72077ac6653bab6d0c20e84d365f1be9cd4d22567f9871df7761d23b477a15f6",
-      "title": "Bradford expect 'world class' Man City opposition",
-      "summary": "Bradford City boss Michael Duff says his side will face \"world class\" opposition regardless of Manchester City's team selection for Tuesday's Carabao Cup quarter-final. City have rotated heavily in the competition, with Rayan Cherki starting both ties. Bradford are without suspended captain Antoni Sarcevic, a lifelong City fan and former academy player. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797328768.6057901,
-      "expires_at": 1797415168.6057901
-    },
-    {
       "key": "3314f46ab6b99b129f6c95d6674a43e0714df7716a00afb65e4b2d42be5d6aa2",
       "title": "European governing bodies outline new rest and recovery principles",
       "summary": "The EFL has confirmed that the Football Video Support trial will be used from the Round of 16 of the Jersey Mike's Trophy on January 11. Each team will have two challenges during the 90 minutes, with the fourth official checking every goal on a pitch-side monitor. The IFAB-approved system differs from VAR, as the on-field referee reviews incidents alone without a video assistant referee.",
@@ -1617,6 +1608,15 @@
       "status": "posted",
       "recorded_at": 1797414352.8500035,
       "expires_at": 1797500752.8500035
+    },
+    {
+      "key": "8dcfb66b56280cef480bd09f08103acf00bfd4aad8d18eaaf4f10c06e22e9c8f",
+      "title": "Chivu’s warning on Pio Esposito: ‘We have to be careful’, Lazio ‘dominating’ Serie A",
+      "summary": "Inter coach Cristian Chivu says Francesco Pio Esposito can handle pressure but needs time and protection at 21. Chivu praised Serie A leaders Lazio, calling them worthy title rivals who are dominating the league. Inter sit second, five points behind Lazio, and Chivu said it is too early to read the standings in December. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797415282.235273,
+      "expires_at": 1797501682.235273
     }
   ]
 }
