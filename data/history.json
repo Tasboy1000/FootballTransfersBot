@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "3496533731293fa80a9cb7f88cbc278f4f5979c749084fb4824f9dd602c0f789",
-      "title": "What now as Dundee search for eighth manager in eight years?",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797357029.4809175,
-      "expires_at": 1797443429.4809175
-    },
-    {
-      "key": "71b9164ba6f79dad32bfbe6d1a60c452231950ab66565168114ca0ec63557fa5",
-      "title": "Prince William's 'frustration' over football spending rules 'not fit for purpose'",
-      "summary": "Prince William has said football's spending rules are \"not fit for purpose,\" arguing they should protect clubs without stifling ambition. The Aston Villa-supporting Prince of Wales said he hopes the Premier League and UEFA review the regulations, adding that the rules restrict owners' desire to invest. ⚽",
-      "poll": {
-        "question": "Are football's spending rules fit for purpose?",
-        "options": [
-          "Yes, they protect clubs",
-          "No, they stifle ambition",
-          "Need reform"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797357033.239673,
-      "expires_at": 1797443433.239673
-    },
-    {
       "key": "2af7e27dbe5502e5bb18661aec7fc01662837af0aee48becc92fbdcd0b7a8a27",
       "title": "'I have one eye on George and one on Villa': Prince William on football, fandom and family",
       "summary": "",
@@ -1813,6 +1788,15 @@
       "status": "posted",
       "recorded_at": 1797443291.1471817,
       "expires_at": 1797529691.1471817
+    },
+    {
+      "key": "452646d5690e3cfc02038bed58255c793f70693b5f7dd60c0e989cebac29524a",
+      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+      "summary": "SPFL clubs look set to agree a new six-year Scottish Premiership TV deal with Sky Sports and Premier Sports worth about £220m, starting from the 2029/30 season. The proposal is understood to have broad support and could be formally agreed in the coming days, with Sky showing between 42 and 60 live matches per season and Premier Sports up to 22. The deal represents a roughly 20% uplift on the current agreement, worth about £7m more per season for clubs. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797443601.0590024,
+      "expires_at": 1797530001.0590024
     }
   ]
 }
