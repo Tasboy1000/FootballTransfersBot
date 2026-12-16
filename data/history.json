@@ -1726,6 +1726,21 @@
       "status": "posted",
       "recorded_at": 1797431770.7890563,
       "expires_at": 1797518170.7890563
+    },
+    {
+      "key": "360aa55895d891ff9868edfc4adb3d8cd21e32c39d7399fe9830d79645f90c0c",
+      "title": "Premier League star “hopeful” of January move as Manchester United explore transfer",
+      "summary": "Manchester United are reportedly exploring a January move for Crystal Palace striker Jean-Philippe Mateta, who is said to be keen on a transfer away from Selhurst Park. The 29-year-old is approaching the end of his contract, and Palace face pressure over his future. No bid or agreement has been reported. ⚽",
+      "poll": {
+        "question": "Should Manchester United sign Jean-Philippe Mateta in January?",
+        "options": [
+          "Yes, they need a striker",
+          "No, wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797432083.266812,
+      "expires_at": 1797518483.266812
     }
   ]
 }
