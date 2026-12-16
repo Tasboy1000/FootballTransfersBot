@@ -1668,6 +1668,15 @@
       "status": "posted",
       "recorded_at": 1797428336.259636,
       "expires_at": 1797514736.259636
+    },
+    {
+      "key": "6a13ac0ba9d339f04400daa793ca737ef7bcb112ff9e494bf463771954a8724a",
+      "title": "Man City charges - who decides outcome and when is it due?",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797428643.933284,
+      "expires_at": 1797515043.933284
     }
   ]
 }
