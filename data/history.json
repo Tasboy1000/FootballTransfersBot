@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "11fc4045b639c7f05a4c9b93c4a4730b1861635106ae68674e84484f4f6d2ef1",
-      "title": "Liverpool want player Iraola is a ‘huge fan’ of as two familiar names emerge on transfer shortlist",
-      "summary": "Liverpool are reportedly planning midfield reinforcements for 2027, with Monaco's Lamine Camara and Bournemouth's Alex Scott emerging as targets. Andoni Iraola is said to be a huge admirer of Scott, having worked with him at Bournemouth, though the Cherries are reluctant to sell in January. Camara remains a name to watch, with a January or summer approach possible. ⚽",
-      "poll": {
-        "question": "Which midfielder should Liverpool prioritise?",
-        "options": [
-          "Lamine Camara",
-          "Alex Scott"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797370701.3684304,
-      "expires_at": 1797457101.3684304
-    },
-    {
       "key": "2a2d05a774010ddd242e67a699fc62a4faeda415bf44dc50ea3d952b4f333c86",
       "title": "Mancini on Lazio’s Floriani Mussolini and why Italy’s youngsters are stalling",
       "summary": "Italy coach Roberto Mancini has opened the door to a call-up for Lazio full-back Romano Floriani Mussolini, saying the 23-year-old has quality and would be selected if he keeps improving. Mancini also warned that Italy's young talents are stalling because clubs keep them with their own age group rather than exposing them to senior football. He said clubs' attitudes towards the national team have not changed.",
@@ -1784,6 +1769,23 @@
       "status": "posted",
       "recorded_at": 1797456621.759451,
       "expires_at": 1797543021.759451
+    },
+    {
+      "key": "b6e2cb72421eaeb8cf56cc4fb115fbbf511f97b3cb79198449e9fc29e65109f4",
+      "title": "Liverpool emerge as leading contenders in race for 22-year-old Premier League ace",
+      "summary": "Liverpool are reportedly among the leading contenders to sign Crystal Palace midfielder Adam Wharton, with Newcastle and Tottenham also monitoring the 22-year-old England international. Wharton's contract enters its final two years in July, and Palace could face pressure to sell next summer. No bid has been reported. ⚽",
+      "poll": {
+        "question": "Where should Adam Wharton go next?",
+        "options": [
+          "Liverpool",
+          "Newcastle",
+          "Tottenham",
+          "Stay at Palace"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797457241.785766,
+      "expires_at": 1797543641.785766
     }
   ]
 }
