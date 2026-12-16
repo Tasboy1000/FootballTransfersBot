@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b2369b47cc7dbaed417649a59dc8413ea530e2572b8279b980cedc286a7901c2",
-      "title": "Manchester City v Bradford City: Carabao Cup quarter-final – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797361066.3327208,
-      "expires_at": 1797447466.3327208
-    },
-    {
       "key": "da30bfd374954939654434a3461e3281e198a2883fa1d4f83f661ccdfca34fd7",
       "title": "Chelsea target Premier League trio after Joe Shields reopens connections with former club",
       "summary": "Chelsea have reportedly contacted representatives of Manchester City trio Phil Foden, Nico O'Reilly and Rayan Cherki as they explore attacking reinforcements. Sporting director Joe Shields, who previously worked at City, is said to have used his connections to assess their situations. No bid or formal approach has been reported. ⚽",
@@ -1831,6 +1822,23 @@
       "status": "posted",
       "recorded_at": 1797447328.3801062,
       "expires_at": 1797533728.3801062
+    },
+    {
+      "key": "dd0324aeee54d981035480aaf78e34296b68413b1cb4356cce2ad90916e75e02",
+      "title": "Liverpool and Man United scout prolific 22-year-old forward ahead of 2027 transfer battle",
+      "summary": "Liverpool and Manchester United are among several Premier League clubs monitoring Groningen forward Thom van Bergen, with scouts from both watching him score twice and assist in the 6-5 game against Feyenoord. The 22-year-old has 12 goals and four assists in 16 appearances this season. A January move appears unlikely, with Groningen expecting significant interest next summer. ⚽",
+      "poll": {
+        "question": "Which club should sign Thom van Bergen?",
+        "options": [
+          "Liverpool",
+          "Manchester United",
+          "Newcastle",
+          "Brighton"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797447641.1307895,
+      "expires_at": 1797534041.1307895
     }
   ]
 }
