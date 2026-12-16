@@ -1685,6 +1685,15 @@
       "status": "non_news",
       "recorded_at": 1797404700.3522964,
       "expires_at": 1797491100.3522964
+    },
+    {
+      "key": "5666ed4237b7e7654837665af6bb2b320fd00c77b26bdd3aba03664e73574de2",
+      "title": "When is the Carabao Cup draw? Date, time and TV channel as semi-final ties decided",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797405934.6810558,
+      "expires_at": 1797492334.6810558
     }
   ]
 }
