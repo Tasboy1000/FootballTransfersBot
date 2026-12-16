@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0bc9a62cdbdac1f370ed0e186553f58f683adfa304b94afea991d7b7c0faca5a",
-      "title": "Watch highlights of Pressley's final game in charge of Dundee",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797333447.593005,
-      "expires_at": 1797419847.593005
-    },
-    {
       "key": "24520106d698767e1ea2052a74cfb7da3d3132629ec4fad322d4be2f6bf33593",
       "title": "Serie A clubs on alert as Hojbjerg release clause revealed",
       "summary": "Fabrizio Romano reports that Marseille midfielder Pierre-Emile Højbjerg has a €1m release clause valid from summer 2027, when his final contract year begins. The 31-year-old has been linked with several Serie A clubs, including Inter, Roma, Juventus and Fiorentina. Any January move would require negotiating a higher fee with Marseille. ⚽",
@@ -1638,6 +1629,24 @@
       "status": "posted",
       "recorded_at": 1797419621.1159885,
       "expires_at": 1797506021.1159885
+    },
+    {
+      "key": "9e9af1d2eacbfb06d61e3752f0889d82703a25c73614e281c45ebf710991b9a3",
+      "title": "Duo likely to leave Manchester United in January transfer window shake-up",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797419930.2292826,
+      "expires_at": 1797506330.2292826
+    },
+    {
+      "key": "d1c8f39266fdc8480ee264df9406fd575dcf843274cb9a57c1b7debff51b688d",
+      "title": "Premier League chief says he is not afraid to make difficult decisions amid pressure on manager",
+      "summary": "Ipswich Town chairman and CEO Mark Ashton said the board will make \"the right decisions at the right time\" amid mounting pressure on manager Gary O'Neil. Ashton told the club's AGM that the owners want a calm, controlled plan rather than knee-jerk reactions, but insisted they are not afraid to make difficult decisions. Ipswich are in the relegation zone with 12 points from 15 games after a 3-0 home defeat to Newcastle. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797419933.8730621,
+      "expires_at": 1797506333.8730621
     }
   ]
 }
