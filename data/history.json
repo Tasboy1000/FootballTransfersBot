@@ -1838,6 +1838,21 @@
       "status": "posted",
       "recorded_at": 1797450734.8519335,
       "expires_at": 1797537134.8519335
+    },
+    {
+      "key": "efccd55491f22541bf1251e24ff00b5f2cedef23abf5c80a4ade4682805f5aad",
+      "title": "Vrancken demands 'top level' as Hearts enter defining four-day spell",
+      "summary": "Hearts head coach Wouter Vrancken has called for his side's best performance of the season in Thursday's must-win Conference League decider against Pafos in Cyprus. Hearts, level on points with Pafos, need victory to reach the knockout phase before facing Scottish Premiership leaders Rangers on Sunday. ⚽",
+      "poll": {
+        "question": "Will Hearts reach the Conference League knockout phase?",
+        "options": [
+          "Yes, they'll beat Pafos",
+          "No, they'll fall short"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797451046.5374281,
+      "expires_at": 1797537446.5374281
     }
   ]
 }
