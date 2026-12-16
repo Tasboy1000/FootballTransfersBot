@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "36c0258a2bcfb4d06a57f413b17a9ee995985f554acb15d07900dc510942d992",
-      "title": "Just in: Arsenal face fresh January interest in defender they would prefer to keep",
-      "summary": "Inter Milan are reportedly considering a January move for Arsenal centre-back Cristhian Mosquera, with a loan including an obligation to buy among the options explored. Arsenal value the 22-year-old at around €40m and would prefer to keep him for the rest of the season. No formal offer has been reported. ⚽",
-      "poll": {
-        "question": "Should Arsenal keep or sell Cristhian Mosquera in January?",
-        "options": [
-          "Keep him",
-          "Sell him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797320373.225136,
-      "expires_at": 1797406773.225136
-    },
-    {
       "key": "f476abf000696e4695dcf5edb8db519acaaefb76955aaec0a122ff4d41251138",
       "title": "Celtic-linked Chiakha could make January move - gossip",
       "summary": "Rosenborg say interest in 20-year-old Algeria striker Amin Chiakha, linked with Celtic, is \"enormous\" and the player has opened the door to a January move. Celtic midfielder Odin Thiago Holm is set to return after a loan at Valerenga in which he started just twice. ⚽",
@@ -1702,6 +1687,15 @@
       "status": "posted",
       "recorded_at": 1797406281.3083668,
       "expires_at": 1797492681.3083668
+    },
+    {
+      "key": "49059360f8343c8302eb3055dae63373033025768296273f02bc33731fd3776b",
+      "title": "Liverpool have edge over Man Utd for transfer to replace failed Arne Slot signing",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797406905.0478501,
+      "expires_at": 1797493305.0478501
     }
   ]
 }
