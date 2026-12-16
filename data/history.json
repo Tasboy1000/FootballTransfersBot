@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "a1197e7f600119bb7c833448397bee141edf4caa1e781d21f65620ef8ccb669d",
-      "title": "What furious Allegri shouted during Amorim’s post-match interview",
-      "summary": "Massimiliano Allegri refused to give a post-match interview to DAZN after Napoli's 1-1 draw with Milan, saying he had waited 16 minutes while Ruben Amorim answered questions. Off-camera shouts heard during Amorim's interview were reported by Italian outlets, with Allegri saying he had won 18 Scudetti and could complain. The draw extended Napoli's winless Serie A run to three games; they sit 10th, 19 points behind leaders Lazio. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797332810.7175097,
-      "expires_at": 1797419210.7175097
-    },
-    {
-      "key": "f667a664ad72406932f777154cef26e4c2e154750aa2c6addae5e441cb0abad2",
-      "title": "'Dundee need a different voice' - Pressley's shock resignation as head coach",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797332829.7364507,
-      "expires_at": 1797419229.7364507
-    },
-    {
       "key": "0bc9a62cdbdac1f370ed0e186553f58f683adfa304b94afea991d7b7c0faca5a",
       "title": "Watch highlights of Pressley's final game in charge of Dundee",
       "summary": "",
@@ -1631,6 +1613,22 @@
       "status": "duplicate",
       "recorded_at": 1797418382.2238786,
       "expires_at": 1797504782.2238786
+    },
+    {
+      "key": "cb2e8a222cfdd3ee07f6a8ada037d8586250dabd956a8903bf6ce9b39d2f7347",
+      "title": "Milan look to Forest striker as Endrick’s agent puts pressure on Real Madrid",
+      "summary": "Milan are monitoring Endrick's situation at Real Madrid, with the Brazilian's agent publicly calling for more playing time after just 171 minutes this season. Real Madrid and coach José Mourinho are reluctant to let the 20-year-old leave in January. Nottingham Forest's Arnaud Kalimuendo has emerged as a concrete alternative, with Milan reportedly exploring a loan with an option to buy. ⚽",
+      "poll": {
+        "question": "Who should Milan sign in January?",
+        "options": [
+          "Endrick",
+          "Arnaud Kalimuendo",
+          "Someone else"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797419310.9927332,
+      "expires_at": 1797505710.9927332
     }
   ]
 }
