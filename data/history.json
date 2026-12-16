@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "98f9078fc464e016a29a1d3b360da7008baf4c1b53128fa95faee051f756f802",
-      "title": "Premier League winner Christian Fuchs lands surprise new job in League One",
-      "summary": "Barnsley have appointed Christian Fuchs as assistant head coach until the end of the season. The former Leicester Premier League title winner joins Daniel Stendel's staff with the Tykes bottom of League One and without a league win since September 2. Fuchs has been out of work since leaving Newport County in June. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797353294.1383188,
-      "expires_at": 1797439694.1383188
-    },
-    {
       "key": "d38a78d3a4763c0b474f8ae286f31d5797285b6768cbc5bf33ff766af5ce583d",
       "title": "Liverpool explore bargain move for 27-year-old rival midfielder ahead of summer window",
       "summary": "Liverpool are reportedly exploring a move for Newcastle midfielder Joe Willock ahead of the 2027 summer window, with the 27-year-old approaching the final months of his contract. Newcastle have yet to decide whether to offer him a new deal, while Besiktas are also interested. No bid or agreement has been reported. ⚽",
@@ -1805,6 +1796,40 @@
       "status": "posted",
       "recorded_at": 1797439541.9381137,
       "expires_at": 1797525941.9381137
+    },
+    {
+      "key": "42db31f621e40fa846bcec9033e73767ece0573742970e9f3092a5801726e703",
+      "title": "All SIX hosts to automatically qualify for 2030 World Cup despite some staging one match",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797439850.593451,
+      "expires_at": 1797526250.593451
+    },
+    {
+      "key": "73bcdee04329296d6a8e0c8218c8000b8801f7741f14bb52df4d76ad2487432e",
+      "title": "Watford owner Pozzo in talks to sell Championship club",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797439852.1223152,
+      "expires_at": 1797526252.1223152
+    },
+    {
+      "key": "88c86069786d758b49fc91562d3e54e458d38923f071da0ff17800b5e54603cc",
+      "title": "Tottenham target 21-year-old forward who is outscoring most of Spain’s top-flight stars",
+      "summary": "Tottenham, Everton and Newcastle are reportedly monitoring Racing Santander striker Yassir Zabiri, who has scored 13 goals in 13 LaLiga starts this season. The 21-year-old is on loan from Rennes, who are said to prefer keeping him in Spain until the end of the campaign. No bid has been reported. ⚽",
+      "poll": {
+        "question": "Which club should sign Yassir Zabiri?",
+        "options": [
+          "Tottenham",
+          "Everton",
+          "Newcastle"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797439855.1970372,
+      "expires_at": 1797526255.1970372
     }
   ]
 }
