@@ -1764,6 +1764,39 @@
       "status": "posted",
       "recorded_at": 1797446390.1799965,
       "expires_at": 1797532790.1799965
+    },
+    {
+      "key": "ef3f04bf9408428e125e5ff7dce591528d547152d9d0094740d46083b271bf68",
+      "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797446698.7793322,
+      "expires_at": 1797533098.7793322
+    },
+    {
+      "key": "e60fb82ec855b68c36d6cc5a1c01acd07725792a0bf7e5ab71aef1022c09cf93",
+      "title": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797446698.7953265,
+      "expires_at": 1797533098.7953265
+    },
+    {
+      "key": "717181f04f2b0b8d5f2e118fec5b403d80e01ac9d62711f726ec89670b24e2a6",
+      "title": "Chelsea close in on £50m signing after agreement in principle with 25-year-old star",
+      "summary": "Chelsea are reportedly close to a deal for Roma midfielder Manu Kone, with the 25-year-old said to have agreed in principle to the move. Chelsea are expected to return with an offer of around £50m plus performance-related bonuses. Roma blocked a move for Kone in the summer, and no deal has been confirmed. ⚽",
+      "poll": {
+        "question": "Would Manu Kone be a good signing for Chelsea?",
+        "options": [
+          "Yes, exactly what they need",
+          "No, midfield isn't the priority"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797446702.916056,
+      "expires_at": 1797533102.916056
     }
   ]
 }
