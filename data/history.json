@@ -1760,6 +1760,24 @@
       "status": "posted",
       "recorded_at": 1797434893.6921904,
       "expires_at": 1797521293.6921904
+    },
+    {
+      "key": "211a9f55297212c9e12bcabacb833fa987f7dd62448e1b7ba51e3b0508282fac",
+      "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797435816.04871,
+      "expires_at": 1797522216.04871
+    },
+    {
+      "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
+      "title": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
+      "summary": "Enzo Maresca says he wants to see more of Rayan Cherki after the Frenchman scored and provided three assists in Manchester City's 5-0 Carabao Cup quarter-final win over 10-man Bradford City. Cherki had been dropped for the Arsenal match over his training attitude, and Maresca said the decision was about respecting the whole squad. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797435819.8735182,
+      "expires_at": 1797522219.8735182
     }
   ]
 }
