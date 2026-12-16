@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "41db4df0c98198f73f3617ea24b005efb530207d617dd7c3ac2bf8e4393e2645",
-      "title": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797331564.300718,
-      "expires_at": 1797417964.300718
-    },
-    {
       "key": "37346cc4d103871e4316e4a5776ecf9ca745167d8ac750a4fad52aa494ca8f59",
       "title": "European football agrees deal to protect player welfare",
       "summary": "Uefa, the European Club Association, European Leagues and Fifpro Europe have agreed a joint resolution on player welfare for men's professional football. It sets out at least one rest day per week and a change from a 72-hour rest period to two full days between matches, including across different competitions. The bodies will now develop detailed standards on workload.",
@@ -1640,6 +1631,24 @@
       "status": "posted",
       "recorded_at": 1797417455.828318,
       "expires_at": 1797503855.828318
+    },
+    {
+      "key": "5a7a927d803cfba00e12eae04068a0595ccc7a34d0acd87dbda27dc81e7bdfd0",
+      "title": "Official: Arsenal confirm another star has followed Declan Rice in signing a new contract",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797418072.0021331,
+      "expires_at": 1797504472.0021331
+    },
+    {
+      "key": "4fc6dc610b8110b19090d86674f02f0a5f9c9fb4e51125867616e28122b7c0bf",
+      "title": "Official: Prashant Gupta is the new Cagliari President",
+      "summary": "Cagliari have appointed a new board of directors, with Prashant Gupta named president and Maurizio Fiori vice-president. Tommaso Giulini steps down after 12 years as president but remains on the club's board. The change follows the completion of the ownership transition, with the investor group led by Gupta and Fiori now holding the entire share capital of Cagliari Calcio. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797418075.6706412,
+      "expires_at": 1797504475.6706412
     }
   ]
 }
