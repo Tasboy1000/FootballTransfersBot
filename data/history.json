@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e9a8d4c69d0a263aa8fa21d695fc85c309d900f8aaf93c04886a797943177602",
-      "title": "Howard Webb explains why Viktor Gyokeres handball error was made as VAR audio released",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797362929.8239017,
-      "expires_at": 1797449329.8239017
-    },
-    {
       "key": "0cdeed6e71b78a548e959b1eed4f561c4a1d7f48b5bb1d2b7fcc6005e9622c01",
       "title": "Balde agent Mendes on Barcelona exit as Milan, Juventus and Roma circle",
       "summary": "Jorge Mendes has said Alejandro Balde's future depends on Barcelona, with Milan, Juventus and Roma monitoring the left-back ahead of January. The 23-year-old has fallen behind Gerard Martín and is yet to start a La Liga game this season. Balde, under contract until June 2028, is said to want regular playing time.",
@@ -1831,6 +1822,22 @@
       "status": "posted",
       "recorded_at": 1797448570.7578506,
       "expires_at": 1797534970.7578506
+    },
+    {
+      "key": "d82be6969afb1293596c349b40d4ee041b4ada46ea53f65b9950899f62d10a06",
+      "title": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
+      "summary": "Matheus Cunha has admitted Manchester United's squad are doubting themselves amid the club's poor start to the season, saying the criticism has seeped into the dressing room. The forward, who missed the defeat to Crystal Palace, insists United can still beat league leaders Arsenal this weekend. United sit 19th and are level on points with bottom club Crystal Palace. ⚽",
+      "poll": {
+        "question": "Can Manchester United beat Arsenal this weekend?",
+        "options": [
+          "Yes, United will win",
+          "No, Arsenal will win",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797449498.7866998,
+      "expires_at": 1797535898.7866998
     }
   ]
 }
