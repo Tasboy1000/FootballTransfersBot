@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
-      "title": "Transfer Centre LIVE! Nusa, Stones, Man Utd latest ahead of January window",
-      "summary": "Rangers are two points clear at the top of the Scottish Premiership after beating Hibernian in Sunday's Premier Sports Cup final, extending their unbeaten run to 18 matches. Former Celtic defender Charlie Mulgrew says Rangers' form under Derek McInnes \"feels a wee bit different\" and expects Celtic to back manager Martin O'Neill in January. ⚽",
-      "poll": {
-        "question": "Who will win the Scottish Premiership title?",
-        "options": [
-          "Rangers",
-          "Celtic"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797324728.9086614,
-      "expires_at": 1797411128.9086614
-    },
-    {
       "key": "5edd2e46c33e195a843a754b0f01e070318be752bb01026f6b012c048431ba80",
       "title": "Wayne Rooney rips into Man United ‘babies’ and tells Bruno Fernandes and three others to quit",
       "summary": "Wayne Rooney has called on Bruno Fernandes, Marcus Rashford, Harry Maguire and Luke Shaw to leave Manchester United, saying they are no longer good enough for the club. In a podcast appearance, the former United captain described the squad as \"big babies\" who fail to take responsibility and are \"an absolute embarrassment\" this season. He also questioned whether the club's newer signings can lift United back to where they want to be. ⚽",
@@ -1671,6 +1656,15 @@
       "status": "duplicate",
       "recorded_at": 1797410936.0834785,
       "expires_at": 1797497336.0834785
+    },
+    {
+      "key": "940355f1b9901c618d264ce6b17ba2774420076ff84736545b2ef5e37ad3e234",
+      "title": "Leeds latest: Where will Daniel Farke's side finish this season? Have your say!",
+      "summary": "Leeds manager Daniel Farke says Jayden Bogle's suspension was keenly felt in the 2-0 defeat at Manchester City and the right-back is set to return against Ipswich. Gabriel Gudmundsson is a doubt with a back problem, while Dan James is ruled out after suffering a hamstring injury.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797411259.152093,
+      "expires_at": 1797497659.152093
     }
   ]
 }
