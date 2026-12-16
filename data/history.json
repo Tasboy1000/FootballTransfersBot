@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "43d64f352573f282d1a075fa5de41016d46c130d4a992bbd4ec7d67f37fcb877",
-      "title": "Scottish Premiership manager steps down with immediate effect",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797334376.167971,
-      "expires_at": 1797420776.167971
-    },
-    {
-      "key": "ef8302c8f21efbb4430bb812673e9411b1aacb751b9c3f17267c6181bcff4d2e",
-      "title": "Six Man United transfer targets ranked as only one gets unanimous verdict",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797334378.640604,
-      "expires_at": 1797420778.640604
-    },
-    {
-      "key": "8938c2c2279aa0d11436cc8ae4bbf6f679ffc06dd95c87a55cdeefe1a7702261",
-      "title": "David Squires on … a football journeyman serving up a Christmas classic",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797334379.7106388,
-      "expires_at": 1797420779.7106388
-    },
-    {
       "key": "e6f73dedfe020ad2234ac0469d88f3cb297e1e40029338865f143543fa44486c",
       "title": "Giovanni van Bronckhorst resigns and gets replaced by ex-Liverpool assistant",
       "summary": "Giovanni van Bronckhorst has stepped down as Feyenoord head coach with immediate effect, saying he is leaving in the club's best interests. Assistant Sipke Hulshoff will take charge for at least the next two matches before the winter break. Feyenoord are sixth in the Eredivisie and winless in their last 11 matches after losing 6-5 to Groningen. ⚽",
@@ -1656,6 +1629,21 @@
       "status": "non_news",
       "recorded_at": 1797420242.9570365,
       "expires_at": 1797506642.9570365
+    },
+    {
+      "key": "c1104b4f9f77d305f04e8d724c5fbb1795b022fdfcd8211ffe0416dd18d158ad",
+      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "summary": "Senior figures at Premier League clubs are frustrated that Manchester City can trade in the January window despite being found guilty of serious financial rule breaches. An independent commission found City used \"sham contracts\" to inflate finances by more than £900m, but no sanctions hearing has taken place while the club's appeal is ongoing. City are reportedly looking at full-back and back-up striker options, and could listen to offers for Rayan Ait-Nouri. ⚽",
+      "poll": {
+        "question": "Should Man City be allowed to sign players in January?",
+        "options": [
+          "Yes, until sanctions are decided",
+          "No, freeze transfers now"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797420863.6975093,
+      "expires_at": 1797507263.6975093
     }
   ]
 }
