@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
-      "title": "Arsenal latest: Gunners intensifying Nusa interest - Transfer Talk Podcast",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797355466.3493292,
-      "expires_at": 1797441866.3493292
-    },
-    {
-      "key": "6730c786642ae0d7a39f9c644ce4c7401182ac9e39bc63dac429b6ae0e999298",
-      "title": "Report: Roma’s Malen eyed by Barcelona",
-      "summary": "Barcelona have reportedly added Roma striker Donyell Malen to their list of summer targets, according to Calciomercato citing Fichajes. Malen leads the Serie A scoring charts with 14 goals in 14 league games and has 19 goals in 20 matches across all competitions. Roma have no desire to sell, though a large offer could change their stance. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797355470.1538606,
-      "expires_at": 1797441870.1538606
-    },
-    {
       "key": "0fd1a09420899d8360e74e601c1c67aea8d6f1d6f5275cfc34494ed038a9b1af",
       "title": "Galli on Fiorentina’s Croci: “Only 50% of his potential”",
       "summary": "Italy Under-17 head of delegation Giovanni Galli says Fiorentina forward Federico Croci showed only half his potential at the U17 World Cup, despite winning the Golden Ball with five goals. Galli also praised Inter goalkeeper Carlo Galliera, who won the Golden Glove after conceding just three goals in eight games. ⚽",
@@ -1824,6 +1806,31 @@
       "status": "duplicate",
       "recorded_at": 1797441719.25766,
       "expires_at": 1797528119.25766
+    },
+    {
+      "key": "073c9c73e1bb2cb625b06d4e62e7034ce4e040f3fcbe43830bc2623ca00ca509",
+      "title": "Arsenal agree deal to appoint Cushing as manager",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797442028.5087929,
+      "expires_at": 1797528428.5087929
+    },
+    {
+      "key": "cc7279143c167d111523b0a260587430121c07004be956d50c193edacbbfcbbf",
+      "title": "Iraola confirms Chiesa’s out-of-favour status at Liverpool: ‘Don’t give up’",
+      "summary": "Liverpool manager Andoni Iraola has confirmed Federico Chiesa remains out of favour, saying he is currently selecting academy forward Lewis Koumas ahead of the Italian. Iraola said Chiesa has been available for a while but urged him not to give up, noting an opportunity could still come. Chiesa is not on Liverpool's UEFA squad list and has played just two minutes in the Premier League this season. ⚽",
+      "poll": {
+        "question": "What should Liverpool do with Federico Chiesa in January?",
+        "options": [
+          "Keep him as squad depth",
+          "Loan him out",
+          "Sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797442033.332812,
+      "expires_at": 1797528433.332812
     }
   ]
 }
