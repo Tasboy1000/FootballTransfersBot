@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2af975e65d410d2f0ceee5a6e50cfc868360859c2c922a97b1542d5e1537e30f",
-      "title": "Scaroni: Krösche ‘another step’ forward for Milan, Italy national team ‘top of the list’ for Galliani,",
-      "summary": "Milan president Paolo Scaroni has welcomed Markus Krösche's appointment to the club's board of directors, saying the new CEO of Football brings strong expertise and a proven track record. Scaroni also backed new FIGC president Adriano Galliani, saying the Italy national team must be the top priority alongside youth development. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797343977.7680492,
-      "expires_at": 1797430377.7680492
-    },
-    {
       "key": "fb5fc5ac6e13ccda545a932ab49cb23f61ff57f8d9a1b6e24cf28a8f43b8c1f8",
       "title": "Could Man City face criminal investigation? Financial expert reveals possible tax offences",
       "summary": "Tax expert Dan Neidle has claimed Manchester City may have failed to pay an estimated £47m-£58m in tax across eight seasons, suggesting HMRC could open a criminal investigation. Neidle said the Premier League commission's findings of dishonesty and false accounts raise serious questions, though no criminal findings have been made. City's appeal against the commission's verdict is under way. ⚽",
@@ -1701,6 +1692,22 @@
       "status": "posted",
       "recorded_at": 1797430205.3901575,
       "expires_at": 1797516605.3901575
+    },
+    {
+      "key": "71b15caa153d43a160c3306cc72274c1b08b44699a5c6c04c6270cdf6bb00315",
+      "title": "EFL club reach takeover agreement with consortium that could end owner’s controversial reign",
+      "summary": "Watford are in advanced negotiations with a Japanese consortium over a takeover, with an agreement in principle reached to sell the club. Owner Gino Pozzo, in charge since 2012, is understood to be receptive to a sale and has met the buyers' valuation. Watford sit 22nd in the Championship, just inside the relegation zone. ⚽",
+      "poll": {
+        "question": "Is a takeover good news for Watford?",
+        "options": [
+          "Yes, time for change",
+          "No, better the devil you know",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797430520.3917463,
+      "expires_at": 1797516920.3917463
     }
   ]
 }
