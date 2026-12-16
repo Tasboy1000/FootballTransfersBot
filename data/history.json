@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "eec95ab2b5a0f0b5bdf61c3be60cd0e3d5742574fcac9be3d78e3224fc174136",
-      "title": "Juventus & Italy legend Chiellini on FIGC: ‘I saw a lot of ugly things’",
-      "summary": "Giorgio Chiellini says he witnessed \"a lot of ugly things\" during the FIGC's turbulent last six months after missing out on a federal council seat on a tie-break to Lazio president Claudio Lotito. The Juventus chief club affairs officer said he hopes Italian football returns to talking about football, calling for more altruism and less selfishness. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797369769.2195513,
-      "expires_at": 1797456169.2195513
-    },
-    {
       "key": "b21010bbcdae132a9c7237a13c20c9129d6884113913cc85e7fb7a1887ca9607",
       "title": "'What a goal!' - Cherki scores stunner to move Man City out of sight",
       "summary": "Rayan Cherki scored a stunning goal as Manchester City moved out of sight against Bradford City in their Carabao Cup quarter-final. City had already led through Nico O'Reilly's early strike and Rico Lewis's finish, with Bradford reduced to 10 men after seven minutes. ⚽",
@@ -1781,6 +1772,21 @@
       "status": "posted",
       "recorded_at": 1797455384.5908272,
       "expires_at": 1797541784.5908272
+    },
+    {
+      "key": "a374dde945f64933d624d0fcf15976f749fb59017648353116e1e3d139e1a83b",
+      "title": "Ronaldo reaches 990 career goals in Al Nassr win – or is it 991?",
+      "summary": "Cristiano Ronaldo scored twice in Al Nassr's 4-2 win over Al Fayha, taking his career tally to 990 goals according to Opta data, though other sources put it at 991. The discrepancy stems from an October 23 match against Al Faisaly, where Opta credited an own goal rather than a Ronaldo header. Al Nassr, managed by Ange Postecoglou, top the Saudi Pro League. ⚽",
+      "poll": {
+        "question": "Was the disputed goal against Al Faisaly Ronaldo's?",
+        "options": [
+          "Yes, it was his goal",
+          "No, it was an own goal"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797456311.683739,
+      "expires_at": 1797542711.683739
     }
   ]
 }
