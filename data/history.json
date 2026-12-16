@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c7fbee70db4afebff18aa7ec9c72d135a7233062e5957f438b3095d5119b5af3",
-      "title": "Man United target 25-year-old Europa League standout as January defensive plans take shape",
-      "summary": "Manchester United are reportedly considering a January move for Viktoria Plzen defender Amar Memic, with Everton also interested. The 25-year-old Bosnia and Herzegovina international has four goals and six assists in 26 appearances this season and has impressed in the Europa League. Plzen are said to be prepared to sell for around £10m, though no bid has been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797357652.8410063,
-      "expires_at": 1797444052.8410063
-    },
-    {
       "key": "a24682f0664533c5c8c17f580c243725e4c008fd79220904478e64075ff1806e",
       "title": "Milan satisfied with Hutchinson: How much Nottingham Forest could earn from sale",
       "summary": "Milan are reportedly pleased with Omari Hutchinson's performances and the winger is keen to stay at San Siro beyond his season-long loan from Nottingham Forest. Milan hold an option to buy valued at around €42m and will not make a final decision until the spring. If the move is completed, Forest would receive around €46m in total for the 23-year-old. ⚽",
@@ -1797,6 +1788,15 @@
       "status": "posted",
       "recorded_at": 1797443912.9436462,
       "expires_at": 1797530312.9436462
+    },
+    {
+      "key": "10444694284c7e28996547101e33618343c77cec469d4c183d0d2f4418f7cb92",
+      "title": "Man United target £30m-rated wide player as Bayern Munich enter the picture",
+      "summary": "Manchester United are reportedly ready to explore a January move for Barcelona left-back Alejandro Balde, who has made just 132 minutes of La Liga appearances this season without starting a league game. Barcelona are not actively looking to sell, but Bayern Munich and several Serie A clubs are also monitoring the 23-year-old. United were previously told Barcelona wanted around £30m for Balde.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797444222.865592,
+      "expires_at": 1797530622.865592
     }
   ]
 }
