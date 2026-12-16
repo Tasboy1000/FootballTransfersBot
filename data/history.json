@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "37346cc4d103871e4316e4a5776ecf9ca745167d8ac750a4fad52aa494ca8f59",
-      "title": "European football agrees deal to protect player welfare",
-      "summary": "Uefa, the European Club Association, European Leagues and Fifpro Europe have agreed a joint resolution on player welfare for men's professional football. It sets out at least one rest day per week and a change from a 72-hour rest period to two full days between matches, including across different competitions. The bodies will now develop detailed standards on workload.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797331876.9894938,
-      "expires_at": 1797418276.9894938
-    },
-    {
       "key": "5a461736697c544d8649a90c20e23aabb665ed7fb9c71098b1f9293d8e083f07",
       "title": "Sports Bar masks and phrases explained as Jamie O’Hara and Jason Cundy go viral",
       "summary": "",
@@ -1649,6 +1640,15 @@
       "status": "posted",
       "recorded_at": 1797418075.6706412,
       "expires_at": 1797504475.6706412
+    },
+    {
+      "key": "8f03769588f0001db012cb094ca47afb382511112e7fcca2cbeb4a508b927cdf",
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797418382.2238786,
+      "expires_at": 1797504782.2238786
     }
   ]
 }
