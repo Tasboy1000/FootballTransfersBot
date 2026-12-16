@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "2244a37bb2c881c8e63228855a2ec17a4bc0bc1e301b70fa817e03b2c8cd4e98",
-      "title": "Lionel Messi makes MLS history with feat David Beckham and Zlatan Ibrahimovic never got close to",
-      "summary": "Lionel Messi has been named MLS Most Valuable Player for a third successive season, becoming the first player to win the award three times. The Inter Miami forward claimed 79.11 per cent of the vote after scoring 26 goals and providing 17 assists in the 2026 season. ⚽",
-      "poll": {
-        "question": "Is Messi the greatest MLS signing ever?",
-        "options": [
-          "Yes, clearly",
-          "No, Beckham was bigger",
-          "Too early to say"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797365407.8320966,
-      "expires_at": 1797451807.8320966
-    },
-    {
       "key": "e037b8e2790d308409327a41309a345e5553328970699df821aa4cd3c1f1e9fc",
       "title": "Lazio look to accelerate Frattesi buyout from Inter",
       "summary": "Lazio are reportedly looking to bring forward the permanent signing of Davide Frattesi from Inter during the January window rather than wait until the 30 June deadline. The midfielder has scored five goals in 16 games for Gennaro Gattuso's unbeaten side. Inter are said to consider the deal closed and would welcome the cash injection. ⚽",
@@ -1862,6 +1846,15 @@
       "status": "posted",
       "recorded_at": 1797451666.138182,
       "expires_at": 1797538066.138182
+    },
+    {
+      "key": "5289eb8d99e3b33b29e02f12799a75b5f468b66b19be57dfc5fd290a35bf18ce",
+      "title": "Argentina among three nations handed automatic 2030 World Cup spot despite hosting just one game",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797451976.669685,
+      "expires_at": 1797538376.669685
     }
   ]
 }
