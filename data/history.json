@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
-      "title": "Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final",
-      "summary": "Sunderland head coach Regis Le Bris says Granit Xhaka, Enzo Le Fee, Brian Brobbey, Habib Diarra and Dan Ballard will miss Thursday's Europa League match against AC Milan. Le Bris hopes some of the injured players could return for Sunday's Premier League game against Nottingham Forest. Sunderland are 13th in the Europa League table, two points outside the automatic qualification places. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797373810.3838384,
-      "expires_at": 1797460210.3838384
-    },
-    {
       "key": "68136e1c0b97c24062dad932e5c9d221f1f1a964f06c01437e18b48cd4d94b06",
       "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
       "summary": "",
@@ -1861,6 +1852,15 @@
       "status": "duplicate",
       "recorded_at": 1797460040.1909952,
       "expires_at": 1797546440.1909952
+    },
+    {
+      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
+      "title": "Liverpool latest: 'Nyoni could be Reds' No 6 for next decade'",
+      "summary": "Cody Gakpo says Liverpool's Carabao Cup quarter-final against Bournemouth matters because winning a trophy would give the club's many new players a taste of success. Liverpool have signed 10 players permanently since their 2025 Premier League title, with academy graduates Trey Nyoni, Rio Ngumoha and Lewis Koumas also promoted. Gakpo believes the team's ceiling is high as they continue to gel. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797460353.1687372,
+      "expires_at": 1797546753.1687372
     }
   ]
 }
