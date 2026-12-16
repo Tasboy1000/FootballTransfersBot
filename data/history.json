@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8a2996ec46cdd13776bb665be5441b5fb91c799f48f9c1cc4e5a253be1cf6217",
-      "title": "Italian newspapers slam Spalletti after Juventus’ ‘inexplicable’ loss to Monza",
-      "summary": "Italian sports newspapers have criticised Luciano Spalletti after Juventus' 2-1 home defeat to Monza, calling it an \"inexplicable\" and \"resounding step back.\" Gazzetta dello Sport and Corriere dello Sport both rated Spalletti 4.5/10, while Tuttosport questioned why the team still has not grown mentally. The loss leaves Juventus 15 points behind leaders Lazio and ten off the top four. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797326902.6974096,
-      "expires_at": 1797413302.6974096
-    },
-    {
       "key": "7c12c81d3177b3e7079aed3c97e74bb1bf0b55283d7e50cb2fb0083c6508940e",
       "title": "Galliani has already made his stance on Maldini clear after FIGC election victory",
       "summary": "New FIGC president Adriano Galliani says he has \"never thought about\" Paolo Maldini as a candidate to become Italy's technical director. Claudio Ranieri is set to resign from the role, and Galliani has confirmed his trust in coach Roberto Mancini. ⚽",
@@ -1641,6 +1632,15 @@
       "status": "non_news",
       "recorded_at": 1797412806.3748057,
       "expires_at": 1797499206.3748057
+    },
+    {
+      "key": "f6661f398bc66cff48cf852d1d593c08dc4d48e8868db0ade28204a3e2994c52",
+      "title": "Coppa Italia: Napoli vs. Fiorentina – probable line-ups, where to watch on TV",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797413423.0810325,
+      "expires_at": 1797499823.0810325
     }
   ]
 }
