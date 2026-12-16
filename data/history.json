@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "a484a98416ca9ff3b133f3e744fb8f8cf9aa7595af9c30cc378a7e4a35e8cefe",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797317566.393904,
-      "expires_at": 1797403966.393904
-    },
-    {
-      "key": "d2ea4c51b110344dbc525770b6cf65effdb94226ed8753b5dd7c2eb8b73bb0e0",
-      "title": "'Brain team & the professor' - how Hull City are defying the odds",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797317566.4109468,
-      "expires_at": 1797403966.4109468
-    },
-    {
       "key": "eaf0224dc711dc773beb515cf873d6b1229b161a4adcf22593747e1488b38280",
       "title": "talkSPORT tips – Best football bets and expert advice for Tuesday 15 December",
       "summary": "",
@@ -1697,6 +1679,21 @@
       "status": "posted",
       "recorded_at": 1797402193.432876,
       "expires_at": 1797488593.432876
+    },
+    {
+      "key": "58756d2d496ce18d1caecafe007ee7259d077a9f9f0d1ce73ebcf95973239acb",
+      "title": "Club-record fee needed for Arsenal to land their top January transfer target",
+      "summary": "Arsenal would reportedly need to pay as much as £108m to sign RB Leipzig winger Antonio Nusa in January, which would break their £105m club record for Declan Rice. Nusa, 21, is said to be Arsenal's top target for the left-hand side after strong Bundesliga form. Leipzig are reported to be insisting on a record fee, and no agreement has been reached. ⚽",
+      "poll": {
+        "question": "Should Arsenal pay a club-record £108m for Antonio Nusa?",
+        "options": [
+          "Yes, pay up",
+          "No, too expensive"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797404085.03889,
+      "expires_at": 1797490485.03889
     }
   ]
 }
