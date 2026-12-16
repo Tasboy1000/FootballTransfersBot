@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c88fa5b05466772e563161b103d614784718925ddfab3dc8c445377b62739630",
-      "title": "‘Considering all options’: Agent speaks as Man United enquire about 24-year-old midfielder",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797315086.4547403,
-      "expires_at": 1797401486.4547403
-    },
-    {
       "key": "f9196c25aa92b6c3415d3a2a1c87c0a528ff5ede0957c3f5a14df07719fd0dd8",
       "title": "Report: Haaland’s camp prepares for possible Man City departure next summer",
       "summary": "Erling Haaland's representatives are reportedly preparing for a possible Manchester City exit in summer 2027 and have contacted Real Madrid and Barcelona, according to Spanish journalist Jorge C. Picon. The report says no decision has been made, no bid has been submitted and City have not agreed to sell. Haaland signed a contract extension in January 2025 running to 2034. ⚽",
@@ -1716,6 +1707,15 @@
       "status": "posted",
       "recorded_at": 1797401262.692943,
       "expires_at": 1797487662.692943
+    },
+    {
+      "key": "517718add9410b017e659c9a9c5c66221d240f3a2ad423151be4a46173ce7386",
+      "title": "Inside Prince William’s Aston Villa obsession from analysing tactics to superstitions",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797401571.968231,
+      "expires_at": 1797487971.968231
     }
   ]
 }
