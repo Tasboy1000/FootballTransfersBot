@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "63ee4168f3104840c6773b560ac93d2e4335c4ebe07a28c5ea2ca19a362588c0",
-      "title": "POLL: Is Prince William right - are Premier League spending rules unfair?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797371629.3422027,
-      "expires_at": 1797458029.3422027
-    },
-    {
-      "key": "31f5d4a340bbd4abc2c9051d822192059bfe96ea72a758628cad70276b0951ac",
-      "title": "Chelsea and Man Utd monitor Quansah",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797371630.7063591,
-      "expires_at": 1797458030.7063591
-    },
-    {
       "key": "ee3ac437e95c856d94256137517e8cd7079908a1514fd695fa7a145835a83750",
       "title": "Tottenham offered €100m Champions League striker as Ivan Toney move considered",
       "summary": "Tottenham have been offered the chance to sign Porto striker Samu Aghehowa, with his representatives approaching Spurs over a possible January move. Porto's stance is unclear, and the 22-year-old has a €100m release clause. Spurs are also considering Ivan Toney, Vangelis Pavlidis and Igor Matanovic as they seek attacking reinforcements. ⚽",
@@ -1802,6 +1784,22 @@
       "status": "posted",
       "recorded_at": 1797457861.7563374,
       "expires_at": 1797544261.7563374
+    },
+    {
+      "key": "75db7da44a2aec66d307b5b247ad0f8536a91af59ee2451834ade0ed6530b765",
+      "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
+      "summary": "Quinten Timber scored his first Crystal Palace goal as Thomas Frank's side beat Sunderland 1-0 at Selhurst Park to reach the Carabao Cup semi-finals. Eddie Nketiah set up the winner three minutes before half-time, and Palace held on for a second straight win ahead of Sunday's Premier League meeting with Sunderland. ⚽",
+      "poll": {
+        "question": "Who will win Sunday's Premier League meeting between Sunderland and Crystal Palace?",
+        "options": [
+          "Sunderland",
+          "Crystal Palace",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797458172.2464721,
+      "expires_at": 1797544572.2464721
     }
   ]
 }
