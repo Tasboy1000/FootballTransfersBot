@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
-      "title": "Liverpool latest: Van Dijk and Gravenberch not ready to return vs Bournemouth",
-      "summary": "Liverpool are without Virgil van Dijk and Ryan Gravenberch for their match against Bournemouth, with both not yet ready to return. Steven Gerrard said Liverpool lack enough \"killers\" in attack to mount a title charge, citing injuries to Hugo Ekitike and Conor Bradley and Alexis Mac Allister's suspension. Liverpool sit fourth, eight points behind leaders Arsenal after one win in their past four league games. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797343046.8761542,
-      "expires_at": 1797429446.8761542
-    },
-    {
       "key": "400b2bded14cc4ce11343d286db30053ecef58214009c6c3440a4643ae8f8ae1",
       "title": "Man Utd identify two flops to sell in January in order to sign new striker",
       "summary": "Manchester United could look to sell Joshua Zirkzee and Ayden Heaven in January to raise funds for reinforcements, with the club 19th in the Premier League. Pochettino wants a striker, left-back and centre-back, and United have reportedly spoken to Victor Osimhen's representatives. Zirkzee is currently the only senior specialist striker available with Benjamin Sesko injured. ⚽",
@@ -1702,6 +1693,24 @@
       "status": "posted",
       "recorded_at": 1797429268.8258622,
       "expires_at": 1797515668.8258622
+    },
+    {
+      "key": "5e63b132db6db5f54219c4459203e011d41250eeecc5734d1a9bbc94d3ee7252",
+      "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797429576.579568,
+      "expires_at": 1797515976.579568
+    },
+    {
+      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
+      "title": "Man Utd latest: Rooney and O'Hara call for clear-out - who should go? Have your say!",
+      "summary": "David Ornstein says Wayne Rooney's criticism of Manchester United stems from frustration at the club's decline. Rooney has called for a clear-out of players including Harry Maguire, Luke Shaw, Matheus Cunha, Marcus Rashford, Bruno Fernandes and Bryan Mbeumo. Ornstein said such a root-and-branch overhaul may be needed. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797429579.887709,
+      "expires_at": 1797515979.887709
     }
   ]
 }
