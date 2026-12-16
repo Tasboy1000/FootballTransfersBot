@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "92b5e2f139c7e083f32b48c68f091b3206c917dfea02416ce9d78fb95d5f459b",
-      "title": "When is the Carabao Cup semi-final draw? Date, start time, ball numbers and how to watch",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797364780.9430966,
-      "expires_at": 1797451180.9430966
-    },
-    {
       "key": "2244a37bb2c881c8e63228855a2ec17a4bc0bc1e301b70fa817e03b2c8cd4e98",
       "title": "Lionel Messi makes MLS history with feat David Beckham and Zlatan Ibrahimovic never got close to",
       "summary": "Lionel Messi has been named MLS Most Valuable Player for a third successive season, becoming the first player to win the award three times. The Inter Miami forward claimed 79.11 per cent of the vote after scoring 26 goals and providing 17 assists in the 2026 season. ⚽",
@@ -1853,6 +1844,15 @@
       "status": "posted",
       "recorded_at": 1797451046.5374281,
       "expires_at": 1797537446.5374281
+    },
+    {
+      "key": "07e4f65bc8e179f36fd7360a83709357b70216fb4ffe21dfdfbfb9f36b61c513",
+      "title": "Vanoli: ‘Fiorentina could have path to Europe’ via Coppa Italia",
+      "summary": "Fiorentina coach Paolo Vanoli says the Coppa Italia is important to the club and that a run in the competition could lead to European qualification. He also said 19-year-old Franco Mastantuono, who missed a penalty against Parma, needs to be protected from extra pressure. Fiorentina face Napoli in the round of 16, with the tie decided by penalties if level after 90 minutes. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797451357.0236783,
+      "expires_at": 1797537757.0236783
     }
   ]
 }
