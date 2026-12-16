@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "5a3c6e4d4e2feddd0253dae3f206265f6653a360f80f56e49ea780e4de67649a",
-      "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semi-finals",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797373497.1304033,
-      "expires_at": 1797459897.1304033
-    },
-    {
-      "key": "7d4c338f22ee0a5f5086477a06c3e44bc0750d06245f60b8c9a9a9b146319264",
-      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
-      "summary": "West Ham co-owner David Sullivan faces fresh sexual misconduct allegations, with 12 more women accusing him of abuse or predatory behaviour in a BBC and Times investigation. Sullivan, who stood down as joint chairman earlier this year after earlier claims, denies all the allegations and is suing the BBC for libel. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797373499.3528497,
-      "expires_at": 1797459899.3528497
-    },
-    {
       "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
       "title": "Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final",
       "summary": "Sunderland head coach Regis Le Bris says Granit Xhaka, Enzo Le Fee, Brian Brobbey, Habib Diarra and Dan Ballard will miss Thursday's Europa League match against AC Milan. Le Bris hopes some of the injured players could return for Sunday's Premier League game against Nottingham Forest. Sunderland are 13th in the Europa League table, two points outside the automatic qualification places. ⚽",
@@ -1843,6 +1825,42 @@
       "status": "non_news",
       "recorded_at": 1797459727.635192,
       "expires_at": 1797546127.635192
+    },
+    {
+      "key": "7ad8ec7f235cb1ca45af0c771dd0662e0efb7247ad139fb44900dfb0ee119062",
+      "title": "Video: McTominay and Viery sent off for violent brawl",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797460038.8174946,
+      "expires_at": 1797546438.8174946
+    },
+    {
+      "key": "0f866e63a1f1febdf4cbf774e43f23aa31e64013b4bddec00327581f67139942",
+      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797460038.836341,
+      "expires_at": 1797546438.836341
+    },
+    {
+      "key": "93587086efb3b0658b8d2d50d7925b264ea643de86da3330add90551b86aaedd",
+      "title": "Russo nets hat-trick as Arsenal secure spot in WCL knockout play-offs",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797460038.851764,
+      "expires_at": 1797546438.851764
+    },
+    {
+      "key": "43c3296c82af77a82bb71a135a2c5ef736223dde652a02a15c22ad1f0ec27504",
+      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797460040.1909952,
+      "expires_at": 1797546440.1909952
     }
   ]
 }
