@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "dc541ef6e1bab3e8a3e665002ae065ba8aa10a1c23b059d0ae7839cbb540e242",
-      "title": "Liverpool target 23-year-old La Liga star after renewed talks with influential agent",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797364167.1699996,
-      "expires_at": 1797450567.1699996
-    },
-    {
       "key": "92b5e2f139c7e083f32b48c68f091b3206c917dfea02416ce9d78fb95d5f459b",
       "title": "When is the Carabao Cup semi-final draw? Date, start time, ball numbers and how to watch",
       "summary": "",
@@ -1838,6 +1829,15 @@
       "status": "posted",
       "recorded_at": 1797449810.247859,
       "expires_at": 1797536210.247859
+    },
+    {
+      "key": "3b75b3acb1e13663708a8129234b2cd4e44efa93f57421833d31afb4b59658c9",
+      "title": "Manna: ‘Napoli not happy and Allegri knows he needs results’",
+      "summary": "Napoli director Giovanni Manna says the club is not happy with its recent form and that Massimiliano Allegri knows he needs results, starting with Wednesday's Coppa Italia tie against Fiorentina. Manna downplayed reports of tension between Allegri and president Aurelio De Laurentiis, saying the pair had already spoken and the phone call was a media issue. Napoli have won only two of their last nine competitive matches. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797450734.8519335,
+      "expires_at": 1797537134.8519335
     }
   ]
 }
