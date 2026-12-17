@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "48ec091172539667853011ac3ef21bb182782f3f6bdfa701a486a32e9d238da4",
-      "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797420242.049458,
-      "expires_at": 1797506642.049458
-    },
-    {
-      "key": "d2ad26f4cd9bc81f7d9fc1d54c205c45d593f19e423e5aaf02531cae46df5ad5",
-      "title": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797420242.9570365,
-      "expires_at": 1797506642.9570365
-    },
-    {
       "key": "c1104b4f9f77d305f04e8d724c5fbb1795b022fdfcd8211ffe0416dd18d158ad",
       "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
       "summary": "Senior figures at Premier League clubs are frustrated that Manchester City can trade in the January window despite being found guilty of serious financial rule breaches. An independent commission found City used \"sham contracts\" to inflate finances by more than £900m, but no sanctions hearing has taken place while the club's appeal is ongoing. City are reportedly looking at full-back and back-up striker options, and could listen to offers for Rayan Ait-Nouri. ⚽",
@@ -2012,6 +1994,15 @@
       "status": "posted",
       "recorded_at": 1797506415.7068586,
       "expires_at": 1797592815.7068586
+    },
+    {
+      "key": "6d022b0460c0b43ef258ebfe328689c1496e959c59dbabbfbeb94ce901717909",
+      "title": "Why Manchester United's January transfer window could cripple Mauricio Pochettino's dream",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797506725.494628,
+      "expires_at": 1797593125.494628
     }
   ]
 }
