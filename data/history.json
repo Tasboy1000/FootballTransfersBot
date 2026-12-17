@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f2763b694fba4354bdaca6cfc3766a37dadbdf906bb9c50fc110e691b28762b0",
-      "title": "Elvis quits Dundee: Who could replace him?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797409692.5966978,
-      "expires_at": 1797496092.5966978
-    },
-    {
       "key": "6d0847a749e9207dbe02ae5fef177f5da8d31a8d4f3fb80758d22eb115c0bebc",
       "title": "No win in nine - can O'Neil save big-spending Ipswich?",
       "summary": "Ipswich Town's winless run has extended to nine Premier League games after a 3-0 home defeat to Newcastle, leaving them 18th and a point from safety. Manager Gary O'Neil faces mounting pressure, with fans chanting against him at Portman Road, though the club has no immediate plans to change coach. Ipswich have conceded in 34 successive top-flight games and face Brighton, Brentford, Chelsea and Arsenal next. ⚽",
@@ -1968,6 +1959,21 @@
       "status": "posted",
       "recorded_at": 1797495803.9343894,
       "expires_at": 1797582203.9343894
+    },
+    {
+      "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
+      "title": "Ipswich latest: O'Neil future in doubt ahead of crucial week",
+      "summary": "Ipswich Town slipped into the Premier League relegation zone on goal difference after a 3-0 defeat to Newcastle, conceding three times inside the opening nine minutes. The result extended their winless run to nine games and their run without a clean sheet to 34 top-flight matches. Manager Gary O'Neil admitted his side must defend far better but said he is not thinking about his future. ⚽",
+      "poll": {
+        "question": "Should Ipswich stick with Gary O'Neil?",
+        "options": [
+          "Yes, back him",
+          "No, make a change"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797496114.5888908,
+      "expires_at": 1797582514.5888908
     }
   ]
 }
