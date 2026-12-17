@@ -1,32 +1,6 @@
 {
   "entries": [
     {
-      "key": "5e2b4b817e9bde283a242271da7b980cc46207356f2fa5d7bf70c5cdab7e4bfd",
-      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797458795.1630723,
-      "expires_at": 1797545195.1630723
-    },
-    {
-      "key": "63850860d4628d551d009c0d6196381f44d5d1fa672616b1de99187d4f6c1b2f",
-      "title": "Munoz brace helps Liverpool into Carabao Cup semi-final",
-      "summary": "Liverpool beat Bournemouth 4-2 at Anfield to reach the Carabao Cup semi-finals, with Victor Munoz scoring twice. Academy graduates James McConnell and Trey Nyoni also struck as Andoni Iraola's much-changed side led 4-0 before Bournemouth replied through Bafode Diakite and Amine Adli. ⚽",
-      "poll": {
-        "question": "Who will win the Carabao Cup this season?",
-        "options": [
-          "Liverpool",
-          "Manchester City",
-          "Crystal Palace",
-          "Another club"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797458799.2262852,
-      "expires_at": 1797545199.2262852
-    },
-    {
       "key": "f6aa8c1ad91125f699dac9c404108a3112617118a27fbc8a27b719bf5820e18c",
       "title": "Andoni Iraola's gamble pays off but two problems remain after win over Bournemouth",
       "summary": "",
@@ -1777,6 +1751,15 @@
       "status": "posted",
       "recorded_at": 1797545037.5442188,
       "expires_at": 1797631437.5442188
+    },
+    {
+      "key": "c085738ae99e8fb98412f3f70dc4669ac99ea9bae3714866f489cc838ce87067",
+      "title": "Fabio Carvalho in talks with Brentford’s Premier League rivals",
+      "summary": "Hull City are in talks with Brentford over a January move for attacking midfielder Fabio Carvalho, according to talkSPORT. Carvalho has been limited to substitute appearances this season after returning from a serious knee injury and is pushing for a move. He previously scored nine goals in 20 games on loan at Hull in 2024. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797545354.9110126,
+      "expires_at": 1797631754.9110126
     }
   ]
 }
