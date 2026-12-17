@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "dd0324aeee54d981035480aaf78e34296b68413b1cb4356cce2ad90916e75e02",
-      "title": "Liverpool and Man United scout prolific 22-year-old forward ahead of 2027 transfer battle",
-      "summary": "Liverpool and Manchester United are among several Premier League clubs monitoring Groningen forward Thom van Bergen, with scouts from both watching him score twice and assist in the 6-5 game against Feyenoord. The 22-year-old has 12 goals and four assists in 16 appearances this season. A January move appears unlikely, with Groningen expecting significant interest next summer. ⚽",
-      "poll": {
-        "question": "Which club should sign Thom van Bergen?",
-        "options": [
-          "Liverpool",
-          "Manchester United",
-          "Newcastle",
-          "Brighton"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797447641.1307895,
-      "expires_at": 1797534041.1307895
-    },
-    {
       "key": "209e78a174b45c5fda118f7643935025fc70d16bb9839e9729bd97f83b3a961a",
       "title": "Coppa Italia R16 line-ups: Napoli vs. Fiorentina",
       "summary": "Napoli host Fiorentina in the Coppa Italia round of 16 on Wednesday, with Lorenzo Lucca starting up front and Stanislav Lobotka returning to midfield. Fiorentina field Wilfried Gnonto and Beto in attack. The tie goes straight to penalties if level after 90 minutes, with the winner facing Atalanta or Udinese in the quarter-finals. ⚽",
@@ -1846,6 +1829,15 @@
       "status": "non_news",
       "recorded_at": 1797533841.8739862,
       "expires_at": 1797620241.8739862
+    },
+    {
+      "key": "fb64b54b5af83a4a29b0940c85d9c6bf180ed528c5a989129a9914a23b336198",
+      "title": "Locatelli: ‘I rejected Arsenal and Chelsea, but mistake to snub Arteta’",
+      "summary": "Juventus midfielder Manuel Locatelli has revealed he rejected lucrative offers from Arsenal and Chelsea earlier in his career, saying he was determined to join Juventus at all costs. He admitted it was a mistake not to answer Mikel Arteta's call, adding that Arsenal offered more money than Juventus. Locatelli is currently recovering from knee surgery and is expected back in February or March. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797534158.1574075,
+      "expires_at": 1797620558.1574075
     }
   ]
 }
