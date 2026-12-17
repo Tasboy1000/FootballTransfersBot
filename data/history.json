@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "e4214e33f2d3715465c31c4b4611a9e4249cc2a4933bb0b14cec854dbcf44daf",
-      "title": "De Laurentiis calls Allegri as Napoli coach asks for three January signings",
-      "summary": "Napoli president Aurelio De Laurentiis reportedly called Massimiliano Allegri to reaffirm his backing and discuss January plans. Allegri is said to have requested three or four reinforcements, including a back-up striker for Rasmus Højlund and a central midfielder, with Kevin De Bruyne expected to join PSV. Napoli are reportedly targeting Monza's Gustavo Varela, with Sassuolo's Sebastiano Esposito an alternative. ⚽",
-      "poll": {
-        "question": "Should Napoli keep faith in Allegri?",
-        "options": [
-          "Yes, back him in January",
-          "No, change coach now"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797416835.682297,
-      "expires_at": 1797503235.682297
-    },
-    {
       "key": "580cada9186243ea1bd39c9c64c22923a7f2a021f66912841775b6b69cb19b9a",
       "title": "Jamie Carragher gives Mauricio Pochettino reality check and says Man Utd must change",
       "summary": "Jamie Carragher says Manchester United must stop playing like a top team away from home and start approaching matches like a relegation fight. He criticised Mauricio Pochettino's high defensive line after United's 2-1 defeat at Crystal Palace left them 19th, level on points with the bottom club. Carragher argued that only United's badge and stature are preventing them from being seen as relegation candidates. ⚽",
@@ -2007,6 +1992,15 @@
       "status": "posted",
       "recorded_at": 1797502982.4222867,
       "expires_at": 1797589382.4222867
+    },
+    {
+      "key": "443e6779fa2157ee2c388cfa5fe448ea3e3207abcc353b19f3214f79be49b3bf",
+      "title": "Arsenal could sign three huge names over next two transfer windows, says top journalist",
+      "summary": "Sky Sports reporter Dharmesh Sheth has suggested Arsenal could move for RB Leipzig winger Antonio Nusa in January before targeting Bournemouth pair Alex Scott and Eli Junior Kroupi in the summer. The claims follow Fabrizio Romano's report that Arsenal hold a strong interest in Nusa, though Leipzig are reluctant to sell mid-season. No bids have been reported. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797503292.0688028,
+      "expires_at": 1797589692.0688028
     }
   ]
 }
