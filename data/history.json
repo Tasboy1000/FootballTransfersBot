@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "20b2616e6c3f9a80772720f6c83e4ea1885010375abc501f73f60fbaf1ac8ba1",
-      "title": "Arsenal Women agree deal to appoint Cushing",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797440786.3415987,
-      "expires_at": 1797527186.3415987
-    },
-    {
       "key": "9fc934d7e4e3575ce6fa378c65330525399f8c283894565e99f229b224d6520d",
       "title": "Phil Parkinson makes Wrexham promise and retirement decision after key figure’s departure",
       "summary": "Wrexham manager Phil Parkinson says there is \"so much more to come\" from his side as they sit 14th in the Championship, three points off the final play-off place. Parkinson dismissed retirement speculation after assistant Steve Parkin's departure and the exit of CEO Michael Williamson, saying his hunger still burns deep. ⚽",
@@ -1896,6 +1887,15 @@
       "status": "non_news",
       "recorded_at": 1797526984.4298892,
       "expires_at": 1797613384.4298892
+    },
+    {
+      "key": "5f7a8ca795d69082899032c09c35a18e6bc0a1395196c3e54f79706381016f63",
+      "title": "McTominay and Viery handed 3-match bans for Coppa Italia brawl",
+      "summary": "Scott McTominay and Fiorentina defender Viery have both been handed three-match Coppa Italia bans for their brawl in Napoli's round-of-16 tie. The pair clashed in added time of the 1-1 draw, with McTominay left bleeding from the mouth before both were sent off. Fiorentina won the penalty shoot-out and face Atalanta or Udinese in the quarter-finals. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797527297.677657,
+      "expires_at": 1797613697.677657
     }
   ]
 }
