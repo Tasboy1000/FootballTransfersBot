@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5666ed4237b7e7654837665af6bb2b320fd00c77b26bdd3aba03664e73574de2",
-      "title": "When is the Carabao Cup draw? Date, time and TV channel as semi-final ties decided",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797405934.6810558,
-      "expires_at": 1797492334.6810558
-    },
-    {
       "key": "60cfb718013707a71bde81295cd220ed3b3a858c283bb8da52d84eccff773093",
       "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
       "summary": "Ruben Amorim says he has made peace with his Manchester United exit and is enjoying life at AC Milan, who sit third in Serie A after winning 10 of their first 15 league games, including a 3-1 derby win over Inter. He has urged calm over Milan's title and Champions League ambitions, saying they remain far from being real contenders. ⚽",
@@ -1883,6 +1874,15 @@
       "status": "posted",
       "recorded_at": 1797492050.5463803,
       "expires_at": 1797578450.5463803
+    },
+    {
+      "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
+      "title": "Everton latest: Is this the Toffees' best chance for a trophy?",
+      "summary": "Everton manager David Moyes revealed an ankle injury concern for striker Thierno Barry after the 2-1 defeat at Brighton extended their winless run to five games. Barry, Everton's only senior recognised striker with 11 goals in 18 appearances this season, was replaced after 63 minutes. Moyes said the substitutions improved Everton, with Tyler Dibling pulling a goal back, but was disappointed with the performance as the club slipped to 13th. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797492360.5521123,
+      "expires_at": 1797578760.5521123
     }
   ]
 }
