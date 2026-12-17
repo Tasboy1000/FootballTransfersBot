@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3b75b3acb1e13663708a8129234b2cd4e44efa93f57421833d31afb4b59658c9",
-      "title": "Manna: ‘Napoli not happy and Allegri knows he needs results’",
-      "summary": "Napoli director Giovanni Manna says the club is not happy with its recent form and that Massimiliano Allegri knows he needs results, starting with Wednesday's Coppa Italia tie against Fiorentina. Manna downplayed reports of tension between Allegri and president Aurelio De Laurentiis, saying the pair had already spoken and the phone call was a media issue. Napoli have won only two of their last nine competitive matches. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797450734.8519335,
-      "expires_at": 1797537134.8519335
-    },
-    {
       "key": "efccd55491f22541bf1251e24ff00b5f2cedef23abf5c80a4ade4682805f5aad",
       "title": "Vrancken demands 'top level' as Hearts enter defining four-day spell",
       "summary": "Hearts head coach Wouter Vrancken has called for his side's best performance of the season in Thursday's must-win Conference League decider against Pafos in Cyprus. Hearts, level on points with Pafos, need victory to reach the knockout phase before facing Scottish Premiership leaders Rangers on Sunday. ⚽",
@@ -1831,6 +1822,15 @@
       "status": "duplicate",
       "recorded_at": 1797536664.0200891,
       "expires_at": 1797623064.0200891
+    },
+    {
+      "key": "b3816ffa6fe1c0b91e5391b94c543e478ff10d1ba60e5eebb150605aee824371",
+      "title": "Cardinale: ‘Maldini will be at San Siro, he is Milan and I am very excited’",
+      "summary": "AC Milan owner Gerry Cardinale has confirmed that Paolo Maldini will return to San Siro to be inducted into the club's Hall of Fame. Cardinale said he had spoken to Maldini and is \"very excited\" about the ceremony, adding that the former captain \"is AC Milan\". Maldini spent his entire playing career at Milan and later served as a director from 2018 to 2023. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797537286.2071757,
+      "expires_at": 1797623686.2071757
     }
   ]
 }
