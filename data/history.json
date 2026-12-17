@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "4ac04bb732a1b2e9ee0b81f104fdd4f7cb47972132bc19884a782dca7f626500",
-      "title": "Como interested in January loan for Chelsea striker Emegha",
-      "summary": "Como are reportedly considering a January loan move for Chelsea striker Emmanuel Emegha after Moise Kean's long-term leg injury left Cesc Fabregas short of centre-forward options. Emegha has scored four goals in six Premier League appearances this season but has started just three times. Chelsea are also said to be interested in Como's Jacobo Ramon and Martin Baturina, though Como insist neither will be sold in January. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797425541.2643719,
-      "expires_at": 1797511941.2643719
-    },
-    {
       "key": "0a847ababcc200204f75821ffae63808045b21bdb7c2c10011b0a94a36302593",
       "title": "“My understanding…” – Fabrizio Romano reveals truth about potential Man United swap deal",
       "summary": "Fabrizio Romano says there are currently no talks over a swap deal that would send Lisandro Martinez to Barcelona and Alejandro Balde to Manchester United. Romano added that Barcelona are not working on a move for Martinez, though United previously considered Balde, who was deemed too expensive in the summer. ⚽",
@@ -1996,6 +1987,24 @@
       "status": "posted",
       "recorded_at": 1797511388.0602698,
       "expires_at": 1797597788.0602698
+    },
+    {
+      "key": "ca39a076d55c23c9a667e53392f8889213e2e2af79e83926ad992d25d8b62eaa",
+      "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797512004.069363,
+      "expires_at": 1797598404.069363
+    },
+    {
+      "key": "e0059decf637ee9c8ac562ee03e09f1f23f587c7152ac7190a5896cf87bbe0f5",
+      "title": "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
+      "summary": "Crystal Palace will reject any January offers for Jean-Philippe Mateta, according to talkSPORT, despite Manchester United's interest in the striker. Mateta, who scored twice in Palace's 2-1 win over United on Sunday, has five goals in seven Premier League appearances this season. His contract expires at the end of the season, and Palace are keen to keep their joint-top scorer amid their relegation battle. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797512008.796322,
+      "expires_at": 1797598408.796322
     }
   ]
 }
