@@ -1941,6 +1941,42 @@
       "status": "duplicate",
       "recorded_at": 1797497996.097637,
       "expires_at": 1797584396.097637
+    },
+    {
+      "key": "46c4498e9504918b1390a8be50bef6ab840806b1785b95a89425fa1adaf8521f",
+      "title": "Arsenal won the Premier League despite suffering 102 injuries. Here’s how they coped",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797498926.0132463,
+      "expires_at": 1797585326.0132463
+    },
+    {
+      "key": "90825dfec8a0cf06ee08ab660bded780a783843ed7ebb760d99a7d037b184e10",
+      "title": "Scott McTominay issues apology as nasty ‘tear up’ leaves Napoli star bloodied",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797498929.9508624,
+      "expires_at": 1797585329.9508624
+    },
+    {
+      "key": "22bad58ce9597a8f4e77b1acceff373040c4ca088c990db8965bdb0531ef5fc2",
+      "title": "Carabao Cup semi-final draw date, time, ball numbers and how to follow",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797498932.0462766,
+      "expires_at": 1797585332.0462766
+    },
+    {
+      "key": "204f95630cde121d2a12034bfd707b45e1461f9168151f4767cd4dafac4b361f",
+      "title": "McTominay issues apology after Coppa Italia headloss: ‘It can happen’",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797498934.901426,
+      "expires_at": 1797585334.901426
     }
   ]
 }
