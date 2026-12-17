@@ -1740,6 +1740,15 @@
       "status": "posted",
       "recorded_at": 1797549398.7596102,
       "expires_at": 1797635798.7596102
+    },
+    {
+      "key": "1ef2d2fc2f613ed051622ca96d8af6d37440a8a18db790cdc74ca1c45a128e43",
+      "title": "Vrancken's side keep believing to secure landmark win",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797549706.9610817,
+      "expires_at": 1797636106.9610817
     }
   ]
 }
