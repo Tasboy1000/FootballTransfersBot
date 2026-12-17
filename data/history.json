@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "9c358ddd57bed810e07905956e7ee84e56a6c34bb2be9d6e4bc160c0efda2199",
-      "title": "Newcastle United announce plan to build new stadium",
-      "summary": "Newcastle United have announced that building a new stadium is the club's \"preferred direction\" for the future, with the proposed St James' Quarter in the city centre identified as the preferred location. The club stressed it is not a final decision and that St James' Park would remain fully operational during any construction. Chief executive Brad Miller said supporters will be at the heart of the process. ⚽",
-      "poll": {
-        "question": "Should Newcastle build a new stadium or redevelop St James' Park?",
-        "options": [
-          "Build a new stadium",
-          "Redevelop St James' Park"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797422719.209922,
-      "expires_at": 1797509119.209922
-    },
-    {
       "key": "421617701f7624f43bffc078e420173ed6d1785cfff42ba6b69dcb5856cf556c",
       "title": "Newcastle plan to build £1.3bn stadium to replace St James’ Park in major announcement",
       "summary": "",
@@ -2013,6 +1998,15 @@
       "status": "posted",
       "recorded_at": 1797508899.3926108,
       "expires_at": 1797595299.3926108
+    },
+    {
+      "key": "6f4eb9c7e0494f10a2b7c548db3383f95178202dd1a4e2d8356bc7c441bd14ec",
+      "title": "Russo scores hat-trick as Arsenal thrash Inter",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797509206.577427,
+      "expires_at": 1797595606.577427
     }
   ]
 }
