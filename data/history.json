@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "cb95cb690d1a0b5762ef724b3c3f3e7fe5fd4e07086ec1e5a2f7dceca2606c07",
-      "title": "Fer Pérez save sends Antequera past Villarreal into first Copa del Rey last 16",
-      "summary": "Antequera beat Villarreal 4-2 on penalties after a 1-1 draw to reach the Copa del Rey last 16 for the first time in their history. Goalkeeper Fer Pérez saved Alberto Moleiro's spot-kick after Pape Gueye had missed for Villarreal, and Antequera converted all four of their penalties. Villarreal had led through Moreno and missed a penalty through Ilias Akhomach in normal time. ⚽",
-      "poll": {
-        "question": "How far can Antequera go in the Copa del Rey?",
-        "options": [
-          "Quarter-finals",
-          "Semi-finals",
-          "Final",
-          "Win it"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797415902.8400438,
-      "expires_at": 1797502302.8400438
-    },
-    {
       "key": "9df79a6bfadd9f1f58c0f82a999c9576181a8160969c9da13fed22a0016667d1",
       "title": "Premier League Boxing Day and New Year fixtures 2026/27 – full schedule with kick-off times, radio and television picks",
       "summary": "",
@@ -2015,6 +1998,24 @@
       "status": "posted",
       "recorded_at": 1797502046.9525046,
       "expires_at": 1797588446.9525046
+    },
+    {
+      "key": "f098104b2257ac4be9bc4d8436e1232eab041c9040ca23477bb3dd3c96d38927",
+      "title": "Earps saves five penalties in London City shootout win",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797502354.9227967,
+      "expires_at": 1797588754.9227967
+    },
+    {
+      "key": "8201e11f532819c874c86fcbf8e5b491b026be8e67a7a8ee99120a2cc456eeb2",
+      "title": "Galliani to confirm faith in Mancini ahead of first national team meeting",
+      "summary": "Newly elected FIGC president Adriano Galliani is expected to confirm his confidence in Italy head coach Roberto Mancini at a meeting with the coach and his staff on Thursday. Galliani replaced Giovanni Malagò as federation president on Sunday, and Mancini's position is not expected to change despite the leadership transition. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797502358.6029866,
+      "expires_at": 1797588758.6029866
     }
   ]
 }
