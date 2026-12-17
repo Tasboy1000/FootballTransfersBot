@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
-      "title": "Transfer news LIVE: Nusa to Arsenal blow, Man Utd want £70m star, Liverpool chase Barca deal",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797410936.0834785,
-      "expires_at": 1797497336.0834785
-    },
-    {
       "key": "940355f1b9901c618d264ce6b17ba2774420076ff84736545b2ef5e37ad3e234",
       "title": "Leeds latest: Where will Daniel Farke's side finish this season? Have your say!",
       "summary": "Leeds manager Daniel Farke says Jayden Bogle's suspension was keenly felt in the 2-0 defeat at Manchester City and the right-back is set to return against Ipswich. Gabriel Gudmundsson is a doubt with a back problem, while Dan James is ruled out after suffering a hamstring injury.",
@@ -1932,6 +1923,24 @@
       "status": "posted",
       "recorded_at": 1797496424.3653555,
       "expires_at": 1797582824.3653555
+    },
+    {
+      "key": "d621ebcc9781f54c5c299cc4c0d47f22bf9baea190991b498d5fce1943bcff87",
+      "title": "The evolution of Arsenal - what is the next step for Arteta?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797497349.213555,
+      "expires_at": 1797583749.213555
+    },
+    {
+      "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
+      "title": "Transfer news LIVE: Man Utd shortlist revealed, Liverpool target speaks, Arsenal's Nusa alternative",
+      "summary": "Liverpool manager Andoni Iraola has hinted that the strong form of academy midfielder Trey Nyoni could affect the club's January transfer plans. Nyoni and James McConnell both scored in Liverpool's 4-2 Carabao Cup quarter-final win over Bournemouth, with Iraola saying Nyoni is in a great moment but must not be overplayed. Liverpool had been linked with a January move for Monaco midfielder Lamine Camara. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797497352.0544798,
+      "expires_at": 1797583752.0544798
     }
   ]
 }
