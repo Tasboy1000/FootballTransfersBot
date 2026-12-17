@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "09a96c968628b85db48cebe3e3e04ebc2d44675097dab88095cd95a6ad32730a",
-      "title": "Report: Napoli want Ranieri in consultancy role tied to new stadium",
-      "summary": "Napoli president Aurelio De Laurentiis has reportedly offered Claudio Ranieri a consultancy role focused on the club's new training ground and stadium plans. The position would not involve sporting or tactical decisions, and Ranieri has indicated he does not want to return to coaching. The talks follow Ranieri's resignation as the FIGC's technical director earlier this week. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797443912.9436462,
-      "expires_at": 1797530312.9436462
-    },
-    {
       "key": "10444694284c7e28996547101e33618343c77cec469d4c183d0d2f4418f7cb92",
       "title": "Man United target £30m-rated wide player as Bayern Munich enter the picture",
       "summary": "Manchester United are reportedly ready to explore a January move for Barcelona left-back Alejandro Balde, who has made just 132 minutes of La Liga appearances this season without starting a league game. Barcelona are not actively looking to sell, but Bayern Munich and several Serie A clubs are also monitoring the 23-year-old. United were previously told Barcelona wanted around £30m for Balde.",
@@ -1862,6 +1853,21 @@
       "status": "duplicate",
       "recorded_at": 1797529166.9895859,
       "expires_at": 1797615566.9895859
+    },
+    {
+      "key": "ce096fd8b615a543995fc53bd8edf49f8b36a3740ef5b334ed57bdfe38244d5c",
+      "title": "Report Endrick chance of joining Milan now ‘well under 50 per cent’",
+      "summary": "Fabrizio Romano says Milan's chances of signing Real Madrid striker Endrick in January are now well under 50 per cent, with Jose Mourinho ruling out a permanent exit. Milan's alternative target Nicolo Tresoldi is reportedly Bayern Munich's leading option to replace the injured Harry Kane. ⚽",
+      "poll": {
+        "question": "Should Real Madrid let Endrick leave on loan in January?",
+        "options": [
+          "Yes, loan him out",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797530410.8477957,
+      "expires_at": 1797616810.8477957
     }
   ]
 }
