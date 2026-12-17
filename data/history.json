@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "60cfb718013707a71bde81295cd220ed3b3a858c283bb8da52d84eccff773093",
-      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "summary": "Ruben Amorim says he has made peace with his Manchester United exit and is enjoying life at AC Milan, who sit third in Serie A after winning 10 of their first 15 league games, including a 3-1 derby win over Inter. He has urged calm over Milan's title and Champions League ambitions, saying they remain far from being real contenders. ⚽",
-      "poll": {
-        "question": "How will Amorim's AC Milan season end?",
-        "options": [
-          "Serie A title",
-          "Top four",
-          "Europa League only",
-          "Outside top four"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797406281.3083668,
-      "expires_at": 1797492681.3083668
-    },
-    {
       "key": "49059360f8343c8302eb3055dae63373033025768296273f02bc33731fd3776b",
       "title": "Liverpool have edge over Man Utd for transfer to replace failed Arne Slot signing",
       "summary": "",
@@ -1892,6 +1875,15 @@
       "status": "posted",
       "recorded_at": 1797492670.8304303,
       "expires_at": 1797579070.8304303
+    },
+    {
+      "key": "2c4d402a9b1218f6696feb42c81aefb5112226fa59a35bef0368e67f38e28325",
+      "title": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
+      "summary": "Genk midfielder Benjamin Tahirovic says he turned down both Celtic and Rangers this summer before joining the Belgian club. Rangers are reportedly hoping to sign Ghana centre-back Terry Yegbe from Lech Poznan in January, while Chelsea have a recall option on on-loan Celtic striker Shim Mheuka. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797492981.4952059,
+      "expires_at": 1797579381.4952059
     }
   ]
 }
