@@ -1864,6 +1864,15 @@
       "status": "posted",
       "recorded_at": 1797489265.5047183,
       "expires_at": 1797575665.5047183
+    },
+    {
+      "key": "de2a15ef3b51cfdb4b06c856c81b9792ed04931640a1825a0da788617bd13d0c",
+      "title": "Report: Arsenal make repeated scouting trips to watch 17-year-old defender",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797489882.9083796,
+      "expires_at": 1797576282.9083796
     }
   ]
 }
