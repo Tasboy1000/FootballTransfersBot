@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7754963f3e2bce4de4d3f6cf78f5e5cba23bc74cc4a0dde8bb8620d080e04c0c",
-      "title": "Timber signs new Arsenal contract",
-      "summary": "Jurrien Timber has signed a new Arsenal contract running until 2031, extending his previous deal that was due to expire in 2028. The 25-year-old Dutch defender joined from Ajax in 2023 and made 30 league appearances in Arsenal's title-winning season last term. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797415592.0893154,
-      "expires_at": 1797501992.0893154
-    },
-    {
       "key": "cb95cb690d1a0b5762ef724b3c3f3e7fe5fd4e07086ec1e5a2f7dceca2606c07",
       "title": "Fer Pérez save sends Antequera past Villarreal into first Copa del Rey last 16",
       "summary": "Antequera beat Villarreal 4-2 on penalties after a 1-1 draw to reach the Copa del Rey last 16 for the first time in their history. Goalkeeper Fer Pérez saved Alberto Moleiro's spot-kick after Pape Gueye had missed for Villarreal, and Antequera converted all four of their penalties. Villarreal had led through Moreno and missed a penalty through Ilias Akhomach in normal time. ⚽",
@@ -1999,6 +1990,31 @@
       "status": "posted",
       "recorded_at": 1797501733.8332095,
       "expires_at": 1797588133.8332095
+    },
+    {
+      "key": "70127c0b54b453437955361e1a835b069585b5e0b8630deb55babd52f5c7b460",
+      "title": "Man City put three past Austria Vienna but miss out on top four",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797502042.5190153,
+      "expires_at": 1797588442.5190153
+    },
+    {
+      "key": "c602563a3d1a88aa3be22ae93e10b1f5d6091001b8742d654e309c50185147bd",
+      "title": "Will Sheikh Mansour be forced to sell Man City?",
+      "summary": "An independent commission found Manchester City owner Sheikh Mansour was \"unaware\" of the disguised funding scheme that inflated sponsorship income by £830m, while chairman Khaldoon Al Mubarak and chief executive Ferran Soriano were judged complicit. City deny wrongdoing and their appeal is under way, with a decision due in January. The Independent Football Regulator has begun formal suitability assessments and could force individuals it deems unsuitable to sell or step down. ⚽",
+      "poll": {
+        "question": "Should the regulator be able to force Sheikh Mansour to sell Manchester City?",
+        "options": [
+          "Yes, if City lose the appeal",
+          "No, he was found unaware",
+          "Only those found complicit"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797502046.9525046,
+      "expires_at": 1797588446.9525046
     }
   ]
 }
