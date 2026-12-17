@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0a847ababcc200204f75821ffae63808045b21bdb7c2c10011b0a94a36302593",
-      "title": "“My understanding…” – Fabrizio Romano reveals truth about potential Man United swap deal",
-      "summary": "Fabrizio Romano says there are currently no talks over a swap deal that would send Lisandro Martinez to Barcelona and Alejandro Balde to Manchester United. Romano added that Barcelona are not working on a move for Martinez, though United previously considered Balde, who was deemed too expensive in the summer. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797426159.5700123,
-      "expires_at": 1797512559.5700123
-    },
-    {
       "key": "1d4bb9d32ec017c36d37a216cdf8a43cba81c2f59686f39a0caec431e220b858",
       "title": "Chelsea can fix major issue by signing 94-cap England international",
       "summary": "Inter are reportedly willing to let John Stones leave in January, with the defender said to be offered to Premier League clubs after an injury-hit start to his spell in Italy. Chelsea have been told Stones could help Levi Colwill and Maxence Lacroix, with only four Premier League sides having conceded more than Chelsea's 27 goals this season. ⚽",
@@ -2014,6 +2005,33 @@
       "status": "posted",
       "recorded_at": 1797512318.7055726,
       "expires_at": 1797598718.7055726
+    },
+    {
+      "key": "ed941e7ff20a9d71dea5854a611acfc97ada198a4754fc531f412d5798667de8",
+      "title": "England's World Cup group stage TV picks revealed",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797512626.397832,
+      "expires_at": 1797599026.397832
+    },
+    {
+      "key": "f64cbc14fa63a34aca851369c4b7bcee5ea24ba4a9b263e5354d9290bc58d236",
+      "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797512627.3258946,
+      "expires_at": 1797599027.3258946
+    },
+    {
+      "key": "593ff0dba6eaec89eee669842cc0b4b31c11cb8997da634dabd6289fb15fb254",
+      "title": "Allegri job back under threat after Napoli’s Coppa Italia elimination by Fiorentina",
+      "summary": "Massimiliano Allegri's position as Napoli head coach is under renewed scrutiny after his side were knocked out of the Coppa Italia by Fiorentina, losing 5-4 on penalties following a 1-1 draw. Scott McTominay was sent off in the closing seconds after a clash with Viery. Reports in Italy suggest Napoli's performance was heavily criticised and that further defeats will not be tolerated, with Atalanta next in Serie A. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797512631.245754,
+      "expires_at": 1797599031.245754
     }
   ]
 }
