@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f03e33995fc2749df87c66a0bd99a6f3de87a7b0f7547f80451473e4d5f739aa",
-      "title": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-      "summary": "Former Manchester United players Quinton Fortune, Teddy Sheringham and Dwight Yorke have backed the idea of David Beckham leading a takeover of the club. Reports have linked a Saudi-based consortium with interest in United, though the Glazers are said to remain opposed to a sale. Beckham has been suggested as a potential figurehead for any bid. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797427093.5477002,
-      "expires_at": 1797513493.5477002
-    },
-    {
       "key": "64360881bb2b4c716d14ad84cb9d4e9ba275c9ca2647e226446f36936cb43be5",
       "title": "Inside the announcement that could swing Antonio Nusa transfer battle in Arsenal's favour",
       "summary": "Arsenal's pursuit of RB Leipzig winger Antonio Nusa could be helped by Mikel Arteta's agency THE·TEAM acquiring Players Management Group, which represents the 21-year-old. Nusa has 10 goals and nine assists this season, but Leipzig are reluctant to sell in January and a deal could require a club-record fee. ⚽",
@@ -2008,6 +1999,15 @@
       "status": "non_news",
       "recorded_at": 1797512938.172235,
       "expires_at": 1797599338.172235
+    },
+    {
+      "key": "1a847b36fe16187a3978f115558f45d79f0d6f7d569a0d3ea8bd978151e27d5d",
+      "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797513556.965099,
+      "expires_at": 1797599956.965099
     }
   ]
 }
