@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "71b15caa153d43a160c3306cc72274c1b08b44699a5c6c04c6270cdf6bb00315",
-      "title": "EFL club reach takeover agreement with consortium that could end owner’s controversial reign",
-      "summary": "Watford are in advanced negotiations with a Japanese consortium over a takeover, with an agreement in principle reached to sell the club. Owner Gino Pozzo, in charge since 2012, is understood to be receptive to a sale and has met the buyers' valuation. Watford sit 22nd in the Championship, just inside the relegation zone. ⚽",
-      "poll": {
-        "question": "Is a takeover good news for Watford?",
-        "options": [
-          "Yes, time for change",
-          "No, better the devil you know",
-          "Too early to say"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797430520.3917463,
-      "expires_at": 1797516920.3917463
-    },
-    {
       "key": "91a706b1d03cad0874d838645671d8f845809a7d9f33d9405930271d6b55a34b",
       "title": "When is the EFL Cup semi-final draw?",
       "summary": "",
@@ -1962,6 +1946,15 @@
       "status": "non_news",
       "recorded_at": 1797516677.1810818,
       "expires_at": 1797603077.1810818
+    },
+    {
+      "key": "047e4f09db29874289c09d1af0f08286e45af97c0f6e2acfdc6981818e2457c7",
+      "title": "Man Utd's transfer problem clear with massive hurdle to overcome in January",
+      "summary": "Manchester United face a difficult January window as they look to sign a centre-back, left-back and striker while sitting 19th in the Premier League. The club has a leadership gap after sporting director Jason Wilcox's exit, with Christopher Vivell and manager Mauricio Pochettino shaping recruitment. Rival clubs are reluctant to sell key players mid-season, and United have already been rebuffed in early approaches. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797516989.5708575,
+      "expires_at": 1797603389.5708575
     }
   ]
 }
