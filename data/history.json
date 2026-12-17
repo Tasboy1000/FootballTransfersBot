@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "b6e2cb72421eaeb8cf56cc4fb115fbbf511f97b3cb79198449e9fc29e65109f4",
-      "title": "Liverpool emerge as leading contenders in race for 22-year-old Premier League ace",
-      "summary": "Liverpool are reportedly among the leading contenders to sign Crystal Palace midfielder Adam Wharton, with Newcastle and Tottenham also monitoring the 22-year-old England international. Wharton's contract enters its final two years in July, and Palace could face pressure to sell next summer. No bid has been reported. ⚽",
-      "poll": {
-        "question": "Where should Adam Wharton go next?",
-        "options": [
-          "Liverpool",
-          "Newcastle",
-          "Tottenham",
-          "Stay at Palace"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797457241.785766,
-      "expires_at": 1797543641.785766
-    },
-    {
       "key": "427edf18bb1ef176434766e7ca418966b5dd72d6be702f0f63940f1ff8df5743",
       "title": "Report Palacios will be sold to Estudiantes as Inter pocket €6.5m",
       "summary": "Estudiantes de La Plata are reportedly set to activate their €6.5m option to buy Inter defender Tomas Palacios after his loan spell. The 23-year-old has agreed personal terms on a four-year contract in La Plata, where he made 32 appearances. Palacios joined Inter from Independiente Rivadavia in 2024 but made only three appearances for the club. ⚽",
@@ -1825,6 +1808,15 @@
       "status": "duplicate",
       "recorded_at": 1797542867.6818411,
       "expires_at": 1797629267.6818411
+    },
+    {
+      "key": "1da5a30f6d61bb9aee23c8437194f3e0f095b0b7be009df3dee2d3925e649a7f",
+      "title": "Former Spartans manager charged over alleged sexual offences",
+      "summary": "Former Spartans manager Dougie Samuel has been arrested and charged in connection with an investigation into alleged sexual offences at the Edinburgh club between 2010 and 2018. Samuel, 60, left the League Two club in September after an independent investigation into allegations of misconduct. Police Scotland said he has been released on an undertaking to appear in court at a later date. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797543795.1547549,
+      "expires_at": 1797630195.1547549
     }
   ]
 }
