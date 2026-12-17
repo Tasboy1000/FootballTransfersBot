@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9bb7f3ca67bb5629a1f4e2c2126f958e58e9a08868da2989cafc25522516a28a",
-      "title": "Arsenal won title despite most injuries in Europe",
-      "summary": "Arsenal suffered more injuries than any other team in Europe's top five leagues while winning the Premier League title last season, according to the Howden Men's European Football Injury Index. The Gunners recorded 102 separate injuries, more than double Manchester City's 50, with Martin Odegaard among those affected by repeated lay-offs. Injury costs across the five leagues rose 38.5% to £800.3m, with Chelsea's £35.73m the highest single-club figure. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797433325.5867927,
-      "expires_at": 1797519725.5867927
-    },
-    {
       "key": "834b427d9eef1749d1951b77a18c77b31517563edc6eb80d61fca64428f5c392",
       "title": "Arsenal won Premier League in 2025-26 despite also heading top-tier injury table",
       "summary": "",
@@ -1925,6 +1916,15 @@
       "status": "posted",
       "recorded_at": 1797519470.53346,
       "expires_at": 1797605870.53346
+    },
+    {
+      "key": "91155b2e18376a14bb627b039c22e15ebd513a2c12efc332e0c4fc4a13564659",
+      "title": "Coventry’s stance on Jack Rudoni transfer as several Premier League clubs eye breakout star",
+      "summary": "Coventry City are unlikely to sell midfielder Jack Rudoni before the end of the season despite interest from several Premier League clubs, including Leeds United. Rudoni is Coventry's top scorer this season with four goals and three assists in 15 league appearances. He is set to enter the final 18 months of his contract in January.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797519784.1554697,
+      "expires_at": 1797606184.1554697
     }
   ]
 }
