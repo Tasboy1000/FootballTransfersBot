@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
-      "title": "Sunderland latest: Talbi out for up to four weeks as Isidor faces assessment",
-      "summary": "Sunderland's Chemsdine Talbi is set for up to four weeks out with a hamstring injury, while Wilson Isidor also faces assessment after picking up a hamstring problem in the 2-2 draw with Nottingham Forest. Regis Le Bris said Noah Sadiki's injury is not serious and praised Luke O'Nien, whose first Premier League goal earned the point. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797461307.0403397,
-      "expires_at": 1797547707.0403397
-    },
-    {
       "key": "15b1faad590c15ee2047100113dfe9ce75cc28b5c04a1cbb2e0ac20cc8265d5b",
       "title": "Papers: Man Utd make Dortmund defender prime January target",
       "summary": "",
@@ -1724,6 +1715,15 @@
       "status": "posted",
       "recorded_at": 1797547529.6945462,
       "expires_at": 1797633929.6945462
+    },
+    {
+      "key": "8e173eb8471ab1f250ea30b1965db65c07886774702bd3c9d8c6d02b6ec78886",
+      "title": "Hearts win at Pafos to progress to Conference League play-offs",
+      "summary": "Hearts reached the Conference League knockout play-offs with a 2-0 win at Pafos, Claudio Braga scoring a seventh-minute penalty and Rogers Mato adding a late second. Wouter Vrancken's side qualified on goals scored ahead of Mjallby and will face Copenhagen or Nordsjaelland in the play-off in late February. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797547843.4355392,
+      "expires_at": 1797634243.4355392
     }
   ]
 }
