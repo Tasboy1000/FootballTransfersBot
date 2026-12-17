@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b5006dc1173dfc0a8ca0921071663e0a28093159a5d8a5f43344acae7d353d22",
-      "title": "Video: Fabregas welcomes Cassano back to Como after Italy U17 World Cup victory",
-      "summary": "Como head coach Cesc Fabregas welcomed Riccardo Cassano back to training after the teenager helped Italy win their first Under-17 World Cup with a 3-1 final victory over Spain. Cassano, who was also included in Roberto Mancini's senior Italy squad in November, addressed the first-team squad at Fabregas's request. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797434271.0497782,
-      "expires_at": 1797520671.0497782
-    },
-    {
       "key": "bea448538bba787fc8710b773fd7c24dbf2dec849a12fc76665da3200f37ad81",
       "title": "Official: Juventus appoint Cangini as new Head of Scouting",
       "summary": "Juventus have appointed Davide Cangini as their new Head of Scouting, with the move announced two weeks before the January transfer window opens. Cangini joins from Sassuolo, where he spent six years in the same role, and previously headed scouting at Atalanta, Spezia and Bari. He will lead Juventus's recruitment and is well known to CEO Giovanni Carnevali from their time together at Sassuolo. ⚽",
@@ -1914,6 +1905,15 @@
       "status": "posted",
       "recorded_at": 1797520418.1477942,
       "expires_at": 1797606818.1477942
+    },
+    {
+      "key": "08824bbe774cbc14ac7070c7d2660187d195ba20c47f9f17060052aa0afcc557",
+      "title": "Man Utd make contact with Al Nassr over defender Simakan",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797520765.9723837,
+      "expires_at": 1797607165.9723837
     }
   ]
 }
