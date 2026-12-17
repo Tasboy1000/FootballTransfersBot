@@ -1740,6 +1740,15 @@
       "status": "posted",
       "recorded_at": 1797548154.7937443,
       "expires_at": 1797634554.7937443
+    },
+    {
+      "key": "3ea17a2ce615b50b223392e89909bc3b0e0acb2b99e457c92e98c2263898d2b5",
+      "title": "Carabao Cup semi-final draw in full as Liverpool and Man City discover opponents",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797548463.2550817,
+      "expires_at": 1797634863.2550817
     }
   ]
 }
