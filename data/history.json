@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ae65cc5c2cc39874b0a2818e447dafdf6fc602fae2409ff1c1e47fdab754acb8",
-      "title": "Man City vs Bradford reaction as Rayan Cherki states aim and Enzo Maresca tackles squad question",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797441719.25766,
-      "expires_at": 1797528119.25766
-    },
-    {
       "key": "073c9c73e1bb2cb625b06d4e62e7034ce4e040f3fcbe43830bc2623ca00ca509",
       "title": "Arsenal agree deal to appoint Cushing as manager",
       "summary": "",
@@ -1869,6 +1860,15 @@
       "status": "non_news",
       "recorded_at": 1797527916.345491,
       "expires_at": 1797614316.345491
+    },
+    {
+      "key": "870d1e7f853622996362921e918394ea840fad727ec87b0ac5ddacb94a1daab8",
+      "title": "EFL club sanctioned after breaching the FA’s Football Agent Regulations",
+      "summary": "Burton Albion have been fined £24,000 and warned over their future conduct after admitting 28 breaches of the FA's Football Agent Regulations relating to player transactions between June and August 2024. Registered agent Conor Hayden was also fined £8,000 by an independent regulatory commission in the same case. Burton said they had co-operated fully with the FA investigation. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797528231.5914392,
+      "expires_at": 1797614631.5914392
     }
   ]
 }
