@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "a99b2a4fc00e6bdf610722e33a64e4cba30df5c7547d8335f87abb2167151468",
-      "title": "Agent of €40m Man City star set to meet two Premier League clubs this week, Liverpool mentioned – report",
-      "summary": "Rayan Ait-Nouri's agent is reportedly set to meet two Premier League clubs this week, with Liverpool mentioned as a possible destination. The Manchester City left-back has yet to play in the Premier League this season under Enzo Maresca. No move has been confirmed and City's stance on selling to a rival is unclear. ⚽",
-      "poll": {
-        "question": "Should Liverpool sign Rayan Ait-Nouri in January?",
-        "options": [
-          "Yes, they need a left-back",
-          "No, City won't sell to a rival"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797431770.7890563,
-      "expires_at": 1797518170.7890563
-    },
-    {
       "key": "360aa55895d891ff9868edfc4adb3d8cd21e32c39d7399fe9830d79645f90c0c",
       "title": "Premier League star “hopeful” of January move as Manchester United explore transfer",
       "summary": "Manchester United are reportedly exploring a January move for Crystal Palace striker Jean-Philippe Mateta, who is said to be keen on a transfer away from Selhurst Park. The 29-year-old is approaching the end of his contract, and Palace face pressure over his future. No bid or agreement has been reported. ⚽",
@@ -1946,6 +1931,15 @@
       "status": "posted",
       "recorded_at": 1797517918.3610384,
       "expires_at": 1797604318.3610384
+    },
+    {
+      "key": "d2002ff0fc2048dde8b418f3e7d46459b6fee37d979d067bf8aff6cbd4f6d60a",
+      "title": "Man United’s four options for new defenders in January – but Jarell Quansah transfer ‘really difficult’",
+      "summary": "Manchester United are expected to have funds available for January defensive signings, though a move for Bayer Leverkusen's Jarell Quansah is described as difficult because the German club do not want to sell mid-season. RB Leipzig's David Raum is seen as a more realistic target, while Nico Schlotterbeck and Alejandro Balde remain options. United have conceded 32 league goals this season and are preparing for a relegation battle. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797518230.0905783,
+      "expires_at": 1797604630.0905783
     }
   ]
 }
