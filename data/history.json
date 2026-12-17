@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "be30c497579f6d7c8adaff073b4e24d05d48c6c8593f281a7f0af23778984ba1",
-      "title": "Man Utd takeover: Glazers make final decision on sale after Saudi offer talks",
-      "summary": "The Glazers reportedly have no plans to sell Manchester United despite interest from a Saudi consortium, according to The United Stand. A sale would only be considered if an offer deemed too good to turn down were made, with the club valued at between £6.16bn and £7.7bn. Sir Jim Ratcliffe holds a 28.94% stake and controls football operations. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797419621.1159885,
-      "expires_at": 1797506021.1159885
-    },
-    {
       "key": "9e9af1d2eacbfb06d61e3752f0889d82703a25c73614e281c45ebf710991b9a3",
       "title": "Duo likely to leave Manchester United in January transfer window shake-up",
       "summary": "",
@@ -2021,6 +2012,15 @@
       "status": "posted",
       "recorded_at": 1797505793.7068305,
       "expires_at": 1797592193.7068305
+    },
+    {
+      "key": "2d41dd81acb11ee306ebd9ec35bae45820ed95c47d8bfdc7a31b392bd6e0eaa9",
+      "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos",
+      "summary": "Pafos head coach Rene Hake has revealed he was interviewed for the recent managerial vacancies at Hearts and Aberdeen before taking the Cypriot club job two weeks ago. Hake hopes his knowledge of Hearts will help Pafos in Thursday's Conference League decider in Limassol, with both sides needing a win to keep their knockout hopes alive. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797506103.845814,
+      "expires_at": 1797592503.845814
     }
   ]
 }
