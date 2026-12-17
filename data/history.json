@@ -1950,6 +1950,24 @@
       "status": "posted",
       "recorded_at": 1797495181.7300162,
       "expires_at": 1797581581.7300162
+    },
+    {
+      "key": "b554f44e928e845fe8213361a51198dfa0e75f51d264cd2ad473f640dd310fb6",
+      "title": "Le Tissier dreaming of World Cup with England",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797495489.0655773,
+      "expires_at": 1797581889.0655773
+    },
+    {
+      "key": "75ce70bc859e40cdf0a220f690d727feb8233e40de77c6131cfcebc718210d3a",
+      "title": "Just in: Tottenham forward faces fresh uncertainty as familiar suitor moves on",
+      "summary": "Vasco da Gama have reportedly decided not to pursue a move for Tottenham forward Richarlison, with the Brazilian club's board preferring to spend elsewhere. Richarlison was left out of Tottenham's Premier League squad in September after declining a contract extension, and Trabzonspor remain interested but no agreement is in place. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797495492.5551968,
+      "expires_at": 1797581892.5551968
     }
   ]
 }
