@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "d82be6969afb1293596c349b40d4ee041b4ada46ea53f65b9950899f62d10a06",
-      "title": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
-      "summary": "Matheus Cunha has admitted Manchester United's squad are doubting themselves amid the club's poor start to the season, saying the criticism has seeped into the dressing room. The forward, who missed the defeat to Crystal Palace, insists United can still beat league leaders Arsenal this weekend. United sit 19th and are level on points with bottom club Crystal Palace. ⚽",
-      "poll": {
-        "question": "Can Manchester United beat Arsenal this weekend?",
-        "options": [
-          "Yes, United will win",
-          "No, Arsenal will win",
-          "Draw"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797449498.7866998,
-      "expires_at": 1797535898.7866998
-    },
-    {
       "key": "e0191eb519633595523ecd5b39d52e9fa984e57c9ea7fcf83bb040f95b38169d",
       "title": "Sarri: ‘Atalanta battle to avoid play-offs, club has faith in me’",
       "summary": "Atalanta coach Maurizio Sarri says his side must beat Mjallby to avoid a Conference League play-off and secure direct entry to the Round of 16. Atalanta have 10 points after five league-phase games, three more than the Swedish side. Sarri thanked the club for its backing during difficult moments and said he feels this is finally his team. ⚽",
@@ -1829,6 +1813,15 @@
       "status": "posted",
       "recorded_at": 1797535731.9577935,
       "expires_at": 1797622131.9577935
+    },
+    {
+      "key": "d9891fc87e7665fd5dcfef56077c08a2463ed296d024317d6987f5fff86d03d6",
+      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797536040.863273,
+      "expires_at": 1797622440.863273
     }
   ]
 }
