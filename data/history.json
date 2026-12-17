@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
-      "title": "Liverpool latest: 'Nyoni could be Reds' No 6 for next decade'",
-      "summary": "Cody Gakpo says Liverpool's Carabao Cup quarter-final against Bournemouth matters because winning a trophy would give the club's many new players a taste of success. Liverpool have signed 10 players permanently since their 2025 Premier League title, with academy graduates Trey Nyoni, Rio Ngumoha and Lewis Koumas also promoted. Gakpo believes the team's ceiling is high as they continue to gel. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797460353.1687372,
-      "expires_at": 1797546753.1687372
-    },
-    {
       "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
       "title": "Arsenal latest: Quinten Timber hails twin Jurrien as world's best right-back",
       "summary": "Quinten Timber scored his first Crystal Palace goal as Thomas Frank's side beat Sunderland 1-0 to reach the Carabao Cup semi-finals. Timber praised twin brother Jurrien after the Arsenal defender signed a new contract, calling him the best right-back in the world. Palace face Sunderland again in the Premier League on Sunday. ⚽",
@@ -1716,6 +1707,23 @@
       "status": "posted",
       "recorded_at": 1797546597.5494356,
       "expires_at": 1797632997.5494356
+    },
+    {
+      "key": "80e3bf5aec21312d84a44e3cbe9b0fbab5af317978601e3bfeee51bf7de7b8b7",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "summary": "Manchester City will face Everton in the Carabao Cup semi-finals, while Liverpool take on Crystal Palace in the other two-legged tie. City beat Bradford 5-0 and Everton won 4-0 at Fleetwood, with Liverpool defeating Bournemouth 4-2 and Palace edging Sunderland 1-0. First legs take place in the week commencing 11 January, with the final at Wembley on 21 March. ⚽",
+      "poll": {
+        "question": "Who will win the Carabao Cup?",
+        "options": [
+          "Manchester City",
+          "Liverpool",
+          "Everton",
+          "Crystal Palace"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797546907.4602695,
+      "expires_at": 1797633307.4602695
     }
   ]
 }
