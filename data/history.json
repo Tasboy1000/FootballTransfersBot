@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "211a9f55297212c9e12bcabacb833fa987f7dd62448e1b7ba51e3b0508282fac",
-      "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797435816.04871,
-      "expires_at": 1797522216.04871
-    },
-    {
-      "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
-      "title": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
-      "summary": "Enzo Maresca says he wants to see more of Rayan Cherki after the Frenchman scored and provided three assists in Manchester City's 5-0 Carabao Cup quarter-final win over 10-man Bradford City. Cherki had been dropped for the Arsenal match over his training attitude, and Maresca said the decision was about respecting the whole squad. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797435819.8735182,
-      "expires_at": 1797522219.8735182
-    },
-    {
       "key": "ca427b37dc6a163e56231df7b18d3af64e9df4a6df594ed21f6e9f8b809d2dbe",
       "title": "Dundee won't rush finding Pressley's successor - Longwell",
       "summary": "Dundee interim boss David Longwell says the club will not rush the appointment of Steven Pressley's successor and that the search could take weeks. Longwell, managing director John Nelms and technical director Gordon Strachan will identify a head coach in a similar mould to Pressley, with player development a key priority. Dundee sit seventh in the Scottish Premiership after winning just one of their past seven games. ⚽",
@@ -1914,6 +1896,15 @@
       "status": "posted",
       "recorded_at": 1797522009.539576,
       "expires_at": 1797608409.539576
+    },
+    {
+      "key": "e35d6f49afae6b336490da38d0f47b1fed3438110545500f3f8fbd752da30033",
+      "title": "Fulham latest: Arbeloa cites Leeds example as he targets turnaround",
+      "summary": "Fulham manager Alvaro Arbeloa says his side must halt their slide and has cited Leeds as an example of how quickly a season can turn around. Arbeloa stressed the need for points and a much better 90-minute performance at home ahead of Saturday's trip to Elland Road. He described Leeds as quick, intense and dangerous in transition. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797522319.5707223,
+      "expires_at": 1797608719.5707223
     }
   ]
 }
