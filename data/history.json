@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "5e63b132db6db5f54219c4459203e011d41250eeecc5734d1a9bbc94d3ee7252",
-      "title": "Expect the unexpected: Why the Premier League has become so unpredictable",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797429576.579568,
-      "expires_at": 1797515976.579568
-    },
-    {
-      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
-      "title": "Man Utd latest: Rooney and O'Hara call for clear-out - who should go? Have your say!",
-      "summary": "David Ornstein says Wayne Rooney's criticism of Manchester United stems from frustration at the club's decline. Rooney has called for a clear-out of players including Harry Maguire, Luke Shaw, Matheus Cunha, Marcus Rashford, Bruno Fernandes and Bryan Mbeumo. Ornstein said such a root-and-branch overhaul may be needed. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797429579.887709,
-      "expires_at": 1797515979.887709
-    },
-    {
       "key": "f73c0441836c3024a5b4553d14868b3e17dc6242faee333d1e3f020086e7c854",
       "title": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
       "summary": "Reports in Italy claim Borussia Dortmund midfielder Carney Chukwuemeka has been offered to Inter, with the Serie A club said to be evaluating the proposal. A January permanent move is described as difficult, as Inter would likely prioritise a defender and Dortmund would seek around the €20m they paid for the 23-year-old. ⚽",
@@ -1970,6 +1952,15 @@
       "status": "duplicate",
       "recorded_at": 1797515110.209285,
       "expires_at": 1797601510.209285
+    },
+    {
+      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
+      "title": "Man Utd latest: Bruno can stay but the rest can go, says Scholes",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797516056.2884698,
+      "expires_at": 1797602456.2884698
     }
   ]
 }
