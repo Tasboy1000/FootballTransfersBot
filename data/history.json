@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "cb2e8a222cfdd3ee07f6a8ada037d8586250dabd956a8903bf6ce9b39d2f7347",
-      "title": "Milan look to Forest striker as Endrick’s agent puts pressure on Real Madrid",
-      "summary": "Milan are monitoring Endrick's situation at Real Madrid, with the Brazilian's agent publicly calling for more playing time after just 171 minutes this season. Real Madrid and coach José Mourinho are reluctant to let the 20-year-old leave in January. Nottingham Forest's Arnaud Kalimuendo has emerged as a concrete alternative, with Milan reportedly exploring a loan with an option to buy. ⚽",
-      "poll": {
-        "question": "Who should Milan sign in January?",
-        "options": [
-          "Endrick",
-          "Arnaud Kalimuendo",
-          "Someone else"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797419310.9927332,
-      "expires_at": 1797505710.9927332
-    },
-    {
       "key": "be30c497579f6d7c8adaff073b4e24d05d48c6c8593f281a7f0af23778984ba1",
       "title": "Man Utd takeover: Glazers make final decision on sale after Saudi offer talks",
       "summary": "The Glazers reportedly have no plans to sell Manchester United despite interest from a Saudi consortium, according to The United Stand. A sale would only be considered if an offer deemed too good to turn down were made, with the club valued at between £6.16bn and £7.7bn. Sir Jim Ratcliffe holds a 28.94% stake and controls football operations. ⚽",
@@ -2028,6 +2012,15 @@
       "status": "posted",
       "recorded_at": 1797505482.9509754,
       "expires_at": 1797591882.9509754
+    },
+    {
+      "key": "5c5445bef8d0892d838089c0768d1b70d3e7036c89c20282a4dc7494aeb60bea",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "summary": "The Belgian FA says it will seek external legal expertise after failing to get answers over the suspended ban for United States striker Folarin Balogun at the World Cup. Fifa says it is surprised by the move and that its legal committee needs more time to assess potential amendments to the disciplinary framework. Balogun's automatic one-game ban was suspended after an intervention by US President Donald Trump, allowing him to face Belgium in the last 16. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797505793.7068305,
+      "expires_at": 1797592193.7068305
     }
   ]
 }
