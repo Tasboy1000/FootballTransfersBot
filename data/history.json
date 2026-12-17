@@ -1941,6 +1941,15 @@
       "status": "posted",
       "recorded_at": 1797497352.0544798,
       "expires_at": 1797583752.0544798
+    },
+    {
+      "key": "3d261b94b35b6831732c25e44c1458a1032ebab9c43b6fa7d6abb6ca8a2e5815",
+      "title": "Scott McTominay left bloodied after ex-Man Utd star involved in ugly brawl",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797497373.450494,
+      "expires_at": 1797583773.450494
     }
   ]
 }
