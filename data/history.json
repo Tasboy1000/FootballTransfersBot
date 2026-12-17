@@ -1,40 +1,6 @@
 {
   "entries": [
     {
-      "key": "7d9135f84ee1e7621e73c541d94f57ea167d31663f42b57ec8f16ddf17154a02",
-      "title": "Man United consider £60m raid for Bundesliga defender with Champions League pedigree",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797458481.5735247,
-      "expires_at": 1797544881.5735247
-    },
-    {
-      "key": "8c020e0f130e376358033232391a1223849127ddf4b298afb601e191540d9898",
-      "title": "Sky Sports: Liverpool consider January raid for 22-year-old Ligue 1 powerhouse",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797458483.496025,
-      "expires_at": 1797544883.496025
-    },
-    {
-      "key": "b5f1a470b16c8004b3590af820237d5cfbd555b5c886a76dceebf072b7f24ec0",
-      "title": "Arsenal eye experienced forward after impressive 22-G/A in 16 appearances",
-      "summary": "Arsenal are reportedly monitoring Al-Hilal striker Ollie Watkins ahead of the January window as Mikel Arteta looks to strengthen his attack amid uncertainty over Viktor Gyokeres' future. Watkins, 30, has scored 15 goals and provided seven assists in 16 appearances this season but is said to be unsettled in Saudi Arabia. Al-Hilal are unlikely to sanction a quick exit after signing him from Aston Villa for £50m last summer. ⚽",
-      "poll": {
-        "question": "Should Arsenal sign Ollie Watkins in January?",
-        "options": [
-          "Yes, he fits perfectly",
-          "No, back Gyokeres",
-          "Only on loan"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797458487.832448,
-      "expires_at": 1797544887.832448
-    },
-    {
       "key": "5e2b4b817e9bde283a242271da7b980cc46207356f2fa5d7bf70c5cdab7e4bfd",
       "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
       "summary": "",
@@ -1802,6 +1768,15 @@
       "status": "posted",
       "recorded_at": 1797544727.5030754,
       "expires_at": 1797631127.5030754
+    },
+    {
+      "key": "34411d7900490485e6cd48338db444d2d58146318769d29146c4d2b140ab4f81",
+      "title": "Barry scores twice as Everton cruise into Carabao Cup semi-finals",
+      "summary": "Everton beat Fleetwood Town 4-0 at Highbury Stadium to reach the Carabao Cup semi-finals for the first time since 2015/16. James Tarkowski opened the scoring, Thierno Barry struck twice in the second half and Tyrique George added a fourth in stoppage time. Fleetwood, who knocked out Arsenal in the previous round, had an early chance through Aaron Loupalo-Bi. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797545037.5442188,
+      "expires_at": 1797631437.5442188
     }
   ]
 }
