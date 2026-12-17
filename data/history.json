@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "a374dde945f64933d624d0fcf15976f749fb59017648353116e1e3d139e1a83b",
-      "title": "Ronaldo reaches 990 career goals in Al Nassr win – or is it 991?",
-      "summary": "Cristiano Ronaldo scored twice in Al Nassr's 4-2 win over Al Fayha, taking his career tally to 990 goals according to Opta data, though other sources put it at 991. The discrepancy stems from an October 23 match against Al Faisaly, where Opta credited an own goal rather than a Ronaldo header. Al Nassr, managed by Ange Postecoglou, top the Saudi Pro League. ⚽",
-      "poll": {
-        "question": "Was the disputed goal against Al Faisaly Ronaldo's?",
-        "options": [
-          "Yes, it was his goal",
-          "No, it was an own goal"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797456311.683739,
-      "expires_at": 1797542711.683739
-    },
-    {
       "key": "87620dd247bec4d564856413fb21b07c97195891f92bf065ea1b93896894e22f",
       "title": "Watch: Goal of the season! Trey Nyoni dribbles past six players to score outrageous solo goal for Liverpool",
       "summary": "Trey Nyoni scored a stunning solo goal as Liverpool beat Bournemouth in their Carabao Cup quarter-final at Anfield. The 19-year-old midfielder dribbled past several defenders before finishing to make it 4-0. ⚽",
@@ -1846,6 +1831,15 @@
       "status": "posted",
       "recorded_at": 1797542251.6810555,
       "expires_at": 1797628651.6810555
+    },
+    {
+      "key": "4242090e5113a4b9aa846a2c16ac80d301df6e8109e5cec4e958bdfacdb6f90a",
+      "title": "Man Utd target defender Simakan - Friday's gossip",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797542867.6818411,
+      "expires_at": 1797629267.6818411
     }
   ]
 }
