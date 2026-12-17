@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a0cced4f98afacf14d563d327b385b1b1291d3e44e9c09e4f251aed945775520",
-      "title": "How Man Utd youngsters can help first-team situation",
-      "summary": "Manchester United Under-21s boss Adam Lawrence has urged the club's young players to push for first-team places rather than just make up numbers in Mauricio Pochettino's squad. Dan Armer, Reece Munro, Harry Amass and Jim Thwaites have been on senior benches recently, while Shea Lacey and Tyler Fletcher have played. Lawrence also praised 17-year-old midfielder Jaume Camacho-Sidos, who has scored 14 goals in 15 Under-18 games. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797407833.9707966,
-      "expires_at": 1797494233.9707966
-    },
-    {
       "key": "3374c06cead1850206feaa517e83433e6b4eb1d23e298dd0fbe5168432a3e72f",
       "title": "Rangers midfielder Neil faces two months out - gossip",
       "summary": "Rangers midfielder Dan Neil is set to miss around two months after breaking his collarbone in Sunday's Premier Sports Cup final win over Hibernian. Leeds United are reportedly undeterred by Celtic forward Camilo Duran's £30m price tag ahead of next summer. ⚽",
@@ -1932,6 +1923,33 @@
       "status": "posted",
       "recorded_at": 1797494233.4032502,
       "expires_at": 1797580633.4032502
+    },
+    {
+      "key": "43709bbd16c9b3397eb40c9ea2f05794fb2ced3bccf9049dd9f0cf8609e59f11",
+      "title": "The Spurs player who returned four months after brain surgery",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797494545.1313722,
+      "expires_at": 1797580945.1313722
+    },
+    {
+      "key": "bb365db6d9f922074993b07d00580a3ab2ec711a679fd26e6ad1e15158e8f858",
+      "title": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797494549.3571446,
+      "expires_at": 1797580949.3571446
+    },
+    {
+      "key": "8c42fb986ad65255342758e06c32f983f5ff2e45bf430d3e3aabf56d877d67be",
+      "title": "Newcastle leaving St James’ Park will hurt - but to chase ‘big six’ they had no choice",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797494554.4597359,
+      "expires_at": 1797580954.4597359
     }
   ]
 }
