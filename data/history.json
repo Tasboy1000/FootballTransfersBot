@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "f669ec31585c95fd283e121bbfe2d28004b9984d702f23e2fe569385a0d1b4e5",
-      "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
-      "summary": "Only two of the last 14 Scottish Premiership sides bottom at Christmas have avoided relegation, with St Johnstone and Ross County both needing play-offs to survive. Motherwell and Hibernian are currently level on points at the bottom, while Aberdeen could drop to last if they fail to beat Celtic on Sunday. Nine clubs are separated by just nine points in the top flight. ⚽",
-      "poll": {
-        "question": "Will the team bottom of the Scottish Premiership at Christmas stay up?",
-        "options": [
-          "Yes, they'll survive",
-          "No, they'll be relegated"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797439541.9381137,
-      "expires_at": 1797525941.9381137
-    },
-    {
       "key": "42db31f621e40fa846bcec9033e73767ece0573742970e9f3092a5801726e703",
       "title": "All SIX hosts to automatically qualify for 2030 World Cup despite some staging one match",
       "summary": "",
@@ -1918,6 +1903,15 @@
       "status": "posted",
       "recorded_at": 1797525743.0799494,
       "expires_at": 1797612143.0799494
+    },
+    {
+      "key": "4ead95e69a84238cfdc8cd4ceb9200ef4bd3b0236d708a027193be84cf6f5765",
+      "title": "Galliani has ‘full faith’ in Italy coach Mancini and aims for EURO 2028 victory",
+      "summary": "New FIGC president Adriano Galliani met Italy coach Roberto Mancini and his staff for the first time, saying he has full faith in them and will put himself at their disposal. Galliani set winning Euro 2028 as the objective, while Claudio Ranieri has resigned as Italy technical director following the federation leadership change. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797526054.0941935,
+      "expires_at": 1797612454.0941935
     }
   ]
 }
