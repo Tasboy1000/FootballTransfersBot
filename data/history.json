@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "4862379592cf3d7f2a8300689820501c65a4fcc9b06e7de0842a75e4d2063f1c",
-      "title": "Man City will still qualify for Europe if they win EFL Cup",
-      "summary": "Manchester City will qualify for next season's Conference League if they win the Carabao Cup, even though they have been found guilty of breaching financial rules. The FA allocates the EFL Cup's European place under Uefa regulations, and sources say there is no mechanism to reallocate it to the Premier League if City lift the trophy. City reached the semi-finals by beating Bradford City 5-0, with their appeal against the commission's verdict ongoing. ⚽",
-      "poll": {
-        "question": "Should a cup winner be allowed into Europe if they face sanctions?",
-        "options": [
-          "Yes, cup rules are clear",
-          "No, sanctions should block it"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797427713.057554,
-      "expires_at": 1797514113.057554
-    },
-    {
       "key": "88e54db450995c74ac01d6b4edbec7683aaa30f2033492f24636bbac921d44f7",
       "title": "Sorrow & joy - why Notts' new badge ideas are causing a stir",
       "summary": "Notts County have proposed two new crest designs, both featuring a single magpie perched on the club's founding year, 1862, replacing the current shield badge used since 2010. The proposals have drawn a strong reaction from supporters, and chief executive Joe Palmer said a public survey will influence the final decision. ⚽",
@@ -2008,6 +1993,15 @@
       "status": "posted",
       "recorded_at": 1797513869.579124,
       "expires_at": 1797600269.579124
+    },
+    {
+      "key": "9c88ba60f88c5ed17c581d939dd98a2503303706eaba4b7e9cb0c2ddb57c09b3",
+      "title": "Watch: Florian Wirtz’s priceless reaction to Trey Nyoni’s outrageous solo goal against Bournemouth",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797514178.5485442,
+      "expires_at": 1797600578.5485442
     }
   ]
 }
