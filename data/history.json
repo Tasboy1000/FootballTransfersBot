@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9c25154fc3dd134f417ac3b07eb9657861ceffc2a891ef962e81c5ae84d71036",
-      "title": "Man City are two wins away from giving the Premier League a problem as appeal battle rages",
-      "summary": "Manchester City have reached the Carabao Cup semi-finals and are two wins from retaining the trophy, which would guarantee them Conference League football next season. Their appeal against the Premier League's financial rules findings is under way in London, with City denying wrongdoing. There is no clear mechanism to deny City a European place if they qualify through the cup.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797438298.6171732,
-      "expires_at": 1797524698.6171732
-    },
-    {
       "key": "bdd26b8c24f861f094e08cad8850c8be7bdd074496a8535fcd7cc2a6efae11ce",
       "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
       "summary": "",
@@ -1927,6 +1918,15 @@
       "status": "posted",
       "recorded_at": 1797524191.6837463,
       "expires_at": 1797610591.6837463
+    },
+    {
+      "key": "32e3231f679059b921ebedb8c0c944c426724708ede8217516e4e63444e649a9",
+      "title": "Report André will join Napoli from Corinthians for €10m plus bonus",
+      "summary": "Napoli have reportedly agreed a deal to sign Corinthians midfielder André for around €10m plus add-ons, with the 20-year-old set to travel to Italy for a medical after Christmas. Reports say André has already agreed personal terms and has received his first senior Brazil cap under Carlo Ancelotti. No move has been officially confirmed. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797524811.7581928,
+      "expires_at": 1797611211.7581928
     }
   ]
 }
