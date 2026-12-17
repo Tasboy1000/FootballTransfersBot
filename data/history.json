@@ -1724,6 +1724,22 @@
       "status": "posted",
       "recorded_at": 1797547843.4355392,
       "expires_at": 1797634243.4355392
+    },
+    {
+      "key": "21d7bd3b40f21e58c501d43a97d2ba1bbf1c08b63b1c3dded18b79fbd271c77e",
+      "title": "Milan target Endrick bold statement: ‘I want to leave Real Madrid’",
+      "summary": "Endrick has publicly stated he wants to leave Real Madrid in January to get playing time, speaking after starting and providing an assist in the Copa del Rey win over Real Avila. The Brazil forward said he has faith a move will happen, despite Jose Mourinho insisting he will not sanction an exit. Milan have been the most persistent suitor, with Arsenal also making an approach. ⚽",
+      "poll": {
+        "question": "Where should Endrick go in January?",
+        "options": [
+          "Milan",
+          "Arsenal",
+          "Stay at Real Madrid"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797548154.7937443,
+      "expires_at": 1797634554.7937443
     }
   ]
 }
