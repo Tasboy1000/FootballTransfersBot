@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "4f234ce9114fdc6ba98c90ac4e4d2d5b0349684780503330a6360cd1f9fee375",
-      "title": "Fifa to revamp Peace Prize after Trump controversy",
-      "summary": "Fifa will not award its Peace Prize this year and plans to revamp and relaunch it with clearer eligibility criteria rewarding impact on football, following controversy over the 2025 award to US President Donald Trump. Fifa also confirmed that Morocco, Portugal, Spain, Argentina, Paraguay and Uruguay will qualify automatically for the 2030 World Cup. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797437675.7643204,
-      "expires_at": 1797524075.7643204
-    },
-    {
       "key": "c397ae1e0e6786ad451954084ad28fd5bee46e480785a6021cc5bbf38e392c2d",
       "title": "Scot Prem: O'Neill faces SFA hearing over referee criticism after Hearts loss",
       "summary": "Rangers manager Derek McInnes has defended the VAR decisions that helped his side beat Hibernian 2-1 and return to the top of the Scottish Premiership, saying every call was technically correct. He argued the threshold for penalties has been lowered this season and questioned why there was less outrage over other decisions. McInnes also confirmed Lawrence Shankland, Cammy Devlin and Daisuke Yokota are available for Sunday's League Cup final against Hibs. ⚽",
@@ -1930,6 +1921,21 @@
       "status": "non_news",
       "recorded_at": 1797523875.682128,
       "expires_at": 1797610275.682128
+    },
+    {
+      "key": "c8f3092ab7de34df6ee0650a4a3f159cc01a9979bf18060e6b132ae8314b2d05",
+      "title": "Alex Scott, Adrien Truffert and Eli Kroupi Jr update as Premier League clubs track Bournemouth stars",
+      "summary": "Bournemouth could consider offers for Alex Scott in January, with Chelsea and Liverpool interested and the midfielder valued at more than £100m. The Cherries are expected to resist interest in Adrien Truffert, linked with Manchester United, and Eli Junior Kroupi, who is on Tottenham's radar and has been watched by Arsenal. Both Truffert and Kroupi are under contract until 2030. ⚽",
+      "poll": {
+        "question": "Should Bournemouth sell Alex Scott if a £100m offer arrives?",
+        "options": [
+          "Yes, take the money",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797524191.6837463,
+      "expires_at": 1797610591.6837463
     }
   ]
 }
