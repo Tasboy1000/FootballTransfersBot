@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "49059360f8343c8302eb3055dae63373033025768296273f02bc33731fd3776b",
-      "title": "Liverpool have edge over Man Utd for transfer to replace failed Arne Slot signing",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797406905.0478501,
-      "expires_at": 1797493305.0478501
-    },
-    {
       "key": "bb365db6d9f922074993b07d00580a3ab2ec711a679fd26e6ad1e15158e8f858",
       "title": "Man United news LIVE: Glazers takeover refusal emerges as Pochettino's first transfer announced",
       "summary": "The Glazers are reportedly unwilling to consider a full sale of Manchester United until after February 20, when a drag-along clause guaranteeing $33 per share to minority owner Sir Jim Ratcliffe expires. The report suggests the Glazers view Mauricio Pochettino's appointment as a last attempt at a revival, with a sale possible if results do not improve. ⚽",
@@ -1909,6 +1900,15 @@
       "status": "posted",
       "recorded_at": 1797493295.0035822,
       "expires_at": 1797579695.0035822
+    },
+    {
+      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
+      "title": "Transfer Centre LIVE! Barcelona's Balde discusses future amid Man Utd links",
+      "summary": "Manchester United are prioritising a left-footed centre-back and a left-back in January, with Jarrad Branthwaite, Calvin Bassey and Jarell Quansah under consideration. Mauricio Pochettino also wants a striker, though Monaco's Folarin Balogun is not currently on United's list. Everton and several Italian clubs retain interest in Joshua Zirkzee, but United would only consider offers once they have signed another forward. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797493606.6878254,
+      "expires_at": 1797580006.6878254
     }
   ]
 }
