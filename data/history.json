@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "cfa92c32f3dff1ba9f48b3960e555399c5037dc35493e26c224518810183572c",
-      "title": "Cristiano Ronaldo breaks all-time football record as 1,000-goal milestone edges nearer",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797462538.3937285,
-      "expires_at": 1797548938.3937285
-    },
-    {
-      "key": "269ec003c06d875110a8eb26e080759061f9c11bfa6849d4b21f21aaf2b50d18",
-      "title": "Vanoli had ‘no doubts’ on Fiorentina success after knocking Napoli out",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797462540.4363616,
-      "expires_at": 1797548940.4363616
-    },
-    {
       "key": "3314f46ab6b99b129f6c95d6674a43e0714df7716a00afb65e4b2d42be5d6aa2",
       "title": "Barca suffer Bayern defeat for first time since 2025 WCL final",
       "summary": "The EFL has confirmed that the Football Video Support trial will be used from the Round of 16 of the Jersey Mike's Trophy, scheduled for January 11. Each team will have two challenges during 90 minutes, with the fourth official checking every goal on a pitch-side monitor. The IFAB-approved system will be monitored by EFL clubs, especially in the Championship, as a possible future alternative to VAR. ⚽",
@@ -1740,6 +1722,15 @@
       "status": "duplicate",
       "recorded_at": 1797548775.2197053,
       "expires_at": 1797635175.2197053
+    },
+    {
+      "key": "3a4c998f8e1d3f68da8873d266ed3a1ee332ac1bdf3d80bd03a1b9454754b135",
+      "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797549085.9808834,
+      "expires_at": 1797635485.9808834
     }
   ]
 }
