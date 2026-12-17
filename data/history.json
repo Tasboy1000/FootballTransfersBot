@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6a13ac0ba9d339f04400daa793ca737ef7bcb112ff9e494bf463771954a8724a",
-      "title": "Man City charges - who decides outcome and when is it due?",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797428643.933284,
-      "expires_at": 1797515043.933284
-    },
-    {
       "key": "c88287de06216eaa2edcdec6bebc267f0d114b23c14c75d71f82d0a36c765759",
       "title": "“There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target",
       "summary": "Fabrizio Romano says Club Brugge want Nicolo Tresoldi to stay until the end of the season before a possible summer sale. Bayern Munich have asked for information on the striker, who has 17 goals in 22 games this season, while Manchester United and Chelsea have also been linked. No bids or proposals have been reported. ⚽",
@@ -1995,6 +1986,15 @@
       "status": "non_news",
       "recorded_at": 1797514799.6091557,
       "expires_at": 1797601199.6091557
+    },
+    {
+      "key": "c815151d34b7c5255a38c080b6d37139703b043e16d5cdeeb7a03c30cccb19fe",
+      "title": "Man United 'hold talks' with first January target as Mateta makes transfer feelings clear",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797515110.209285,
+      "expires_at": 1797601510.209285
     }
   ]
 }
