@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e0191eb519633595523ecd5b39d52e9fa984e57c9ea7fcf83bb040f95b38169d",
-      "title": "Sarri: ‘Atalanta battle to avoid play-offs, club has faith in me’",
-      "summary": "Atalanta coach Maurizio Sarri says his side must beat Mjallby to avoid a Conference League play-off and secure direct entry to the Round of 16. Atalanta have 10 points after five league-phase games, three more than the Swedish side. Sarri thanked the club for its backing during difficult moments and said he feels this is finally his team. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797449810.247859,
-      "expires_at": 1797536210.247859
-    },
-    {
       "key": "3b75b3acb1e13663708a8129234b2cd4e44efa93f57421833d31afb4b59658c9",
       "title": "Manna: ‘Napoli not happy and Allegri knows he needs results’",
       "summary": "Napoli director Giovanni Manna says the club is not happy with its recent form and that Massimiliano Allegri knows he needs results, starting with Wednesday's Coppa Italia tie against Fiorentina. Manna downplayed reports of tension between Allegri and president Aurelio De Laurentiis, saying the pair had already spoken and the phone call was a media issue. Napoli have won only two of their last nine competitive matches. ⚽",
@@ -1822,6 +1813,15 @@
       "status": "duplicate",
       "recorded_at": 1797536040.863273,
       "expires_at": 1797622440.863273
+    },
+    {
+      "key": "dd8d7e5fccbe3da557435e40834e09dffbb9426a95ac70ec5687a7349c512e2c",
+      "title": "Napoli go into early training retreat to prepare for Atalanta",
+      "summary": "Napoli will hold a training retreat from Friday ahead of Sunday's Serie A trip to Atalanta, with Massimiliano Allegri under pressure after the Coppa Italia exit to Fiorentina on penalties. President Aurelio De Laurentiis is said to be losing patience, and the Atalanta match could be decisive for Allegri's future. Scott McTominay's three-match ban applies only to the Coppa Italia. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797536354.5834455,
+      "expires_at": 1797622754.5834455
     }
   ]
 }
