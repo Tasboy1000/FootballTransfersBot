@@ -1941,6 +1941,15 @@
       "status": "duplicate",
       "recorded_at": 1797497373.450494,
       "expires_at": 1797583773.450494
+    },
+    {
+      "key": "2dd7f10c7f6400ac2562eec5bdc5bf668826a3de91afe703736b3bea5607575a",
+      "title": "Today’s Papers: Napoli out of the cup, McTominay fury",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797497996.097637,
+      "expires_at": 1797584396.097637
     }
   ]
 }
