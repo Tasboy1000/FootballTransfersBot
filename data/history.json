@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f6aa8c1ad91125f699dac9c404108a3112617118a27fbc8a27b719bf5820e18c",
-      "title": "Andoni Iraola's gamble pays off but two problems remain after win over Bournemouth",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797459107.1184797,
-      "expires_at": 1797545507.1184797
-    },
-    {
       "key": "6073f5d2b084582a66771d23e2edf8847d101b2c886bc723a22608460d234766",
       "title": "Coppa Italia | Napoli 1-1 Fiorentina (4-5 pens): Sudden death penalties stun Allegri",
       "summary": "Fiorentina knocked Napoli out of the Coppa Italia on sudden-death penalties after a 1-1 draw in Naples. Alieu Njie put Fiorentina ahead and Costantino Favasuli equalised for Napoli, while Scott McTominay and Viery were sent off after a brawl. Fiorentina will face Atalanta or Udinese in the quarter-finals. ⚽",
@@ -1760,6 +1751,15 @@
       "status": "posted",
       "recorded_at": 1797545354.9110126,
       "expires_at": 1797631754.9110126
+    },
+    {
+      "key": "ffc59f030373b36c51d2681b21a0be5fc872dca5013219f9bcd153f34c3485a2",
+      "title": "Cardinale ’emotionally involved’ with Milan, replies to Mourinho and wants big 2027 success",
+      "summary": "AC Milan owner Gerry Cardinale says he has become emotionally invested in the club and wants to win the Scudetto and Europa League in 2027. He said Milan do not need major January changes but will improve if possible, and confirmed the club want to extend Adrien Rabiot's contract. Cardinale also responded to Jose Mourinho's comments on Endrick, saying Milan will act with class and integrity in the market. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797545665.7048063,
+      "expires_at": 1797632065.7048063
     }
   ]
 }
