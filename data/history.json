@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "e178e46b1c9a411380624f5a460b682f3160c08db3397074968f147adb3239eb",
-      "title": "Palace latest: Have Eagles gained edge over Sunderland in battle of strugglers?",
-      "summary": "Crystal Palace manager Thomas Frank has reflected on his side's nerve-jangling Premier League win over Manchester United, describing the closing stages as \"pure survival\" and admitting the result took something out of him. Frank said Palace badly needed the victory after a difficult run and that the context made it especially stressful. ⚽",
-      "poll": {
-        "question": "Will Crystal Palace stay up this season?",
-        "options": [
-          "Yes, comfortably",
-          "Yes, just about",
-          "No, they will be relegated"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797457861.7563374,
-      "expires_at": 1797544261.7563374
-    },
-    {
       "key": "75db7da44a2aec66d307b5b247ad0f8536a91af59ee2451834ade0ed6530b765",
       "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
       "summary": "Quinten Timber scored his first Crystal Palace goal as Thomas Frank's side beat Sunderland 1-0 at Selhurst Park to reach the Carabao Cup semi-finals. Eddie Nketiah set up the winner three minutes before half-time, and Palace held on for a second straight win ahead of Sunday's Premier League meeting with Sunderland. ⚽",
@@ -1808,6 +1792,15 @@
       "status": "posted",
       "recorded_at": 1797543795.1547549,
       "expires_at": 1797630195.1547549
+    },
+    {
+      "key": "a9e40f38e9fbc4310b3ac3ee7e20082740594a805d079391570f8a66f89e74e9",
+      "title": "England star Ollie Watkins in bust-up with teammate as boss forced to intervene",
+      "summary": "Ollie Watkins was involved in an angry bust-up with Al-Hilal teammate Crysencio Summerville after their 1-0 win over Abha, with Mohamed Kanno and manager Simone Inzaghi stepping in to separate them. Watkins missed a penalty before Sergej Milinkovic-Savic scored the late winner. The incident comes amid reports Manchester United are targeting the England striker in January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797544415.079744,
+      "expires_at": 1797630815.079744
     }
   ]
 }
