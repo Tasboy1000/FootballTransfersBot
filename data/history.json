@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "74e0c3e07e417c6a66a8922079a652e7de22692b4c76622f0ec247777595b71d",
-      "title": "No move yet but Arsenal star open to transfer to Champions League giants",
-      "summary": "Kai Havertz is reportedly unlikely to leave Arsenal in January, but the forward would be open to a move to Bayern Munich in the future. TEAMtalk reports no contract talks have taken place, with his current deal running until 2028 and Bayern long-term admirers. ⚽",
-      "poll": {
-        "question": "Should Arsenal keep or sell Kai Havertz?",
-        "options": [
-          "Keep him",
-          "Sell him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797430205.3901575,
-      "expires_at": 1797516605.3901575
-    },
-    {
       "key": "71b15caa153d43a160c3306cc72274c1b08b44699a5c6c04c6270cdf6bb00315",
       "title": "EFL club reach takeover agreement with consortium that could end owner’s controversial reign",
       "summary": "Watford are in advanced negotiations with a Japanese consortium over a takeover, with an agreement in principle reached to sell the club. Owner Gino Pozzo, in charge since 2012, is understood to be receptive to a sale and has met the buyers' valuation. Watford sit 22nd in the Championship, just inside the relegation zone. ⚽",
@@ -1968,6 +1953,15 @@
       "status": "posted",
       "recorded_at": 1797516369.0038028,
       "expires_at": 1797602769.0038028
+    },
+    {
+      "key": "f8885e4d3586d724e84156338d22c2cf05a0a1548402e1882c9228823b4b3968",
+      "title": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly –  video",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797516677.1810818,
+      "expires_at": 1797603077.1810818
     }
   ]
 }
