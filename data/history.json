@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d1956e3d82849b89cf8a1fb0402b6a12669cc049ddd8047efd60a5b977558d11",
-      "title": "What Enzo Maresca told Dexter Oliver seconds before Man City debut",
-      "summary": "Manchester City manager Enzo Maresca handed 18-year-old Dexter Oliver his debut in the 5-0 Carabao Cup win over Bradford City, telling him to enjoy a moment that lasts for life. Floyd Samba and Ryan McAidoo also came on as City reached the semi-finals. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797394497.6602342,
-      "expires_at": 1797480897.6602342
-    },
-    {
       "key": "199e1f8a516ec6b9866ea2fe132c005600f123ba9d4e02b5b5160716de565962",
       "title": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
       "summary": "",
@@ -1881,6 +1872,15 @@
       "status": "non_news",
       "recorded_at": 1797467142.9094663,
       "expires_at": 1797553542.9094663
+    },
+    {
+      "key": "910779c0aa33bd14c72386b043e658b23cd52276a7775abee20ed57e56cc2ea3",
+      "title": "Jermain Defoe and England stars join aspiring coaches for Wembley pitch experience",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797480934.556223,
+      "expires_at": 1797567334.556223
     }
   ]
 }
