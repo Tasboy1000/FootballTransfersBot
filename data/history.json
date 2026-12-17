@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "3374c06cead1850206feaa517e83433e6b4eb1d23e298dd0fbe5168432a3e72f",
-      "title": "Rangers midfielder Neil faces two months out - gossip",
-      "summary": "Rangers midfielder Dan Neil is set to miss around two months after breaking his collarbone in Sunday's Premier Sports Cup final win over Hibernian. Leeds United are reportedly undeterred by Celtic forward Camilo Duran's £30m price tag ahead of next summer. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797408144.692968,
-      "expires_at": 1797494544.692968
-    },
-    {
-      "key": "7fe9d3cbe56fae4f0c6c26b1d51a38d67352cdb17dc54eb14237d8a55072c645",
-      "title": "Man City appeal LIVE: Gigantic points deduction proposed as players ‘worried’",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797408454.0427701,
-      "expires_at": 1797494854.0427701
-    },
-    {
       "key": "fb93ff21c35f85b42367c5812f0b5dc040f0e597e1c61aa389faab6936cc40cf",
       "title": "Today’s Papers – Chivu wants more from Inter, Juventus are alone",
       "summary": "Italian newspapers report growing pressure on Luciano Spalletti after Juventus' 2-1 home defeat to Monza, with Tuttosport saying the dressing room is divided and the club backing the coach for now. Corriere dello Sport says Juventus sit seventh and face Roma on Saturday. Inter coach Cristian Chivu has called for more from his side and said Pio Esposito must be protected from too much pressure. ⚽",
@@ -1950,6 +1932,15 @@
       "status": "duplicate",
       "recorded_at": 1797494554.4597359,
       "expires_at": 1797580954.4597359
+    },
+    {
+      "key": "7fe9d3cbe56fae4f0c6c26b1d51a38d67352cdb17dc54eb14237d8a55072c645",
+      "title": "Man City appeal LIVE: Four rivals 'waiting to sue' as Premier League face new problem",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797494870.3371413,
+      "expires_at": 1797581270.3371413
     }
   ]
 }
