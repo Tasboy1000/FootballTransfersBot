@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "073c9c73e1bb2cb625b06d4e62e7034ce4e040f3fcbe43830bc2623ca00ca509",
-      "title": "Arsenal agree deal to appoint Cushing as manager",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797442028.5087929,
-      "expires_at": 1797528428.5087929
-    },
-    {
-      "key": "cc7279143c167d111523b0a260587430121c07004be956d50c193edacbbfcbbf",
-      "title": "Iraola confirms Chiesa’s out-of-favour status at Liverpool: ‘Don’t give up’",
-      "summary": "Liverpool manager Andoni Iraola has confirmed Federico Chiesa remains out of favour, saying he is currently selecting academy forward Lewis Koumas ahead of the Italian. Iraola said Chiesa has been available for a while but urged him not to give up, noting an opportunity could still come. Chiesa is not on Liverpool's UEFA squad list and has played just two minutes in the Premier League this season. ⚽",
-      "poll": {
-        "question": "What should Liverpool do with Federico Chiesa in January?",
-        "options": [
-          "Keep him as squad depth",
-          "Loan him out",
-          "Sell him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797442033.332812,
-      "expires_at": 1797528433.332812
-    },
-    {
       "key": "2e35af307ade61b59a26432b2098c931db7bfe722c1d81cd8a8a232ef950f6c0",
       "title": "Four clubs want Chelsea’s ‘Moroccan Messi’ as Blues fight to keep wonderkid",
       "summary": "Four European clubs are reportedly interested in Chelsea's 17-year-old winger Ibrahim Rabbaj, with Ajax, Benfica, Paris Saint-Germain and Club Brugge seen as the main contenders. Rabbaj's contract runs to summer 2028 and he is said to be reluctant to renew as he seeks regular game time. Chelsea do not wish to sell and no approach has been made. ⚽",
@@ -1869,6 +1844,15 @@
       "status": "posted",
       "recorded_at": 1797528231.5914392,
       "expires_at": 1797614631.5914392
+    },
+    {
+      "key": "e4d440a21b030bd1487c5729817c082de996242f607cc5b6ba95557a7b6278b7",
+      "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
+      "summary": "Sky Sports analysis highlights Bruno Fernandes' shot selection as a problem for Manchester United, noting he has taken more shots when a better option was available than any other Premier League player this season. It also examines how Ben White's overlapping runs have added attacking thrust to Arsenal since his return to the side. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797528544.397937,
+      "expires_at": 1797614944.397937
     }
   ]
 }
