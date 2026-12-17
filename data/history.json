@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "85ad3558f46b0edac751149baea52f6fe5563965bfac9c4f3a294a8875f39969",
-      "title": "Malagò and Buonfiglio argue over bugged office allegations: ‘I’d already reported it to the police’",
-      "summary": "Former FIGC president Giovanni Malagò and CONI president Luciano Buonfiglio have clashed over allegations that listening devices were planted in Malagò's office during his time in charge of the Italian football federation. Buonfiglio said he would have reported it immediately, while Malagò said he had already reported it to police and criticised CONI for staying silent on the case. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797438919.5484118,
-      "expires_at": 1797525319.5484118
-    },
-    {
       "key": "968408eb2f80ee23c4873221f1ef55421a059bfac2611f7eb562c891e580ac1f",
       "title": "Man United hold informal talks over January move for former Liverpool star",
       "summary": "Manchester United have reportedly held informal talks over a January move for Bayer Leverkusen defender Jarell Quansah. Leverkusen are said to be rejecting mid-season approaches, and the 23-year-old is expected to be too expensive for United's budget. Liverpool reportedly hold a €60m buy-back clause for Quansah, valid until June 2027. ⚽",
@@ -1918,6 +1909,15 @@
       "status": "posted",
       "recorded_at": 1797525120.9861794,
       "expires_at": 1797611520.9861794
+    },
+    {
+      "key": "11afe203cc306c4f21b984df8aa473076c25e6bf8c71aafcec7df9386abe9083",
+      "title": "Matt Law reveals the only condition Tottenham need to meet to complete £60m signing of 37-goal striker",
+      "summary": "Tottenham's permanent signing of Omar Marmoush from Manchester City will be triggered at the end of the 2026/27 season provided Spurs are not relegated, according to The Telegraph's Matt Law. The deal is worth a potential £60m, made up of £50m plus £10m in add-ons, with Marmoush set to sign a four-year contract. The Egyptian forward has scored once since arriving on loan in August. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797525431.621902,
+      "expires_at": 1797611831.621902
     }
   ]
 }
