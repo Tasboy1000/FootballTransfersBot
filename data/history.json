@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ca427b37dc6a163e56231df7b18d3af64e9df4a6df594ed21f6e9f8b809d2dbe",
-      "title": "Dundee won't rush finding Pressley's successor - Longwell",
-      "summary": "Dundee interim boss David Longwell says the club will not rush the appointment of Steven Pressley's successor and that the search could take weeks. Longwell, managing director John Nelms and technical director Gordon Strachan will identify a head coach in a similar mould to Pressley, with player development a key priority. Dundee sit seventh in the Scottish Premiership after winning just one of their past seven games. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797436747.058148,
-      "expires_at": 1797523147.058148
-    },
-    {
       "key": "324987ba7f64bc3c50d9c0cf723f04038b7f82a25c29b3345f79a881f65cecf8",
       "title": "Liverpool's trio of January transfers that transformed club's fortunes - take note Man Utd",
       "summary": "",
@@ -1930,6 +1921,15 @@
       "status": "posted",
       "recorded_at": 1797522941.4126647,
       "expires_at": 1797609341.4126647
+    },
+    {
+      "key": "452ec35f1d0854c6ff630d81ad244496f3d228485e4828ab4e3a82aef8ecc9c2",
+      "title": "Can Man City sign players in January? Transfer situation explained amid appeal verdict",
+      "summary": "Manchester City can make signings in the January transfer window despite awaiting the outcome of their appeal against Premier League financial rule breaches, according to journalist Ben Jacobs. An appeal verdict is expected in early or mid-January, with any sanctions hearing likely to follow after the window closes. City deny wrongdoing and their appeal is under way. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797523256.4621835,
+      "expires_at": 1797609656.4621835
     }
   ]
 }
