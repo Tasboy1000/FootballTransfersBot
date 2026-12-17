@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c88dc0512eecece8c892ebacaf515ce15e02e5b4c72beec250f8cd43830b0427",
-      "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-      "summary": "Celtic manager Martin O'Neill has been cited by the Scottish FA over comments about referee Nick Walsh following his side's 3-1 defeat at Hearts in November. The SFA complaint relates to criticism of Walsh's decision not to award Celtic a penalty, with a hearing set for 21 January. O'Neill could face a touchline ban. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797437366.6200795,
-      "expires_at": 1797523766.6200795
-    },
-    {
       "key": "4f234ce9114fdc6ba98c90ac4e4d2d5b0349684780503330a6360cd1f9fee375",
       "title": "Fifa to revamp Peace Prize after Trump controversy",
       "summary": "Fifa will not award its Peace Prize this year and plans to revamp and relaunch it with clearer eligibility criteria rewarding impact on football, following controversy over the 2025 award to US President Donald Trump. Fifa also confirmed that Morocco, Portugal, Spain, Argentina, Paraguay and Uruguay will qualify automatically for the 2030 World Cup. ⚽",
@@ -1930,6 +1921,15 @@
       "status": "non_news",
       "recorded_at": 1797523564.5345497,
       "expires_at": 1797609964.5345497
+    },
+    {
+      "key": "51a37932e25890ac8b1129da9027bf0089c0d5663edd85770c75e03e29e5494c",
+      "title": "Erling Haaland swaps goals for gifts as he goes undercover as Santa to hand out Christmas presents",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797523875.682128,
+      "expires_at": 1797610275.682128
     }
   ]
 }
