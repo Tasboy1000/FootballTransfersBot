@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "7ad8ec7f235cb1ca45af0c771dd0662e0efb7247ad139fb44900dfb0ee119062",
-      "title": "Video: McTominay and Viery sent off for violent brawl",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797460038.8174946,
-      "expires_at": 1797546438.8174946
-    },
-    {
-      "key": "0f866e63a1f1febdf4cbf774e43f23aa31e64013b4bddec00327581f67139942",
-      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797460038.836341,
-      "expires_at": 1797546438.836341
-    },
-    {
-      "key": "93587086efb3b0658b8d2d50d7925b264ea643de86da3330add90551b86aaedd",
-      "title": "Russo nets hat-trick as Arsenal secure spot in WCL knockout play-offs",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797460038.851764,
-      "expires_at": 1797546438.851764
-    },
-    {
-      "key": "43c3296c82af77a82bb71a135a2c5ef736223dde652a02a15c22ad1f0ec27504",
-      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797460040.1909952,
-      "expires_at": 1797546440.1909952
-    },
-    {
       "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
       "title": "Liverpool latest: 'Nyoni could be Reds' No 6 for next decade'",
       "summary": "Cody Gakpo says Liverpool's Carabao Cup quarter-final against Bournemouth matters because winning a trophy would give the club's many new players a taste of success. Liverpool have signed 10 players permanently since their 2025 Premier League title, with academy graduates Trey Nyoni, Rio Ngumoha and Lewis Koumas also promoted. Gakpo believes the team's ceiling is high as they continue to gel. ⚽",
@@ -1743,6 +1707,15 @@
       "status": "posted",
       "recorded_at": 1797546286.2335618,
       "expires_at": 1797632686.2335618
+    },
+    {
+      "key": "7ece735e08878cc7735683245dca5a910642996cac582e281fc08e9736d935d4",
+      "title": "Ederson reveals Atalanta penalty debate with Rowe and Sarri",
+      "summary": "Ederson has explained the penalty confusion in Atalanta's 4-0 Conference League win over Mjallby, saying Jonathan Rowe initially stepped up before Maurizio Sarri sent word for Ederson to take it. Ederson said there was no tension and that Rowe had asked him to take the kick to build confidence. Atalanta finished third in the league phase to reach the last 16 directly. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797546597.5494356,
+      "expires_at": 1797632997.5494356
     }
   ]
 }
