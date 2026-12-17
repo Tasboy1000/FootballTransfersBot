@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bb365db6d9f922074993b07d00580a3ab2ec711a679fd26e6ad1e15158e8f858",
-      "title": "Man United news LIVE: Glazers takeover refusal emerges as Pochettino's first transfer announced",
-      "summary": "The Glazers are reportedly unwilling to consider a full sale of Manchester United until after February 20, when a drag-along clause guaranteeing $33 per share to minority owner Sir Jim Ratcliffe expires. The report suggests the Glazers view Mauricio Pochettino's appointment as a last attempt at a revival, with a sale possible if results do not improve. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797407524.1285272,
-      "expires_at": 1797493924.1285272
-    },
-    {
       "key": "a0cced4f98afacf14d563d327b385b1b1291d3e44e9c09e4f251aed945775520",
       "title": "How Man Utd youngsters can help first-team situation",
       "summary": "Manchester United Under-21s boss Adam Lawrence has urged the club's young players to push for first-team places rather than just make up numbers in Mauricio Pochettino's squad. Dan Armer, Reece Munro, Harry Amass and Jim Thwaites have been on senior benches recently, while Shea Lacey and Tyler Fletcher have played. Lawrence also praised 17-year-old midfielder Jaume Camacho-Sidos, who has scored 14 goals in 15 Under-18 games. ⚽",
@@ -1925,6 +1916,22 @@
       "status": "posted",
       "recorded_at": 1797493918.2657683,
       "expires_at": 1797580318.2657683
+    },
+    {
+      "key": "98c8882499d34d1aa7f503519b5c64ee227569267c65ace88737e24ae76b4d07",
+      "title": "Worry for Arsenal as star player Arteta wants to keep is yet to hold new contract talks",
+      "summary": "Arsenal captain Martin Odegaard is reportedly yet to hold talks over a new contract, despite Mikel Arteta wanting to keep him. The Telegraph also reports a lack of progress on Kai Havertz's new deal, while Bukayo Saka, Declan Rice and Jurrien Timber have recently signed extensions. Odegaard has scored eight goals this season after an injury-hit campaign. ⚽",
+      "poll": {
+        "question": "Should Arsenal prioritise a new deal for Odegaard?",
+        "options": [
+          "Yes, tie him down now",
+          "Wait on his fitness",
+          "Sell while value is high"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797494233.4032502,
+      "expires_at": 1797580633.4032502
     }
   ]
 }
