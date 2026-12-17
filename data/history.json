@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "360aa55895d891ff9868edfc4adb3d8cd21e32c39d7399fe9830d79645f90c0c",
-      "title": "Premier League star “hopeful” of January move as Manchester United explore transfer",
-      "summary": "Manchester United are reportedly exploring a January move for Crystal Palace striker Jean-Philippe Mateta, who is said to be keen on a transfer away from Selhurst Park. The 29-year-old is approaching the end of his contract, and Palace face pressure over his future. No bid or agreement has been reported. ⚽",
-      "poll": {
-        "question": "Should Manchester United sign Jean-Philippe Mateta in January?",
-        "options": [
-          "Yes, they need a striker",
-          "No, wait until summer"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797432083.266812,
-      "expires_at": 1797518483.266812
-    },
-    {
       "key": "4d974406b6b8f4bc1b5a9f6ab4450747ad5dae3c7646b237a04d3dbcf8a4b444",
       "title": "Premier League clubs fuming as Man City free to complete 'nonsense' January transfers",
       "summary": "",
@@ -1940,6 +1925,15 @@
       "status": "posted",
       "recorded_at": 1797518230.0905783,
       "expires_at": 1797604630.0905783
+    },
+    {
+      "key": "ff02e56363919f52926e09912c67bea35e5ccf5717af6aab8343f5954ae3688a",
+      "title": "Chivu: ‘Inter obliged to compete, Bastoni is back, Bisseck made a serious mistake’",
+      "summary": "Inter coach Cristian Chivu says the club has an obligation to compete for the Serie A title and confirmed Alessandro Bastoni is back in training after a muscular issue. Chivu said Yann Bisseck made a serious mistake in a car accident and was left out as a consequence, but could be called up against Lecce. Inter face Lecce on Saturday after a 4-4 draw with Frosinone, a 2-1 loss to Borussia Dortmund and a 3-3 draw with Torino. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797518541.158144,
+      "expires_at": 1797604941.158144
     }
   ]
 }
