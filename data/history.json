@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "9e9af1d2eacbfb06d61e3752f0889d82703a25c73614e281c45ebf710991b9a3",
-      "title": "Duo likely to leave Manchester United in January transfer window shake-up",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797419930.2292826,
-      "expires_at": 1797506330.2292826
-    },
-    {
-      "key": "d1c8f39266fdc8480ee264df9406fd575dcf843274cb9a57c1b7debff51b688d",
-      "title": "Premier League chief says he is not afraid to make difficult decisions amid pressure on manager",
-      "summary": "Ipswich Town chairman and CEO Mark Ashton said the board will make \"the right decisions at the right time\" amid mounting pressure on manager Gary O'Neil. Ashton told the club's AGM that the owners want a calm, controlled plan rather than knee-jerk reactions, but insisted they are not afraid to make difficult decisions. Ipswich are in the relegation zone with 12 points from 15 games after a 3-0 home defeat to Newcastle. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797419933.8730621,
-      "expires_at": 1797506333.8730621
-    },
-    {
       "key": "48ec091172539667853011ac3ef21bb182782f3f6bdfa701a486a32e9d238da4",
       "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
       "summary": "",
@@ -2021,6 +2003,15 @@
       "status": "posted",
       "recorded_at": 1797506103.845814,
       "expires_at": 1797592503.845814
+    },
+    {
+      "key": "ae16dda24e3aeca1fad21548ebfb91845f5c288466b29e9867ce936ed60ed64a",
+      "title": "Cannavaro: ‘Italy U17s World Cup victory shows we are focusing on young players’",
+      "summary": "Fabio Cannavaro says Italy's Under-17 World Cup win shows the country is returning to focusing on young players, but warned that development must not become too mechanical. He also said it is tough for Italy coach Roberto Mancini when only around 30% of players in Serie A are Italian. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797506415.7068586,
+      "expires_at": 1797592815.7068586
     }
   ]
 }
