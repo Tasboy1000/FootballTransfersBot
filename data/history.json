@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2e764cc98b19ad87d40f2127a2cc037afe6d4f9be9b4cf644f5a2ab110484772",
-      "title": "Bruno Guimaraes is not Arsenal’s top dog, he could be over-compensating",
-      "summary": "Simon Jordan has weighed in on the row between Bruno Guimaraes and Jamie Carragher, saying the Arsenal midfielder may be over-compensating now that he is no longer the main man. Carragher had accused Guimaraes of putting on an act for the crowd, and the Brazil international hit back by saying his style of play is genuine. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797423964.9290404,
-      "expires_at": 1797510364.9290404
-    },
-    {
       "key": "a9df8b676232b874f84d4e6a8e9175e15ce03d35ead4626c64925d343d14b3c3",
       "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
       "summary": "",
@@ -1987,6 +1978,15 @@
       "status": "posted",
       "recorded_at": 1797510138.0484595,
       "expires_at": 1797596538.0484595
+    },
+    {
+      "key": "b74696d45acbab738da934e0dac5ea0e7c0df63a8cf864ab969b96fef923c08b",
+      "title": "Man United urged to sign out-of-favour veteran Premier League striker",
+      "summary": "Manchester United have been urged to consider re-signing Danny Welbeck in January. The 36-year-old former United striker has fallen out of favour at Chelsea, where he has yet to score in 13 Premier League appearances this season. United sit 19th in the table with just two wins from 15 matches. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797510452.6167226,
+      "expires_at": 1797596852.6167226
     }
   ]
 }
