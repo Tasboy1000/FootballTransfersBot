@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fb93ff21c35f85b42367c5812f0b5dc040f0e597e1c61aa389faab6936cc40cf",
-      "title": "Today’s Papers – Chivu wants more from Inter, Juventus are alone",
-      "summary": "Italian newspapers report growing pressure on Luciano Spalletti after Juventus' 2-1 home defeat to Monza, with Tuttosport saying the dressing room is divided and the club backing the coach for now. Corriere dello Sport says Juventus sit seventh and face Roma on Saturday. Inter coach Cristian Chivu has called for more from his side and said Pio Esposito must be protected from too much pressure. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797409383.933365,
-      "expires_at": 1797495783.933365
-    },
-    {
       "key": "f2763b694fba4354bdaca6cfc3766a37dadbdf906bb9c50fc110e691b28762b0",
       "title": "Elvis quits Dundee: Who could replace him?",
       "summary": "",
@@ -1968,6 +1959,15 @@
       "status": "posted",
       "recorded_at": 1797495492.5551968,
       "expires_at": 1797581892.5551968
+    },
+    {
+      "key": "978d9ba2f7acf0f159bf626dd43475039763b6f1339881533fdb0925d2f79fe9",
+      "title": "Report: Man United in talks with club over the transfer of impressive attacker",
+      "summary": "Manchester United are reportedly in talks with Hammarby over a move for Chido Obi and are exploring whether to end his loan at Willem II early. Danish outlet Tipsbladet says both a loan and a permanent transfer have been discussed, though no recall has been completed and no deal with Hammarby has been agreed. The 19-year-old has made six league appearances, all as a substitute, without a goal or assist. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797495803.9343894,
+      "expires_at": 1797582203.9343894
     }
   ]
 }
