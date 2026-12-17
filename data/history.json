@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "c1104b4f9f77d305f04e8d724c5fbb1795b022fdfcd8211ffe0416dd18d158ad",
-      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "summary": "Senior figures at Premier League clubs are frustrated that Manchester City can trade in the January window despite being found guilty of serious financial rule breaches. An independent commission found City used \"sham contracts\" to inflate finances by more than £900m, but no sanctions hearing has taken place while the club's appeal is ongoing. City are reportedly looking at full-back and back-up striker options, and could listen to offers for Rayan Ait-Nouri. ⚽",
-      "poll": {
-        "question": "Should Man City be allowed to sign players in January?",
-        "options": [
-          "Yes, until sanctions are decided",
-          "No, freeze transfers now"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797420863.6975093,
-      "expires_at": 1797507263.6975093
-    },
-    {
       "key": "0779256612b811fb7db1242d9b4d39edbe15dce45d202e9ebd9051a2301ec06a",
       "title": "EFL club get six-figure boost for transfer window despite cup mauling",
       "summary": "Bradford City's Carabao Cup quarter-final defeat to Manchester City is expected to earn the League One club around £400,000 in profits. A home FA Cup third-round tie against Arsenal on January 8 could add a similar amount, with the combined cup income set to boost Bradford's January transfer budget by around £500,000. ⚽",
@@ -2003,6 +1988,22 @@
       "status": "non_news",
       "recorded_at": 1797506725.494628,
       "expires_at": 1797593125.494628
+    },
+    {
+      "key": "05a136981ada404f5e4583a56d604585477cc75ed42c438be62fac90e81a6365",
+      "title": "Talks held: Man United progressing in bid to sign £45m star for January",
+      "summary": "Manchester United have reportedly held talks over a loan-to-buy deal for Al Nassr defender Mohamed Simakan, with a permanent fee of around £45m possible in the summer. The Guardian also reports United are considering Borussia Dortmund's Nico Schlotterbeck but view a £60m move as less realistic, while a January deal for Crystal Palace striker Jean-Philippe Mateta appears unlikely. No agreement has been confirmed. ⚽",
+      "poll": {
+        "question": "Would Mohamed Simakan be a good signing for Manchester United?",
+        "options": [
+          "Yes, good fit",
+          "No, too risky",
+          "Only on loan"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797507345.7395344,
+      "expires_at": 1797593745.7395344
     }
   ]
 }
