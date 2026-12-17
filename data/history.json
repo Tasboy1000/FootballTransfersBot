@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bd8e0b661ae9c2a42238c50b6859f4d26e973b56c8a17bba89d9f7cea21505e6",
-      "title": "Why Juventus and Napoli Are Struggling to Keep Pace with Serie A’s Leading Clubs",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797433012.3279912,
-      "expires_at": 1797519412.3279912
-    },
-    {
       "key": "9bb7f3ca67bb5629a1f4e2c2126f958e58e9a08868da2989cafc25522516a28a",
       "title": "Arsenal won title despite most injuries in Europe",
       "summary": "Arsenal suffered more injuries than any other team in Europe's top five leagues while winning the Premier League title last season, according to the Howden Men's European Football Injury Index. The Gunners recorded 102 separate injuries, more than double Manchester City's 50, with Martin Odegaard among those affected by repeated lay-offs. Injury costs across the five leagues rose 38.5% to £800.3m, with Chelsea's £35.73m the highest single-club figure. ⚽",
@@ -1925,6 +1916,15 @@
       "status": "posted",
       "recorded_at": 1797518851.9713874,
       "expires_at": 1797605251.9713874
+    },
+    {
+      "key": "ba0540050f69635d0fb3ac6c315286474cf64b67ab6bc1b2fc7f598f3b3bfa48",
+      "title": "Diouf injury confirmed ahead of Inter test against Lecce",
+      "summary": "Inter's Andy Diouf will miss Friday's Serie A trip to Lecce after being withdrawn at half-time with a muscular issue during the 3-3 draw with Torino. The Frenchman has been unable to train, and Djed Spence is expected to start at right wing-back in his absence. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797519470.53346,
+      "expires_at": 1797605870.53346
     }
   ]
 }
