@@ -1,32 +1,6 @@
 {
   "entries": [
     {
-      "key": "834b427d9eef1749d1951b77a18c77b31517563edc6eb80d61fca64428f5c392",
-      "title": "Arsenal won Premier League in 2025-26 despite also heading top-tier injury table",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797433633.569225,
-      "expires_at": 1797520033.569225
-    },
-    {
-      "key": "3673c8b3b602a4ec37287feff131173b5e136194a09122333352a22a970eb381",
-      "title": "Manchester United backed to make surprise move for zero-goal Premier League striker",
-      "summary": "Manchester United are reportedly monitoring RB Leipzig captain David Raum, who is out of contract at the end of the season, as they seek defensive reinforcements while 19th in the Premier League. Pundit Andy Brassell also suggested Atletico Madrid striker Alexander Sorloth as a short-term attacking option with Benjamin Sesko injured. United have been offered Richarlison, and no bids have been reported. ⚽",
-      "poll": {
-        "question": "Which striker should Manchester United target in January?",
-        "options": [
-          "Alexander Sorloth",
-          "Richarlison",
-          "Ivan Toney",
-          "Folarin Balogun"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797433638.8218687,
-      "expires_at": 1797520038.8218687
-    },
-    {
       "key": "ca7543fcc2e3700e023052b151ece49c5e11b6c6ce3c791ef90b0bb091ee7adf",
       "title": "James Pearce suggests surprise name could feature on Liverpool’s bench tonight",
       "summary": "Liverpool are considering including 18-year-old striker Will Wright in their matchday squad for the Carabao Cup quarter-final against Bournemouth at Anfield. The Athletic's James Pearce reported there is a chance Wright is named on the bench, with the teenager absent from the Under-21s' midweek fixture. Wright has scored 17 goals in 15 appearances across youth competitions this season. ⚽",
@@ -1925,6 +1899,15 @@
       "status": "posted",
       "recorded_at": 1797519784.1554697,
       "expires_at": 1797606184.1554697
+    },
+    {
+      "key": "5c304e7e1c7035df94c7356e2bbf04037f9d5b8bd4a0e8e76cd23607d942b804",
+      "title": "Edwards in Norwich frame as Canaries assess options",
+      "summary": "Norwich City are assessing options for an interim head coach after Philippe Clement stepped away for treatment following a pancreatic cancer diagnosis. Former Wolves boss Rob Edwards has emerged as a candidate, though no decision has been made and first-team coach Ryan Garry remains in charge for Saturday's visit of Wolves. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797520093.8265772,
+      "expires_at": 1797606493.8265772
     }
   ]
 }
