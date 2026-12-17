@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "4d974406b6b8f4bc1b5a9f6ab4450747ad5dae3c7646b237a04d3dbcf8a4b444",
-      "title": "Premier League clubs fuming as Man City free to complete 'nonsense' January transfers",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797432392.70887,
-      "expires_at": 1797518792.70887
-    },
-    {
-      "key": "e26da1dfbde8848f098bdf64f24401f607a615437a803a91378a52cfa17617d1",
-      "title": "Report: Napoli secure Thorstvedt but could bring transfer forward to January",
-      "summary": "Napoli are reported to have secured a deal to sign Sassuolo midfielder Kristian Thorstvedt on a free transfer when his contract expires at the end of the season. Reports suggest Napoli could instead pay a fee to bring the Norway international to the Stadio Maradona in January. Napoli are expected to need midfield reinforcements with Kevin De Bruyne and Andre-Frank Zambo Anguissa tipped to leave. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797432396.6718938,
-      "expires_at": 1797518796.6718938
-    },
-    {
       "key": "bd8e0b661ae9c2a42238c50b6859f4d26e973b56c8a17bba89d9f7cea21505e6",
       "title": "Why Juventus and Napoli Are Struggling to Keep Pace with Serie A’s Leading Clubs",
       "summary": "",
@@ -1934,6 +1916,15 @@
       "status": "posted",
       "recorded_at": 1797518541.158144,
       "expires_at": 1797604941.158144
+    },
+    {
+      "key": "09b892379288a8f453fd4a8ce363afcfc0d3471e2de8ba05b1b8d7340f67ea54",
+      "title": "Chivu admits ‘it’s not easy’ for England trio Stones, Spence and Jones at Inter",
+      "summary": "Inter coach Cristian Chivu says it has not been easy for English trio John Stones, Djed Spence and Curtis Jones to settle in Italy, but he is confident they will show their best form. All three have struggled with injury and fitness issues since arriving from Manchester City, Tottenham and Liverpool. Spence has started eight times this season, Stones four and Jones three. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797518851.9713874,
+      "expires_at": 1797605251.9713874
     }
   ]
 }
