@@ -1909,6 +1909,22 @@
       "status": "posted",
       "recorded_at": 1797493606.6878254,
       "expires_at": 1797580006.6878254
+    },
+    {
+      "key": "95235dd0b8de91600848617798e2b7e1e33bb5c9aaa8b4360be73f44f876a3e8",
+      "title": "Enquiry made: Arsenal contacted by English club to sign Ethan Nwaneri on loan",
+      "summary": "West Ham have enquired about taking Arsenal midfielder Ethan Nwaneri on loan in January, according to talkSPORT. Nwaneri is currently on loan at Borussia Dortmund, so Arsenal would need to end that spell before arranging another move. The 19-year-old has not started a Bundesliga game since 17 October and has played just 48 minutes across five league appearances since then. ⚽",
+      "poll": {
+        "question": "Where should Ethan Nwaneri play in the second half of the season?",
+        "options": [
+          "Stay at Dortmund",
+          "Join West Ham on loan",
+          "Return to Arsenal"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797493918.2657683,
+      "expires_at": 1797580318.2657683
     }
   ]
 }
