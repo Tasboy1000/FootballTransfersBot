@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "076dc93130a2e90bbaba56ec20ad0d59154f5828a7315ae66a25a28071af35fa",
-      "title": "Arsenal lead race for 17-year-old defensive prospect after repeated scouting trips",
-      "summary": "Arsenal are reportedly leading the race to sign AC Milan's 17-year-old defender Yanis Messaoudi after sending scouts to Italy on several occasions. Borussia Dortmund are also monitoring the Algerian Under-17 international, who has featured regularly for Milan's Primavera side and trained with the first team. Milan are said to have no intention of selling him in January, with his contract running until June 2028. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797440168.4191406,
-      "expires_at": 1797526568.4191406
-    },
-    {
       "key": "40666caac23de3cb28fabb55dad87e676d1fa894c345de71073f733ab2a4c910",
       "title": "Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’s simple’",
       "summary": "José Mourinho has dismissed talk of Endrick leaving Real Madrid for Milan in January, saying the club rates the striker highly and he has a big part to play in its future. Mourinho hit back at Endrick's agent over social media complaints about the Brazilian's lack of minutes, saying the player needs stability at 19. Endrick has played just 171 minutes this season behind Kylian Mbappé. ⚽",
@@ -1887,6 +1878,24 @@
       "status": "non_news",
       "recorded_at": 1797526362.3263326,
       "expires_at": 1797612762.3263326
+    },
+    {
+      "key": "650c08dd55734446622e727717acd2d7c6a94ee06bc3e0008e16aee75ed38ed3",
+      "title": "Manchester United explore transfer move for Cristiano Ronaldo teammate at Al Nassr",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797526673.6635506,
+      "expires_at": 1797613073.6635506
+    },
+    {
+      "key": "f592952f008e42e5b25a93040d157bc6433a40a02b468a3ebe41cf31d93b2928",
+      "title": "Former Inter star Ince arrested for assaulting police officer and resisting arrest",
+      "summary": "Former Inter, Manchester United and Liverpool midfielder Paul Ince has been charged with assaulting a police officer, resisting arrest and several motoring offences. The 59-year-old was allegedly seen driving above the speed limit in Cheshire early on Wednesday and failed to stop when indicated. He has been bailed and is due to appear in court on February 15. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797526678.0855079,
+      "expires_at": 1797613078.0855079
     }
   ]
 }
