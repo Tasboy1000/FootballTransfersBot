@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "10444694284c7e28996547101e33618343c77cec469d4c183d0d2f4418f7cb92",
-      "title": "Man United target £30m-rated wide player as Bayern Munich enter the picture",
-      "summary": "Manchester United are reportedly ready to explore a January move for Barcelona left-back Alejandro Balde, who has made just 132 minutes of La Liga appearances this season without starting a league game. Barcelona are not actively looking to sell, but Bayern Munich and several Serie A clubs are also monitoring the 23-year-old. United were previously told Barcelona wanted around £30m for Balde.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797444222.865592,
-      "expires_at": 1797530622.865592
-    },
-    {
       "key": "a5a815005b926a16c032e930656897af8048800f10dfa21398f7423e4a07c09e",
       "title": "Crystal Palace vs Sunderland team news LIVE!",
       "summary": "Sunderland head coach Regis Le Bris has confirmed Enzo Le Fee and Granit Xhaka will miss Wednesday's Carabao Cup quarter-final against Crystal Palace. Chemsdine Talbi and Wilson Isidor also picked up apparent hamstring injuries in Sunday's 2-2 draw with Nottingham Forest. Le Bris said he hopes to rotate his squad for the cup tie before the sides meet again in the Premier League on Sunday. ⚽",
@@ -1868,6 +1859,15 @@
       "status": "posted",
       "recorded_at": 1797530410.8477957,
       "expires_at": 1797616810.8477957
+    },
+    {
+      "key": "b8ed7a5505d0bf8ed98560dd82d8e3022c77b1704873a53ac422776787187c8b",
+      "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797530719.9446974,
+      "expires_at": 1797617119.9446974
     }
   ]
 }
