@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "61f06f06447e3a3fdf7e27462b7b2e792f06aa2336b089238eb17c8e9ae72adf",
-      "title": "Napoli make contact with Ranieri after resignation from Italy role",
-      "summary": "Napoli have reportedly made initial contact with Claudio Ranieri after his resignation as the FIGC's technical director and Club Italia president earlier this week. Sky Sport Italia says exploratory talks have taken place, though Ranieri's potential role is unclear. Massimiliano Allegri retains the trust of president Aurelio De Laurentiis for now, but his long-term future is tied to improved results. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797423654.2680948,
-      "expires_at": 1797510054.2680948
-    },
-    {
       "key": "2e764cc98b19ad87d40f2127a2cc037afe6d4f9be9b4cf644f5a2ab110484772",
       "title": "Bruno Guimaraes is not Arsenal’s top dog, he could be over-compensating",
       "summary": "Simon Jordan has weighed in on the row between Bruno Guimaraes and Jamie Carragher, saying the Arsenal midfielder may be over-compensating now that he is no longer the main man. Carragher had accused Guimaraes of putting on an act for the crowd, and the Brazil international hit back by saying his style of play is genuine. ⚽",
@@ -1980,6 +1971,22 @@
       "status": "non_news",
       "recorded_at": 1797509825.1769397,
       "expires_at": 1797596225.1769397
+    },
+    {
+      "key": "f27302a013949a6cef172eb7ce7335ea4cc22858a90ff30881696fdf55cbffab",
+      "title": "Manchester United rivalling Liverpool for £60m transfer",
+      "summary": "Manchester United are reportedly weighing up a January move for Borussia Dortmund centre-back Nico Schlotterbeck, who is also a target for Liverpool. Liverpool are said to view the 27-year-old Germany international as a potential long-term successor to Virgil van Dijk. United would need to decide whether to meet Dortmund's asking price of around £60m. ⚽",
+      "poll": {
+        "question": "Where should Nico Schlotterbeck go next?",
+        "options": [
+          "Liverpool",
+          "Manchester United",
+          "Stay at Dortmund"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797510138.0484595,
+      "expires_at": 1797596538.0484595
     }
   ]
 }
