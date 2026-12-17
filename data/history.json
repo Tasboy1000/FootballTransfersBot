@@ -1,40 +1,6 @@
 {
   "entries": [
     {
-      "key": "42db31f621e40fa846bcec9033e73767ece0573742970e9f3092a5801726e703",
-      "title": "All SIX hosts to automatically qualify for 2030 World Cup despite some staging one match",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797439850.593451,
-      "expires_at": 1797526250.593451
-    },
-    {
-      "key": "73bcdee04329296d6a8e0c8218c8000b8801f7741f14bb52df4d76ad2487432e",
-      "title": "Watford owner Pozzo in talks to sell Championship club",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797439852.1223152,
-      "expires_at": 1797526252.1223152
-    },
-    {
-      "key": "88c86069786d758b49fc91562d3e54e458d38923f071da0ff17800b5e54603cc",
-      "title": "Tottenham target 21-year-old forward who is outscoring most of Spain’s top-flight stars",
-      "summary": "Tottenham, Everton and Newcastle are reportedly monitoring Racing Santander striker Yassir Zabiri, who has scored 13 goals in 13 LaLiga starts this season. The 21-year-old is on loan from Rennes, who are said to prefer keeping him in Spain until the end of the campaign. No bid has been reported. ⚽",
-      "poll": {
-        "question": "Which club should sign Yassir Zabiri?",
-        "options": [
-          "Tottenham",
-          "Everton",
-          "Newcastle"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797439855.1970372,
-      "expires_at": 1797526255.1970372
-    },
-    {
       "key": "076dc93130a2e90bbaba56ec20ad0d59154f5828a7315ae66a25a28071af35fa",
       "title": "Arsenal lead race for 17-year-old defensive prospect after repeated scouting trips",
       "summary": "Arsenal are reportedly leading the race to sign AC Milan's 17-year-old defender Yanis Messaoudi after sending scouts to Italy on several occasions. Borussia Dortmund are also monitoring the Algerian Under-17 international, who has featured regularly for Milan's Primavera side and trained with the first team. Milan are said to have no intention of selling him in January, with his contract running until June 2028. ⚽",
@@ -1912,6 +1878,15 @@
       "status": "posted",
       "recorded_at": 1797526054.0941935,
       "expires_at": 1797612454.0941935
+    },
+    {
+      "key": "292a43a754d2e69b28cb2c2465678f6584a0d5567a58a2a0a5b9203ac75a0043",
+      "title": "Euro Leagues",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797526362.3263326,
+      "expires_at": 1797612762.3263326
     }
   ]
 }
