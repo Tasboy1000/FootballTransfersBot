@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e92e42b29c0a49f89106b092223746461e2d5c22e41c47eb800345ceb48a8569",
-      "title": "Serie A Week 20 and 21 fixtures made official",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797452904.3289778,
-      "expires_at": 1797539304.3289778
-    },
-    {
       "key": "f92a3f42b29f9b56c5a0f204d8d8239eb4d5ae5673e0bf0116868f3ca37fb238",
       "title": "“Whatever happens, happens”: Liverpool-linked defender’s latest comments will excite Reds fans",
       "summary": "Barcelona defender Alejandro Balde has admitted frustration over limited playing time this season, saying he is calm and waiting for opportunities while remaining focused on his contract until 2028. The 23-year-old has made four La Liga substitute appearances and has been linked with Liverpool and Manchester United. ⚽",
@@ -1837,6 +1828,24 @@
       "status": "posted",
       "recorded_at": 1797539155.0441542,
       "expires_at": 1797625555.0441542
+    },
+    {
+      "key": "41d7bc1fae1c9d20d759385f124eb1cc63dcd2f6e5c011d2a312f823ef4da5e9",
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797539464.5934317,
+      "expires_at": 1797625864.5934317
+    },
+    {
+      "key": "b0aea811d638e2625c32324f63d40678e054a1b76a9373481a0554038d8f1057",
+      "title": "Ince charged with assaulting police officer and motoring offences",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797539466.03784,
+      "expires_at": 1797625866.03784
     }
   ]
 }
