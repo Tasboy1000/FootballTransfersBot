@@ -1822,6 +1822,15 @@
       "status": "posted",
       "recorded_at": 1797536354.5834455,
       "expires_at": 1797622754.5834455
+    },
+    {
+      "key": "b438b31959db53544a88b625bb2b4b596a06c6033cd1397fdef827b982450487",
+      "title": "Man United make first move to sign Cristiano Ronaldo’s Al-Nassr teammate",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797536664.0200891,
+      "expires_at": 1797623064.0200891
     }
   ]
 }
