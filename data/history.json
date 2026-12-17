@@ -1724,6 +1724,15 @@
       "status": "posted",
       "recorded_at": 1797546907.4602695,
       "expires_at": 1797633307.4602695
+    },
+    {
+      "key": "3efbbf1058c5f22634f997e01859f32e87cfa3ccc6081edf7daabd3509a50da9",
+      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797547216.7469244,
+      "expires_at": 1797633616.7469244
     }
   ]
 }
