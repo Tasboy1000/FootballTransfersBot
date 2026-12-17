@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "07e4f65bc8e179f36fd7360a83709357b70216fb4ffe21dfdfbfb9f36b61c513",
-      "title": "Vanoli: ‘Fiorentina could have path to Europe’ via Coppa Italia",
-      "summary": "Fiorentina coach Paolo Vanoli says the Coppa Italia is important to the club and that a run in the competition could lead to European qualification. He also said 19-year-old Franco Mastantuono, who missed a penalty against Parma, needs to be protected from extra pressure. Fiorentina face Napoli in the round of 16, with the tie decided by penalties if level after 90 minutes. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797451357.0236783,
-      "expires_at": 1797537757.0236783
-    },
-    {
       "key": "2a4c6c8b080702e3f4c6f24503ce27cb3bb385d9b7e166beb660932e21108442",
       "title": "Burnham speaks to Man City chairman at G20 Summit",
       "summary": "The Financial Reporting Council has opened investigations into BDO LLP's statutory audits of Manchester City's financial statements from 2010 to 2018 and the conduct of four individual accountants. BDO said it will co-operate fully. Manchester City deny wrongdoing and are appealing the Premier League commission's findings. ⚽",
@@ -1816,6 +1807,21 @@
       "status": "posted",
       "recorded_at": 1797537286.2071757,
       "expires_at": 1797623686.2071757
+    },
+    {
+      "key": "c192510789bd441e68e55ba6fa8a8bd1032059fdb0ee5ee99fc5fb8436249fa9",
+      "title": "Liverpool given surprise Premier League star they should sign if they cash in on Dominik Szoboszlai",
+      "summary": "Former Liverpool striker Darren Bent has suggested Liverpool should consider signing Newcastle left-back Lewis Hall if they sell Dominik Szoboszlai for around £120m. Bent believes Szoboszlai does not fit Andoni Iraola's two-man midfield and is too good to be a squad player. No bid or sale has been reported. ⚽",
+      "poll": {
+        "question": "Should Liverpool sell Szoboszlai if a £120m offer arrives?",
+        "options": [
+          "Yes, cash in",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797537910.4483707,
+      "expires_at": 1797624310.4483707
     }
   ]
 }
