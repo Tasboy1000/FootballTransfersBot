@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
-      "title": "Arsenal latest: Quinten Timber hails twin Jurrien as world's best right-back",
-      "summary": "Quinten Timber scored his first Crystal Palace goal as Thomas Frank's side beat Sunderland 1-0 to reach the Carabao Cup semi-finals. Timber praised twin brother Jurrien after the Arsenal defender signed a new contract, calling him the best right-back in the world. Palace face Sunderland again in the Premier League on Sunday. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797460973.0515656,
-      "expires_at": 1797547373.0515656
-    },
-    {
-      "key": "ecbbb6ea6e59379f9fa8e376b2028a0cc33ee012599a2e3c5c860c070911b56a",
-      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797460996.2569818,
-      "expires_at": 1797547396.2569818
-    },
-    {
       "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
       "title": "Sunderland latest: Talbi out for up to four weeks as Isidor faces assessment",
       "summary": "Sunderland's Chemsdine Talbi is set for up to four weeks out with a hamstring injury, while Wilson Isidor also faces assessment after picking up a hamstring problem in the 2-2 draw with Nottingham Forest. Regis Le Bris said Noah Sadiki's injury is not serious and praised Luke O'Nien, whose first Premier League goal earned the point. ⚽",
@@ -1733,6 +1715,15 @@
       "status": "duplicate",
       "recorded_at": 1797547216.7469244,
       "expires_at": 1797633616.7469244
+    },
+    {
+      "key": "70c34dfb0594726650336a3e7e2307ab84bad1e0828bedec2dd761564666b871",
+      "title": "Sarri: ‘I listen to Atalanta players more’ after difficult start to season",
+      "summary": "Atalanta coach Maurizio Sarri says improved communication with his players has helped the side turn their season around after a difficult start. Atalanta beat Mjallby 4-0 to finish third in the Conference League league phase and reach the last 16 directly, with Gianluca Scamacca scoring twice. Sarri said the team is still a work in progress but believes they are on the right path. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797547529.6945462,
+      "expires_at": 1797633929.6945462
     }
   ]
 }
