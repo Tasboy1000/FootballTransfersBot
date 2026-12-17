@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5b5297cce3ef3eb509ef088ed27e68b9ae1c41b260ab29d636f4356a325f2e84",
-      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797459727.635192,
-      "expires_at": 1797546127.635192
-    },
-    {
       "key": "7ad8ec7f235cb1ca45af0c771dd0662e0efb7247ad139fb44900dfb0ee119062",
       "title": "Video: McTominay and Viery sent off for violent brawl",
       "summary": "",
@@ -1743,6 +1734,15 @@
       "status": "posted",
       "recorded_at": 1797545665.7048063,
       "expires_at": 1797632065.7048063
+    },
+    {
+      "key": "6f33c83f345e036bddf47c7ec8846d0c2da272105130e669b139de8968a9ad15",
+      "title": "Brighton into Conference League last 16 after draw at Panathinaikos",
+      "summary": "Brighton reached the Conference League last 16 after a 1-1 draw at Panathinaikos. Charalampos Kostoulas put Brighton ahead in the 32nd minute, but former Manchester United winger Facundo Pellistri equalised just after the hour. A late Brighton goal was ruled out by VAR, yet results elsewhere meant they finished sixth in the league phase and avoided the play-off round. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797546286.2335618,
+      "expires_at": 1797632686.2335618
     }
   ]
 }
