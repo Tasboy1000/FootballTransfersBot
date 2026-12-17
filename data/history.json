@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "15b1faad590c15ee2047100113dfe9ce75cc28b5c04a1cbb2e0ac20cc8265d5b",
-      "title": "Papers: Man Utd make Dortmund defender prime January target",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797462227.3574634,
-      "expires_at": 1797548627.3574634
-    },
-    {
-      "key": "d1c524a02a517baa94b0c1f1205d24fc6e26fe7870e101e487e1978e8316e05f",
-      "title": "Allegri: ‘Many reasons for bad Napoli season, McTominay not fully fit’",
-      "summary": "Massimiliano Allegri said there are \"many reasons\" for Napoli's poor season after they were knocked out of the Coppa Italia by Fiorentina on sudden-death penalties following a 1-1 draw. Allegri explained his selection, saying he was unsure whether Scott McTominay could feature due to a flexor issue and that Rasmus Hojlund had played every minute in Serie A and the Champions League. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797462230.6180978,
-      "expires_at": 1797548630.6180978
-    },
-    {
       "key": "cfa92c32f3dff1ba9f48b3960e555399c5037dc35493e26c224518810183572c",
       "title": "Cristiano Ronaldo breaks all-time football record as 1,000-goal milestone edges nearer",
       "summary": "",
@@ -1749,6 +1731,15 @@
       "status": "duplicate",
       "recorded_at": 1797548463.2550817,
       "expires_at": 1797634863.2550817
+    },
+    {
+      "key": "9dd909be7b542b6d49c3d322e18bd9199efd6c8f17ff3d43a9105159e0392855",
+      "title": "Ollie Watkins separated from Crysencio Summerville by manager after furious on-pitch row",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797548775.2197053,
+      "expires_at": 1797635175.2197053
     }
   ]
 }
