@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ca7543fcc2e3700e023052b151ece49c5e11b6c6ce3c791ef90b0bb091ee7adf",
-      "title": "James Pearce suggests surprise name could feature on Liverpool’s bench tonight",
-      "summary": "Liverpool are considering including 18-year-old striker Will Wright in their matchday squad for the Carabao Cup quarter-final against Bournemouth at Anfield. The Athletic's James Pearce reported there is a chance Wright is named on the bench, with the teenager absent from the Under-21s' midweek fixture. Wright has scored 17 goals in 15 appearances across youth competitions this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797433959.853672,
-      "expires_at": 1797520359.853672
-    },
-    {
       "key": "b5006dc1173dfc0a8ca0921071663e0a28093159a5d8a5f43344acae7d353d22",
       "title": "Video: Fabregas welcomes Cassano back to Como after Italy U17 World Cup victory",
       "summary": "Como head coach Cesc Fabregas welcomed Riccardo Cassano back to training after the teenager helped Italy win their first Under-17 World Cup with a 3-1 final victory over Spain. Cassano, who was also included in Roberto Mancini's senior Italy squad in November, addressed the first-team squad at Fabregas's request. ⚽",
@@ -1908,6 +1899,21 @@
       "status": "posted",
       "recorded_at": 1797520093.8265772,
       "expires_at": 1797606493.8265772
+    },
+    {
+      "key": "f99490d4edbc708dcb6ba9c199cdf765a64cecbd28af14d5eade45e771a0cc9a",
+      "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
+      "summary": "Chelsea manager Xabi Alonso says he does not regret selling Nicolas Jackson to Aston Villa last summer and insists he does not need a new striker in January. Alonso is optimistic Joao Pedro will return against Villa, while Emmanuel Emegha awaits a definitive diagnosis on a hamstring problem. Moises Caicedo is available after a knock. ⚽",
+      "poll": {
+        "question": "Should Chelsea sign a striker in January?",
+        "options": [
+          "Yes, they need one",
+          "No, the squad is fine"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797520418.1477942,
+      "expires_at": 1797606818.1477942
     }
   ]
 }
