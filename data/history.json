@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "75db7da44a2aec66d307b5b247ad0f8536a91af59ee2451834ade0ed6530b765",
-      "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
-      "summary": "Quinten Timber scored his first Crystal Palace goal as Thomas Frank's side beat Sunderland 1-0 at Selhurst Park to reach the Carabao Cup semi-finals. Eddie Nketiah set up the winner three minutes before half-time, and Palace held on for a second straight win ahead of Sunday's Premier League meeting with Sunderland. ⚽",
-      "poll": {
-        "question": "Who will win Sunday's Premier League meeting between Sunderland and Crystal Palace?",
-        "options": [
-          "Sunderland",
-          "Crystal Palace",
-          "Draw"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797458172.2464721,
-      "expires_at": 1797544572.2464721
-    },
-    {
       "key": "7d9135f84ee1e7621e73c541d94f57ea167d31663f42b57ec8f16ddf17154a02",
       "title": "Man United consider £60m raid for Bundesliga defender with Champions League pedigree",
       "summary": "",
@@ -1801,6 +1785,23 @@
       "status": "posted",
       "recorded_at": 1797544415.079744,
       "expires_at": 1797630815.079744
+    },
+    {
+      "key": "9f7798527847a9b58424b62b8636c0ba4afd7652d1030c073492a0bb14e23e8c",
+      "title": "UECL | Atalanta 4-0 Mjallby: Conference League mission accomplished",
+      "summary": "Atalanta beat Mjallby 4-0 to finish third in the Conference League league phase and secure direct passage to the last 16. Gianluca Scamacca scored twice, becoming Atalanta's all-time leading European scorer with 13 goals, while Lazar Samardzic and Ederson, from the penalty spot, also netted. ⚽",
+      "poll": {
+        "question": "How far can Atalanta go in the Conference League?",
+        "options": [
+          "Win the trophy",
+          "Reach the final",
+          "Quarter-finals",
+          "Last 16"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797544727.5030754,
+      "expires_at": 1797631127.5030754
     }
   ]
 }
