@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f73c0441836c3024a5b4553d14868b3e17dc6242faee333d1e3f020086e7c854",
-      "title": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
-      "summary": "Reports in Italy claim Borussia Dortmund midfielder Carney Chukwuemeka has been offered to Inter, with the Serie A club said to be evaluating the proposal. A January permanent move is described as difficult, as Inter would likely prioritise a defender and Dortmund would seek around the €20m they paid for the 23-year-old. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797429893.9851594,
-      "expires_at": 1797516293.9851594
-    },
-    {
       "key": "74e0c3e07e417c6a66a8922079a652e7de22692b4c76622f0ec247777595b71d",
       "title": "No move yet but Arsenal star open to transfer to Champions League giants",
       "summary": "Kai Havertz is reportedly unlikely to leave Arsenal in January, but the forward would be open to a move to Bayern Munich in the future. TEAMtalk reports no contract talks have taken place, with his current deal running until 2028 and Bayern long-term admirers. ⚽",
@@ -1961,6 +1952,22 @@
       "status": "non_news",
       "recorded_at": 1797516056.2884698,
       "expires_at": 1797602456.2884698
+    },
+    {
+      "key": "14776c28a76b9cec53b46a9f93bb8296289b071b76b37bc32ea7fc76be537653",
+      "title": "Chelsea could try hijacking major Arsenal transfer with swap deal offer",
+      "summary": "Chelsea have reportedly made formal enquiries over RB Leipzig winger Antonio Nusa and could offer Jamie Gittens as part of a January deal. Arsenal have been strongly linked with the 21-year-old Norway international, but Leipzig are said to value him highly. No agreement has been reported. ⚽",
+      "poll": {
+        "question": "Who should sign Antonio Nusa?",
+        "options": [
+          "Arsenal",
+          "Chelsea",
+          "Stay at RB Leipzig"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797516369.0038028,
+      "expires_at": 1797602769.0038028
     }
   ]
 }
