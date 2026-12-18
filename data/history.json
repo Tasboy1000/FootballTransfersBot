@@ -1777,6 +1777,15 @@
       "status": "posted",
       "recorded_at": 1797593297.972417,
       "expires_at": 1797679697.972417
+    },
+    {
+      "key": "039cde99c6ff2e2a02d2a8eead0f8db8c42b009d053a78dc60f1e08657e5309f",
+      "title": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797593604.9071639,
+      "expires_at": 1797680004.9071639
     }
   ]
 }
