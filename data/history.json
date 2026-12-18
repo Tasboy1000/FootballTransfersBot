@@ -1722,6 +1722,23 @@
       "status": "non_news",
       "recorded_at": 1797584912.0346563,
       "expires_at": 1797671312.0346563
+    },
+    {
+      "key": "4a80901beb8e0c52f5bd05c1b81d8f592d7de8b9365edcc1cd9f479752bc2c86",
+      "title": "“Direct contact” made as club rival Arsenal for forward transfer",
+      "summary": "Everton have reportedly made direct contact with Bayer Leverkusen over a move for striker Christian Kofane, according to Fabrizio Romano. The 20-year-old Cameroon international has also been linked with Arsenal and Manchester United, and is said to be keen on a Premier League switch in 2027. No agreement has been reported. ⚽",
+      "poll": {
+        "question": "Which club would be the best next step for Christian Kofane?",
+        "options": [
+          "Everton",
+          "Arsenal",
+          "Manchester United",
+          "Stay at Leverkusen"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797585227.8446743,
+      "expires_at": 1797671627.8446743
     }
   ]
 }
