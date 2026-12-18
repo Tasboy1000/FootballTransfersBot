@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "c8f3092ab7de34df6ee0650a4a3f159cc01a9979bf18060e6b132ae8314b2d05",
-      "title": "Alex Scott, Adrien Truffert and Eli Kroupi Jr update as Premier League clubs track Bournemouth stars",
-      "summary": "Bournemouth could consider offers for Alex Scott in January, with Chelsea and Liverpool interested and the midfielder valued at more than £100m. The Cherries are expected to resist interest in Adrien Truffert, linked with Manchester United, and Eli Junior Kroupi, who is on Tottenham's radar and has been watched by Arsenal. Both Truffert and Kroupi are under contract until 2030. ⚽",
-      "poll": {
-        "question": "Should Bournemouth sell Alex Scott if a £100m offer arrives?",
-        "options": [
-          "Yes, take the money",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797524191.6837463,
-      "expires_at": 1797610591.6837463
-    },
-    {
       "key": "32e3231f679059b921ebedb8c0c944c426724708ede8217516e4e63444e649a9",
       "title": "Report André will join Napoli from Corinthians for €10m plus bonus",
       "summary": "Napoli have reportedly agreed a deal to sign Corinthians midfielder André for around €10m plus add-ons, with the 20-year-old set to travel to Italy for a medical after Christmas. Reports say André has already agreed personal terms and has received his first senior Brazil cap under Carlo Ancelotti. No move has been officially confirmed. ⚽",
@@ -1820,6 +1805,24 @@
       "status": "posted",
       "recorded_at": 1797610327.4519854,
       "expires_at": 1797696727.4519854
+    },
+    {
+      "key": "99dbdafb38ab03e627b46a300922008881c82dba2e785e668580e2713ada45f6",
+      "title": "Football regulator opens investigation into Hull City",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797610635.876635,
+      "expires_at": 1797697035.876635
+    },
+    {
+      "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
+      "title": "Hull latest: Football regulator investigating club",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797610637.8566148,
+      "expires_at": 1797697037.8566148
     }
   ]
 }
