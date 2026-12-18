@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d9891fc87e7665fd5dcfef56077c08a2463ed296d024317d6987f5fff86d03d6",
-      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797536040.863273,
-      "expires_at": 1797622440.863273
-    },
-    {
       "key": "dd8d7e5fccbe3da557435e40834e09dffbb9426a95ac70ec5687a7349c512e2c",
       "title": "Napoli go into early training retreat to prepare for Atalanta",
       "summary": "Napoli will hold a training retreat from Friday ahead of Sunday's Serie A trip to Atalanta, with Massimiliano Allegri under pressure after the Coppa Italia exit to Fiorentina on penalties. President Aurelio De Laurentiis is said to be losing patience, and the Atalanta match could be decisive for Allegri's future. Scott McTominay's three-match ban applies only to the Coppa Italia. ⚽",
@@ -1963,6 +1954,15 @@
       "status": "posted",
       "recorded_at": 1797622152.1682377,
       "expires_at": 1797708552.1682377
+    },
+    {
+      "key": "c3749b73e2de9b76c6a227c08317e599483112df4d95fba6c81215e330eaeae9",
+      "title": "Arsenal handed fresh opportunity to sign €60m-rated Brazilian sensation",
+      "summary": "Arsenal could revisit a move for Real Madrid striker Endrick next summer after Jose Mourinho blocked AC Milan's January pursuit, according to TEAMtalk. Milan had been close to a deal worth up to €60m, but Mourinho wants to keep Endrick as cover for Kylian Mbappe. Arsenal previously walked away over Real Madrid's demand for a buy-back clause. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797622461.1231024,
+      "expires_at": 1797708861.1231024
     }
   ]
 }
