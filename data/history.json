@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6d022b0460c0b43ef258ebfe328689c1496e959c59dbabbfbeb94ce901717909",
-      "title": "Why Manchester United's January transfer window could cripple Mauricio Pochettino's dream",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797506725.494628,
-      "expires_at": 1797593125.494628
-    },
-    {
       "key": "05a136981ada404f5e4583a56d604585477cc75ed42c438be62fac90e81a6365",
       "title": "Talks held: Man United progressing in bid to sign £45m star for January",
       "summary": "Manchester United have reportedly held talks over a loan-to-buy deal for Al Nassr defender Mohamed Simakan, with a permanent fee of around £45m possible in the summer. The Guardian also reports United are considering Borussia Dortmund's Nico Schlotterbeck but view a £60m move as less realistic, while a January deal for Crystal Palace striker Jean-Philippe Mateta appears unlikely. No agreement has been confirmed. ⚽",
@@ -1777,6 +1768,15 @@
       "status": "posted",
       "recorded_at": 1797592989.631371,
       "expires_at": 1797679389.631371
+    },
+    {
+      "key": "b3b14ec99be4afecea187c474c53aee7cb54c399d09f456e497f69dbb328530a",
+      "title": "Swindon leave 'mediocre' training ground",
+      "summary": "New Swindon Town boss Andy Woodman has moved the squad's training sessions to the County Ground, describing the club's Beversbrook training ground as sub-standard. Woodman, appointed less than two weeks ago, said he will not accept mediocrity and wants to create a no-excuse culture. Swindon lost 2-0 at Fleetwood in his first game in charge. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797593297.972417,
+      "expires_at": 1797679697.972417
     }
   ]
 }
