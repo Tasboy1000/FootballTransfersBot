@@ -1960,6 +1960,15 @@
       "status": "non_news",
       "recorded_at": 1797617807.5911446,
       "expires_at": 1797704207.5911446
+    },
+    {
+      "key": "46ef32a6df45c306a4e1a00235324675c021db94907e6dbedf49cec82019c627",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797618425.1844313,
+      "expires_at": 1797704825.1844313
     }
   ]
 }
