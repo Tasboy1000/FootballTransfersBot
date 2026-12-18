@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8a8a122fa74675bf8c69b1ca7d17f511c400115cb5cbfef843ccbf8f74045997",
-      "title": "Sarri: ‘Atalanta focus on here and now with Conference League’ top 8 at stake",
-      "summary": "Atalanta coach Maurizio Sarri says his side are focused only on securing a top-eight Conference League finish against Mjallby, which would bypass the play-off round. Atalanta sit sixth on 10 points, with goal difference potentially decisive. Marco Carnesecchi and Giacomo Raspadori remain injured, while Franck Kessie is not at full fitness. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797535731.9577935,
-      "expires_at": 1797622131.9577935
-    },
-    {
       "key": "d9891fc87e7665fd5dcfef56077c08a2463ed296d024317d6987f5fff86d03d6",
       "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
       "summary": "",
@@ -1963,6 +1954,15 @@
       "status": "posted",
       "recorded_at": 1797621841.6009173,
       "expires_at": 1797708241.6009173
+    },
+    {
+      "key": "8bbe4bfc0f656c6fac4ce829942f44454eb9cd3e56b125aac933cb1e07a07de3",
+      "title": "Robbie Keane beaten to New York City job by former EFL boss in surprise appointment",
+      "summary": "New York City FC have appointed Lee Johnson as their new head coach. Johnson, currently at City Football Group club Lommel SK, will stay for two more games before joining NYCFC during the Belgian winter break. He replaces Pascal Jansen, who was sacked after NYCFC failed to reach the MLS postseason, with Robbie Keane having missed out on the role. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797622152.1682377,
+      "expires_at": 1797708552.1682377
     }
   ]
 }
