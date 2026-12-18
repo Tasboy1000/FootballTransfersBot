@@ -1948,6 +1948,15 @@
       "status": "non_news",
       "recorded_at": 1797620905.363351,
       "expires_at": 1797707305.363351
+    },
+    {
+      "key": "66cc9fb6409de82668c08cbfa7994df7e7bf35cbc5b17dae25099c62bc3cf9e2",
+      "title": "VAR Review: Were penalties involving Rangers, Hibs, Celtic, Hearts & more right?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797621216.2064517,
+      "expires_at": 1797707616.2064517
     }
   ]
 }
