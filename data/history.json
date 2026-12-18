@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "98c8882499d34d1aa7f503519b5c64ee227569267c65ace88737e24ae76b4d07",
-      "title": "Worry for Arsenal as star player Arteta wants to keep is yet to hold new contract talks",
-      "summary": "Arsenal captain Martin Odegaard is reportedly yet to hold talks over a new contract, despite Mikel Arteta wanting to keep him. The Telegraph also reports a lack of progress on Kai Havertz's new deal, while Bukayo Saka, Declan Rice and Jurrien Timber have recently signed extensions. Odegaard has scored eight goals this season after an injury-hit campaign. ⚽",
-      "poll": {
-        "question": "Should Arsenal prioritise a new deal for Odegaard?",
-        "options": [
-          "Yes, tie him down now",
-          "Wait on his fitness",
-          "Sell while value is high"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797494233.4032502,
-      "expires_at": 1797580633.4032502
-    },
-    {
       "key": "43709bbd16c9b3397eb40c9ea2f05794fb2ced3bccf9049dd9f0cf8609e59f11",
       "title": "The Spurs player who returned four months after brain surgery",
       "summary": "",
@@ -1702,6 +1686,15 @@
       "status": "duplicate",
       "recorded_at": 1797580577.4981735,
       "expires_at": 1797666977.4981735
+    },
+    {
+      "key": "a80ebf0c2949ea9d6c676818e746af701facd5c73f5628ed37f488727af4f750",
+      "title": "Fergie, freedom and a Flower of Evil - Cantona on his new documentary",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797580886.1175053,
+      "expires_at": 1797667286.1175053
     }
   ]
 }
