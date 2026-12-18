@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "09b892379288a8f453fd4a8ce363afcfc0d3471e2de8ba05b1b8d7340f67ea54",
-      "title": "Chivu admits ‘it’s not easy’ for England trio Stones, Spence and Jones at Inter",
-      "summary": "Inter coach Cristian Chivu says it has not been easy for English trio John Stones, Djed Spence and Curtis Jones to settle in Italy, but he is confident they will show their best form. All three have struggled with injury and fitness issues since arriving from Manchester City, Tottenham and Liverpool. Spence has started eight times this season, Stones four and Jones three. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797518851.9713874,
-      "expires_at": 1797605251.9713874
-    },
-    {
       "key": "ba0540050f69635d0fb3ac6c315286474cf64b67ab6bc1b2fc7f598f3b3bfa48",
       "title": "Diouf injury confirmed ahead of Inter test against Lecce",
       "summary": "Inter's Andy Diouf will miss Friday's Serie A trip to Lecce after being withdrawn at half-time with a muscular issue during the 3-3 draw with Torino. The Frenchman has been unable to train, and Djed Spence is expected to start at right wing-back in his absence. ⚽",
@@ -1809,6 +1800,24 @@
       "status": "posted",
       "recorded_at": 1797605008.583179,
       "expires_at": 1797691408.583179
+    },
+    {
+      "key": "9ba5431ec2511db9894831a5215d8bbc7a3cd98d4ed89d7d7928533ae0f5f2c9",
+      "title": "Five players to miss Arsenal vs Man Utd as new Bukayo Saka update issued",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797605315.0223858,
+      "expires_at": 1797691715.0223858
+    },
+    {
+      "key": "7b9905c1c876478f64afaedcb59968ac6425fa0506763aaadddc4f3a08c6cf18",
+      "title": "Mikel Arteta sends Arsenal owners transfer message and confirms Gunners in talks over deal",
+      "summary": "Mikel Arteta says Arsenal will look for opportunities to improve the squad in January, adding that any decision on signing a left winger is one for owners Stan and Josh Kroenke. Arteta also confirmed contract talks with captain Martin Odegaard are ongoing and said Bukayo Saka will return to training soon. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797605317.3135612,
+      "expires_at": 1797691717.3135612
     }
   ]
 }
