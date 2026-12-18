@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "223593d9b934e75b84e3df6f1d1f096aa619561473e7a7b64d6b45b67ce841bc",
-      "title": "Man Utd get green light to complete first January signing in huge transfer boost",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797521695.3405128,
-      "expires_at": 1797608095.3405128
-    },
-    {
       "key": "92c1bd2c2f2b0575bd361a8ee4409dbc065e0e0e40c44cade6c2abcef84b73fd",
       "title": "Gattuso: ‘Frosinone-Lazio will be a ping-pong game, we need to fight and bring our helmets’",
       "summary": "Gennaro Gattuso has warned Lazio face one of their toughest tests of the season at Frosinone on Friday, saying his players will need to \"fight\" and \"bring our helmets\". Lazio are unbeaten at the top of Serie A with 12 wins and three draws from 15 games, and Gattuso said every remaining match will be treated as a final. ⚽",
@@ -1821,6 +1812,15 @@
       "status": "duplicate",
       "recorded_at": 1797607165.9529533,
       "expires_at": 1797693565.9529533
+    },
+    {
+      "key": "c930cde8d32d31e2614c04c5c5038ca89fd6a417b8752abe9e96da54889d402c",
+      "title": "Man Utd protestors force football authorities into action after Mauricio Pochettino plea",
+      "summary": "The Independent Football Regulator is set to meet Manchester United officials and fan groups after protestors blockaded the club's training ground, delaying a Premier League game against Coventry by 95 minutes. Mauricio Pochettino pleaded with protestors to let the team coach leave and later said he must build a bridge between fans and the club. Avram Glazer said the protests were disappointing but understandable. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797608116.3888283,
+      "expires_at": 1797694516.3888283
     }
   ]
 }
