@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f66c37a4554631895eb0f7cc738c9be495f8419d14af4acab9ee44f872403aa8",
-      "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
-      "summary": "Lazio are top of Serie A at Christmas, unbeaten after 15 matches with 12 wins and three draws, five points clear of champions Inter Milan. Their title push has come despite a fan boycott over owner Claudio Lotito and no summer transfer business, with Gennaro Gattuso's side chasing a first Scudetto since 2000. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797525120.9861794,
-      "expires_at": 1797611520.9861794
-    },
-    {
       "key": "11afe203cc306c4f21b984df8aa473076c25e6bf8c71aafcec7df9386abe9083",
       "title": "Matt Law reveals the only condition Tottenham need to meet to complete £60m signing of 37-goal striker",
       "summary": "Tottenham's permanent signing of Omar Marmoush from Manchester City will be triggered at the end of the 2026/27 season provided Spurs are not relegated, according to The Telegraph's Matt Law. The deal is worth a potential £60m, made up of £50m plus £10m in add-ons, with Marmoush set to sign a four-year contract. The Egyptian forward has scored once since arriving on loan in August. ⚽",
@@ -1814,6 +1805,21 @@
       "status": "non_news",
       "recorded_at": 1797610637.8566148,
       "expires_at": 1797697037.8566148
+    },
+    {
+      "key": "907098f9331be015a5315c4120f9641bb6f3b61432e69e600649e55dba216bc9",
+      "title": "'Irritated & angry' - Frank rants about Palace's schedule",
+      "summary": "Crystal Palace manager Thomas Frank has criticised the club's fixture schedule, saying Palace will play 14 matches in 45 days between 27 December and 9 February, two days fewer rest than Manchester City and Liverpool over the same period. Frank called the situation \"an absolute disaster\" for player welfare and urged the Premier League to help by moving fixtures against Coventry and Brentford. Palace reached the Carabao Cup semi-finals by beating Sunderland and will face Liverpool over two legs. ⚽",
+      "poll": {
+        "question": "Should Carabao Cup semi-finals be one-legged ties?",
+        "options": [
+          "Yes, one leg",
+          "No, keep two legs"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797611572.2442524,
+      "expires_at": 1797697972.2442524
     }
   ]
 }
