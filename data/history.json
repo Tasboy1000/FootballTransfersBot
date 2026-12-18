@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
-      "title": "Transfer Centre LIVE! Barcelona's Balde discusses future amid Man Utd links",
-      "summary": "Manchester United are prioritising a left-footed centre-back and a left-back in January, with Jarrad Branthwaite, Calvin Bassey and Jarell Quansah under consideration. Mauricio Pochettino also wants a striker, though Monaco's Folarin Balogun is not currently on United's list. Everton and several Italian clubs retain interest in Joshua Zirkzee, but United would only consider offers once they have signed another forward. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797493606.6878254,
-      "expires_at": 1797580006.6878254
-    },
-    {
       "key": "95235dd0b8de91600848617798e2b7e1e33bb5c9aaa8b4360be73f44f876a3e8",
       "title": "Enquiry made: Arsenal contacted by English club to sign Ethan Nwaneri on loan",
       "summary": "West Ham have enquired about taking Arsenal midfielder Ethan Nwaneri on loan in January, according to talkSPORT. Nwaneri is currently on loan at Borussia Dortmund, so Arsenal would need to end that spell before arranging another move. The 19-year-old has not started a Bundesliga game since 17 October and has played just 48 minutes across five league appearances since then. ⚽",
@@ -1709,6 +1700,15 @@
       "status": "posted",
       "recorded_at": 1797579649.5175757,
       "expires_at": 1797666049.5175757
+    },
+    {
+      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
+      "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+      "summary": "Chelsea have agreed their transfer targets ahead of the January window but are not expected to be heavily active, prioritising the summer instead. The club are unlikely to sign a midfielder in January unless a long-term target becomes available, with a move for Bournemouth's Alex Scott more likely in the summer. Xabi Alonso has ruled out signing a forward next month despite Emmanuel Emegha's hamstring injury, with Joao Pedro set to return against Aston Villa. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797580268.8925855,
+      "expires_at": 1797666668.8925855
     }
   ]
 }
