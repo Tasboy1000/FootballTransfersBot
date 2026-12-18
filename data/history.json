@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "533261a2ffa3c157506448f5830fdd777799864eb57d9215cf32ba2ea6ba6735",
-      "title": "Jude Bellingham: Real Madrid star unmatched in one area and nobody gets close",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797510762.5880039,
-      "expires_at": 1797597162.5880039
-    },
-    {
-      "key": "47b09f451422aaadf759924ae17c741640b18d102103405ffa6acfe7acdb6bc5",
-      "title": "Report: Manchester United express interest in €40m Provstgaard deal with Lazio",
-      "summary": "Manchester United have reportedly enquired about signing Lazio defender Oliver Provstgaard for around €40m. Lazio are unwilling to sell key players in January, with Inter also said to be interested. Provstgaard has started 13 of Lazio's first 15 Serie A matches this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797510767.958125,
-      "expires_at": 1797597167.958125
-    },
-    {
       "key": "180193b8da860b230326e1c617a7a41b51141c6daa9e054c239733ae871abef2",
       "title": "Arsenal's five Antonio Nusa alternatives after eye-watering transfer demand",
       "summary": "Arsenal are scouting alternatives to RB Leipzig winger Antonio Nusa after being put off by a reported €130m (£109m) valuation. The Gunners, six points clear at the top of the Premier League, are said to be considering targets including Abde Ezzalzouli, Eli Junior Kroupi, Christian Kofane, Francesco Camarda and Varela. No bids have been reported.",
@@ -1797,6 +1779,24 @@
       "status": "duplicate",
       "recorded_at": 1797596993.589015,
       "expires_at": 1797683393.589015
+    },
+    {
+      "key": "23649fd5593d810c2445c409bea36119fc5d48dec3ca188396ca69f52469ee3d",
+      "title": "Predict 6: Win £50k this weekend in talkSPORT’s free to play Premier League predictor game",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797597304.9201982,
+      "expires_at": 1797683704.9201982
+    },
+    {
+      "key": "7d044efdc2b8b3d627fa9552c7a09a84361e1b04ce8bd827b46fadbbb30aa7d6",
+      "title": "Players will be happy to join Man City - Maresca",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797597306.215813,
+      "expires_at": 1797683706.215813
     }
   ]
 }
