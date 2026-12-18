@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3efbbf1058c5f22634f997e01859f32e87cfa3ccc6081edf7daabd3509a50da9",
-      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797547216.7469244,
-      "expires_at": 1797633616.7469244
-    },
-    {
       "key": "70c34dfb0594726650336a3e7e2307ab84bad1e0828bedec2dd761564666b871",
       "title": "Sarri: ‘I listen to Atalanta players more’ after difficult start to season",
       "summary": "Atalanta coach Maurizio Sarri says improved communication with his players has helped the side turn their season around after a difficult start. Atalanta beat Mjallby 4-0 to finish third in the Conference League league phase and reach the last 16 directly, with Gianluca Scamacca scoring twice. Sarri said the team is still a work in progress but believes they are on the right path. ⚽",
@@ -1851,6 +1842,15 @@
       "status": "posted",
       "recorded_at": 1797632337.1580434,
       "expires_at": 1797718737.1580434
+    },
+    {
+      "key": "8952424d0070f070bad52916296d8ba9ae60a0015a87fa356fcdc47427813c15",
+      "title": "Chivu: ‘Criticism is part of football, Lazio are the favourites right now’",
+      "summary": "Inter coach Cristian Chivu says criticism is part of the job after his side's 5-1 win at Lecce ended a three-game winless run. Chivu admitted Inter risked letting Lecce back into the game at 3-1 but was pleased with the response, and praised Nicolo Barella's first career brace. He said Lazio remain the favourites for the Serie A title, with Inter five points behind them. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797633871.6465585,
+      "expires_at": 1797720271.6465585
     }
   ]
 }
