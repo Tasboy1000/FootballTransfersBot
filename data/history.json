@@ -1797,6 +1797,22 @@
       "status": "posted",
       "recorded_at": 1797594837.3405406,
       "expires_at": 1797681237.3405406
+    },
+    {
+      "key": "9d08bdae1381b39d37a7da3445c330c8517e354c92c22d113bcf142c92985efa",
+      "title": "Ravanelli: Fearful Juventus players are ‘betraying’ Spalletti",
+      "summary": "Former Juventus striker Fabrizio Ravanelli says the club's players are \"betraying\" coach Luciano Spalletti amid a poor run of results. Juventus lost 2-1 at home to Monza on Monday and sit seventh in Serie A, nine points off a Champions League place. Ravanelli told Tuttosport the side lacks identity and plays with fear ahead of their trip to Roma. ⚽",
+      "poll": {
+        "question": "Who is most to blame for Juventus's poor form?",
+        "options": [
+          "The players",
+          "Luciano Spalletti",
+          "The club hierarchy"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797595146.216912,
+      "expires_at": 1797681546.216912
     }
   ]
 }
