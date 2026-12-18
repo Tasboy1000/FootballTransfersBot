@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
-      "title": "Man Utd latest: Bruno can stay but the rest can go, says Scholes",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797516056.2884698,
-      "expires_at": 1797602456.2884698
-    },
-    {
       "key": "14776c28a76b9cec53b46a9f93bb8296289b071b76b37bc32ea7fc76be537653",
       "title": "Chelsea could try hijacking major Arsenal transfer with swap deal offer",
       "summary": "Chelsea have reportedly made formal enquiries over RB Leipzig winger Antonio Nusa and could offer Jamie Gittens as part of a January deal. Arsenal have been strongly linked with the 21-year-old Norway international, but Leipzig are said to value him highly. No agreement has been reported. ⚽",
@@ -1767,6 +1758,42 @@
       "status": "posted",
       "recorded_at": 1797602231.171374,
       "expires_at": 1797688631.171374
+    },
+    {
+      "key": "70a8de35abc403b40ffdaa9b56fe050473d3fbaef26d59f3031eb0609eb4ff0a",
+      "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797602537.398795,
+      "expires_at": 1797688937.398795
+    },
+    {
+      "key": "01fba2145ae76f5cdf7add43325941d3f40ac714e2498ac2eee3a5456a739bf6",
+      "title": "Mauricio Pochettino shuts down £100m question with hint on Man Utd's transfer window plans",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797602539.1305096,
+      "expires_at": 1797688939.1305096
+    },
+    {
+      "key": "bbd67bf70f1f262621330b737618ce10eeb151bc71fb2ed15c8b9aedf8a57fe7",
+      "title": "Mauricio Pochettino declares Man United January transfer demand but dismisses £100m theory",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797602541.529259,
+      "expires_at": 1797688941.529259
+    },
+    {
+      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
+      "title": "Man Utd latest: Poch reveals Rashford talks after nightclub incident",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797602542.9230433,
+      "expires_at": 1797688942.9230433
     }
   ]
 }
