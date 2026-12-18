@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b554f44e928e845fe8213361a51198dfa0e75f51d264cd2ad473f640dd310fb6",
-      "title": "Le Tissier dreaming of World Cup with England",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797495489.0655773,
-      "expires_at": 1797581889.0655773
-    },
-    {
-      "key": "75ce70bc859e40cdf0a220f690d727feb8233e40de77c6131cfcebc718210d3a",
-      "title": "Just in: Tottenham forward faces fresh uncertainty as familiar suitor moves on",
-      "summary": "Vasco da Gama have reportedly decided not to pursue a move for Tottenham forward Richarlison, with the Brazilian club's board preferring to spend elsewhere. Richarlison was left out of Tottenham's Premier League squad in September after declining a contract extension, and Trabzonspor remain interested but no agreement is in place. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797495492.5551968,
-      "expires_at": 1797581892.5551968
-    },
-    {
       "key": "978d9ba2f7acf0f159bf626dd43475039763b6f1339881533fdb0925d2f79fe9",
       "title": "Report: Man United in talks with club over the transfer of impressive attacker",
       "summary": "Manchester United are reportedly in talks with Hammarby over a move for Chido Obi and are exploring whether to end his loan at Willem II early. Danish outlet Tipsbladet says both a loan and a permanent transfer have been discussed, though no recall has been completed and no deal with Hammarby has been agreed. The 19-year-old has made six league appearances, all as a substitute, without a goal or assist. ⚽",
@@ -1692,6 +1674,15 @@
       "status": "posted",
       "recorded_at": 1797581819.151089,
       "expires_at": 1797668219.151089
+    },
+    {
+      "key": "480475b2c0ebb1c4fbc06d4b20dcf4fbbc9b896c029bd1937e3c5b7b213d5a20",
+      "title": "Man United considering triggering star’s €23m release clause as Pochettino keen on transfer",
+      "summary": "Manchester United are reportedly considering triggering the €23m release clause of Fenerbahce left-back Archie Brown in January. Mauricio Pochettino is said to be a fan of the 24-year-old English defender, who has impressed in Turkey. United are also monitoring other left-back options including RB Leipzig's David Raum and Barcelona's Alejandro Balde. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797582129.8479106,
+      "expires_at": 1797668529.8479106
     }
   ]
 }
