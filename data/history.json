@@ -1915,6 +1915,15 @@
       "status": "posted",
       "recorded_at": 1797625889.6897936,
       "expires_at": 1797712289.6897936
+    },
+    {
+      "key": "8baa8c20ccb0753e46f880c2678287ed78f088263ed22fdcd6de873ac33422cc",
+      "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797627114.3840122,
+      "expires_at": 1797713514.3840122
     }
   ]
 }
