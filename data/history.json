@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b8ed7a5505d0bf8ed98560dd82d8e3022c77b1704873a53ac422776787187c8b",
-      "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797530719.9446974,
-      "expires_at": 1797617119.9446974
-    },
-    {
       "key": "005f8f213c86b57559b0e3470c287e998359878bb3512b6e77cd4638faef8b46",
       "title": "Bristol City could be rivalled by Championship club for Rob Edwards",
       "summary": "Rob Edwards has emerged as a contender to become Norwich City's interim head coach while Philippe Clement steps away for cancer treatment. Championship rivals Bristol City are also interested in the former Wolves and Luton boss, who has been a free agent since June. Norwich are assessing their options, with first-team coach Ryan Garry in charge for now. ⚽",
@@ -1951,6 +1942,15 @@
       "status": "non_news",
       "recorded_at": 1797616562.9655979,
       "expires_at": 1797702962.9655979
+    },
+    {
+      "key": "b3215e369330825f0b199d8f458e2e60873691dabf9b4585c9f20b24c2a481aa",
+      "title": "Sir Jim Ratcliffe makes decision over leaving Man Utd as David Beckham takeover talk intensifies",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797617184.4274085,
+      "expires_at": 1797703584.4274085
     }
   ]
 }
