@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "05a136981ada404f5e4583a56d604585477cc75ed42c438be62fac90e81a6365",
-      "title": "Talks held: Man United progressing in bid to sign £45m star for January",
-      "summary": "Manchester United have reportedly held talks over a loan-to-buy deal for Al Nassr defender Mohamed Simakan, with a permanent fee of around £45m possible in the summer. The Guardian also reports United are considering Borussia Dortmund's Nico Schlotterbeck but view a £60m move as less realistic, while a January deal for Crystal Palace striker Jean-Philippe Mateta appears unlikely. No agreement has been confirmed. ⚽",
-      "poll": {
-        "question": "Would Mohamed Simakan be a good signing for Manchester United?",
-        "options": [
-          "Yes, good fit",
-          "No, too risky",
-          "Only on loan"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797507345.7395344,
-      "expires_at": 1797593745.7395344
-    },
-    {
       "key": "5865dbbe60135c91b78487d9d2e0cfb3dbe89a7a1c0e1865c63927e8f073bc5e",
       "title": "Imminent Man Utd arrival could finally be the solution to long-term injury crisis",
       "summary": "Manchester United are set to add strength and conditioning coach Silvia Tuya to Mauricio Pochettino's backroom staff, pending a visa. United are currently without seven first-team players through injury, and Pochettino has been unable to name an unchanged starting XI in his first seven matches. Tuya previously worked on conditioning and injury prevention with Pochettino during his time with the USA.",
@@ -1786,6 +1770,15 @@
       "status": "duplicate",
       "recorded_at": 1797593604.9071639,
       "expires_at": 1797680004.9071639
+    },
+    {
+      "key": "2a91ab9c85c7b43b8a3c8ddea2d7077e07710b45d92519ce975380a07dc3e9f1",
+      "title": "Sport Quiz & Review of 2026 on sale now",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797593911.63772,
+      "expires_at": 1797680311.63772
     }
   ]
 }
