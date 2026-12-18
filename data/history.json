@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fb64b54b5af83a4a29b0940c85d9c6bf180ed528c5a989129a9914a23b336198",
-      "title": "Locatelli: ‘I rejected Arsenal and Chelsea, but mistake to snub Arteta’",
-      "summary": "Juventus midfielder Manuel Locatelli has revealed he rejected lucrative offers from Arsenal and Chelsea earlier in his career, saying he was determined to join Juventus at all costs. He admitted it was a mistake not to answer Mikel Arteta's call, adding that Arsenal offered more money than Juventus. Locatelli is currently recovering from knee surgery and is expected back in February or March. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797534158.1574075,
-      "expires_at": 1797620558.1574075
-    },
-    {
       "key": "cfe7887ddbbd6905e697b435db52778c8e655cae9941b421de5d06a4ca95101f",
       "title": "Two men charged after Tottenham star Destiny Udogie was 'threatened with a gun' by agent",
       "summary": "Two men have been charged after Tottenham defender Destiny Udogie was allegedly threatened with a gun by a football agent. The Metropolitan Police said an investigation began in September 2025, and Tobi Alabi, 33, has been charged with blackmail and possession of an imitation firearm, while Phillip D'Souza, 42, has been charged with blackmail. Both are due to appear at Willesden Magistrates' Court on January 12. ⚽",
@@ -1933,6 +1924,21 @@
       "status": "posted",
       "recorded_at": 1797620286.6241395,
       "expires_at": 1797706686.6241395
+    },
+    {
+      "key": "cde3c144b4956794357f77db3a8def11f0be285004db96bd673f05cac459c395",
+      "title": "'Our owner's favourite is Mbappe!' Andrews hits back at Hull's Carvalho talk",
+      "summary": "Brentford beat Fulham 2-0 at Craven Cottage with early goals from Jaidon Anthony and Keane Lewis-Potter to move up to fourth in the Premier League. Manager Keith Andrews praised his side's first-half performance but played down talk of a top-four push, saying the club remains humble. ⚽",
+      "poll": {
+        "question": "Can Brentford finish in the Premier League top four this season?",
+        "options": [
+          "Yes, they're contenders",
+          "No, they'll fall away"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797620597.5445397,
+      "expires_at": 1797706997.5445397
     }
   ]
 }
