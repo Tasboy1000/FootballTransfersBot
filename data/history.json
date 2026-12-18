@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9dd909be7b542b6d49c3d322e18bd9199efd6c8f17ff3d43a9105159e0392855",
-      "title": "Ollie Watkins separated from Crysencio Summerville by manager after furious on-pitch row",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797548775.2197053,
-      "expires_at": 1797635175.2197053
-    },
-    {
       "key": "3a4c998f8e1d3f68da8873d266ed3a1ee332ac1bdf3d80bd03a1b9454754b135",
       "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
       "summary": "",
@@ -1824,6 +1815,15 @@
       "status": "posted",
       "recorded_at": 1797634179.609676,
       "expires_at": 1797720579.609676
+    },
+    {
+      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
+      "title": "EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797635405.4565337,
+      "expires_at": 1797721805.4565337
     }
   ]
 }
