@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "292a43a754d2e69b28cb2c2465678f6584a0d5567a58a2a0a5b9203ac75a0043",
-      "title": "Euro Leagues",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797526362.3263326,
-      "expires_at": 1797612762.3263326
-    },
-    {
       "key": "650c08dd55734446622e727717acd2d7c6a94ee06bc3e0008e16aee75ed38ed3",
       "title": "Manchester United explore transfer move for Cristiano Ronaldo teammate at Al Nassr",
       "summary": "",
@@ -1854,6 +1845,22 @@
       "status": "posted",
       "recorded_at": 1797612511.6995265,
       "expires_at": 1797698911.6995265
+    },
+    {
+      "key": "3e4f9004591cff32ad4805eae2f173b5367a3d16c49ba9479299f01af2a744c5",
+      "title": "Leeds and Everton eye €35m move for impressive Premier League striker",
+      "summary": "Leeds United and Everton are reportedly among several Premier League clubs interested in Sunderland striker Wilson Isidor. Sunderland are said to want between €30m and €35m for the 26-year-old, who is under contract until 2030. No bid has been reported. ⚽",
+      "poll": {
+        "question": "Would Wilson Isidor be a good signing for Leeds or Everton?",
+        "options": [
+          "Yes, for Leeds",
+          "Yes, for Everton",
+          "No, too expensive"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797612822.2044628,
+      "expires_at": 1797699222.2044628
     }
   ]
 }
