@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5865dbbe60135c91b78487d9d2e0cfb3dbe89a7a1c0e1865c63927e8f073bc5e",
-      "title": "Imminent Man Utd arrival could finally be the solution to long-term injury crisis",
-      "summary": "Manchester United are set to add strength and conditioning coach Silvia Tuya to Mauricio Pochettino's backroom staff, pending a visa. United are currently without seven first-team players through injury, and Pochettino has been unable to name an unchanged starting XI in his first seven matches. Tuya previously worked on conditioning and injury prevention with Pochettino during his time with the USA.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797507656.205275,
-      "expires_at": 1797594056.205275
-    },
-    {
       "key": "fff8a39339fedda14276e0cad92771fe3ea0a92f4439ea427259ab951359647e",
       "title": "Believe the hype: Nguomha and Williams-Barnett shining ahead of Anfield clash",
       "summary": "",
@@ -1779,6 +1770,24 @@
       "status": "non_news",
       "recorded_at": 1797593911.63772,
       "expires_at": 1797680311.63772
+    },
+    {
+      "key": "b2001b68243973a7b184ee88a9858d8d0611f55f7a30a0840f24b1409c2a6596",
+      "title": "Man Utd boss Pochettino happy with Rashford talks",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797594220.1798923,
+      "expires_at": 1797680620.1798923
+    },
+    {
+      "key": "0d5354fa5fa3e24514aa6415967ae17b902ec2ea3861e0bee05616eb709e4de7",
+      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797594221.369874,
+      "expires_at": 1797680621.369874
     }
   ]
 }
