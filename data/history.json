@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2d41dd81acb11ee306ebd9ec35bae45820ed95c47d8bfdc7a31b392bd6e0eaa9",
-      "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos",
-      "summary": "Pafos head coach Rene Hake has revealed he was interviewed for the recent managerial vacancies at Hearts and Aberdeen before taking the Cypriot club job two weeks ago. Hake hopes his knowledge of Hearts will help Pafos in Thursday's Conference League decider in Limassol, with both sides needing a win to keep their knockout hopes alive. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797506103.845814,
-      "expires_at": 1797592503.845814
-    },
-    {
       "key": "ae16dda24e3aeca1fad21548ebfb91845f5c288466b29e9867ce936ed60ed64a",
       "title": "Cannavaro: ‘Italy U17s World Cup victory shows we are focusing on young players’",
       "summary": "Fabio Cannavaro says Italy's Under-17 World Cup win shows the country is returning to focusing on young players, but warned that development must not become too mechanical. He also said it is tough for Italy coach Roberto Mancini when only around 30% of players in Serie A are Italian. ⚽",
@@ -1759,6 +1750,24 @@
       "status": "posted",
       "recorded_at": 1797592371.2468233,
       "expires_at": 1797678771.2468233
+    },
+    {
+      "key": "92e2ef81e3407a88b5508b873ffe4d5d36a1d5449a9f34b70771c5d5364d5400",
+      "title": "29 players face Boxing Day suspension but Manchester United and Arsenal are safe",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797592676.3672814,
+      "expires_at": 1797679076.3672814
+    },
+    {
+      "key": "518fed2b7295790d47b1ee7d39132dc40d0f5ee5d370847d40c5d30a713bd332",
+      "title": "Manchester United issue team news update as Mauricio Pochettino drops Shea Lacey hint",
+      "summary": "Mauricio Pochettino has praised Shea Lacey's \"unbelievable attitude\" and \"enormous talent\" but said Manchester United must not put too much pressure on the 19-year-old winger. Lacey has made one start this season and could be on the bench again at Arsenal on Sunday. Pochettino said Lisandro Martinez, Matthijs de Ligt and Matheus Cunha are being assessed day by day, while Ayden Heaven is available. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797592678.9417398,
+      "expires_at": 1797679078.9417398
     }
   ]
 }
