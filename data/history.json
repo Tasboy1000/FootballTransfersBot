@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "d621ebcc9781f54c5c299cc4c0d47f22bf9baea190991b498d5fce1943bcff87",
-      "title": "The evolution of Arsenal - what is the next step for Arteta?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797497349.213555,
-      "expires_at": 1797583749.213555
-    },
-    {
-      "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
-      "title": "Transfer news LIVE: Man Utd shortlist revealed, Liverpool target speaks, Arsenal's Nusa alternative",
-      "summary": "Liverpool manager Andoni Iraola has hinted that the strong form of academy midfielder Trey Nyoni could affect the club's January transfer plans. Nyoni and James McConnell both scored in Liverpool's 4-2 Carabao Cup quarter-final win over Bournemouth, with Iraola saying Nyoni is in a great moment but must not be overplayed. Liverpool had been linked with a January move for Monaco midfielder Lamine Camara. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797497352.0544798,
-      "expires_at": 1797583752.0544798
-    },
-    {
-      "key": "3d261b94b35b6831732c25e44c1458a1032ebab9c43b6fa7d6abb6ca8a2e5815",
-      "title": "Scott McTominay left bloodied after ex-Man Utd star involved in ugly brawl",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797497373.450494,
-      "expires_at": 1797583773.450494
-    },
-    {
       "key": "2dd7f10c7f6400ac2562eec5bdc5bf668826a3de91afe703736b3bea5607575a",
       "title": "Today’s Papers: Napoli out of the cup, McTominay fury",
       "summary": "",
@@ -1704,6 +1677,15 @@
       "status": "posted",
       "recorded_at": 1797583370.3856804,
       "expires_at": 1797669770.3856804
+    },
+    {
+      "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
+      "title": "Transfer news LIVE: Arsenal reach Nusa agreement, Man Utd in talks for £45m star, Liverpool updates",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797583983.7776785,
+      "expires_at": 1797670383.7776785
     }
   ]
 }
