@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1efeecb2a0e3db11887d3aa7b49c2475222585dad508c704ea467d7e03dcea7f",
-      "title": "PL Predictions: How will your team fare this weekend?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797526984.4298892,
-      "expires_at": 1797613384.4298892
-    },
-    {
       "key": "5f7a8ca795d69082899032c09c35a18e6bc0a1395196c3e54f79706381016f63",
       "title": "McTominay and Viery handed 3-match bans for Coppa Italia brawl",
       "summary": "Scott McTominay and Fiorentina defender Viery have both been handed three-match Coppa Italia bans for their brawl in Napoli's round-of-16 tie. The pair clashed in added time of the 1-1 draw, with McTominay left bleeding from the mouth before both were sent off. Fiorentina won the penalty shoot-out and face Atalanta or Udinese in the quarter-finals. ⚽",
@@ -1858,6 +1849,15 @@
       "status": "posted",
       "recorded_at": 1797613134.03061,
       "expires_at": 1797699534.03061
+    },
+    {
+      "key": "ca39a076d55c23c9a667e53392f8889213e2e2af79e83926ad992d25d8b62eaa",
+      "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+      "summary": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future, with the club 18th in the Premier League after nine games without a win. O'Neil, appointed in June, said nothing has changed in his relationship with chairman Mark Ashton and that he is focused on Sunday's trip to Brighton. Vitor Pereira is reportedly under consideration should Ipswich make a change.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797613444.9512353,
+      "expires_at": 1797699844.9512353
     }
   ]
 }
