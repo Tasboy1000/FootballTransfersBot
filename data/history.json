@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "43709bbd16c9b3397eb40c9ea2f05794fb2ced3bccf9049dd9f0cf8609e59f11",
-      "title": "The Spurs player who returned four months after brain surgery",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797494545.1313722,
-      "expires_at": 1797580945.1313722
-    },
-    {
-      "key": "bb365db6d9f922074993b07d00580a3ab2ec711a679fd26e6ad1e15158e8f858",
-      "title": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797494549.3571446,
-      "expires_at": 1797580949.3571446
-    },
-    {
-      "key": "8c42fb986ad65255342758e06c32f983f5ff2e45bf430d3e3aabf56d877d67be",
-      "title": "Newcastle leaving St James’ Park will hurt - but to chase ‘big six’ they had no choice",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797494554.4597359,
-      "expires_at": 1797580954.4597359
-    },
-    {
       "key": "7fe9d3cbe56fae4f0c6c26b1d51a38d67352cdb17dc54eb14237d8a55072c645",
       "title": "Man City appeal LIVE: Four rivals 'waiting to sue' as Premier League face new problem",
       "summary": "",
@@ -1695,6 +1668,24 @@
       "status": "non_news",
       "recorded_at": 1797580886.1175053,
       "expires_at": 1797667286.1175053
+    },
+    {
+      "key": "8a3fa2d45745f7d88049fdef0e8211abd3f80e3b97f0b7dbff3537f41004b995",
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797581196.198866,
+      "expires_at": 1797667596.198866
+    },
+    {
+      "key": "bb365db6d9f922074993b07d00580a3ab2ec711a679fd26e6ad1e15158e8f858",
+      "title": "Man United news: Squad ‘annoyed’ by £47m transfer as Glazers set ultimatum",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797581197.7549615,
+      "expires_at": 1797667597.7549615
     }
   ]
 }
