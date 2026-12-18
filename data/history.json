@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "f27302a013949a6cef172eb7ce7335ea4cc22858a90ff30881696fdf55cbffab",
-      "title": "Manchester United rivalling Liverpool for £60m transfer",
-      "summary": "Manchester United are reportedly weighing up a January move for Borussia Dortmund centre-back Nico Schlotterbeck, who is also a target for Liverpool. Liverpool are said to view the 27-year-old Germany international as a potential long-term successor to Virgil van Dijk. United would need to decide whether to meet Dortmund's asking price of around £60m. ⚽",
-      "poll": {
-        "question": "Where should Nico Schlotterbeck go next?",
-        "options": [
-          "Liverpool",
-          "Manchester United",
-          "Stay at Dortmund"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797510138.0484595,
-      "expires_at": 1797596538.0484595
-    },
-    {
       "key": "b74696d45acbab738da934e0dac5ea0e7c0df63a8cf864ab969b96fef923c08b",
       "title": "Man United urged to sign out-of-favour veteran Premier League striker",
       "summary": "Manchester United have been urged to consider re-signing Danny Welbeck in January. The 36-year-old former United striker has fallen out of favour at Chelsea, where he has yet to score in 13 Premier League appearances this season. United sit 19th in the table with just two wins from 15 matches. ⚽",
@@ -1804,6 +1788,15 @@
       "status": "posted",
       "recorded_at": 1797596070.8585944,
       "expires_at": 1797682470.8585944
+    },
+    {
+      "key": "25951560881768258d866adc1539b7a865a12b2a3407e764db90e7d0cd83b0f8",
+      "title": "Harry McKirdy recalls brutal six-word putdown from Ange Postecoglou",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797596684.8579483,
+      "expires_at": 1797683084.8579483
     }
   ]
 }
