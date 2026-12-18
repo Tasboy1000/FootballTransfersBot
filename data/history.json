@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "005f8f213c86b57559b0e3470c287e998359878bb3512b6e77cd4638faef8b46",
-      "title": "Bristol City could be rivalled by Championship club for Rob Edwards",
-      "summary": "Rob Edwards has emerged as a contender to become Norwich City's interim head coach while Philippe Clement steps away for cancer treatment. Championship rivals Bristol City are also interested in the former Wolves and Luton boss, who has been a free agent since June. Norwich are assessing their options, with first-team coach Ryan Garry in charge for now. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797531056.3506267,
-      "expires_at": 1797617456.3506267
-    },
-    {
       "key": "444f6028f6474bf00f44185fd622ee806d12f6b587ff690176b8435ad5cb6b8f",
       "title": "Fleetwood vs Everton team news LIVE!",
       "summary": "Everton assistant Alan Irvine says David Moyes' one-match touchline ban for Thursday's Carabao Cup quarter-final at Fleetwood will not harm their chances. Moyes was banned after a third yellow card of the season, with Irvine or Billy McKinlay set to take his place. Everton are aiming to avoid the fate of Arsenal, who were knocked out by the League Two side.",
@@ -1951,6 +1942,15 @@
       "status": "duplicate",
       "recorded_at": 1797617184.4274085,
       "expires_at": 1797703584.4274085
+    },
+    {
+      "key": "0b05c92da80cc96afcf4bc84699767d4966c7b76cb6a078ce4b441976b3d1b72",
+      "title": "Hull City under investigation by Independent Football Regulator",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797617496.0684528,
+      "expires_at": 1797703896.0684528
     }
   ]
 }
