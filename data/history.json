@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d961065ec0adad885498bbc20c69dd541c0be4b2aef30b5576c965342384f9a1",
-      "title": "Decision made on one of Manchester United’s top January transfer targets",
-      "summary": "Bournemouth are reportedly unwilling to sell left-back Adrien Truffert in January, dealing a blow to Manchester United's hopes of signing him. United are prioritising a new left-back, with Barcelona's Alejandro Balde mentioned as an alternative target. No deal has been agreed.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797492670.8304303,
-      "expires_at": 1797579070.8304303
-    },
-    {
       "key": "2c4d402a9b1218f6696feb42c81aefb5112226fa59a35bef0368e67f38e28325",
       "title": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
       "summary": "Genk midfielder Benjamin Tahirovic says he turned down both Celtic and Rangers this summer before joining the Belgian club. Rangers are reportedly hoping to sign Ghana centre-back Terry Yegbe from Lech Poznan in January, while Chelsea have a recall option on on-loan Celtic striker Shim Mheuka. ⚽",
@@ -1726,6 +1717,23 @@
       "status": "non_news",
       "recorded_at": 1797578102.5074718,
       "expires_at": 1797664502.5074718
+    },
+    {
+      "key": "b4906230d8c8b4f7f5c151bd607f29f84cd997d46bea87193e8a1d6cda83a902",
+      "title": "Contract rebel linked with Liverpool & Arsenal puts clubs on alert after major development",
+      "summary": "Bayern Munich winger Michael Olise has reportedly not responded to the club's contract extension offer, which has been on the table for several months. Reports suggest Real Madrid and Paris Saint-Germain would be ready to move if the France international considers leaving, with Arsenal and Liverpool also previously linked. ⚽",
+      "poll": {
+        "question": "Where should Michael Olise go next?",
+        "options": [
+          "Stay at Bayern",
+          "Real Madrid",
+          "PSG",
+          "Premier League"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797579340.3389726,
+      "expires_at": 1797665740.3389726
     }
   ]
 }
