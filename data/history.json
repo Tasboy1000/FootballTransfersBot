@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9c88ba60f88c5ed17c581d939dd98a2503303706eaba4b7e9cb0c2ddb57c09b3",
-      "title": "Watch: Florian Wirtz’s priceless reaction to Trey Nyoni’s outrageous solo goal against Bournemouth",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797514178.5485442,
-      "expires_at": 1797600578.5485442
-    },
-    {
       "key": "8dfbb63ada0127c3b1ab421a5499dc443fada0b0aca9523fb8053dc53b9fe317",
       "title": "Journalist claims Man United ready to “advance” on Chelsea transfer raid if £70m price comes down",
       "summary": "Manchester United are reportedly interested in Chelsea right-back Malo Gusto, though Chelsea's £70m summer valuation would need to drop for a deal to be realistic. Journalist Ben Jacobs says United would advance talks if Chelsea were open to a loan with an option to buy. Gusto is said to have fallen out of favour at Stamford Bridge. ⚽",
@@ -1776,6 +1767,15 @@
       "status": "non_news",
       "recorded_at": 1797599461.6173484,
       "expires_at": 1797685861.6173484
+    },
+    {
+      "key": "482e062e4c9e49126312f3bf36fec8e91dae0801e964bd2e39c1b6beccd65e8b",
+      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797600692.6189594,
+      "expires_at": 1797687092.6189594
     }
   ]
 }
