@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7271033dc62c2447a94872eea9c12967c61b8f903881643118887e21ee896e6a",
-      "title": "Scott McTominay left bleeding from the mouth as ex-Man United star sees red in ugly brawl",
-      "summary": "Scott McTominay and Fiorentina defender Viery Fernandes were both sent off after a brawl during Napoli's Coppa Italia tie, with McTominay left bleeding from the mouth. Napoli were knocked out on penalties after a 1-1 draw. McTominay apologised for his part in the incident, calling it unprofessional. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797495181.7300162,
-      "expires_at": 1797581581.7300162
-    },
-    {
       "key": "b554f44e928e845fe8213361a51198dfa0e75f51d264cd2ad473f640dd310fb6",
       "title": "Le Tissier dreaming of World Cup with England",
       "summary": "",
@@ -1686,6 +1677,21 @@
       "status": "non_news",
       "recorded_at": 1797581506.3357458,
       "expires_at": 1797667906.3357458
+    },
+    {
+      "key": "8f1eef1a31d962906fb859997c3f108fa9b8e585326b4d242aab13c04e0d6ef4",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "summary": "Manchester United's 11 points from 15 games is their worst start to a season since 1930-31, and some fans on BBC Radio 5 Live said they would accept relegation if it forced the Glazers to sell. A senior source close to the ownership situation rejected claims the Glazers and Sir Jim Ratcliffe are looking to sell, saying the focus is on avoiding relegation and strengthening in January. United are assessing defensive options, with reports linking them to Al-Nassr's Mohamed Simakan not being dismissed. ⚽",
+      "poll": {
+        "question": "Would relegation be worth it if it forced the Glazers to sell?",
+        "options": [
+          "Yes, change is needed",
+          "No, never accept relegation"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797581819.151089,
+      "expires_at": 1797668219.151089
     }
   ]
 }
