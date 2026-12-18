@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "ca39a076d55c23c9a667e53392f8889213e2e2af79e83926ad992d25d8b62eaa",
-      "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797512004.069363,
-      "expires_at": 1797598404.069363
-    },
-    {
-      "key": "e0059decf637ee9c8ac562ee03e09f1f23f587c7152ac7190a5896cf87bbe0f5",
-      "title": "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
-      "summary": "Crystal Palace will reject any January offers for Jean-Philippe Mateta, according to talkSPORT, despite Manchester United's interest in the striker. Mateta, who scored twice in Palace's 2-1 win over United on Sunday, has five goals in seven Premier League appearances this season. His contract expires at the end of the season, and Palace are keen to keep their joint-top scorer amid their relegation battle. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797512008.796322,
-      "expires_at": 1797598408.796322
-    },
-    {
       "key": "4edb61fe61528250897cf9fdafb7480841677031d26024b03bc1c5878d34fbea",
       "title": "Man United linked Tottenham star instructs agents to prioritise January move as club makes contact",
       "summary": "Richarlison has reportedly told his agents to prioritise a January move to Vasco da Gama, with the Brazilian club and the player's camp having contacted Tottenham to explore a deal. Trabzonspor have made a concrete offer, but the 29-year-old is said to prefer returning to Brazil. Richarlison has been left out of Tottenham's 25-man Premier League squad and has played just 67 minutes of league football this season. ⚽",
@@ -1788,6 +1770,21 @@
       "status": "posted",
       "recorded_at": 1797598231.392726,
       "expires_at": 1797684631.392726
+    },
+    {
+      "key": "e444c6b886a73ad32fc3c1d025cbb77cbf3abac1a58ec60ef2c78a5c1d54ecd4",
+      "title": "From Spain: Barcelona make plans for major Chelsea transfer raid",
+      "summary": "Barcelona are reportedly still interested in Chelsea winger Estevao Willian, with a move possibly eyed for next summer. Reports suggest Chelsea value the 19-year-old at around €75m, though the club would prefer to keep him and discuss a new contract. Estevao has struggled for regular starts under Xabi Alonso this season. ⚽",
+      "poll": {
+        "question": "Should Chelsea sell Estevao Willian to Barcelona?",
+        "options": [
+          "Yes, for €75m",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797598539.5722563,
+      "expires_at": 1797684939.5722563
     }
   ]
 }
