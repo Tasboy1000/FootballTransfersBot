@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "bd275bd91b1ed8f40b5f87f32c2454e224a7fdf190103fa2a54f78a2e9c0c775",
-      "title": "Top ten highest goalscorers of all time: Cristiano Ronaldo closing in 1000 goals as Lionel Messi continues to shine",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797505475.798034,
-      "expires_at": 1797591875.798034
-    },
-    {
-      "key": "33a840c591f3bba0295751ddf65e1a30a3cc1d28d5ca4aa7871416a88e988ab8",
-      "title": "How to follow the Premier League on the BBC this weekend",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797505476.99213,
-      "expires_at": 1797591876.99213
-    },
-    {
-      "key": "506fa9d3852495c189ac072e8db49cc3d0c3edf0508c7a140f06c1bd560cb4ee",
-      "title": "Viery makes peace with McTominay after violent Coppa Italia clash",
-      "summary": "Scott McTominay and Fiorentina defender Viery have apologised to each other after their brawl during Napoli's Coppa Italia exit. Both were sent off in the 1-1 draw, which Fiorentina won 5-4 on penalties, and McTominay was left bleeding from the mouth. Their bans apply only in the Coppa Italia. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797505482.9509754,
-      "expires_at": 1797591882.9509754
-    },
-    {
       "key": "5c5445bef8d0892d838089c0768d1b70d3e7036c89c20282a4dc7494aeb60bea",
       "title": "Belgian FA considers legal action against Fifa over Balogun",
       "summary": "The Belgian FA says it will seek external legal expertise after failing to get answers over the suspended ban for United States striker Folarin Balogun at the World Cup. Fifa says it is surprised by the move and that its legal committee needs more time to assess potential amendments to the disciplinary framework. Balogun's automatic one-game ban was suspended after an intervention by US President Donald Trump, allowing him to face Belgium in the last 16. ⚽",
@@ -1777,6 +1750,15 @@
       "status": "posted",
       "recorded_at": 1797591755.4934626,
       "expires_at": 1797678155.4934626
+    },
+    {
+      "key": "30429cee320689afa96d98033e37d53b73e5eacff52fa35ddc38407e4f49a6c8",
+      "title": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
+      "summary": "Mauricio Pochettino says Manchester United remain one of the most attractive clubs in the world despite sitting 19th in the Premier League. He wants January signings who can make an immediate impact, saying the club cannot bring in players who will only perform in two years. Pochettino also rejected the idea that United must spend over £100m to survive, citing Tottenham's 2019 Champions League run without signings. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797592063.2651842,
+      "expires_at": 1797678463.2651842
     }
   ]
 }
