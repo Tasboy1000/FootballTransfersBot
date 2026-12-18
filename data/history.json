@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "523b2e172823f2b1d3c4d90eeaa42dbe954739b0e62b1a5159bc7fdc714c2990",
-      "title": "Tottenham face Lucas Chevalier setback as goalkeeper favours another move",
-      "summary": "Tottenham face competition from Inter Milan for Paris Saint-Germain goalkeeper Lucas Chevalier, with the Frenchman reportedly favouring a move to Italy. Inter are said to be ahead of Spurs in the race for the 25-year-old, who has fallen behind Matvey Safonov under Luis Enrique. PSG would reportedly want to sign another goalkeeper before sanctioning any exit. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797500486.4298496,
-      "expires_at": 1797586886.4298496
-    },
-    {
       "key": "2bfe646c0bc0374ac3178adc4d80946a912b1f0b5a1315cb1e7b948960eab009",
       "title": "Liverpool's January transfer priority clear as Andoni Iraola's words hint at U-turn",
       "summary": "Liverpool's 4-2 Carabao Cup win over Bournemouth featured goals from academy midfielders James McConnell and Trey Nyoni, with Victor Munoz scoring twice. Andoni Iraola praised Nyoni's form but said he must be careful not to overplay the 19-year-old. Liverpool remain interested in Monaco's Lamine Camara but may need to sell first. ⚽",
@@ -1766,6 +1757,15 @@
       "status": "posted",
       "recorded_at": 1797586777.2523532,
       "expires_at": 1797673177.2523532
+    },
+    {
+      "key": "9f0fdd45ba65c14f8d9fe75801a190dfdfe355cd5640594e60c7070c255292b4",
+      "title": "Bayern were in Liverpool this week as they continue to pursue Reds transfer raid",
+      "summary": "Bayern Munich representatives reportedly travelled to Liverpool on Thursday as the club continues its pursuit of Liverpool youngster Rio Ngumoha. Journalist Christian Falk says Bayern have been in talks with the 18-year-old's camp since the summer and were prepared to pay around €70m for him. Bayern have not confirmed the trip, and Ngumoha remains under contract at Anfield. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797587087.6262925,
+      "expires_at": 1797673487.6262925
     }
   ]
 }
