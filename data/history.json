@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7fe9d3cbe56fae4f0c6c26b1d51a38d67352cdb17dc54eb14237d8a55072c645",
-      "title": "Man City appeal LIVE: Four rivals 'waiting to sue' as Premier League face new problem",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797494870.3371413,
-      "expires_at": 1797581270.3371413
-    },
-    {
       "key": "7271033dc62c2447a94872eea9c12967c61b8f903881643118887e21ee896e6a",
       "title": "Scott McTominay left bleeding from the mouth as ex-Man United star sees red in ugly brawl",
       "summary": "Scott McTominay and Fiorentina defender Viery Fernandes were both sent off after a brawl during Napoli's Coppa Italia tie, with McTominay left bleeding from the mouth. Napoli were knocked out on penalties after a 1-1 draw. McTominay apologised for his part in the incident, calling it unprofessional. ⚽",
@@ -1686,6 +1677,15 @@
       "status": "non_news",
       "recorded_at": 1797581197.7549615,
       "expires_at": 1797667597.7549615
+    },
+    {
+      "key": "a7b26496009e6b482e7fd31f108ccf650679198691d50a3fdf4772a5ffdd67a6",
+      "title": "Listen: Managerial drama, title dreams and Christmas villains",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797581506.3357458,
+      "expires_at": 1797667906.3357458
     }
   ]
 }
