@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
-      "title": "Aston Villa latest: 'PL financial rules not fit for purpose,' says Prince of Wales",
-      "summary": "The Prince of Wales has criticised Premier League financial rules as \"not fit for purpose,\" saying they restrict clubs' ambition and do not align well with European squad cost rules. The Aston Villa fan cited the sale of boyhood Villa supporter Jacob Ramsey to Newcastle in 2025 as a bitter example of PSR forcing homegrown talent out. He said he hopes the rules can prevent clubs going bankrupt without stifling development and progress. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797528853.935322,
-      "expires_at": 1797615253.935322
-    },
-    {
       "key": "f71dfea67f2cabbec32b9b690907efcd830e781c3d107fa9cec44a21301df677",
       "title": "Conte reveals criticism that ‘made me want to die’ at Juventus",
       "summary": "",
@@ -1897,6 +1888,69 @@
       "status": "posted",
       "recorded_at": 1797614697.1817076,
       "expires_at": 1797701097.1817076
+    },
+    {
+      "key": "55ab138ae93c63b41292b63bacd31eed94ba260890a67d442b5d065b68e39884",
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797615313.5501955,
+      "expires_at": 1797701713.5501955
+    },
+    {
+      "key": "69422dcb7adadd326e87f6efc126d613fc736661580702be7a6f7d1d0cc37769",
+      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797615315.3936582,
+      "expires_at": 1797701715.3936582
+    },
+    {
+      "key": "b3b2d29c8f2bec07bbfa0a5032a2bbcfd6b1cc710432e64a8f632074456b4f06",
+      "title": "Arsenal Women appoint Cushing",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797615315.4017751,
+      "expires_at": 1797701715.4017751
+    },
+    {
+      "key": "422e31a622065d27c2677e63ebf5ade27a6d3abda2fc569e11edadc748ee282c",
+      "title": "Hull City respond as Premier League team under investigation for potential rule breach",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797615316.6078997,
+      "expires_at": 1797701716.6078997
+    },
+    {
+      "key": "d64d274728023119db7a54795da4194024558c70f0be75391b36f765bbd7b3e0",
+      "title": "Enzo Maresca confirms Man City WON'T spend in January window after Premier League complaint",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797615317.8039894,
+      "expires_at": 1797701717.8039894
+    },
+    {
+      "key": "03c93775a2745303898c1a2ce39107f72a6909a80c5df546eb3352494f3f2010",
+      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797615319.1429446,
+      "expires_at": 1797701719.1429446
+    },
+    {
+      "key": "1a462b375ed87273385d8159f83c466424c9db4481eb6f902ab24274933ba84a",
+      "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797615320.9174767,
+      "expires_at": 1797701720.9174767
     }
   ]
 }
