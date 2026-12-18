@@ -1686,6 +1686,24 @@
       "status": "duplicate",
       "recorded_at": 1797583983.7776785,
       "expires_at": 1797670383.7776785
+    },
+    {
+      "key": "708b505726c3bab5f460090312aaa4dfd8544284b31a8cc34874d3bff1b20cdb",
+      "title": "Where to watch Liverpool vs Tottenham plus kick-off time and team news",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797584292.1056623,
+      "expires_at": 1797670692.1056623
+    },
+    {
+      "key": "a86ed7fcda6ef0c767505869250d035a2d2adf98f701941d81e52ce17368f6f8",
+      "title": "“I want to leave” – Arsenal-linked striker opens door to shock winter move",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797584294.8883545,
+      "expires_at": 1797670694.8883545
     }
   ]
 }
