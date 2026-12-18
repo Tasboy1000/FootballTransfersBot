@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f7aea4716d42a70c09ea5628a20ab4a94c3147dde5ab4c265eaf67b193104de6",
-      "title": "Arsenal’s disadvantage going into January transfer window amid Antonio Nusa and Vinicius Jr links",
-      "summary": "TalkSPORT's Ben Jacobs says Arsenal face a market disadvantage in January because rivals know they need a starting left winger. Arsenal are again linked with RB Leipzig's Antonio Nusa, who has 10 goals and nine assists this season, while Real Madrid's Vinicius Junior has also been mentioned. Jacobs said some clubs have concerns over Nusa's robustness, and no bids have been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797525743.0799494,
-      "expires_at": 1797612143.0799494
-    },
-    {
       "key": "4ead95e69a84238cfdc8cd4ceb9200ef4bd3b0236d708a027193be84cf6f5765",
       "title": "Galliani has ‘full faith’ in Italy coach Mancini and aims for EURO 2028 victory",
       "summary": "New FIGC president Adriano Galliani met Italy coach Roberto Mancini and his staff for the first time, saying he has full faith in them and will put himself at their disposal. Galliani set winning Euro 2028 as the objective, while Claudio Ranieri has resigned as Italy technical director following the federation leadership change. ⚽",
@@ -1820,6 +1811,33 @@
       "status": "posted",
       "recorded_at": 1797611882.8081532,
       "expires_at": 1797698282.8081532
+    },
+    {
+      "key": "6cf330f5d6b7bbe8fde540d16a446453f21e8a90699895907534047365a92e9e",
+      "title": "Serie A Liveblog: Frosinone vs. Lazio and Lecce vs. Inter",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797612191.5620852,
+      "expires_at": 1797698591.5620852
+    },
+    {
+      "key": "f8a1d51125eb13d745ca44d1d71a082d3488b4c2675bd3b2a942eb186485f645",
+      "title": "'Irritated and angry' -  Frank's notes reveal player welfare worries",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797612193.2127523,
+      "expires_at": 1797698593.2127523
+    },
+    {
+      "key": "66c61e6cbcce663c501fabc2880b6379381acedb4dd84832833fc1845373612a",
+      "title": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
+      "summary": "Five British Indian players in England have written to the All India Football Federation declaring their interest in representing India. Dilan Markanday, Mal Benning, Rohan Luthra, Arjan Raikhy and Kam Kandola delivered the joint letter in person to AIFF House in New Delhi. Indian-heritage footballers abroad can only become eligible if they surrender their existing citizenship. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797612197.8099892,
+      "expires_at": 1797698597.8099892
     }
   ]
 }
