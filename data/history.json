@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ae16dda24e3aeca1fad21548ebfb91845f5c288466b29e9867ce936ed60ed64a",
-      "title": "Cannavaro: ‘Italy U17s World Cup victory shows we are focusing on young players’",
-      "summary": "Fabio Cannavaro says Italy's Under-17 World Cup win shows the country is returning to focusing on young players, but warned that development must not become too mechanical. He also said it is tough for Italy coach Roberto Mancini when only around 30% of players in Serie A are Italian. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797506415.7068586,
-      "expires_at": 1797592815.7068586
-    },
-    {
       "key": "6d022b0460c0b43ef258ebfe328689c1496e959c59dbabbfbeb94ce901717909",
       "title": "Why Manchester United's January transfer window could cripple Mauricio Pochettino's dream",
       "summary": "",
@@ -1768,6 +1759,24 @@
       "status": "posted",
       "recorded_at": 1797592678.9417398,
       "expires_at": 1797679078.9417398
+    },
+    {
+      "key": "8ef5208bfc26f518ec6377ddeb917c15e44b5db5798c3880c1ec75ed67e731cb",
+      "title": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797592986.82925,
+      "expires_at": 1797679386.82925
+    },
+    {
+      "key": "d7b350df79a7bbcbd9b7fc3072b14412d3286b9b50534f32607c3298fe687295",
+      "title": "Maresca: Appeal process will not impact players wanting to join in January",
+      "summary": "Enzo Maresca says Manchester City's ongoing Premier League charges appeal will not deter players from joining in January. City were found guilty of over 100 financial rule breaches in September and deny wrongdoing, with an appeal verdict expected before the end of January. Maresca added that City have no current plans for January signings but will discuss the window with the club next week. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797592989.631371,
+      "expires_at": 1797679389.631371
     }
   ]
 }
