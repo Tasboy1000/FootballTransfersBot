@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "f71dfea67f2cabbec32b9b690907efcd830e781c3d107fa9cec44a21301df677",
-      "title": "Conte reveals criticism that ‘made me want to die’ at Juventus",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797529164.3825338,
-      "expires_at": 1797615564.3825338
-    },
-    {
-      "key": "339c772335bfa33168bc9215fb16e0c0545a24b416da6616597b2405bb8b5262",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797529164.3921547,
-      "expires_at": 1797615564.3921547
-    },
-    {
-      "key": "6edb332d075dc87ad135e474216d88d81ae61ab3d84272c7723fe045d7081431",
-      "title": "Paul Ince charged with assaulting police officer and driving offences",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797529166.9895859,
-      "expires_at": 1797615566.9895859
-    },
-    {
       "key": "ce096fd8b615a543995fc53bd8edf49f8b36a3740ef5b334ed57bdfe38244d5c",
       "title": "Report Endrick chance of joining Milan now ‘well under 50 per cent’",
       "summary": "Fabrizio Romano says Milan's chances of signing Real Madrid striker Endrick in January are now well under 50 per cent, with Jose Mourinho ruling out a permanent exit. Milan's alternative target Nicolo Tresoldi is reportedly Bayern Munich's leading option to replace the injured Harry Kane. ⚽",
@@ -1951,6 +1924,15 @@
       "status": "duplicate",
       "recorded_at": 1797615320.9174767,
       "expires_at": 1797701720.9174767
+    },
+    {
+      "key": "017a7ccb1808f1fc1bcc6d48c6340dd95f0b8326b51ed03f7557aac009c69285",
+      "title": "Everton join race for 13-goal attacking sensation attracting interest across Europe",
+      "summary": "Everton are reportedly interested in signing 18-year-old Norwegian striker Marcus Reed from Aalesunds FK. Borussia Dortmund are preparing an offer, with Benfica and Brighton also linked. Reed scored 11 goals and provided two assists in 17 Eliteserien appearances last season, and Aalesunds are said to want around €10m. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797615632.1179442,
+      "expires_at": 1797702032.1179442
     }
   ]
 }
