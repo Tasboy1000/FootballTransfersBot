@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ba0540050f69635d0fb3ac6c315286474cf64b67ab6bc1b2fc7f598f3b3bfa48",
-      "title": "Diouf injury confirmed ahead of Inter test against Lecce",
-      "summary": "Inter's Andy Diouf will miss Friday's Serie A trip to Lecce after being withdrawn at half-time with a muscular issue during the 3-3 draw with Torino. The Frenchman has been unable to train, and Djed Spence is expected to start at right wing-back in his absence. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797519470.53346,
-      "expires_at": 1797605870.53346
-    },
-    {
       "key": "91155b2e18376a14bb627b039c22e15ebd513a2c12efc332e0c4fc4a13564659",
       "title": "Coventry’s stance on Jack Rudoni transfer as several Premier League clubs eye breakout star",
       "summary": "Coventry City are unlikely to sell midfielder Jack Rudoni before the end of the season despite interest from several Premier League clubs, including Leeds United. Rudoni is Coventry's top scorer this season with four goals and three assists in 15 league appearances. He is set to enter the final 18 months of his contract in January.",
@@ -1827,6 +1818,15 @@
       "status": "posted",
       "recorded_at": 1797605625.347695,
       "expires_at": 1797692025.347695
+    },
+    {
+      "key": "80110694ab29328a414a275ba87961a77d21270d2179f7001d862306c045826b",
+      "title": "11 players could miss Liverpool vs Tottenham as Andoni Iraola issues major update",
+      "summary": "Liverpool captain Virgil van Dijk is a major doubt for Saturday's Premier League game against Tottenham after missing the last two matches with a knee injury, with Andoni Iraola saying it will be \"difficult\" for him to feature. Ryan Gravenberch is training alone with a foot problem, while Conor Bradley, Hugo Ekitike and Giovanni Leoni are long-term absentees. Tottenham are without Tosin Adarabioyo, Mykhaylo Mudryk, Savio, Wilson Odobert and Xavi Simons, though Sandro Tonali and Jan Paul van Hecke are expected to return. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797605932.9879782,
+      "expires_at": 1797692332.9879782
     }
   ]
 }
