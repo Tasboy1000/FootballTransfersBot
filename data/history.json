@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "64a70dd2350c4f17325737a192f511cc0d51ccb51fe3056a25f85e604dd92b8c",
-      "title": "Football Italia Show: Italy Team of The Week – No Pio no party?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797527916.345491,
-      "expires_at": 1797614316.345491
-    },
-    {
       "key": "870d1e7f853622996362921e918394ea840fad727ec87b0ac5ddacb94a1daab8",
       "title": "EFL club sanctioned after breaching the FA’s Football Agent Regulations",
       "summary": "Burton Albion have been fined £24,000 and warned over their future conduct after admitting 28 breaches of the FA's Football Agent Regulations relating to player transactions between June and August 2024. Registered agent Conor Hayden was also fined £8,000 by an independent regulatory commission in the same case. Burton said they had co-operated fully with the FA investigation. ⚽",
@@ -1892,6 +1883,22 @@
       "status": "posted",
       "recorded_at": 1797614073.3960056,
       "expires_at": 1797700473.3960056
+    },
+    {
+      "key": "f8f563d48213e480920ec00df56ee6afa283c89a70ffb225095a9dbeda1ffffb",
+      "title": "USMNT close in on Mauricio Pochettino replacement who rejected other international role for job",
+      "summary": "US Soccer is close to appointing Roberto Martinez as the new United States head coach, with board approval expected to follow. Martinez, who left Portugal after the 2026 World Cup, reportedly turned down an approach from Qatar to take the role. He would replace Mauricio Pochettino, who joined Manchester United in November. ⚽",
+      "poll": {
+        "question": "Is Roberto Martinez the right choice for the USMNT?",
+        "options": [
+          "Yes, strong appointment",
+          "No, better options available",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797614384.9386005,
+      "expires_at": 1797700784.9386005
     }
   ]
 }
