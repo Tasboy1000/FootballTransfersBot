@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "51a37932e25890ac8b1129da9027bf0089c0d5663edd85770c75e03e29e5494c",
-      "title": "Erling Haaland swaps goals for gifts as he goes undercover as Santa to hand out Christmas presents",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797523875.682128,
-      "expires_at": 1797610275.682128
-    },
-    {
       "key": "c8f3092ab7de34df6ee0650a4a3f159cc01a9979bf18060e6b132ae8314b2d05",
       "title": "Alex Scott, Adrien Truffert and Eli Kroupi Jr update as Premier League clubs track Bournemouth stars",
       "summary": "Bournemouth could consider offers for Alex Scott in January, with Chelsea and Liverpool interested and the midfielder valued at more than £100m. The Cherries are expected to resist interest in Adrien Truffert, linked with Manchester United, and Eli Junior Kroupi, who is on Tottenham's radar and has been watched by Arsenal. Both Truffert and Kroupi are under contract until 2030. ⚽",
@@ -1820,6 +1811,15 @@
       "status": "posted",
       "recorded_at": 1797610017.2484148,
       "expires_at": 1797696417.2484148
+    },
+    {
+      "key": "b0a07cc1091f9cbc707d33d181c349b1b62b787fd4d776a427a9bd42962cedfc",
+      "title": "Eustace wants openness and honesty around Derby takeover",
+      "summary": "Derby County head coach John Eustace says he wants openness and honesty around the club's latest takeover attempt. Saudi Arabian official Turki Alalshikh has revived his interest in buying the Championship side from owner David Clowes, having pulled out of a deal in August, and has targeted completing a purchase by 1 January. Eustace said the situation has not affected the team and that he has had no contact with the prospective buyers. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797610327.4519854,
+      "expires_at": 1797696727.4519854
     }
   ]
 }
