@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "650c08dd55734446622e727717acd2d7c6a94ee06bc3e0008e16aee75ed38ed3",
-      "title": "Manchester United explore transfer move for Cristiano Ronaldo teammate at Al Nassr",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797526673.6635506,
-      "expires_at": 1797613073.6635506
-    },
-    {
-      "key": "f592952f008e42e5b25a93040d157bc6433a40a02b468a3ebe41cf31d93b2928",
-      "title": "Former Inter star Ince arrested for assaulting police officer and resisting arrest",
-      "summary": "Former Inter, Manchester United and Liverpool midfielder Paul Ince has been charged with assaulting a police officer, resisting arrest and several motoring offences. The 59-year-old was allegedly seen driving above the speed limit in Cheshire early on Wednesday and failed to stop when indicated. He has been bailed and is due to appear in court on February 15. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797526678.0855079,
-      "expires_at": 1797613078.0855079
-    },
-    {
       "key": "1efeecb2a0e3db11887d3aa7b49c2475222585dad508c704ea467d7e03dcea7f",
       "title": "PL Predictions: How will your team fare this weekend?",
       "summary": "",
@@ -1861,6 +1843,21 @@
       "status": "posted",
       "recorded_at": 1797612822.2044628,
       "expires_at": 1797699222.2044628
+    },
+    {
+      "key": "50997edd561d0658b420c09fbc22dbce9b9d73a85d019ae9530de21b100c9886",
+      "title": "EFL club eye 30,000-seater stadium move half a mile from current home",
+      "summary": "Leyton Orient have submitted an indicative expression of interest in building a new 30,000-capacity stadium at Eton Manor on Queen Elizabeth Olympic Park, half a mile from their current Brisbane Road home. The League One club hope to move in time for their 150th anniversary in 2031, with the site also proposed to host their men's and women's teams. ⚽",
+      "poll": {
+        "question": "Should Leyton Orient move to a new 30,000-seater stadium?",
+        "options": [
+          "Yes, it secures their future",
+          "No, stay at Brisbane Road"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797613134.03061,
+      "expires_at": 1797699534.03061
     }
   ]
 }
