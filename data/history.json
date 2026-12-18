@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cfe7887ddbbd6905e697b435db52778c8e655cae9941b421de5d06a4ca95101f",
-      "title": "Two men charged after Tottenham star Destiny Udogie was 'threatened with a gun' by agent",
-      "summary": "Two men have been charged after Tottenham defender Destiny Udogie was allegedly threatened with a gun by a football agent. The Metropolitan Police said an investigation began in September 2025, and Tobi Alabi, 33, has been charged with blackmail and possession of an imitation firearm, while Phillip D'Souza, 42, has been charged with blackmail. Both are due to appear at Willesden Magistrates' Court on January 12. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797535420.7234519,
-      "expires_at": 1797621820.7234519
-    },
-    {
       "key": "8a8a122fa74675bf8c69b1ca7d17f511c400115cb5cbfef843ccbf8f74045997",
       "title": "Sarri: ‘Atalanta focus on here and now with Conference League’ top 8 at stake",
       "summary": "Atalanta coach Maurizio Sarri says his side are focused only on securing a top-eight Conference League finish against Mjallby, which would bypass the play-off round. Atalanta sit sixth on 10 points, with goal difference potentially decisive. Marco Carnesecchi and Giacomo Raspadori remain injured, while Franck Kessie is not at full fitness. ⚽",
@@ -1957,6 +1948,21 @@
       "status": "non_news",
       "recorded_at": 1797621216.2064517,
       "expires_at": 1797707616.2064517
+    },
+    {
+      "key": "7f10ff861c31783768f186752d01e54a40c1912c5fbd14a90a208e7b657b2d5c",
+      "title": "Serie A | Frosinone 2-6 Lazio: Gattuso bulldozes Alvini in Friday night thriller",
+      "summary": "Lazio extended their unbeaten start to the Serie A season to 16 games with a 6-2 win at Frosinone. Fisayo Dele-Bashiru, Gustav Isaksen, Nicolò Rovella (twice), Mattia Zaccagni and Davide Frattesi scored for the leaders, with Antonio Raimondo and Romano Schmid replying for Frosinone. ⚽",
+      "poll": {
+        "question": "Can Lazio go the entire Serie A season unbeaten?",
+        "options": [
+          "Yes, they'll do it",
+          "No, they'll lose eventually"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797621841.6009173,
+      "expires_at": 1797708241.6009173
     }
   ]
 }
