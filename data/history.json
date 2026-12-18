@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "de2a15ef3b51cfdb4b06c856c81b9792ed04931640a1825a0da788617bd13d0c",
-      "title": "Report: Arsenal make repeated scouting trips to watch 17-year-old defender",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797489882.9083796,
-      "expires_at": 1797576282.9083796
-    },
-    {
       "key": "0cdb88b8e1021fd21f2be90159be7b239630866215d86d9325068eafa9c9516c",
       "title": "Arsenal star is “not the main man” at the club, suggests talkSPORT pundit",
       "summary": "",
@@ -1709,6 +1700,15 @@
       "status": "duplicate",
       "recorded_at": 1797575619.2472434,
       "expires_at": 1797662019.2472434
+    },
+    {
+      "key": "63dbccbbadf58f915425d2deed8f833938780f581082162689d1566b2bedc032",
+      "title": "Chelsea make stance on a new striker clear ahead of January transfer window",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797576549.5623713,
+      "expires_at": 1797662949.5623713
     }
   ]
 }
