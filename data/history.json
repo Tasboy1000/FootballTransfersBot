@@ -1821,6 +1821,15 @@
       "status": "non_news",
       "recorded_at": 1797606856.1477401,
       "expires_at": 1797693256.1477401
+    },
+    {
+      "key": "9d2228c4a4425ebde1f1cf02a8772927cc2440c4417d79639cd118c551784446",
+      "title": "Marcus Rashford revelation made by Mauricio Pochettino after nightclub photos",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797607165.9529533,
+      "expires_at": 1797693565.9529533
     }
   ]
 }
