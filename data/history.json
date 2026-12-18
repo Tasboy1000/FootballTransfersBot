@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "92c1bd2c2f2b0575bd361a8ee4409dbc065e0e0e40c44cade6c2abcef84b73fd",
-      "title": "Gattuso: ‘Frosinone-Lazio will be a ping-pong game, we need to fight and bring our helmets’",
-      "summary": "Gennaro Gattuso has warned Lazio face one of their toughest tests of the season at Frosinone on Friday, saying his players will need to \"fight\" and \"bring our helmets\". Lazio are unbeaten at the top of Serie A with 12 wins and three draws from 15 games, and Gattuso said every remaining match will be treated as a final. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797522009.539576,
-      "expires_at": 1797608409.539576
-    },
-    {
       "key": "e35d6f49afae6b336490da38d0f47b1fed3438110545500f3f8fbd752da30033",
       "title": "Fulham latest: Arbeloa cites Leeds example as he targets turnaround",
       "summary": "Fulham manager Alvaro Arbeloa says his side must halt their slide and has cited Leeds as an example of how quickly a season can turn around. Arbeloa stressed the need for points and a much better 90-minute performance at home ahead of Saturday's trip to Elland Road. He described Leeds as quick, intense and dangerous in transition. ⚽",
@@ -1821,6 +1812,15 @@
       "status": "posted",
       "recorded_at": 1797608116.3888283,
       "expires_at": 1797694516.3888283
+    },
+    {
+      "key": "9cedd687acfcaf74d94cf871a3c07027c89a8fb8d703b008672d9d68739493d6",
+      "title": "Europa League club ordered to play behind closed doors and fans banned after crowd violence",
+      "summary": "UEFA has ordered Marseille to play their remaining home European fixtures this season behind closed doors and fined the club €200,000 following crowd violence during their Europa League tie against Levski Sofia. Marseille were also barred from their next UEFA club competition, with that sanction suspended for two years. Levski Sofia are banned from taking away fans to their next Europa League away game and fined €62,700. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797608428.7236009,
+      "expires_at": 1797694828.7236009
     }
   ]
 }
