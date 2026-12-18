@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5f7a8ca795d69082899032c09c35a18e6bc0a1395196c3e54f79706381016f63",
-      "title": "McTominay and Viery handed 3-match bans for Coppa Italia brawl",
-      "summary": "Scott McTominay and Fiorentina defender Viery have both been handed three-match Coppa Italia bans for their brawl in Napoli's round-of-16 tie. The pair clashed in added time of the 1-1 draw, with McTominay left bleeding from the mouth before both were sent off. Fiorentina won the penalty shoot-out and face Atalanta or Udinese in the quarter-finals. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797527297.677657,
-      "expires_at": 1797613697.677657
-    },
-    {
       "key": "64a70dd2350c4f17325737a192f511cc0d51ccb51fe3056a25f85e604dd92b8c",
       "title": "Football Italia Show: Italy Team of The Week – No Pio no party?",
       "summary": "",
@@ -1858,6 +1849,40 @@
       "status": "posted",
       "recorded_at": 1797613444.9512353,
       "expires_at": 1797699844.9512353
+    },
+    {
+      "key": "8f3e6062bb6e559bec40deb2d701475e445f5dec95de276d0bb8df9d6838d729",
+      "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797613751.6057456,
+      "expires_at": 1797700151.6057456
+    },
+    {
+      "key": "073c9c73e1bb2cb625b06d4e62e7034ce4e040f3fcbe43830bc2623ca00ca509",
+      "title": "Why Arsenal spent £850k to make Cushing manager",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797613753.2647183,
+      "expires_at": 1797700153.2647183
+    },
+    {
+      "key": "caa9c0933b1bf582382905ce339b312c6dbef3df8377ce762474c807aa35a704",
+      "title": "Arsenal, Man Utd and Tottenham eye €30m move for Bundesliga powerhouse",
+      "summary": "Arsenal, Manchester United and Tottenham are reportedly monitoring Bayern Munich defender Min-jae Kim ahead of the January window. Bayern are reluctant to sell the South Korean, having rejected enquiries from Italian and Turkish clubs, and are considering offering him a new contract. A deal could cost around €30m if Bayern change their stance. ⚽",
+      "poll": {
+        "question": "Which club needs Min-jae Kim most?",
+        "options": [
+          "Arsenal",
+          "Manchester United",
+          "Tottenham"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797613759.0472252,
+      "expires_at": 1797700159.0472252
     }
   ]
 }
