@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e35d6f49afae6b336490da38d0f47b1fed3438110545500f3f8fbd752da30033",
-      "title": "Fulham latest: Arbeloa cites Leeds example as he targets turnaround",
-      "summary": "Fulham manager Alvaro Arbeloa says his side must halt their slide and has cited Leeds as an example of how quickly a season can turn around. Arbeloa stressed the need for points and a much better 90-minute performance at home ahead of Saturday's trip to Elland Road. He described Leeds as quick, intense and dangerous in transition. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797522319.5707223,
-      "expires_at": 1797608719.5707223
-    },
-    {
       "key": "7f760f5eae58bf38e8ea54bee062e39bfa1ea87b2f7fdf98a9f345427a291846",
       "title": "Locatelli speaks in-depth on knee injury and predicts return date",
       "summary": "Juventus captain Manuel Locatelli says he is progressing well in his recovery from a meniscus injury sustained against Milan in September. The midfielder expects to resume running in January and return to team training at the end of February or beginning of March. Locatelli has missed 19 matches across all competitions this season. ⚽",
@@ -1821,6 +1812,21 @@
       "status": "posted",
       "recorded_at": 1797608428.7236009,
       "expires_at": 1797694828.7236009
+    },
+    {
+      "key": "6dfdc72471a4ce0309936fd4b7dff92b49e606b147757bc255f983dd47a9cb25",
+      "title": "Tottenham eye attacking upgrade with move for £200k-a-wk star with £30m release clause",
+      "summary": "Tottenham have reportedly been offered the chance to sign Besiktas striker Dusan Vlahovic in January, with a release clause of around £30m in his contract. The 26-year-old has scored 14 goals in 13 Turkish Super Lig appearances this season, though his wages of close to £200,000 per week could complicate a deal. No agreement has been reported. ⚽",
+      "poll": {
+        "question": "Should Tottenham sign Dusan Vlahovic in January?",
+        "options": [
+          "Yes, he's a proven goalscorer",
+          "No, wages are too high"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797608739.4521303,
+      "expires_at": 1797695139.4521303
     }
   ]
 }
