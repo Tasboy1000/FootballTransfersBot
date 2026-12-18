@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "870d1e7f853622996362921e918394ea840fad727ec87b0ac5ddacb94a1daab8",
-      "title": "EFL club sanctioned after breaching the FA’s Football Agent Regulations",
-      "summary": "Burton Albion have been fined £24,000 and warned over their future conduct after admitting 28 breaches of the FA's Football Agent Regulations relating to player transactions between June and August 2024. Registered agent Conor Hayden was also fined £8,000 by an independent regulatory commission in the same case. Burton said they had co-operated fully with the FA investigation. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797528231.5914392,
-      "expires_at": 1797614631.5914392
-    },
-    {
       "key": "e4d440a21b030bd1487c5729817c082de996242f607cc5b6ba95557a7b6278b7",
       "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
       "summary": "Sky Sports analysis highlights Bruno Fernandes' shot selection as a problem for Manchester United, noting he has taken more shots when a better option was available than any other Premier League player this season. It also examines how Ben White's overlapping runs have added attacking thrust to Arsenal since his return to the side. ⚽",
@@ -1899,6 +1890,22 @@
       "status": "posted",
       "recorded_at": 1797614384.9386005,
       "expires_at": 1797700784.9386005
+    },
+    {
+      "key": "4595742370480f627cb712d774860cab09a632d8f043fac7753bd7a3d90a74bb",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "summary": "Liverpool midfielder Trey Nyoni has signed a new long-term contract running until 2032 after establishing himself in the first team this season. The 19-year-old scored his first Anfield goal in Wednesday's 4-2 Carabao Cup win over Bournemouth and has already played over 1,000 minutes this campaign. ⚽",
+      "poll": {
+        "question": "Should Trey Nyoni be a regular starter for Liverpool?",
+        "options": [
+          "Yes, he's earned it",
+          "Rotate him carefully",
+          "Not yet"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797614697.1817076,
+      "expires_at": 1797701097.1817076
     }
   ]
 }
