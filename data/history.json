@@ -1797,6 +1797,15 @@
       "status": "non_news",
       "recorded_at": 1797635405.4565337,
       "expires_at": 1797721805.4565337
+    },
+    {
+      "key": "c4bd65aeec74c055c0cd21bbb686e5ec095010616604404c3e0ef54ce5e33dc9",
+      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+      "summary": "Manchester United are reportedly set to receive a seven-figure fee plus a significant sell-on clause as part of the deal taking 16-year-old JJ Gabriel to Real Madrid. The Mirror reports the compensation package is now expected to be finalised for the academy product, who announced his departure in November. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797636635.074577,
+      "expires_at": 1797723035.074577
     }
   ]
 }
