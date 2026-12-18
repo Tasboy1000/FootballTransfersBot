@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "70c34dfb0594726650336a3e7e2307ab84bad1e0828bedec2dd761564666b871",
-      "title": "Sarri: ‘I listen to Atalanta players more’ after difficult start to season",
-      "summary": "Atalanta coach Maurizio Sarri says improved communication with his players has helped the side turn their season around after a difficult start. Atalanta beat Mjallby 4-0 to finish third in the Conference League league phase and reach the last 16 directly, with Gianluca Scamacca scoring twice. Sarri said the team is still a work in progress but believes they are on the right path. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797547529.6945462,
-      "expires_at": 1797633929.6945462
-    },
-    {
       "key": "8e173eb8471ab1f250ea30b1965db65c07886774702bd3c9d8c6d02b6ec78886",
       "title": "Hearts win at Pafos to progress to Conference League play-offs",
       "summary": "Hearts reached the Conference League knockout play-offs with a 2-0 win at Pafos, Claudio Braga scoring a seventh-minute penalty and Rogers Mato adding a late second. Wouter Vrancken's side qualified on goals scored ahead of Mjallby and will face Copenhagen or Nordsjaelland in the play-off in late February. ⚽",
@@ -1851,6 +1842,22 @@
       "status": "posted",
       "recorded_at": 1797633871.6465585,
       "expires_at": 1797720271.6465585
+    },
+    {
+      "key": "c3db6069237a58d18c1076a883bc535b1deba6c79942d85f44ce357943f4625d",
+      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
+      "summary": "Fiorentina beat Napoli 5-4 on penalties to reach the Coppa Italia quarter-finals after a 1-1 draw. The match was overshadowed by a stoppage-time brawl between Scott McTominay and Viery, who were both sent off. Both players later apologised on social media. ⚽",
+      "poll": {
+        "question": "Were the red cards for McTominay and Viery the right call?",
+        "options": [
+          "Yes, both deserved red",
+          "No, too harsh",
+          "Only McTominay should have gone"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797634179.609676,
+      "expires_at": 1797720579.609676
     }
   ]
 }
