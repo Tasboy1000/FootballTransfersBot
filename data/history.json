@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "978d9ba2f7acf0f159bf626dd43475039763b6f1339881533fdb0925d2f79fe9",
-      "title": "Report: Man United in talks with club over the transfer of impressive attacker",
-      "summary": "Manchester United are reportedly in talks with Hammarby over a move for Chido Obi and are exploring whether to end his loan at Willem II early. Danish outlet Tipsbladet says both a loan and a permanent transfer have been discussed, though no recall has been completed and no deal with Hammarby has been agreed. The 19-year-old has made six league appearances, all as a substitute, without a goal or assist. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797495803.9343894,
-      "expires_at": 1797582203.9343894
-    },
-    {
       "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
       "title": "Ipswich latest: O'Neil future in doubt ahead of crucial week",
       "summary": "Ipswich Town slipped into the Premier League relegation zone on goal difference after a 3-0 defeat to Newcastle, conceding three times inside the opening nine minutes. The result extended their winless run to nine games and their run without a clean sheet to 34 top-flight matches. Manager Gary O'Neil admitted his side must defend far better but said he is not thinking about his future. ⚽",
@@ -1683,6 +1674,42 @@
       "status": "posted",
       "recorded_at": 1797582129.8479106,
       "expires_at": 1797668529.8479106
+    },
+    {
+      "key": "93eb8528f5c9c1ece5f10ecde2c8f4d5d2849b742824cb48bb4ec787c3490568",
+      "title": "Man United on red alert as striker wanted by Ruben Amorim drops bombshell statement",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797582437.550393,
+      "expires_at": 1797668837.550393
+    },
+    {
+      "key": "d335918520a93ee1987ded761ef9f0d73f2085142d05086a22b2642db4bfd1f6",
+      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797582437.5648673,
+      "expires_at": 1797668837.5648673
+    },
+    {
+      "key": "17db88e6f488dd53d367f01d883926ecb95360ba4454442652d30302286ad0d3",
+      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797582438.7460368,
+      "expires_at": 1797668838.7460368
+    },
+    {
+      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
+      "title": "Arsenal latest: Why the Carabao Cup draw benefits the Gunners",
+      "summary": "Crystal Palace forward Quinten Timber says twin brother Jurrien is the best right-back in the world after the Arsenal defender signed a new contract. Quinten scored the winner as Palace beat Sunderland 1-0 to reach the Carabao Cup semi-finals, and praised manager Thomas Frank for the side's back-to-back wins. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797582442.4139209,
+      "expires_at": 1797668842.4139209
     }
   ]
 }
