@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "4edb61fe61528250897cf9fdafb7480841677031d26024b03bc1c5878d34fbea",
-      "title": "Man United linked Tottenham star instructs agents to prioritise January move as club makes contact",
-      "summary": "Richarlison has reportedly told his agents to prioritise a January move to Vasco da Gama, with the Brazilian club and the player's camp having contacted Tottenham to explore a deal. Trabzonspor have made a concrete offer, but the 29-year-old is said to prefer returning to Brazil. Richarlison has been left out of Tottenham's 25-man Premier League squad and has played just 67 minutes of league football this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797512318.7055726,
-      "expires_at": 1797598718.7055726
-    },
-    {
       "key": "ed941e7ff20a9d71dea5854a611acfc97ada198a4754fc531f412d5798667de8",
       "title": "England's World Cup group stage TV picks revealed",
       "summary": "",
@@ -1785,6 +1776,33 @@
       "status": "posted",
       "recorded_at": 1797598539.5722563,
       "expires_at": 1797684939.5722563
+    },
+    {
+      "key": "29869415a84b9047e97e1728a0ef6c286186cf5649e4dfacd33ae1cb0848bd71",
+      "title": "Arsenal to face PSG in Champions League play-off",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797598845.366296,
+      "expires_at": 1797685245.366296
+    },
+    {
+      "key": "bec4817c013ff866f894842dddcaabfb79aee53e14759b50150863ef4648fd42",
+      "title": "Gary Neville names three Man Utd players who would get into Arsenal's starting XI",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797598846.3545487,
+      "expires_at": 1797685246.3545487
+    },
+    {
+      "key": "b931799fd2161221e3e20a74846ae82e23dd515b7fb668264077ec7883ee9045",
+      "title": "Man City auditors admit £90m error in their own accounts after investigation opened",
+      "summary": "BDO, the auditor under investigation by the Financial Reporting Council over its work on Manchester City's accounts, has admitted a £90m error in its own annual accounts. The firm said the mistake was a presentation error in a note to the accounts. The FRC is examining BDO's audits of City between May 2010 and June 2018, while City's appeal against the Premier League verdict is being heard. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797598848.7714806,
+      "expires_at": 1797685248.7714806
     }
   ]
 }
