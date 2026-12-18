@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b74696d45acbab738da934e0dac5ea0e7c0df63a8cf864ab969b96fef923c08b",
-      "title": "Man United urged to sign out-of-favour veteran Premier League striker",
-      "summary": "Manchester United have been urged to consider re-signing Danny Welbeck in January. The 36-year-old former United striker has fallen out of favour at Chelsea, where he has yet to score in 13 Premier League appearances this season. United sit 19th in the table with just two wins from 15 matches. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797510452.6167226,
-      "expires_at": 1797596852.6167226
-    },
-    {
       "key": "533261a2ffa3c157506448f5830fdd777799864eb57d9215cf32ba2ea6ba6735",
       "title": "Jude Bellingham: Real Madrid star unmatched in one area and nobody gets close",
       "summary": "",
@@ -1797,6 +1788,15 @@
       "status": "non_news",
       "recorded_at": 1797596684.8579483,
       "expires_at": 1797683084.8579483
+    },
+    {
+      "key": "73e4929a386f465b60e404772a35eb506ffe0714b09c86d04c3244163aa2fd9a",
+      "title": "Club chief makes clear statement on €100m Arsenal transfer target",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797596993.589015,
+      "expires_at": 1797683393.589015
     }
   ]
 }
