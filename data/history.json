@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "72ab58fcf54438e091757d18ddc792d5d3bd61747a1d961bb8057cff64a10e9a",
-      "title": "Old Trafford exit on the cards as winger eyes reunion with former Man United boss",
-      "summary": "Amad Diallo has reportedly asked Manchester United to sell him in January, with AC Milan said to be leading the race for the Ivory Coast winger. The report claims the 24-year-old is frustrated by a lack of starts under Mauricio Pochettino and could reunite with former United boss Ruben Amorim at Milan. United have not confirmed a request, and no bid or agreement has been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797503606.5018325,
-      "expires_at": 1797590006.5018325
-    },
-    {
       "key": "3b11c642f294d4c88d6096c7dc47e3b40449d1e1f7a5ecd130ff6d5372484681",
       "title": "Match Preview: The Race for Champions League Spots Heats Up",
       "summary": "",
@@ -1723,6 +1714,24 @@
       "status": "posted",
       "recorded_at": 1797589898.3170784,
       "expires_at": 1797676298.3170784
+    },
+    {
+      "key": "c594540093bee7dbe8569314b7d4f35f6f99f61bf240b0b9e290be420bd1b1b6",
+      "title": "“I’d be taking a look at” – Man United urged to sign a familiar name to improve attack",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797590204.4898467,
+      "expires_at": 1797676604.4898467
+    },
+    {
+      "key": "ebbed4c58d7b39894c83f1a568f67bcde512aee6a470bb2d290e86627b4997b5",
+      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+      "summary": "Tenerife dedicated their Copa del Rey win over FC Andorra to former striker Jesus de Miguel, who died aged 30 after suffering a serious injury in a league match against the same opponents 44 days earlier. The tie finished 1-1 after extra time, with Tenerife progressing on penalties. Players wore tribute shirts featuring De Miguel's silhouette, and fans chanted his name in the ninth minute. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797590206.6677055,
+      "expires_at": 1797676606.6677055
     }
   ]
 }
