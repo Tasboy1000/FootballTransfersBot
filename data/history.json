@@ -1942,6 +1942,21 @@
       "status": "posted",
       "recorded_at": 1797615942.334319,
       "expires_at": 1797702342.334319
+    },
+    {
+      "key": "8159c84ac4b4d0c74ecf5f1475df4baf09255291dd2605743300da2a162a0e56",
+      "title": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
+      "summary": "Sir Jim Ratcliffe reportedly has no intention of walking away from Manchester United, despite previously saying he would step down if fans turned on him as they have on the Glazers. United supporters staged a protest at Carrington before the Coventry game, delaying kick-off by 90 minutes. Former players have urged David Beckham to consider investing in the club. ⚽",
+      "poll": {
+        "question": "Should David Beckham get involved at Manchester United?",
+        "options": [
+          "Yes, he should invest",
+          "No, stay at Inter Miami"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797616252.2614696,
+      "expires_at": 1797702652.2614696
     }
   ]
 }
