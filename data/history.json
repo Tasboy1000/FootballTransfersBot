@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5c304e7e1c7035df94c7356e2bbf04037f9d5b8bd4a0e8e76cd23607d942b804",
-      "title": "Edwards in Norwich frame as Canaries assess options",
-      "summary": "Norwich City are assessing options for an interim head coach after Philippe Clement stepped away for treatment following a pancreatic cancer diagnosis. Former Wolves boss Rob Edwards has emerged as a candidate, though no decision has been made and first-team coach Ryan Garry remains in charge for Saturday's visit of Wolves. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797520093.8265772,
-      "expires_at": 1797606493.8265772
-    },
-    {
       "key": "f99490d4edbc708dcb6ba9c199cdf765a64cecbd28af14d5eade45e771a0cc9a",
       "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
       "summary": "Chelsea manager Xabi Alonso says he does not regret selling Nicolas Jackson to Aston Villa last summer and insists he does not need a new striker in January. Alonso is optimistic Joao Pedro will return against Villa, while Emmanuel Emegha awaits a definitive diagnosis on a hamstring problem. Moises Caicedo is available after a knock. ⚽",
@@ -1827,6 +1818,15 @@
       "status": "posted",
       "recorded_at": 1797606240.7468233,
       "expires_at": 1797692640.7468233
+    },
+    {
+      "key": "684ea2ac4abfc4df62e9e3dd7b58ca51208abc61d89bdf946d37001727ad5c01",
+      "title": "De Zerbi confirms Tonali injury boost for Tottenham ahead of Liverpool clash",
+      "summary": "Tottenham coach Roberto De Zerbi has confirmed Sandro Tonali is available for Saturday's Premier League trip to Liverpool after recovering from a minor injury. Tonali missed Monday's 2-0 defeat to Hull City because he was not fit to play the full 90 minutes. Jan Paul van Hecke is also available, while Tosin Adarabioyo is out injured. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797606549.6383023,
+      "expires_at": 1797692949.6383023
     }
   ]
 }
