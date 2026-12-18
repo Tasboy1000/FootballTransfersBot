@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ffc59f030373b36c51d2681b21a0be5fc872dca5013219f9bcd153f34c3485a2",
-      "title": "Cardinale ’emotionally involved’ with Milan, replies to Mourinho and wants big 2027 success",
-      "summary": "AC Milan owner Gerry Cardinale says he has become emotionally invested in the club and wants to win the Scudetto and Europa League in 2027. He said Milan do not need major January changes but will improve if possible, and confirmed the club want to extend Adrien Rabiot's contract. Cardinale also responded to Jose Mourinho's comments on Endrick, saying Milan will act with class and integrity in the market. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797545665.7048063,
-      "expires_at": 1797632065.7048063
-    },
-    {
       "key": "6f33c83f345e036bddf47c7ec8846d0c2da272105130e669b139de8968a9ad15",
       "title": "Brighton into Conference League last 16 after draw at Panathinaikos",
       "summary": "Brighton reached the Conference League last 16 after a 1-1 draw at Panathinaikos. Charalampos Kostoulas put Brighton ahead in the 32nd minute, but former Manchester United winger Facundo Pellistri equalised just after the hour. A late Brighton goal was ruled out by VAR, yet results elsewhere meant they finished sixth in the league phase and avoided the play-off round. ⚽",
@@ -1886,6 +1877,15 @@
       "status": "posted",
       "recorded_at": 1797630799.8111932,
       "expires_at": 1797717199.8111932
+    },
+    {
+      "key": "99d989079390cc8406fd9004d6afbbec347adeb1085f274064d0b1a78831711b",
+      "title": "West Brom beat lacklustre Sheff Utd to go third",
+      "summary": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves after a 2-0 win over Sheffield United at the Hawthorns. Harry Whitwell headed the opener and Rabby Nzingoula added a second after the break as the Baggies went third ahead of the weekend fixtures. Sheffield United, unbeaten in six before the game, managed a first shot only in the 75th minute and stay eighth. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797632337.1580434,
+      "expires_at": 1797718737.1580434
     }
   ]
 }
