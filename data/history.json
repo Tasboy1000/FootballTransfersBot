@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d2002ff0fc2048dde8b418f3e7d46459b6fee37d979d067bf8aff6cbd4f6d60a",
-      "title": "Man United’s four options for new defenders in January – but Jarell Quansah transfer ‘really difficult’",
-      "summary": "Manchester United are expected to have funds available for January defensive signings, though a move for Bayer Leverkusen's Jarell Quansah is described as difficult because the German club do not want to sell mid-season. RB Leipzig's David Raum is seen as a more realistic target, while Nico Schlotterbeck and Alejandro Balde remain options. United have conceded 32 league goals this season and are preparing for a relegation battle. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797518230.0905783,
-      "expires_at": 1797604630.0905783
-    },
-    {
       "key": "ff02e56363919f52926e09912c67bea35e5ccf5717af6aab8343f5954ae3688a",
       "title": "Chivu: ‘Inter obliged to compete, Bastoni is back, Bisseck made a serious mistake’",
       "summary": "Inter coach Cristian Chivu says the club has an obligation to compete for the Serie A title and confirmed Alessandro Bastoni is back in training after a muscular issue. Chivu said Yann Bisseck made a serious mistake in a car accident and was left out as a consequence, but could be called up against Lecce. Inter face Lecce on Saturday after a 4-4 draw with Frosinone, a 2-1 loss to Borussia Dortmund and a 3-3 draw with Torino. ⚽",
@@ -1793,6 +1784,15 @@
       "status": "non_news",
       "recorded_at": 1797604389.4540036,
       "expires_at": 1797690789.4540036
+    },
+    {
+      "key": "393226f650f5ffdc3a5b6ef110f774fb4bfaf93d67c370650085590008b37bf9",
+      "title": "“Talks ongoing” – Mikel Arteta issues positive update on important Arsenal deal",
+      "summary": "Arsenal manager Mikel Arteta says contract talks with captain Martin Odegaard are ongoing and hopes a new deal can be agreed before the summer. Arteta said he is leaving negotiations to the club and sporting director Andrea Berta, adding that Arsenal are \"very happy\" with the midfielder. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797604699.2383354,
+      "expires_at": 1797691099.2383354
     }
   ]
 }
