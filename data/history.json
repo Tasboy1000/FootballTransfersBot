@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "70127c0b54b453437955361e1a835b069585b5e0b8630deb55babd52f5c7b460",
-      "title": "Man City put three past Austria Vienna but miss out on top four",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797502042.5190153,
-      "expires_at": 1797588442.5190153
-    },
-    {
-      "key": "c602563a3d1a88aa3be22ae93e10b1f5d6091001b8742d654e309c50185147bd",
-      "title": "Will Sheikh Mansour be forced to sell Man City?",
-      "summary": "An independent commission found Manchester City owner Sheikh Mansour was \"unaware\" of the disguised funding scheme that inflated sponsorship income by £830m, while chairman Khaldoon Al Mubarak and chief executive Ferran Soriano were judged complicit. City deny wrongdoing and their appeal is under way, with a decision due in January. The Independent Football Regulator has begun formal suitability assessments and could force individuals it deems unsuitable to sell or step down. ⚽",
-      "poll": {
-        "question": "Should the regulator be able to force Sheikh Mansour to sell Manchester City?",
-        "options": [
-          "Yes, if City lose the appeal",
-          "No, he was found unaware",
-          "Only those found complicit"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797502046.9525046,
-      "expires_at": 1797588446.9525046
-    },
-    {
       "key": "f098104b2257ac4be9bc4d8436e1232eab041c9040ca23477bb3dd3c96d38927",
       "title": "Earps saves five penalties in London City shootout win",
       "summary": "",
@@ -1739,6 +1714,24 @@
       "status": "posted",
       "recorded_at": 1797588330.715869,
       "expires_at": 1797674730.715869
+    },
+    {
+      "key": "ad728cb60b8d1d56594d1b8265ed6718cad4a077fa359101f25dfe7af1f4a809",
+      "title": "Why this is shaping up to be Premiership season like no other",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797588637.8174098,
+      "expires_at": 1797675037.8174098
+    },
+    {
+      "key": "b3ab4e83b92155a9b873cb47d7d6db3e600efd86745afabea99d8777ade0df26",
+      "title": "Phil Parkinson reveals secret to Wrexham’s remarkable turnaround amid Premier League push",
+      "summary": "Wrexham manager Phil Parkinson says improved squad chemistry and a renewed mindset have helped turn the club's season around after a slow start. Wrexham have taken 15 points from their last eight Championship matches and sit 14th, three points off the play-off places. Parkinson also credited new signings for settling into their roles and praised players for stepping up amid injuries. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797588642.076291,
+      "expires_at": 1797675042.076291
     }
   ]
 }
