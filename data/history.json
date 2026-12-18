@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1be10b30d637acbe4780ead5f9cbf37871788aa7b1ae3817b8ff2a5537dbb116",
-      "title": "Wells: I hit rock bottom last season - now I'm as good as ever",
-      "summary": "Luton Town striker Nahki Wells has scored 15 goals and provided two assists in 23 appearances this season, surpassing his returns from each of the previous six campaigns. The 36-year-old, who won the League One Player of the Month award for November, says he feels as good as he has ever been and is targeting his 200th goal in English football against Sheffield Wednesday on Saturday. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797501733.8332095,
-      "expires_at": 1797588133.8332095
-    },
-    {
       "key": "70127c0b54b453437955361e1a835b069585b5e0b8630deb55babd52f5c7b460",
       "title": "Man City put three past Austria Vienna but miss out on top four",
       "summary": "",
@@ -1733,6 +1724,21 @@
       "status": "posted",
       "recorded_at": 1797587709.139769,
       "expires_at": 1797674109.139769
+    },
+    {
+      "key": "528903229336718daaecf29089f2e45c60e957e621c08148ad22b1acb20200e7",
+      "title": "Juventus make contact with unhappy Man City defender amid Roma interest",
+      "summary": "Juventus and Roma are both interested in Manchester City defender Rayan Aït-Nouri, with Juventus reportedly contacting the player's entourage. The Algeria international is said to be frustrated by limited playing time under Enzo Maresca and seeking a January exit. Both Italian clubs are expected to pursue loan deals with an option to buy due to tight budgets. ⚽",
+      "poll": {
+        "question": "Where would Rayan Aït-Nouri be the better fit?",
+        "options": [
+          "Juventus",
+          "Roma"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797588330.715869,
+      "expires_at": 1797674730.715869
     }
   ]
 }
