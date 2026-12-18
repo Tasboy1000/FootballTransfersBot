@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "0cdb88b8e1021fd21f2be90159be7b239630866215d86d9325068eafa9c9516c",
-      "title": "Arsenal star is “not the main man” at the club, suggests talkSPORT pundit",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797491118.4464982,
-      "expires_at": 1797577518.4464982
-    },
-    {
-      "key": "0bbed7d320cfb5668b26b35920e8ca481bb3647966c4516b1b78dffeaeb5956a",
-      "title": "talkSPORT tips – Best football bets and expert advice for Thursday 17 December",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797491118.4656973,
-      "expires_at": 1797577518.4656973
-    },
-    {
       "key": "3cdc2dd1a398a3288e2936b1c62fd69c64e1fe7a16146a58a235f003c6922450",
       "title": "Manchester United join Newcastle in race to sign Bundesliga star",
       "summary": "Manchester United have reportedly joined Newcastle in the race to sign Stuttgart midfielder Bilal El Khannouss. The 22-year-old Morocco international, formerly of Leicester City, is said to be valued at around €40m. Newcastle have been strongly linked with a move, while Aston Villa and Leeds have also been mentioned. ⚽",
@@ -1744,6 +1726,31 @@
       "status": "posted",
       "recorded_at": 1797577486.103048,
       "expires_at": 1797663886.103048
+    },
+    {
+      "key": "5508c2473b1e7ca3a4994ee077ad30c441be2b09ca09a6619510400b0d6781f2",
+      "title": "talkSPORT tips – Best football bets and expert advice for Friday 18 December",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797577792.457727,
+      "expires_at": 1797664192.457727
+    },
+    {
+      "key": "cf048d101aac800befb66ed05205f3b1a57ec3c4539417bdb615dde2573226a3",
+      "title": "Five players set to miss Arsenal vs Man United as key man ruled out",
+      "summary": "Manchester United are expected to be without Carlos Baleba, Manuel Ugarte, Leny Yoro and Benjamin Sesko for Sunday's Premier League trip to Arsenal, with Matheus Cunha, Matthijs de Ligt, Ayden Heaven and Lisandro Martinez facing late checks. Arsenal will be missing Bukayo Saka through a thigh injury, though Martin Zubimendi has returned to training. ⚽",
+      "poll": {
+        "question": "Who will win Arsenal vs Manchester United?",
+        "options": [
+          "Arsenal",
+          "Manchester United",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797577796.005658,
+      "expires_at": 1797664196.005658
     }
   ]
 }
