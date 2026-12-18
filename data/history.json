@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "eea36ad27c4a8c6577f1061038632d334377b80f5562111eb4471cae957d0579",
-      "title": "Ten years of VAR in football: which decisions angered or delighted you?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797523564.5345497,
-      "expires_at": 1797609964.5345497
-    },
-    {
       "key": "51a37932e25890ac8b1129da9027bf0089c0d5663edd85770c75e03e29e5494c",
       "title": "Erling Haaland swaps goals for gifts as he goes undercover as Santa to hand out Christmas presents",
       "summary": "",
@@ -1820,6 +1811,15 @@
       "status": "posted",
       "recorded_at": 1797609671.6304517,
       "expires_at": 1797696071.6304517
+    },
+    {
+      "key": "db8f695dc6bc4a9b1998432287f470bb152f689b751fa9ca684c3d8bf10f61b2",
+      "title": "Hull City under investigation by Independent Football Regulator following potential rule infringement",
+      "summary": "The Independent Football Regulator has opened an investigation into Hull City over a potential infringement of the Football Governance Act 2025. The IFR said the probe relates to rules requiring clubs to notify and seek approval before using an interest in their home ground as security for a loan. Hull, sixth in the Premier League, will have the chance to respond if issued a warning notice. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797610017.2484148,
+      "expires_at": 1797696417.2484148
     }
   ]
 }
