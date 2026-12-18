@@ -1939,6 +1939,15 @@
       "status": "posted",
       "recorded_at": 1797620597.5445397,
       "expires_at": 1797706997.5445397
+    },
+    {
+      "key": "79ac56fbc55211f17669e02317db5aff557d67a04ed8dff6718c4145ac648ffc",
+      "title": "West Brom vs Sheff Utd team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797620905.363351,
+      "expires_at": 1797707305.363351
     }
   ]
 }
