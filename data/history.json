@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "91155b2e18376a14bb627b039c22e15ebd513a2c12efc332e0c4fc4a13564659",
-      "title": "Coventry’s stance on Jack Rudoni transfer as several Premier League clubs eye breakout star",
-      "summary": "Coventry City are unlikely to sell midfielder Jack Rudoni before the end of the season despite interest from several Premier League clubs, including Leeds United. Rudoni is Coventry's top scorer this season with four goals and three assists in 15 league appearances. He is set to enter the final 18 months of his contract in January.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797519784.1554697,
-      "expires_at": 1797606184.1554697
-    },
-    {
       "key": "5c304e7e1c7035df94c7356e2bbf04037f9d5b8bd4a0e8e76cd23607d942b804",
       "title": "Edwards in Norwich frame as Canaries assess options",
       "summary": "Norwich City are assessing options for an interim head coach after Philippe Clement stepped away for treatment following a pancreatic cancer diagnosis. Former Wolves boss Rob Edwards has emerged as a candidate, though no decision has been made and first-team coach Ryan Garry remains in charge for Saturday's visit of Wolves. ⚽",
@@ -1827,6 +1818,15 @@
       "status": "posted",
       "recorded_at": 1797605932.9879782,
       "expires_at": 1797692332.9879782
+    },
+    {
+      "key": "23f74802850a2ebfbe98f323b28cfc0fc67a276534094d38381a047ba66a9852",
+      "title": "Vivell plays key role as Manchester United pursue £45m-rated defensive target",
+      "summary": "Manchester United are reportedly exploring a move for Al-Nassr defender Mohamed Simakan, with recruitment chief Christopher Vivell playing a key role in talks. A loan with an option to buy is said to be under consideration, with the 26-year-old valued at around £45m. Inter and AC Milan are also reported to be interested. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797606240.7468233,
+      "expires_at": 1797692640.7468233
     }
   ]
 }
