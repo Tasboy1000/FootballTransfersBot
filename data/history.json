@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b3816ffa6fe1c0b91e5391b94c543e478ff10d1ba60e5eebb150605aee824371",
-      "title": "Cardinale: ‘Maldini will be at San Siro, he is Milan and I am very excited’",
-      "summary": "AC Milan owner Gerry Cardinale has confirmed that Paolo Maldini will return to San Siro to be inducted into the club's Hall of Fame. Cardinale said he had spoken to Maldini and is \"very excited\" about the ceremony, adding that the former captain \"is AC Milan\". Maldini spent his entire playing career at Milan and later served as a director from 2018 to 2023. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797537286.2071757,
-      "expires_at": 1797623686.2071757
-    },
-    {
       "key": "c192510789bd441e68e55ba6fa8a8bd1032059fdb0ee5ee99fc5fb8436249fa9",
       "title": "Liverpool given surprise Premier League star they should sign if they cash in on Dominik Szoboszlai",
       "summary": "Former Liverpool striker Darren Bent has suggested Liverpool should consider signing Newcastle left-back Lewis Hall if they sell Dominik Szoboszlai for around £120m. Bent believes Szoboszlai does not fit Andoni Iraola's two-man midfield and is too good to be a squad player. No bid or sale has been reported. ⚽",
@@ -1954,6 +1945,24 @@
       "status": "posted",
       "recorded_at": 1797622769.4849613,
       "expires_at": 1797709169.4849613
+    },
+    {
+      "key": "9f24bfa5c00d50ed9ec672278f50c35683d56e783444bf0c1816f48631584755",
+      "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797623696.1092365,
+      "expires_at": 1797710096.1092365
+    },
+    {
+      "key": "7c9ce915e16e3ba453ea8c971dccd6a71860a035749af55eab1aa3ab13a17744",
+      "title": "Man Utd eye €45m Bundesliga midfielder as Pochettino connection offers transfer advantage",
+      "summary": "Manchester United are reportedly monitoring Bayer Leverkusen midfielder Malik Tillman ahead of the January window. Leverkusen could consider offers of around €35m-€45m for the 24-year-old, who has struggled for regular starts since joining in 2025. Mauricio Pochettino's previous work with Tillman as US national team coach is said to be a potential advantage for United. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797623698.155178,
+      "expires_at": 1797710098.155178
     }
   ]
 }
