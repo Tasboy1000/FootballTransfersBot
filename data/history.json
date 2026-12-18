@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ff02e56363919f52926e09912c67bea35e5ccf5717af6aab8343f5954ae3688a",
-      "title": "Chivu: ‘Inter obliged to compete, Bastoni is back, Bisseck made a serious mistake’",
-      "summary": "Inter coach Cristian Chivu says the club has an obligation to compete for the Serie A title and confirmed Alessandro Bastoni is back in training after a muscular issue. Chivu said Yann Bisseck made a serious mistake in a car accident and was left out as a consequence, but could be called up against Lecce. Inter face Lecce on Saturday after a 4-4 draw with Frosinone, a 2-1 loss to Borussia Dortmund and a 3-3 draw with Torino. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797518541.158144,
-      "expires_at": 1797604941.158144
-    },
-    {
       "key": "09b892379288a8f453fd4a8ce363afcfc0d3471e2de8ba05b1b8d7340f67ea54",
       "title": "Chivu admits ‘it’s not easy’ for England trio Stones, Spence and Jones at Inter",
       "summary": "Inter coach Cristian Chivu says it has not been easy for English trio John Stones, Djed Spence and Curtis Jones to settle in Italy, but he is confident they will show their best form. All three have struggled with injury and fitness issues since arriving from Manchester City, Tottenham and Liverpool. Spence has started eight times this season, Stones four and Jones three. ⚽",
@@ -1793,6 +1784,31 @@
       "status": "posted",
       "recorded_at": 1797604699.2383354,
       "expires_at": 1797691099.2383354
+    },
+    {
+      "key": "06ed6616b5bc0f698a3f3457e269d092188179e190c091b2e525dc7af46ae3b0",
+      "title": "Where to watch Arsenal vs Manchester United plus kick-off time and team news",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797605004.8059216,
+      "expires_at": 1797691404.8059216
+    },
+    {
+      "key": "826708c5669ce77c00237ece623c533c99a50339427f55c02c7fa09e46bfc6da",
+      "title": "Raphinha on course to break Lionel Messi and Cristiano Ronaldo goal records but one thing could stop him",
+      "summary": "Raphinha has scored 22 goals in 16 LaLiga matches for Barcelona this season, putting him on course to challenge Lionel Messi's record of 50 league goals in a campaign. The Brazilian, now playing as a striker under Hansi Flick, is averaging 1.38 goals per game. Experts suggest rotation and fitness could prevent him from playing enough matches to break the record. ⚽",
+      "poll": {
+        "question": "Will Raphinha break Messi's 50-goal LaLiga record this season?",
+        "options": [
+          "Yes, he'll break it",
+          "No, but he'll pass Ronaldo",
+          "No, he'll fall short of both"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797605008.583179,
+      "expires_at": 1797691408.583179
     }
   ]
 }
