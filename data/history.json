@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2f88cff83c16a9015da7dffa7f206ba64945f3e4c36dc404d7026b8d49452706",
-      "title": "Simon Jordan: Jim Ratcliffe will leave Man United when Glazers sell",
-      "summary": "Simon Jordan has said he expects Jim Ratcliffe to leave Manchester United alongside the Glazers if they sell the club. Ratcliffe and INEOS bought a 27.7% stake in February 2024, and a contractual clause protecting his investment is set to expire in February. United sit 19th in the Premier League amid continued fan protests over the ownership. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797496424.3653555,
-      "expires_at": 1797582824.3653555
-    },
-    {
       "key": "d621ebcc9781f54c5c299cc4c0d47f22bf9baea190991b498d5fce1943bcff87",
       "title": "The evolution of Arsenal - what is the next step for Arteta?",
       "summary": "",
@@ -1695,6 +1686,15 @@
       "status": "posted",
       "recorded_at": 1797582442.4139209,
       "expires_at": 1797668842.4139209
+    },
+    {
+      "key": "dda044affabdad41756d50df45b9f8b0ba63f42c2b1d8af401de2d7eb70782ec",
+      "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+      "summary": "Rotherham United will spend Christmas Day bottom of the Football League unless they win at Port Vale on Saturday. The Millers have won just three of 18 league games under Alex Bruce and are in danger of dropping out of the EFL for the first time in 101 years. Fans have criticised the board, with growing calls for owner Tony Stewart to sell the club. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797583058.9813929,
+      "expires_at": 1797669458.9813929
     }
   ]
 }
