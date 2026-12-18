@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f8885e4d3586d724e84156338d22c2cf05a0a1548402e1882c9228823b4b3968",
-      "title": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly –  video",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797516677.1810818,
-      "expires_at": 1797603077.1810818
-    },
-    {
       "key": "047e4f09db29874289c09d1af0f08286e45af97c0f6e2acfdc6981818e2457c7",
       "title": "Man Utd's transfer problem clear with massive hurdle to overcome in January",
       "summary": "Manchester United face a difficult January window as they look to sign a centre-back, left-back and striker while sitting 19th in the Premier League. The club has a leadership gap after sporting director Jason Wilcox's exit, with Christopher Vivell and manager Mauricio Pochettino shaping recruitment. Rival clubs are reluctant to sell key players mid-season, and United have already been rebuffed in early approaches. ⚽",
@@ -1778,6 +1769,30 @@
       "status": "duplicate",
       "recorded_at": 1797602542.9230433,
       "expires_at": 1797688942.9230433
+    },
+    {
+      "key": "e36b2ccc68d8293af2ee1ec9a391a1b3d2935191666813b39e925f5cb9892c28",
+      "title": "Newspaper highlights Amorim’s two Italian words on Milan and transfer market",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797603159.0219228,
+      "expires_at": 1797689559.0219228
+    },
+    {
+      "key": "745835c255f133632636d2958fdb6bb8b4a31d441f85730d473e04af5dce9cc1",
+      "title": "Virgil van Dijk injury latest as Andoni Iraola issues update on Liverpool captain",
+      "summary": "Liverpool captain Virgil van Dijk is a major doubt for Saturday's Premier League game against Tottenham after missing the Carabao Cup win over Bournemouth with a knee injury. Manager Andoni Iraola said it will be \"difficult\" for Van Dijk to feature but that the defender is improving. Ryan Gravenberch remains out of training with a foot problem. ⚽",
+      "poll": {
+        "question": "Can Liverpool cope without Van Dijk against Tottenham?",
+        "options": [
+          "Yes, Gomez can step in",
+          "No, Spurs will exploit it"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797603162.2067816,
+      "expires_at": 1797689562.2067816
     }
   ]
 }
