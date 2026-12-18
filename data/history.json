@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "444f6028f6474bf00f44185fd622ee806d12f6b587ff690176b8435ad5cb6b8f",
-      "title": "Fleetwood vs Everton team news LIVE!",
-      "summary": "Everton assistant Alan Irvine says David Moyes' one-match touchline ban for Thursday's Carabao Cup quarter-final at Fleetwood will not harm their chances. Moyes was banned after a third yellow card of the season, with Irvine or Billy McKinlay set to take his place. Everton are aiming to avoid the fate of Arsenal, who were knocked out by the League Two side.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797532598.5399919,
-      "expires_at": 1797618998.5399919
-    },
-    {
       "key": "052795e37edbe8589bfbf879fd160e22a0e0ebadba3d80b742b72ef8d48c9172",
       "title": "Conference League Liveblog: Atalanta vs. Mjallby",
       "summary": "",
@@ -1969,6 +1960,15 @@
       "status": "duplicate",
       "recorded_at": 1797618425.1844313,
       "expires_at": 1797704825.1844313
+    },
+    {
+      "key": "37dbed530ef2874073ff7d23064ea5478a06cd384f161388b44836cc88405b43",
+      "title": "JJ Gabriel saga set to end as Real Madrid close in on agreement to sign wantaway Man United starlet",
+      "summary": "Manchester United and Real Madrid are close to an agreement for 16-year-old JJ Gabriel to join the Spanish club in January, talkSPORT reports. United will receive a higher compensation fee and retain a sell-on clause, with the club prioritising Gabriel's welfare. Gabriel, who joined United in 2020, announced his departure in November and has been training in Madrid. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797619046.3438337,
+      "expires_at": 1797705446.3438337
     }
   ]
 }
