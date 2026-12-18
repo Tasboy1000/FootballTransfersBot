@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "41d7bc1fae1c9d20d759385f124eb1cc63dcd2f6e5c011d2a312f823ef4da5e9",
-      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797539464.5934317,
-      "expires_at": 1797625864.5934317
-    },
-    {
-      "key": "b0aea811d638e2625c32324f63d40678e054a1b76a9373481a0554038d8f1057",
-      "title": "Ince charged with assaulting police officer and motoring offences",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797539466.03784,
-      "expires_at": 1797625866.03784
-    },
-    {
       "key": "364772c659c1726722c3d24c9f713bb0f6069cfd48b25b33b5f479b61dd0557e",
       "title": "I threatened to lose the Glazers millions – that's the only way Man United owners listen",
       "summary": "Former Manchester United captain Ashley Young has revealed he once threatened to walk out of a commercial event to force the Glazers to listen to players' concerns. Young said he told Ed Woodward, Richard Arnold and Joel Glazer that the only way to make the owners understand was to hit them financially. He believes United should now focus on matters on the pitch and invest in the squad amid their relegation battle. ⚽",
@@ -1933,6 +1915,15 @@
       "status": "posted",
       "recorded_at": 1797625253.4220626,
       "expires_at": 1797711653.4220626
+    },
+    {
+      "key": "1b8b4ad8ba2773a7f7d9f88d631a02a97df129fdc047adf6a4cd9c856f056b26",
+      "title": "Gattuso: ‘Thinking Lazio are suddenly great would be a mistake, I want Europe’",
+      "summary": "Gennaro Gattuso says Lazio must not get carried away after their 6-2 win at Frosinone kept them unbeaten at the top of Serie A. Gattuso called the scoreline slightly misleading, praised Frosinone's opening spell and said his side must manage games better after conceding twice late on. He insisted talk of the title is premature and that qualifying for Europe is the target. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797625889.6897936,
+      "expires_at": 1797712289.6897936
     }
   ]
 }
