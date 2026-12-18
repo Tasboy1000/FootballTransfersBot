@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "047e4f09db29874289c09d1af0f08286e45af97c0f6e2acfdc6981818e2457c7",
-      "title": "Man Utd's transfer problem clear with massive hurdle to overcome in January",
-      "summary": "Manchester United face a difficult January window as they look to sign a centre-back, left-back and striker while sitting 19th in the Premier League. The club has a leadership gap after sporting director Jason Wilcox's exit, with Christopher Vivell and manager Mauricio Pochettino shaping recruitment. Rival clubs are reluctant to sell key players mid-season, and United have already been rebuffed in early approaches. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797516989.5708575,
-      "expires_at": 1797603389.5708575
-    },
-    {
       "key": "b4c656de32858f2fad25a6cd464743ad3b4c1bf88706847c3142310dedf6639f",
       "title": "Rangers' Neil out for two months after collarbone operation",
       "summary": "Rangers vice-captain Dan Neil is set for around eight weeks out after undergoing an operation on a broken collarbone. The injury is a blow to the Ibrox side as they continue their Scottish Premiership campaign. ⚽",
@@ -1793,6 +1784,15 @@
       "status": "posted",
       "recorded_at": 1797603162.2067816,
       "expires_at": 1797689562.2067816
+    },
+    {
+      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
+      "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
+      "summary": "Liverpool manager Andoni Iraola has defended Alexander Isak's form and explained his midfield selection ahead of a congested run of fixtures. The Carabao Cup semi-final draw against Crystal Palace adds to Liverpool's January schedule, with the second leg coming days before a Premier League trip to Arsenal. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797603470.358878,
+      "expires_at": 1797689870.358878
     }
   ]
 }
