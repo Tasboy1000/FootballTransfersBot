@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "25951560881768258d866adc1539b7a865a12b2a3407e764db90e7d0cd83b0f8",
-      "title": "Harry McKirdy recalls brutal six-word putdown from Ange Postecoglou",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797596684.8579483,
-      "expires_at": 1797683084.8579483
-    },
-    {
       "key": "73e4929a386f465b60e404772a35eb506ffe0714b09c86d04c3244163aa2fd9a",
       "title": "Club chief makes clear statement on €100m Arsenal transfer target",
       "summary": "",
@@ -1970,6 +1961,31 @@
       "status": "posted",
       "recorded_at": 1797682712.4400213,
       "expires_at": 1797769112.4400213
+    },
+    {
+      "key": "3f6be7b7816bdf8b19791806ef02e9067995e4d94017bda937f44c4f11e040b4",
+      "title": "Birmingham vs West Ham team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797683322.0303104,
+      "expires_at": 1797769722.0303104
+    },
+    {
+      "key": "2c213a150e6a0c8762b2435919953811d326dde68dc25144273d1c6cd28ddc64",
+      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
+      "summary": "Real Madrid will face third-tier CE Europa away in the Copa del Rey last 16, with the tie set to be played on Europa's artificial pitch at the Nou Sardenya. Barcelona travel to Sporting Gijón, while Atlético Madrid visit Rayo Majadahonda. The single-leg ties are scheduled for 5-7 January. 🏆",
+      "poll": {
+        "question": "Which Copa del Rey last-16 tie is most likely to produce an upset?",
+        "options": [
+          "CE Europa vs Real Madrid",
+          "Sporting Gijón vs Barcelona",
+          "Rayo Majadahonda vs Atlético"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797683324.7366228,
+      "expires_at": 1797769724.7366228
     }
   ]
 }
