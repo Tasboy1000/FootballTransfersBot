@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9b2ea41450b8a085cb27751c3a12d01a48bfdc7b2c08c5ca348aff0acfefca72",
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "summary": "Federico Chiesa wants to seal a loan move away from Liverpool in January, with Lazio, Roma and Como interested. Real Madrid hope to confirm the signing of 16-year-old JJ Gabriel from Manchester United next week. Bayern Munich, AC Milan and Galatasaray are among the clubs interested in Bruno Fernandes as he considers his Manchester United future. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797627424.364219,
-      "expires_at": 1797713824.364219
-    },
-    {
       "key": "dce9b5222c804ca45edc6d73aff665315ea493ea1641a34cdca4407676433a8e",
       "title": "Man Utd close to seven-figure JJ Gabriel deal as Real Madrid agree to transfer demands",
       "summary": "",
@@ -2412,6 +2403,15 @@
       "status": "posted",
       "recorded_at": 1797713567.7993965,
       "expires_at": 1797799967.7993965
+    },
+    {
+      "key": "20fcbd0a0fcd27d9f72217dbaefdf1132c9acd40599c25bc1cb4fba2cb8587f2",
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "summary": "Tottenham manager Roberto De Zerbi questioned VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie in their 2-1 Premier League defeat at Liverpool. De Zerbi described it as a clear penalty after the match. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797713874.6599865,
+      "expires_at": 1797800274.6599865
     }
   ]
 }
