@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d502e057302c4f4e0ee18b9072fc6dd787d4d2acb7140ece3ce949e86c42c71c",
-      "title": "Vignal eyes Dundee head coach job - gossip",
-      "summary": "Gregory Vignal wants to return to Dundee as head coach, having previously worked with the club's youths and most recently coached Blackburn Rovers Under-21s. Aalborg have approached St Mirren over striker Eseosa Sule and are expected to make a £350,000 offer. Rangers are said to expect a quiet January window. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797579649.5175757,
-      "expires_at": 1797666049.5175757
-    },
-    {
       "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
       "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
       "summary": "Chelsea have agreed their transfer targets ahead of the January window but are not expected to be heavily active, prioritising the summer instead. The club are unlikely to sign a midfielder in January unless a long-term target becomes available, with a move for Bournemouth's Alex Scott more likely in the summer. Xabi Alonso has ruled out signing a forward next month despite Emmanuel Emegha's hamstring injury, with Joao Pedro set to return against Aston Villa. ⚽",
@@ -1779,6 +1770,24 @@
       "status": "posted",
       "recorded_at": 1797665888.8650749,
       "expires_at": 1797752288.8650749
+    },
+    {
+      "key": "8768108d0e5d579427306b1e4cf7e7cc5dcff533d2710ea8091564e48a8c54e9",
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797666196.7661064,
+      "expires_at": 1797752596.7661064
+    },
+    {
+      "key": "083342b57331085e7251734c3ccb3a8a3966d7dc63540ebc49b1e7382621912e",
+      "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797666198.18952,
+      "expires_at": 1797752598.18952
     }
   ]
 }
