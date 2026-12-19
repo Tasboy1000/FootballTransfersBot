@@ -1,69 +1,6 @@
 {
   "entries": [
     {
-      "key": "55ab138ae93c63b41292b63bacd31eed94ba260890a67d442b5d065b68e39884",
-      "title": "Premier League team news: predicted lineups for the weekend action",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797615313.5501955,
-      "expires_at": 1797701713.5501955
-    },
-    {
-      "key": "69422dcb7adadd326e87f6efc126d613fc736661580702be7a6f7d1d0cc37769",
-      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797615315.3936582,
-      "expires_at": 1797701715.3936582
-    },
-    {
-      "key": "b3b2d29c8f2bec07bbfa0a5032a2bbcfd6b1cc710432e64a8f632074456b4f06",
-      "title": "Arsenal Women appoint Cushing",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797615315.4017751,
-      "expires_at": 1797701715.4017751
-    },
-    {
-      "key": "422e31a622065d27c2677e63ebf5ade27a6d3abda2fc569e11edadc748ee282c",
-      "title": "Hull City respond as Premier League team under investigation for potential rule breach",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797615316.6078997,
-      "expires_at": 1797701716.6078997
-    },
-    {
-      "key": "d64d274728023119db7a54795da4194024558c70f0be75391b36f765bbd7b3e0",
-      "title": "Enzo Maresca confirms Man City WON'T spend in January window after Premier League complaint",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797615317.8039894,
-      "expires_at": 1797701717.8039894
-    },
-    {
-      "key": "03c93775a2745303898c1a2ce39107f72a6909a80c5df546eb3352494f3f2010",
-      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797615319.1429446,
-      "expires_at": 1797701719.1429446
-    },
-    {
-      "key": "1a462b375ed87273385d8159f83c466424c9db4481eb6f902ab24274933ba84a",
-      "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797615320.9174767,
-      "expires_at": 1797701720.9174767
-    },
-    {
       "key": "017a7ccb1808f1fc1bcc6d48c6340dd95f0b8326b51ed03f7557aac009c69285",
       "title": "Everton join race for 13-goal attacking sensation attracting interest across Europe",
       "summary": "Everton are reportedly interested in signing 18-year-old Norwegian striker Marcus Reed from Aalesunds FK. Borussia Dortmund are preparing an offer, with Benfica and Brighton also linked. Reed scored 11 goals and provided two assists in 17 Eliteserien appearances last season, and Aalesunds are said to want around €10m. ⚽",
@@ -2143,6 +2080,51 @@
       "status": "posted",
       "recorded_at": 1797701499.1369052,
       "expires_at": 1797787899.1369052
+    },
+    {
+      "key": "0889d92a03b7890f3fe6c4bb191797770ca1fb77707669bb9cd88ac2b20117eb",
+      "title": "Donnarumma howler is gift to Hull City, worrying Manchester City and Italy",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797701806.6249154,
+      "expires_at": 1797788206.6249154
+    },
+    {
+      "key": "4699bc22c9203b5fb25c952978016b0af81fea79f175409c6747c288db7794db",
+      "title": "Haaland double enough to see Man City edge past Hull",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797701807.8887773,
+      "expires_at": 1797788207.8887773
+    },
+    {
+      "key": "bf98e4911479b12c5ce66755b28f1a01c5c3ec9dda02bf4b6e71c4a0da0b1c99",
+      "title": "Sakamoto grabs late point for Coventry to extend Bournemouth’s poor run",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797701809.385292,
+      "expires_at": 1797788209.385292
+    },
+    {
+      "key": "34a14e8037224ad0bdd83b52b17dbcac381aca9901df6b22a8f9772d9d61d246",
+      "title": "Haaland double earns Manchester City win despite late Donnarumma howler",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797701810.206928,
+      "expires_at": 1797788210.206928
+    },
+    {
+      "key": "e63fd4225881521be1dc7c7f36f71204a5395ae53e49625c112aced96c65f12b",
+      "title": "Larin scores twice as Southampton beat Blackburn",
+      "summary": "Cyle Larin scored twice as Southampton beat 10-man Blackburn 3-2 at St Mary's to stay sixth in the Championship. Larin and Kuryu Matsuki headed Saints in front after Gady Beyuku's opener, Todd Cantwell equalised, and Larin's penalty won it before Beyuku was sent off. Southampton are now 21 league games unbeaten at home. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797701813.3982,
+      "expires_at": 1797788213.3982
     }
   ]
 }
