@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "1bd776bc740eff3002ca38e336bd9c4647f77ec3707020e6768774799fa1b1bb",
-      "title": "Erling Haaland has two Premier League milestones in sight this weekend",
-      "summary": "Erling Haaland can match Alan Shearer's record as the fastest player to reach 150 Premier League goal involvements when Manchester City host Hull City on Saturday. The Norway striker has 149 goal involvements in 147 appearances and would reach the mark with a goal or assist. A goal against Hull would also give Haaland an eight-game scoring run, the longest of his Premier League career. ⚽",
-      "poll": {
-        "question": "Will Haaland score against Hull on Saturday?",
-        "options": [
-          "Yes, he'll score",
-          "No, but he'll assist",
-          "No goal or assist"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797587709.139769,
-      "expires_at": 1797674109.139769
-    },
-    {
       "key": "528903229336718daaecf29089f2e45c60e957e621c08148ad22b1acb20200e7",
       "title": "Juventus make contact with unhappy Man City defender amid Roma interest",
       "summary": "Juventus and Roma are both interested in Manchester City defender Rayan Aït-Nouri, with Juventus reportedly contacting the player's entourage. The Algeria international is said to be frustrated by limited playing time under Enzo Maresca and seeking a January exit. Both Italian clubs are expected to pursue loan deals with an option to buy due to tight budgets. ⚽",
@@ -1922,6 +1906,15 @@
       "status": "posted",
       "recorded_at": 1797673976.911991,
       "expires_at": 1797760376.911991
+    },
+    {
+      "key": "2ce819271d21c75b19590bd406c809ac8ab221f08d7815461fb5e575302bd246",
+      "title": "Pressure mounts on Spalletti as Juventus prepare for key Serie A fixtures",
+      "summary": "Pressure is mounting on Juventus coach Luciano Spalletti with the club seventh in Serie A, nine points off the top four, after 15 rounds. Juventus face a tough run including away games against Roma, Bologna and Inter, plus a home derby with Torino. Spalletti's side have taken just 11 points from 24 available against teams in the bottom half of the table. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797674292.008513,
+      "expires_at": 1797760692.008513
     }
   ]
 }
