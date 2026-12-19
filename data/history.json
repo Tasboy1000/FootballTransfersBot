@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "c3db6069237a58d18c1076a883bc535b1deba6c79942d85f44ce357943f4625d",
-      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
-      "summary": "Fiorentina beat Napoli 5-4 on penalties to reach the Coppa Italia quarter-finals after a 1-1 draw. The match was overshadowed by a stoppage-time brawl between Scott McTominay and Viery, who were both sent off. Both players later apologised on social media. ⚽",
-      "poll": {
-        "question": "Were the red cards for McTominay and Viery the right call?",
-        "options": [
-          "Yes, both deserved red",
-          "No, too harsh",
-          "Only McTominay should have gone"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797634179.609676,
-      "expires_at": 1797720579.609676
-    },
-    {
       "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
       "title": "EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
       "summary": "",
@@ -2512,6 +2496,22 @@
       "status": "duplicate",
       "recorded_at": 1797720398.9623563,
       "expires_at": 1797806798.9623563
+    },
+    {
+      "key": "80f13de71be1f6a0c93928c950071f8b35afbf70ad230331465a79a6322dcdca",
+      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+      "summary": "Hibernian threw away a two-goal lead to draw 2-2 with St Johnstone at Easter Road, with Grant Hanley's own goal and Cheick Diabate's 91st-minute header denying them a second home league win in 13 Scottish Premiership games. Head coach Marink Reedijk said Hibs were \"thief of our own wallets again\" and called for honesty from staff and players. Hibs remain just above the bottom on goal difference ahead of their derby at Hearts on 27 December. ⚽",
+      "poll": {
+        "question": "Will Hibs beat the drop this season?",
+        "options": [
+          "Yes, comfortably",
+          "Yes, just about",
+          "No, they will be relegated"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797720709.6702454,
+      "expires_at": 1797807109.6702454
     }
   ]
 }
