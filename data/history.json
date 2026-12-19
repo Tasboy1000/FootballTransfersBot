@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9cedd687acfcaf74d94cf871a3c07027c89a8fb8d703b008672d9d68739493d6",
-      "title": "Europa League club ordered to play behind closed doors and fans banned after crowd violence",
-      "summary": "UEFA has ordered Marseille to play their remaining home European fixtures this season behind closed doors and fined the club €200,000 following crowd violence during their Europa League tie against Levski Sofia. Marseille were also barred from their next UEFA club competition, with that sanction suspended for two years. Levski Sofia are banned from taking away fans to their next Europa League away game and fined €62,700. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797608428.7236009,
-      "expires_at": 1797694828.7236009
-    },
-    {
       "key": "6dfdc72471a4ce0309936fd4b7dff92b49e606b147757bc255f983dd47a9cb25",
       "title": "Tottenham eye attacking upgrade with move for £200k-a-wk star with £30m release clause",
       "summary": "Tottenham have reportedly been offered the chance to sign Besiktas striker Dusan Vlahovic in January, with a release clause of around £30m in his contract. The 26-year-old has scored 14 goals in 13 Turkish Super Lig appearances this season, though his wages of close to £200,000 per week could complicate a deal. No agreement has been reported. ⚽",
@@ -2129,6 +2120,15 @@
       "status": "duplicate",
       "recorded_at": 1797694693.8338146,
       "expires_at": 1797781093.8338146
+    },
+    {
+      "key": "0e83979d8cf775e377fe9dbd77c452effb7a819c5def1a3962c83f4d46373511",
+      "title": "Earps saves ANOTHER penalty in London City win at Villa",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797695001.237545,
+      "expires_at": 1797781401.237545
     }
   ]
 }
