@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "528903229336718daaecf29089f2e45c60e957e621c08148ad22b1acb20200e7",
-      "title": "Juventus make contact with unhappy Man City defender amid Roma interest",
-      "summary": "Juventus and Roma are both interested in Manchester City defender Rayan Aït-Nouri, with Juventus reportedly contacting the player's entourage. The Algeria international is said to be frustrated by limited playing time under Enzo Maresca and seeking a January exit. Both Italian clubs are expected to pursue loan deals with an option to buy due to tight budgets. ⚽",
-      "poll": {
-        "question": "Where would Rayan Aït-Nouri be the better fit?",
-        "options": [
-          "Juventus",
-          "Roma"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797588330.715869,
-      "expires_at": 1797674730.715869
-    },
-    {
       "key": "ad728cb60b8d1d56594d1b8265ed6718cad4a077fa359101f25dfe7af1f4a809",
       "title": "Why this is shaping up to be Premiership season like no other",
       "summary": "",
@@ -1933,6 +1918,30 @@
       "status": "posted",
       "recorded_at": 1797674601.423293,
       "expires_at": 1797761001.423293
+    },
+    {
+      "key": "5f172cd36c46b10d273b6aad7f8cc0620f477fc5b06979b6829f23ad714d04ff",
+      "title": "David Beckham's true thoughts on the Glazers after receiving Man United takeover approval",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797674908.4464293,
+      "expires_at": 1797761308.4464293
+    },
+    {
+      "key": "36960458fec87fecc9c7f400bc6938559f719bdcaacf649e27470d323aeae4cf",
+      "title": "Alexander Isak must prove Andoni Iraola wrong as Liverpool face major concern",
+      "summary": "Liverpool head coach Andoni Iraola says Alexander Isak was rested for the Carabao Cup win over Bournemouth to keep him fresh amid a demanding run of fixtures. Isak has scored seven goals in 14 appearances this season but has gone five league games without finding the net. Iraola hopes the break will help the striker perform against Tottenham on Saturday. ⚽",
+      "poll": {
+        "question": "Should Alexander Isak start against Tottenham?",
+        "options": [
+          "Yes, he needs to play",
+          "No, keep him fresh"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797674912.1392574,
+      "expires_at": 1797761312.1392574
     }
   ]
 }
