@@ -2108,6 +2108,33 @@
       "status": "posted",
       "recorded_at": 1797703044.543483,
       "expires_at": 1797789444.543483
+    },
+    {
+      "key": "066950f6a9766c47fa3b45aabc8806dc979338faae0e0ecf35b42ad21fefc070",
+      "title": "Report: Man Utd and Everton target Inter’s Stones in January swoop",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797703351.2486818,
+      "expires_at": 1797789751.2486818
+    },
+    {
+      "key": "3f341bb1c3387092db8ed81ebe98611509fb086f171a123a5db5df573195112a",
+      "title": "BBC reporter spots what Tottenham did moments before kick-off to disrupt Liverpool at Anfield",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797703353.283457,
+      "expires_at": 1797789753.283457
+    },
+    {
+      "key": "8cc2d6315095d67df7ebaa9e8d678214e00551daa82be96e9d7d83ba5e583700",
+      "title": "Matheus Cunha makes 'I can't look you in the eye' admission with Man United update",
+      "summary": "Matheus Cunha has admitted Manchester United are worried about relegation, saying the squad lost its footing at the start of the season and underestimated the rebuilding job. United sit 19th in the Premier League and could be bottom by kick-off at Arsenal on Sunday. Cunha said the concern must drive urgency and that United need clarity and humility to turn their season around. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797703355.5782638,
+      "expires_at": 1797789755.5782638
     }
   ]
 }
