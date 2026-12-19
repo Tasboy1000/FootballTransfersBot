@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0d64519773bc4ac1dc58708af3c10ad8afeb1e20819cb15c9bf56b4240b54edd",
-      "title": "Gasperini: ‘Harsh’ two-game ban, Hermoso doubt for Juventus clash",
-      "summary": "Roma coach Gian Piero Gasperini says his two-match touchline ban is harsh but will not appeal, criticising the refereeing in Sunday's 2-1 derby defeat to Lazio. He insists Roma are not in crisis ahead of Saturday's Serie A clash with Juventus. Mario Hermoso trained separately and is a doubt, while Devyne Rensch is in the squad. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797602231.171374,
-      "expires_at": 1797688631.171374
-    },
-    {
       "key": "70a8de35abc403b40ffdaa9b56fe050473d3fbaef26d59f3031eb0609eb4ff0a",
       "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
       "summary": "",
@@ -2156,6 +2147,41 @@
       "status": "non_news",
       "recorded_at": 1797688248.7520428,
       "expires_at": 1797774648.7520428
+    },
+    {
+      "key": "482e062e4c9e49126312f3bf36fec8e91dae0801e964bd2e39c1b6beccd65e8b",
+      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797688861.7599437,
+      "expires_at": 1797775261.7599437
+    },
+    {
+      "key": "29869415a84b9047e97e1728a0ef6c286186cf5649e4dfacd33ae1cb0848bd71",
+      "title": "Arsenal to face PSG in Champions League play-off",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797688863.352675,
+      "expires_at": 1797775263.352675
+    },
+    {
+      "key": "bec4817c013ff866f894842dddcaabfb79aee53e14759b50150863ef4648fd42",
+      "title": "Gary Neville names three Man Utd players who would get into Arsenal's starting XI",
+      "summary": "Gary Neville has argued that some Manchester United players would get into Arsenal's starting XI ahead of Sunday's Premier League meeting at the Emirates. Neville suggested Matheus Cunha could feature on Arsenal's left side, while agreeing Kai Havertz would keep his place over United's attacking options. He also predicted Arsenal would win 2-1. ⚽",
+      "poll": {
+        "question": "Which Man Utd player would get into Arsenal's XI?",
+        "options": [
+          "Matheus Cunha",
+          "Bryan Mbeumo",
+          "Kobbie Mainoo",
+          "None of them"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797688865.8698757,
+      "expires_at": 1797775265.8698757
     }
   ]
 }
