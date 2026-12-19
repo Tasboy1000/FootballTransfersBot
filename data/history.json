@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "104800979513d2d3df7bfb9c63be3a55a90c437f84fc3672c2389ae67ddcd35b",
-      "title": "Arsenal legend gives fans January transfer window warning",
-      "summary": "Former Arsenal midfielder Ray Parlour says he does not expect the Gunners to make any January signings, warning the club against a panic buy. Parlour believes Arsenal could still look to strengthen in attack, particularly on the left wing, where they have been linked with RB Leipzig's Antonio Nusa. Leipzig have said Nusa will not leave in the winter window. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797594837.3405406,
-      "expires_at": 1797681237.3405406
-    },
-    {
       "key": "9d08bdae1381b39d37a7da3445c330c8517e354c92c22d113bcf142c92985efa",
       "title": "Ravanelli: Fearful Juventus players are ‘betraying’ Spalletti",
       "summary": "Former Juventus striker Fabrizio Ravanelli says the club's players are \"betraying\" coach Luciano Spalletti amid a poor run of results. Juventus lost 2-1 at home to Monza on Monday and sit seventh in Serie A, nine points off a Champions League place. Ravanelli told Tuttosport the side lacks identity and plays with fear ahead of their trip to Roma. ⚽",
@@ -1961,6 +1952,15 @@
       "status": "posted",
       "recorded_at": 1797681174.8208585,
       "expires_at": 1797767574.8208585
+    },
+    {
+      "key": "7d856b7a82adc3a94952df817906f2c2b3ea2287748854820409011b9f39e32d",
+      "title": "Brentford v Newcastle United: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797681479.9186532,
+      "expires_at": 1797767879.9186532
     }
   ]
 }
