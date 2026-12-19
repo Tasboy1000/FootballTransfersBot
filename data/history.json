@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "93eb8528f5c9c1ece5f10ecde2c8f4d5d2849b742824cb48bb4ec787c3490568",
-      "title": "Man United on red alert as striker wanted by Ruben Amorim drops bombshell statement",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797582437.550393,
-      "expires_at": 1797668837.550393
-    },
-    {
-      "key": "d335918520a93ee1987ded761ef9f0d73f2085142d05086a22b2642db4bfd1f6",
-      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797582437.5648673,
-      "expires_at": 1797668837.5648673
-    },
-    {
-      "key": "17db88e6f488dd53d367f01d883926ecb95360ba4454442652d30302286ad0d3",
-      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797582438.7460368,
-      "expires_at": 1797668838.7460368
-    },
-    {
-      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
-      "title": "Arsenal latest: Why the Carabao Cup draw benefits the Gunners",
-      "summary": "Crystal Palace forward Quinten Timber says twin brother Jurrien is the best right-back in the world after the Arsenal defender signed a new contract. Quinten scored the winner as Palace beat Sunderland 1-0 to reach the Carabao Cup semi-finals, and praised manager Thomas Frank for the side's back-to-back wins. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797582442.4139209,
-      "expires_at": 1797668842.4139209
-    },
-    {
       "key": "dda044affabdad41756d50df45b9f8b0ba63f42c2b1d8af401de2d7eb70782ec",
       "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
       "summary": "Rotherham United will spend Christmas Day bottom of the Football League unless they win at Port Vale on Saturday. The Millers have won just three of 18 league games under Alex Bruce and are in danger of dropping out of the EFL for the first time in 101 years. Fans have criticised the board, with growing calls for owner Tony Stewart to sell the club. ⚽",
@@ -1770,6 +1734,15 @@
       "status": "posted",
       "recorded_at": 1797668694.6287527,
       "expires_at": 1797755094.6287527
+    },
+    {
+      "key": "da6ad23163ae6329c6b336c6605b1a16409153d1b2bbc6882b9419aa93135e84",
+      "title": "Transfer news LIVE: Man Utd close to JJ Gabriel windfall, Arsenal sweat on Nusa deal, Liverpool latest",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797669002.0894456,
+      "expires_at": 1797755402.0894456
     }
   ]
 }
