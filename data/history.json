@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c930cde8d32d31e2614c04c5c5038ca89fd6a417b8752abe9e96da54889d402c",
-      "title": "Man Utd protestors force football authorities into action after Mauricio Pochettino plea",
-      "summary": "The Independent Football Regulator is set to meet Manchester United officials and fan groups after protestors blockaded the club's training ground, delaying a Premier League game against Coventry by 95 minutes. Mauricio Pochettino pleaded with protestors to let the team coach leave and later said he must build a bridge between fans and the club. Avram Glazer said the protests were disappointing but understandable. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797608116.3888283,
-      "expires_at": 1797694516.3888283
-    },
-    {
       "key": "9cedd687acfcaf74d94cf871a3c07027c89a8fb8d703b008672d9d68739493d6",
       "title": "Europa League club ordered to play behind closed doors and fans banned after crowd violence",
       "summary": "UEFA has ordered Marseille to play their remaining home European fixtures this season behind closed doors and fined the club €200,000 following crowd violence during their Europa League tie against Levski Sofia. Marseille were also barred from their next UEFA club competition, with that sanction suspended for two years. Levski Sofia are banned from taking away fans to their next Europa League away game and fined €62,700. ⚽",
@@ -2129,6 +2120,15 @@
       "status": "posted",
       "recorded_at": 1797694388.3211432,
       "expires_at": 1797780788.3211432
+    },
+    {
+      "key": "df2c30bfc4fd5f4203717edee3f986e4289856ec4a7f1c034e48d41cd7e8a342",
+      "title": "Mourinho: ‘Endrick door is closed, Milan are being unethical’ pursuing Real Madrid talent",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797694693.8338146,
+      "expires_at": 1797781093.8338146
     }
   ]
 }
