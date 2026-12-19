@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "07960ca3753b89cc074990a1181c91946fa57c821695476b4f29b257a04a06c0",
-      "title": "Tom Cleverley set to leave Plymouth and take shock new job at European club",
-      "summary": "Tom Cleverley is reportedly set to leave Plymouth Argyle to become Rosenborg's new manager, with negotiations said to be at an advanced stage. Rosenborg are looking for a boss after Freyr Alexandersson joined Swansea City. Cleverley has been in charge of Plymouth since June 2025, with the club currently 12th in League One. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797625253.4220626,
-      "expires_at": 1797711653.4220626
-    },
-    {
       "key": "1b8b4ad8ba2773a7f7d9f88d631a02a97df129fdc047adf6a4cd9c856f056b26",
       "title": "Gattuso: ‘Thinking Lazio are suddenly great would be a mistake, I want Europe’",
       "summary": "Gennaro Gattuso says Lazio must not get carried away after their 6-2 win at Frosinone kept them unbeaten at the top of Serie A. Gattuso called the scoreline slightly misleading, praised Frosinone's opening spell and said his side must manage games better after conceding twice late on. He insisted talk of the title is premature and that qualifying for Europe is the target. ⚽",
@@ -2343,6 +2334,24 @@
       "status": "posted",
       "recorded_at": 1797711411.5709753,
       "expires_at": 1797797811.5709753
+    },
+    {
+      "key": "0c3204a36ac4dce8f2dde30f4f9a86e9184320046a321180275ef6250da29ad7",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797711717.4090664,
+      "expires_at": 1797798117.4090664
+    },
+    {
+      "key": "4423e8ae2cc7a6753d5eefae29fa2cd4cd69c8db9a82f886d30091e6a6416e62",
+      "title": "Rotherham sack Bruce and put McClaren in interim charge",
+      "summary": "Rotherham United have sacked manager Alex Bruce after less than six months in charge and appointed Steve McClaren as interim head coach. Bruce, appointed on a two-year deal in June, leaves with the Millers bottom of League Two after a 3-1 defeat at Port Vale, their third straight loss and ninth of the season. McClaren, Rotherham's head of football since May, will be supported by Richard Wood while the club searches for a successor. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797711719.6766899,
+      "expires_at": 1797798119.6766899
     }
   ]
 }
