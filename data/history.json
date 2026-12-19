@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "23c8eeb7f5b9b0be30f80ee98642e1ea08a69ddb43f0aaf7627cd467c9369d09",
-      "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797584603.020417,
-      "expires_at": 1797671003.020417
-    },
-    {
-      "key": "9b4f77ccd8d66afffc67415661d8e6dddb7ff5b2b78fe11a4e54b8f006320b83",
-      "title": "Latest: Bayern and Barcelona join list of admirers for top Man United defensive target",
-      "summary": "Bayern Munich and Barcelona are reportedly among the clubs tracking Newcastle United left-back Lewis Hall, alongside long-standing admirers Manchester United. Newcastle are not expected to entertain January offers for Hall, who signed a long-term contract in September, and no bids have been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797584606.1466203,
-      "expires_at": 1797671006.1466203
-    },
-    {
       "key": "288fa8c5f0501e286a5ef0be50d970004516543836cd03aee6bcd3d2a001c52c",
       "title": "Serie A: Lecce vs. Inter – probable line-ups, where to watch on TV",
       "summary": "",
@@ -1806,6 +1788,40 @@
       "status": "posted",
       "recorded_at": 1797670869.9521215,
       "expires_at": 1797757269.9521215
+    },
+    {
+      "key": "b4ba110ae2ede649e4f703ab9be44cfc778cd5ecb7f9ca9107cbd09b9ac0d1b0",
+      "title": "Mourinho drops cheeky Endrick transfer hint with two photos amid Milan speculation",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797671177.659973,
+      "expires_at": 1797757577.659973
+    },
+    {
+      "key": "23c8eeb7f5b9b0be30f80ee98642e1ea08a69ddb43f0aaf7627cd467c9369d09",
+      "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797671178.9953709,
+      "expires_at": 1797757578.9953709
+    },
+    {
+      "key": "8f1eef1a31d962906fb859997c3f108fa9b8e585326b4d242aab13c04e0d6ef4",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "summary": "Manchester United's 11 points from 15 games is their worst start to a season since 1930-31, and some fans on BBC Radio 5 Live said they would accept relegation if it forced the Glazers to sell. A senior source close to the ownership situation rejected claims the Glazers and Sir Jim Ratcliffe are looking to sell, saying the focus is on avoiding relegation and strengthening in January. United are next to bottom and visit leaders Arsenal on Sunday. ⚽",
+      "poll": {
+        "question": "Would relegation be worth it if it forced a change of ownership at Manchester United?",
+        "options": [
+          "Yes, if it forces a sale",
+          "No, never",
+          "Only if new owners are guaranteed"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797671182.8723013,
+      "expires_at": 1797757582.8723013
     }
   ]
 }
