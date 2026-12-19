@@ -2430,6 +2430,15 @@
       "status": "non_news",
       "recorded_at": 1797715108.2777936,
       "expires_at": 1797801508.2777936
+    },
+    {
+      "key": "f22a3975a20cfca4843cc3bdc83b15ac448552f2251c8a4aea872aa446f7e3c6",
+      "title": "Steve McClaren back in management after sacking of Man Utd legend's son",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797716031.1109211,
+      "expires_at": 1797802431.1109211
     }
   ]
 }
