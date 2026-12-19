@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b2001b68243973a7b184ee88a9858d8d0611f55f7a30a0840f24b1409c2a6596",
-      "title": "Man Utd boss Pochettino happy with Rashford talks",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797594220.1798923,
-      "expires_at": 1797680620.1798923
-    },
-    {
-      "key": "0d5354fa5fa3e24514aa6415967ae17b902ec2ea3861e0bee05616eb709e4de7",
-      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797594221.369874,
-      "expires_at": 1797680621.369874
-    },
-    {
       "key": "104800979513d2d3df7bfb9c63be3a55a90c437f84fc3672c2389ae67ddcd35b",
       "title": "Arsenal legend gives fans January transfer window warning",
       "summary": "Former Arsenal midfielder Ray Parlour says he does not expect the Gunners to make any January signings, warning the club against a panic buy. Parlour believes Arsenal could still look to strengthen in attack, particularly on the left wing, where they have been linked with RB Leipzig's Antonio Nusa. Leipzig have said Nusa will not leave in the winter window. ⚽",
@@ -1955,6 +1937,15 @@
       "status": "posted",
       "recorded_at": 1797680560.9609811,
       "expires_at": 1797766960.9609811
+    },
+    {
+      "key": "b2122f735ed0b206f7350424889ba8fae05dda2e07f440ae9e24fe69bf13eca4",
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only decreased after the striker publicly asked to exit over a lack of playing time. Mourinho said the door was closed before and is \"even more so now\", adding that Endrick has shown professionalism despite his frustration. The 20-year-old has made 10 appearances this season, eight as a substitute. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797680867.1066222,
+      "expires_at": 1797767267.1066222
     }
   ]
 }
