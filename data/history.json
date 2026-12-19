@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "b4906230d8c8b4f7f5c151bd607f29f84cd997d46bea87193e8a1d6cda83a902",
-      "title": "Contract rebel linked with Liverpool & Arsenal puts clubs on alert after major development",
-      "summary": "Bayern Munich winger Michael Olise has reportedly not responded to the club's contract extension offer, which has been on the table for several months. Reports suggest Real Madrid and Paris Saint-Germain would be ready to move if the France international considers leaving, with Arsenal and Liverpool also previously linked. ⚽",
-      "poll": {
-        "question": "Where should Michael Olise go next?",
-        "options": [
-          "Stay at Bayern",
-          "Real Madrid",
-          "PSG",
-          "Premier League"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797579340.3389726,
-      "expires_at": 1797665740.3389726
-    },
-    {
       "key": "d502e057302c4f4e0ee18b9072fc6dd787d4d2acb7140ece3ce949e86c42c71c",
       "title": "Vignal eyes Dundee head coach job - gossip",
       "summary": "Gregory Vignal wants to return to Dundee as head coach, having previously worked with the club's youths and most recently coached Blackburn Rovers Under-21s. Aalborg have approached St Mirren over striker Eseosa Sule and are expected to make a £350,000 offer. Rangers are said to expect a quiet January window. ⚽",
@@ -1787,6 +1770,15 @@
       "status": "duplicate",
       "recorded_at": 1797665578.0756483,
       "expires_at": 1797751978.0756483
+    },
+    {
+      "key": "45d35fe088be14e284d4981d711bd6bd414855a0b1951eb261a40c9fa65ebc67",
+      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "summary": "Vancouver Whitecaps won their first MLS Cup with a 1-0 victory over New England Revolution, Mathias Laborda scoring in the 62nd minute. Thomas Muller, who joined the club in August 2025, helped the Whitecaps lift the trophy a year after they lost the final to Inter Miami. New England have now lost six MLS Cup finals and have never won the competition. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797665888.8650749,
+      "expires_at": 1797752288.8650749
     }
   ]
 }
