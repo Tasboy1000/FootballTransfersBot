@@ -2019,6 +2019,66 @@
       "status": "posted",
       "recorded_at": 1797683943.337778,
       "expires_at": 1797770343.337778
+    },
+    {
+      "key": "b2001b68243973a7b184ee88a9858d8d0611f55f7a30a0840f24b1409c2a6596",
+      "title": "Man Utd boss Pochettino happy with Rashford talks",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797684248.6733367,
+      "expires_at": 1797770648.6733367
+    },
+    {
+      "key": "d3929fe8b4f24a246d142c8fb4e6196575524541de0f184bddcfb82f76b18342",
+      "title": "Liverpool star Ronald Araujo reveals mental health struggles and sleeping pill problem",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797684250.0349035,
+      "expires_at": 1797770650.0349035
+    },
+    {
+      "key": "4284ad7fb7ca8ce2d706e5b6c1ed2e1d81b9dcddbd8ea1263ce49f7cb819d751",
+      "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797684251.6289113,
+      "expires_at": 1797770651.6289113
+    },
+    {
+      "key": "2a91ab9c85c7b43b8a3c8ddea2d7077e07710b45d92519ce975380a07dc3e9f1",
+      "title": "Sport Quiz & Review of 2026 on sale now",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797684251.637832,
+      "expires_at": 1797770651.637832
+    },
+    {
+      "key": "0d5354fa5fa3e24514aa6415967ae17b902ec2ea3861e0bee05616eb709e4de7",
+      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797684253.7219896,
+      "expires_at": 1797770653.7219896
+    },
+    {
+      "key": "e524b95cf830e4618acb205a5ff433397a95ed2878b35d831850d034bf667498",
+      "title": "Man City should get unprecedented help from the Premier League – if they win appeal over charges",
+      "summary": "Manchester City's appeal against their guilty verdict for breaching Premier League financial rules is under way, with a decision expected in the New Year. TalkSPORT pundit Adrian Durham has argued that City should be awarded points if the appeal succeeds, claiming the verdict has hurt their form this season. City deny wrongdoing and could face fines, points deductions or expulsion if the appeal fails. ⚽",
+      "poll": {
+        "question": "If City win their appeal, should the Premier League award them points?",
+        "options": [
+          "Yes, compensate them",
+          "No, just clear the charges"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797684257.4673305,
+      "expires_at": 1797770657.4673305
     }
   ]
 }
