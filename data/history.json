@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cc7c9ec0c74c939a7a8b48cc0858f0a216e237dd2dab84fbc54bef0c9f354665",
-      "title": "Journalist explains why Arsenal star could be manager’s dream transfer target",
-      "summary": "Journalist Christian Falk says Bayern Munich have not opened talks for Arsenal forward Kai Havertz, but claims the player can imagine a move to Munich in future. Havertz's Arsenal contract runs until summer 2028, and Falk suggests Bayern's interest in versatile German internationals could keep the link alive. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797589590.935199,
-      "expires_at": 1797675990.935199
-    },
-    {
       "key": "f2a9499e8a669287216c2d60ea7a1d4d43d61c8bc98ad9eb9a81b180052121c8",
       "title": "Enzo Maresca confirms January transfer talks as he speaks out on Man City 115 charges impact",
       "summary": "Enzo Maresca says Manchester City will discuss January plans with club bosses next week but are not currently planning to sign anyone. He does not believe the ongoing 115 charges case will deter potential signings, and expects some fringe players to ask to leave. City's appeal verdict is expected before the end of the January window. ⚽",
@@ -1960,6 +1951,22 @@
       "status": "posted",
       "recorded_at": 1797675848.2958593,
       "expires_at": 1797762248.2958593
+    },
+    {
+      "key": "c085738ae99e8fb98412f3f70dc4669ac99ea9bae3714866f489cc838ce87067",
+      "title": "Fabio Carvalho in talks with Brentford’s Premier League rivals",
+      "summary": "Hull City are in talks with Brentford over a January move for attacking midfielder Fabio Carvalho, talkSPORT reports. Carvalho has played just 25 minutes in the Premier League this season after returning from a serious knee injury and is pushing for a move. The 24-year-old previously spent half a season on loan at Hull in 2024, scoring nine goals in 20 Championship games. ⚽",
+      "poll": {
+        "question": "Would a return to Hull be the right move for Fabio Carvalho?",
+        "options": [
+          "Yes, he needs regular minutes",
+          "No, he should fight for his place",
+          "He should aim higher"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797676159.4623575,
+      "expires_at": 1797762559.4623575
     }
   ]
 }
