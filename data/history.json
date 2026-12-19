@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "0240f312f12ab9b621de09fd3b09a9421384195b6a95fbc2ec0aa76f94f54621",
-      "title": "Serie A: Frosinone vs. Lazio – probable line-ups, where to watch on TV",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797585844.4612718,
-      "expires_at": 1797672244.4612718
-    },
-    {
-      "key": "5cf383b44a940cf39d4d056e62bc02d9f601df4041c1d245dc14278e8ccc464f",
-      "title": "Premier League news, Women’s Champions League draw and more: football – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797585844.4750373,
-      "expires_at": 1797672244.4750373
-    },
-    {
       "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
       "title": "Man City latest: Maresca to speak from 9.30am ahead of Hull game",
       "summary": "Manchester City manager Enzo Maresca says Rayan Cherki must show consistency after the Frenchman scored once and provided three assists in the 5-0 Carabao Cup win over Bradford. Maresca revealed he had dropped Cherki for the trip to Arsenal over his attitude in training. Bradford's hopes were hit by Matthew Pennington's early red card. ⚽",
@@ -1891,6 +1873,24 @@
       "status": "posted",
       "recorded_at": 1797672116.486944,
       "expires_at": 1797758516.486944
+    },
+    {
+      "key": "17ab1de619b51ffd7dcb798ccb862c73fc32a4d7eee58ffd0223db472b595836",
+      "title": "JJ Gabriel transfer fee boost as two Man United demands met and deal nearly done",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797672424.1654525,
+      "expires_at": 1797758824.1654525
+    },
+    {
+      "key": "9a62bdd54fba105f5415ccb8d36c21a6b2a01c29770487b476f38d296ddbc156",
+      "title": "Manchester United are two results away from the ultimate embarrassment",
+      "summary": "Manchester United sit 19th in the Premier League and could be bottom of the table on Christmas Day if results go against them this weekend. United face Arsenal on Sunday, while Crystal Palace play Sunderland earlier in the day. Only four teams have survived relegation after being bottom at Christmas in Premier League history. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797672427.5631268,
+      "expires_at": 1797758827.5631268
     }
   ]
 }
