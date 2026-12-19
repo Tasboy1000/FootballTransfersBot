@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "30429cee320689afa96d98033e37d53b73e5eacff52fa35ddc38407e4f49a6c8",
-      "title": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
-      "summary": "Mauricio Pochettino says Manchester United remain one of the most attractive clubs in the world despite sitting 19th in the Premier League. He wants January signings who can make an immediate impact, saying the club cannot bring in players who will only perform in two years. Pochettino also rejected the idea that United must spend over £100m to survive, citing Tottenham's 2019 Champions League run without signings. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797592063.2651842,
-      "expires_at": 1797678463.2651842
-    },
-    {
       "key": "cd7f4347a6ee609c03633dc61c8f45bd3941be5ff19dbff1a7677e33b858cea5",
       "title": "Enzo Maresca has one 'shame' about Man City job that will not change",
       "summary": "Manchester City manager Enzo Maresca says he has one regret in the job: the congested fixture list leaves him little time to coach on the training pitch. Maresca, who has guided City to the Carabao Cup semi-finals, said sessions are mostly video and tactical-board work, and noted a clear difference between teams playing midweek and those with a full week to prepare. ⚽",
@@ -1958,6 +1949,15 @@
       "status": "posted",
       "recorded_at": 1797678344.0742555,
       "expires_at": 1797764744.0742555
+    },
+    {
+      "key": "30429cee320689afa96d98033e37d53b73e5eacff52fa35ddc38407e4f49a6c8",
+      "title": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
+      "summary": "Mauricio Pochettino says Manchester United remain attractive to players despite sitting 19th in the Premier League, insisting the club's history and global fan base make it a draw for January targets. He wants signings who can perform immediately rather than long-term projects, but rejected the idea that spending over £100m is the only way to survive, citing Tottenham's run to the Champions League final without signings. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797678653.5529711,
+      "expires_at": 1797765053.5529711
     }
   ]
 }
