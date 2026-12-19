@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "4595742370480f627cb712d774860cab09a632d8f043fac7753bd7a3d90a74bb",
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "summary": "Liverpool midfielder Trey Nyoni has signed a new long-term contract running until 2032 after establishing himself in the first team this season. The 19-year-old scored his first Anfield goal in Wednesday's 4-2 Carabao Cup win over Bournemouth and has already played over 1,000 minutes this campaign. ⚽",
-      "poll": {
-        "question": "Should Trey Nyoni be a regular starter for Liverpool?",
-        "options": [
-          "Yes, he's earned it",
-          "Rotate him carefully",
-          "Not yet"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797614697.1817076,
-      "expires_at": 1797701097.1817076
-    },
-    {
       "key": "55ab138ae93c63b41292b63bacd31eed94ba260890a67d442b5d065b68e39884",
       "title": "Premier League team news: predicted lineups for the weekend action",
       "summary": "",
@@ -2090,6 +2074,48 @@
       "status": "posted",
       "recorded_at": 1797700871.302974,
       "expires_at": 1797787271.302974
+    },
+    {
+      "key": "3f1efeaf6bdbd0b10da110e46d6529bd7fac9e182fbd28c142800e723ee19680",
+      "title": "Coventry score late to earn first away point of season at Bournemouth",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797701180.5114896,
+      "expires_at": 1797787580.5114896
+    },
+    {
+      "key": "8435b771241b16e63f2174a1cbbf1959562fb381bb908226c192b4308b0e6951",
+      "title": "Man City player ratings vs Hull with three 8/10s but Gianluigi Donnarumma poor",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797701181.8841057,
+      "expires_at": 1797787581.8841057
+    },
+    {
+      "key": "732e4aca32a66b8f956d1625c1f8169bc6427fdfa6afb325fe21a90001dd59f3",
+      "title": "Haaland sees off Hull despite scare after Donnarumma error",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797701183.0403905,
+      "expires_at": 1797787583.0403905
+    },
+    {
+      "key": "03ac143c8a679ea05e6de43598018c80ca235986f0d606e5d1c4baed1723cff8",
+      "title": "Leeds beat 10-man Fulham as VAR takes centre-stage",
+      "summary": "Leeds beat 10-man Fulham 3-0 to record a fourth straight Premier League win for the first time in 25 years and climb to fourth. Dominic Calvert-Lewin scored twice, either side of a Dan James goal, after Fulham's Antonee Robinson was sent off. VAR was again central, with Leeds awarded a contentious penalty and Fulham frustrated by two earlier decisions. ⚽",
+      "poll": {
+        "question": "Should Leeds have been awarded a penalty against Fulham?",
+        "options": [
+          "Yes, handball",
+          "No, foul on Tete first"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797701186.7991045,
+      "expires_at": 1797787586.7991045
     }
   ]
 }
