@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ed59316e8a6db091488f1b6da06bd2d7264bb65b189202261d404d2bf3dc6bf7",
-      "title": "Zanetti hails ‘world-class’ Zaniolo and reveals Alaba’s help amid Udinese crisis",
-      "summary": "Udinese coach Paolo Zanetti has called Nicolò Zaniolo 'world-class' and 'probably the best player' he has ever coached, praising his commitment amid the club's Serie A crisis. Zanetti also credited David Alaba for taking responsibility after Udinese's 3-2 home defeat to Frosinone. Udinese sit bottom of Serie A with nine points from 15 games and visit Genoa on Sunday. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797598231.392726,
-      "expires_at": 1797684631.392726
-    },
-    {
       "key": "e444c6b886a73ad32fc3c1d025cbb77cbf3abac1a58ec60ef2c78a5c1d54ecd4",
       "title": "From Spain: Barcelona make plans for major Chelsea transfer raid",
       "summary": "Barcelona are reportedly still interested in Chelsea winger Estevao Willian, with a move possibly eyed for next summer. Reports suggest Chelsea value the 19-year-old at around €75m, though the club would prefer to keep him and discuss a new contract. Estevao has struggled for regular starts under Xabi Alonso this season. ⚽",
@@ -2088,6 +2079,15 @@
       "status": "posted",
       "recorded_at": 1797684563.326423,
       "expires_at": 1797770963.326423
+    },
+    {
+      "key": "039cde99c6ff2e2a02d2a8eead0f8db8c42b009d053a78dc60f1e08657e5309f",
+      "title": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797684868.783653,
+      "expires_at": 1797771268.783653
     }
   ]
 }
