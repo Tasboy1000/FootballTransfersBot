@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "8ef5208bfc26f518ec6377ddeb917c15e44b5db5798c3880c1ec75ed67e731cb",
-      "title": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797592986.82925,
-      "expires_at": 1797679386.82925
-    },
-    {
-      "key": "d7b350df79a7bbcbd9b7fc3072b14412d3286b9b50534f32607c3298fe687295",
-      "title": "Maresca: Appeal process will not impact players wanting to join in January",
-      "summary": "Enzo Maresca says Manchester City's ongoing Premier League charges appeal will not deter players from joining in January. City were found guilty of over 100 financial rule breaches in September and deny wrongdoing, with an appeal verdict expected before the end of January. Maresca added that City have no current plans for January signings but will discuss the window with the club next week. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797592989.631371,
-      "expires_at": 1797679389.631371
-    },
-    {
       "key": "b3b14ec99be4afecea187c474c53aee7cb54c399d09f456e497f69dbb328530a",
       "title": "Swindon leave 'mediocre' training ground",
       "summary": "New Swindon Town boss Andy Woodman has moved the squad's training sessions to the County Ground, describing the club's Beversbrook training ground as sub-standard. Woodman, appointed less than two weeks ago, said he will not accept mediocrity and wants to create a no-excuse culture. Swindon lost 2-0 at Fleetwood in his first game in charge. ⚽",
@@ -1949,6 +1931,30 @@
       "status": "posted",
       "recorded_at": 1797679287.122591,
       "expires_at": 1797765687.122591
+    },
+    {
+      "key": "92e2ef81e3407a88b5508b873ffe4d5d36a1d5449a9f34b70771c5d5364d5400",
+      "title": "29 players face Boxing Day suspension but Manchester United and Arsenal are safe",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797679592.546366,
+      "expires_at": 1797765992.546366
+    },
+    {
+      "key": "518fed2b7295790d47b1ee7d39132dc40d0f5ee5d370847d40c5d30a713bd332",
+      "title": "Manchester United issue team news update as Mauricio Pochettino drops Shea Lacey hint",
+      "summary": "Mauricio Pochettino has praised Shea Lacey's attitude and talent but says Manchester United must be careful not to put too much pressure on the 19-year-old winger. Pochettino said Lacey can start some games but that being involved is helping him, and he was coy on the fitness of Lisandro Martinez, Matthijs de Ligt and Matheus Cunha ahead of Sunday's trip to Arsenal. ⚽",
+      "poll": {
+        "question": "Should Shea Lacey start for Manchester United at Arsenal?",
+        "options": [
+          "Yes, start him",
+          "No, keep him on the bench"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797679596.9471476,
+      "expires_at": 1797765996.9471476
     }
   ]
 }
