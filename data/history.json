@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8952424d0070f070bad52916296d8ba9ae60a0015a87fa356fcdc47427813c15",
-      "title": "Chivu: ‘Criticism is part of football, Lazio are the favourites right now’",
-      "summary": "Inter coach Cristian Chivu says criticism is part of the job after his side's 5-1 win at Lecce ended a three-game winless run. Chivu admitted Inter risked letting Lecce back into the game at 3-1 but was pleased with the response, and praised Nicolo Barella's first career brace. He said Lazio remain the favourites for the Serie A title, with Inter five points behind them. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797633871.6465585,
-      "expires_at": 1797720271.6465585
-    },
-    {
       "key": "c3db6069237a58d18c1076a883bc535b1deba6c79942d85f44ce357943f4625d",
       "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
       "summary": "Fiorentina beat Napoli 5-4 on penalties to reach the Coppa Italia quarter-finals after a 1-1 draw. The match was overshadowed by a stoppage-time brawl between Scott McTominay and Viery, who were both sent off. Both players later apologised on social media. ⚽",
@@ -2512,6 +2503,15 @@
       "status": "posted",
       "recorded_at": 1797720092.3095758,
       "expires_at": 1797806492.3095758
+    },
+    {
+      "key": "01a98b2d3bac7ef1748b30d1e5d4a23253059dded945ba7524b9fd2246bf0650",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797720398.9623563,
+      "expires_at": 1797806798.9623563
     }
   ]
 }
