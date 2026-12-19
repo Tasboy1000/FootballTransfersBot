@@ -2112,6 +2112,23 @@
       "status": "duplicate",
       "recorded_at": 1797693467.2349966,
       "expires_at": 1797779867.2349966
+    },
+    {
+      "key": "dc365f70579dbb570217dac22121cf81418af37ef33a5158a7bfe6cde67cb266",
+      "title": "Ollie Watkins considered for Premier League return just months after Saudi transfer",
+      "summary": "Arsenal, Manchester United, Tottenham and Everton are reportedly considering a January move for Ollie Watkins, who joined Al Hilal from Aston Villa for £51m in August. The England striker has scored 15 goals in 17 appearances in Saudi Arabia but is said to have struggled to settle, and was recently involved in an on-pitch row with teammate Crysencio Summerville. No bid has been reported. ⚽",
+      "poll": {
+        "question": "Which club should Ollie Watkins join in January?",
+        "options": [
+          "Arsenal",
+          "Manchester United",
+          "Tottenham",
+          "Everton"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797694388.3211432,
+      "expires_at": 1797780788.3211432
     }
   ]
 }
