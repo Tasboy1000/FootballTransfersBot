@@ -1788,6 +1788,15 @@
       "status": "posted",
       "recorded_at": 1797636635.074577,
       "expires_at": 1797723035.074577
+    },
+    {
+      "key": "af931033468e24df921701a3fffeea4c5138c2c46e62c58a64daba3378fb8560",
+      "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797643055.36078,
+      "expires_at": 1797729455.36078
     }
   ]
 }
