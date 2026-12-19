@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "15a0d70e507b3ab3b8cd136642683f5eea50dfa10e349af447f948f6a858eb8f",
-      "title": "FA executives handed pay increases as organisation notes risks of Man City case",
-      "summary": "The FA's annual report shows chief executive Mark Bullingham's total pay rose eight per cent to £958,000 for the year ending July 31, while chair Debbie Hewitt was paid £265,000. The report flagged the Manchester City financial misconduct appeal as a principal risk, warning it could have significant financial, reputational and operational implications for the FA and the wider game. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797599155.6986835,
-      "expires_at": 1797685555.6986835
-    },
-    {
       "key": "b8e6fae9bd150e18fb4bfbd89f97e5c4e6037d16b60e8c6c2a3b88864f5a528c",
       "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
       "summary": "",
@@ -2070,6 +2061,49 @@
       "status": "posted",
       "recorded_at": 1797685484.167414,
       "expires_at": 1797771884.167414
+    },
+    {
+      "key": "f00d7d143283f2e1dd78d97fe738b577def6889a28944d3184595e39691be91f",
+      "title": "Mark Chapman’s furious BBC fallout, heartbreaking loss of wife and new lover",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797685789.1885242,
+      "expires_at": 1797772189.1885242
+    },
+    {
+      "key": "eac6ca30b2f2d5812fe381eb4aa977ecfb129c9b50cd6d5f5a464d4ec9af52f2",
+      "title": "Leeds vs Fulham LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797685790.2623,
+      "expires_at": 1797772190.2623
+    },
+    {
+      "key": "ed9a583cbe0d6a7639cfca6ddedc40bb66ea13838eeeda87680370ee4c128ecf",
+      "title": "Ex-Man Utd star set for shock management switch from League One to 26-time title winners",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797685791.4308875,
+      "expires_at": 1797772191.4308875
+    },
+    {
+      "key": "c731900d3ff516e1fc1a447281188acab26bbd170233de9883924f95dbafbd2e",
+      "title": "Capello gives in-depth analysis of Roma vs. Juventus: ‘Still thinking about the Scudetto’",
+      "summary": "Fabio Capello says Saturday's Serie A meeting between Roma and Juventus is a must-win for both clubs, but for different reasons. He believes Roma can still challenge for the Scudetto, while Juventus, 18 points off top spot, need points to stay in the top-four race. Capello also highlighted Donyell Malen as Juventus's biggest threat and called Roma goalkeeper Mile Svilar the best in Serie A. ⚽",
+      "poll": {
+        "question": "Who will win Roma vs Juventus?",
+        "options": [
+          "Roma",
+          "Juventus",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797685794.904276,
+      "expires_at": 1797772194.904276
     }
   ]
 }
