@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
-      "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
-      "summary": "Liverpool manager Andoni Iraola has defended Alexander Isak's form and explained his midfield selection ahead of a congested run of fixtures. The Carabao Cup semi-final draw against Crystal Palace adds to Liverpool's January schedule, with the second leg coming days before a Premier League trip to Arsenal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797603470.358878,
-      "expires_at": 1797689870.358878
-    },
-    {
       "key": "0655aa23cf73d46d74e11060ea020dca434ddc6ee2263cbe7d2767fd9626aa8e",
       "title": "Milan team news: Two line-up doubts for Como clash, Loftus-Cheek returns",
       "summary": "Ruben Loftus-Cheek has recovered from a muscle injury and is available for Milan's home Serie A game against Como, though he is not expected to start. Milan remain without Estupiñán, Saelemaekers, Gabbia, Terracciano, Rabiot and Chukwueze, while Ruben Amorim has doubts over his right wing-back and attacking midfield spots. ⚽",
@@ -2173,6 +2164,15 @@
       "status": "posted",
       "recorded_at": 1797689788.6993997,
       "expires_at": 1797776188.6993997
+    },
+    {
+      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
+      "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
+      "summary": "Liverpool head coach Andoni Iraola has defended Alexander Isak amid a five-game league scoring drought, saying he hopes the striker performs against Tottenham on Saturday. Iraola also praised Trey Nyoni, noting the 19-year-old is now finishing games and building physicality. He expects a difficult test against Roberto De Zerbi's Tottenham, who press well and play in the opposition half. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797690095.1176293,
+      "expires_at": 1797776495.1176293
     }
   ]
 }
