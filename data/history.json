@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "e36b2ccc68d8293af2ee1ec9a391a1b3d2935191666813b39e925f5cb9892c28",
-      "title": "Newspaper highlights Amorim’s two Italian words on Milan and transfer market",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797603159.0219228,
-      "expires_at": 1797689559.0219228
-    },
-    {
-      "key": "745835c255f133632636d2958fdb6bb8b4a31d441f85730d473e04af5dce9cc1",
-      "title": "Virgil van Dijk injury latest as Andoni Iraola issues update on Liverpool captain",
-      "summary": "Liverpool captain Virgil van Dijk is a major doubt for Saturday's Premier League game against Tottenham after missing the Carabao Cup win over Bournemouth with a knee injury. Manager Andoni Iraola said it will be \"difficult\" for Van Dijk to feature but that the defender is improving. Ryan Gravenberch remains out of training with a foot problem. ⚽",
-      "poll": {
-        "question": "Can Liverpool cope without Van Dijk against Tottenham?",
-        "options": [
-          "Yes, Gomez can step in",
-          "No, Spurs will exploit it"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797603162.2067816,
-      "expires_at": 1797689562.2067816
-    },
-    {
       "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
       "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
       "summary": "Liverpool manager Andoni Iraola has defended Alexander Isak's form and explained his midfield selection ahead of a congested run of fixtures. The Carabao Cup semi-final draw against Crystal Palace adds to Liverpool's January schedule, with the second leg coming days before a Premier League trip to Arsenal. ⚽",
@@ -2182,6 +2158,21 @@
       "status": "posted",
       "recorded_at": 1797689177.3226295,
       "expires_at": 1797775577.3226295
+    },
+    {
+      "key": "745835c255f133632636d2958fdb6bb8b4a31d441f85730d473e04af5dce9cc1",
+      "title": "Virgil van Dijk injury latest as Andoni Iraola issues update on Liverpool captain",
+      "summary": "Liverpool captain Virgil van Dijk is a major doubt for Saturday's Premier League game against Tottenham after missing the Carabao Cup win over Bournemouth with a knee injury. Andoni Iraola said it will be \"difficult\" for Van Dijk to feature, though he is improving. Ryan Gravenberch remains out, still feeling pain in his boots. ⚽",
+      "poll": {
+        "question": "Can Liverpool cope without Virgil van Dijk against Tottenham?",
+        "options": [
+          "Yes, Gomez can step up",
+          "No, Spurs will exploit it"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797689788.6993997,
+      "expires_at": 1797776188.6993997
     }
   ]
 }
