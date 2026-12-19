@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "775963955ee935538e3990b1305ddeea537002990d6a909c2222c29c15ac59b2",
-      "title": "Mauricio Pochettino reveals Marcus Rashford meeting after Man Utd star's 3am nightclub visit",
-      "summary": "Mauricio Pochettino has revealed he spoke with Marcus Rashford after the striker was filmed in a London nightclub at 3.30am following Manchester United's 2-1 defeat at Crystal Palace. Pochettino said he was happy with the conversation, and Rashford, who set up United's goal, is in contention to start against Arsenal on Sunday. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797590823.8057046,
-      "expires_at": 1797677223.8057046
-    },
-    {
       "key": "92bed7b6a164659ad1d6856a1c1f20551bd12ef0b78628fba66ee57bfd53ea9e",
       "title": "Just in: Maresca explains what could prompt Man City to sign players in January",
       "summary": "",
@@ -1967,6 +1958,15 @@
       "status": "posted",
       "recorded_at": 1797677087.2166488,
       "expires_at": 1797763487.2166488
+    },
+    {
+      "key": "bc9a76ad995af8c749f83ae19a1b8de7b7dad7c24e9e4337ae34f54634925245",
+      "title": "Official: Juventus confirm 23-man squad for Roma and make decision on Yildiz",
+      "summary": "Juventus have named a 23-man squad for Saturday's Serie A trip to Roma, with Kenan Yildiz left at home due to a fever. Yildiz had only just returned from a metatarsal injury as a late substitute against Monza. Khephren Thuram, Manuel Locatelli and Kamil Grabara remain out long-term, while Juan Cabal is expected back in 2027. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797677406.8328898,
+      "expires_at": 1797763806.8328898
     }
   ]
 }
