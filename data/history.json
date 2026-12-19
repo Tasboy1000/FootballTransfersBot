@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "cde3c144b4956794357f77db3a8def11f0be285004db96bd673f05cac459c395",
-      "title": "'Our owner's favourite is Mbappe!' Andrews hits back at Hull's Carvalho talk",
-      "summary": "Brentford beat Fulham 2-0 at Craven Cottage with early goals from Jaidon Anthony and Keane Lewis-Potter to move up to fourth in the Premier League. Manager Keith Andrews praised his side's first-half performance but played down talk of a top-four push, saying the club remains humble. ⚽",
-      "poll": {
-        "question": "Can Brentford finish in the Premier League top four this season?",
-        "options": [
-          "Yes, they're contenders",
-          "No, they'll fall away"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797620597.5445397,
-      "expires_at": 1797706997.5445397
-    },
-    {
       "key": "79ac56fbc55211f17669e02317db5aff557d67a04ed8dff6718c4145ac648ffc",
       "title": "West Brom vs Sheff Utd team news LIVE!",
       "summary": "",
@@ -2184,6 +2169,24 @@
       "status": "posted",
       "recorded_at": 1797706774.3069212,
       "expires_at": 1797793174.3069212
+    },
+    {
+      "key": "8ac4ee28233240a7df8ad0d5b86d3587d7dbca79a5b29c809459f7db84bda83b",
+      "title": "Enzo Maresca hits back at Gianluigi Donarumma comments after latest Man City blunder",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797707080.6912675,
+      "expires_at": 1797793480.6912675
+    },
+    {
+      "key": "e3a73b1e9d5dbb47043c71c1175bdde37a691ad7a0837cab0c76dea10becb93f",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "summary": "Gianluigi Donnarumma's late error gifted Hull City a goal in Manchester City's 2-1 win, with the goalkeeper now having made five errors leading to goals this season, more than any other Premier League player. Enzo Maresca defended Donnarumma after the match, saying the club must support him. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797707082.7642014,
+      "expires_at": 1797793482.7642014
     }
   ]
 }
