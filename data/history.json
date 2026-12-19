@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b0a07cc1091f9cbc707d33d181c349b1b62b787fd4d776a427a9bd42962cedfc",
-      "title": "Eustace wants openness and honesty around Derby takeover",
-      "summary": "Derby County head coach John Eustace says he wants openness and honesty around the club's latest takeover attempt. Saudi Arabian official Turki Alalshikh has revived his interest in buying the Championship side from owner David Clowes, having pulled out of a deal in August, and has targeted completing a purchase by 1 January. Eustace said the situation has not affected the team and that he has had no contact with the prospective buyers. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797610327.4519854,
-      "expires_at": 1797696727.4519854
-    },
-    {
       "key": "99dbdafb38ab03e627b46a300922008881c82dba2e785e668580e2713ada45f6",
       "title": "Football regulator opens investigation into Hull City",
       "summary": "",
@@ -2130,6 +2121,33 @@
       "status": "posted",
       "recorded_at": 1797696537.8370347,
       "expires_at": 1797782937.8370347
+    },
+    {
+      "key": "cabf5c3c3493ca108ee42daa73eba4ac21b2f561aae29271c531f9d25f9e6d5b",
+      "title": "Three reasons Man Utd can avoid the drop and three more that could end in relegation",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797696842.9067738,
+      "expires_at": 1797783242.9067738
+    },
+    {
+      "key": "39ed2fadf55f34a4d1e1d63a6dccb0bf97af6edbda229a43475936d1460b1ed5",
+      "title": "Yoane Wissa set for Premier League ban after celebration vs former team Brentford",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797696844.417681,
+      "expires_at": 1797783244.417681
+    },
+    {
+      "key": "fb226bbcf39723dcee177ba83d0608b8c86d3bfb9b36f884989ec51aaacffd5b",
+      "title": "Liverpool vs Tottenham team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797696845.3971071,
+      "expires_at": 1797783245.3971071
     }
   ]
 }
