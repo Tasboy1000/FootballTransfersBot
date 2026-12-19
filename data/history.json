@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9f0fdd45ba65c14f8d9fe75801a190dfdfe355cd5640594e60c7070c255292b4",
-      "title": "Bayern were in Liverpool this week as they continue to pursue Reds transfer raid",
-      "summary": "Bayern Munich representatives reportedly travelled to Liverpool on Thursday as the club continues its pursuit of Liverpool youngster Rio Ngumoha. Journalist Christian Falk says Bayern have been in talks with the 18-year-old's camp since the summer and were prepared to pay around €70m for him. Bayern have not confirmed the trip, and Ngumoha remains under contract at Anfield. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797587087.6262925,
-      "expires_at": 1797673487.6262925
-    },
-    {
       "key": "1bd776bc740eff3002ca38e336bd9c4647f77ec3707020e6768774799fa1b1bb",
       "title": "Erling Haaland has two Premier League milestones in sight this weekend",
       "summary": "Erling Haaland can match Alan Shearer's record as the fastest player to reach 150 Premier League goal involvements when Manchester City host Hull City on Saturday. The Norway striker has 149 goal involvements in 147 appearances and would reach the mark with a goal or assist. A goal against Hull would also give Haaland an eight-game scoring run, the longest of his Premier League career. ⚽",
@@ -1907,6 +1898,21 @@
       "status": "posted",
       "recorded_at": 1797673354.0532198,
       "expires_at": 1797759754.0532198
+    },
+    {
+      "key": "48dd59ff4e68ad5aea3ff6d492778e20b1131a2c77dd5adcffecdd5a55524113",
+      "title": "Fabrizio Romano: “Arsenal don’t want another Morgan Rogers” as Chelsea eye another transfer hijack",
+      "summary": "Fabrizio Romano says Arsenal are in contact over RB Leipzig winger Antonio Nusa, with the German club's asking price expected to exceed €100m after starting around €70m-€80m. Romano claims Arsenal want to avoid a repeat of the Morgan Rogers pursuit, when Chelsea hijacked the deal, and that other Premier League clubs plus PSG are also tracking Nusa. ⚽",
+      "poll": {
+        "question": "Should Arsenal pay over €100m for Antonio Nusa?",
+        "options": [
+          "Yes, sign him",
+          "No, too expensive"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797673664.3262937,
+      "expires_at": 1797760064.3262937
     }
   ]
 }
