@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "c594540093bee7dbe8569314b7d4f35f6f99f61bf240b0b9e290be420bd1b1b6",
-      "title": "“I’d be taking a look at” – Man United urged to sign a familiar name to improve attack",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797590204.4898467,
-      "expires_at": 1797676604.4898467
-    },
-    {
-      "key": "ebbed4c58d7b39894c83f1a568f67bcde512aee6a470bb2d290e86627b4997b5",
-      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-      "summary": "Tenerife dedicated their Copa del Rey win over FC Andorra to former striker Jesus de Miguel, who died aged 30 after suffering a serious injury in a league match against the same opponents 44 days earlier. The tie finished 1-1 after extra time, with Tenerife progressing on penalties. Players wore tribute shirts featuring De Miguel's silhouette, and fans chanted his name in the ninth minute. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797590206.6677055,
-      "expires_at": 1797676606.6677055
-    },
-    {
       "key": "15578a297bcd29d26c5ffac571fc607c5760df756aafbb8b9637de68fb888089",
       "title": "Mauricio Pochettino sends urgent transfer message to Manchester United board",
       "summary": "Mauricio Pochettino has told Manchester United's board he needs January signings who can make an immediate impact, saying the club cannot bring in players who will only perform in two years. United are in the relegation zone and face Arsenal away next. Pochettino added that United remain more attractive than most clubs despite their position. ⚽",
@@ -1967,6 +1949,24 @@
       "status": "duplicate",
       "recorded_at": 1797676466.590928,
       "expires_at": 1797762866.590928
+    },
+    {
+      "key": "6bfe72c2ec13d24d5232e82f96b35cf38195a86c7111c430b768f4fd89f0731c",
+      "title": "Bizarre stat: Arsenal might not get better chance of ending unwanted 56-year record vs Man United",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797676775.9089048,
+      "expires_at": 1797763175.9089048
+    },
+    {
+      "key": "ebbed4c58d7b39894c83f1a568f67bcde512aee6a470bb2d290e86627b4997b5",
+      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+      "summary": "Tenerife dedicated their Copa del Rey round of 32 win over FC Andorra to former striker Jesus de Miguel, who died aged 30 after suffering a serious injury in a league match against the same opponents 44 days earlier. The tie finished 1-1 after extra time and Tenerife advanced on penalties, with players wearing tribute shirts featuring De Miguel's silhouette. Coach Alvaro Cervera said the squad were determined to win for De Miguel and his family. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797676778.772695,
+      "expires_at": 1797763178.772695
     }
   ]
 }
