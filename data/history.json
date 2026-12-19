@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "99d989079390cc8406fd9004d6afbbec347adeb1085f274064d0b1a78831711b",
-      "title": "West Brom beat lacklustre Sheff Utd to go third",
-      "summary": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves after a 2-0 win over Sheffield United at the Hawthorns. Harry Whitwell headed the opener and Rabby Nzingoula added a second after the break as the Baggies went third ahead of the weekend fixtures. Sheffield United, unbeaten in six before the game, managed a first shot only in the 75th minute and stay eighth. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797632337.1580434,
-      "expires_at": 1797718737.1580434
-    },
-    {
       "key": "8952424d0070f070bad52916296d8ba9ae60a0015a87fa356fcdc47427813c15",
       "title": "Chivu: ‘Criticism is part of football, Lazio are the favourites right now’",
       "summary": "Inter coach Cristian Chivu says criticism is part of the job after his side's 5-1 win at Lecce ended a three-game winless run. Chivu admitted Inter risked letting Lecce back into the game at 3-1 but was pleased with the response, and praised Nicolo Barella's first career brace. He said Lazio remain the favourites for the Serie A title, with Inter five points behind them. ⚽",
@@ -2476,6 +2467,15 @@
       "status": "posted",
       "recorded_at": 1797718545.7158449,
       "expires_at": 1797804945.7158449
+    },
+    {
+      "key": "6f8854e901a9c5450c911fc2547360c76baad8c0d514306952e4798583a673b1",
+      "title": "Sportsound reaction to Saturday's Premiership action",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797718852.2623878,
+      "expires_at": 1797805252.2623878
     }
   ]
 }
