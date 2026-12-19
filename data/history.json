@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "46763c6f342e04e84783c0eff52510b65a9eefa3d7d406048f1baf84d5c19f44",
-      "title": "Studs Up acca odds boosts: Cundy and Scott-Douglas pick their Premier League accas",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797604389.4540036,
-      "expires_at": 1797690789.4540036
-    },
-    {
       "key": "393226f650f5ffdc3a5b6ef110f774fb4bfaf93d67c370650085590008b37bf9",
       "title": "“Talks ongoing” – Mikel Arteta issues positive update on important Arsenal deal",
       "summary": "Arsenal manager Mikel Arteta says contract talks with captain Martin Odegaard are ongoing and hopes a new deal can be agreed before the summer. Arteta said he is leaving negotiations to the club and sporting director Andrea Berta, adding that Arsenal are \"very happy\" with the midfielder. ⚽",
@@ -2164,6 +2155,15 @@
       "status": "posted",
       "recorded_at": 1797690095.1176293,
       "expires_at": 1797776495.1176293
+    },
+    {
+      "key": "e8fe80dab1148527e4ab6729e94d5683c6770fdb70456fa90379b105df0b9974",
+      "title": "Report: Ancelotti questioning future as Brazil national team head coach",
+      "summary": "Reports in Brazil claim Carlo Ancelotti is reassessing his future as Brazil head coach 18 months into the job, with O Globo citing disagreements with the CBF over results and the team's 2026 World Cup performance. Brazil were eliminated by Norway in the round of 16 and drew with Australia and lost to Japan in autumn friendlies. Ancelotti, under contract until 2030, would reportedly owe around €4.95m if he leaves. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797691012.8628907,
+      "expires_at": 1797777412.8628907
     }
   ]
 }
