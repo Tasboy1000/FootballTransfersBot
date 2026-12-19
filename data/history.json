@@ -2113,6 +2113,22 @@
       "status": "posted",
       "recorded_at": 1797686715.6819174,
       "expires_at": 1797773115.6819174
+    },
+    {
+      "key": "bdfc0fe1aaaeb37d216b6ac1f4878012c3cb9ec0478c78216d4e946c8b2f6237",
+      "title": "Tottenham star closing in on permanent transfer exit",
+      "summary": "Tottenham striker Richarlison is reportedly in advanced talks over a permanent January move to Trabzonspor. Everton had been interested in re-signing him on loan, but Spurs favour a sale. The 29-year-old Brazil international has fallen out of favour under Roberto De Zerbi. ⚽",
+      "poll": {
+        "question": "Where should Richarlison go next?",
+        "options": [
+          "Trabzonspor",
+          "Everton",
+          "Stay at Tottenham"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797687023.1376052,
+      "expires_at": 1797773423.1376052
     }
   ]
 }
