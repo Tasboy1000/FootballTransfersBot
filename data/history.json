@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "92bed7b6a164659ad1d6856a1c1f20551bd12ef0b78628fba66ee57bfd53ea9e",
-      "title": "Just in: Maresca explains what could prompt Man City to sign players in January",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797591130.804534,
-      "expires_at": 1797677530.804534
-    },
-    {
-      "key": "bc6d0756488bf4862ed12c3d93b930baf98eaba5c9931fc750470f1763a0a715",
-      "title": "Small businesses set for boost thanks to festive football fixtures",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797591131.8426542,
-      "expires_at": 1797677531.8426542
-    },
-    {
-      "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
-      "title": "Ipswich latest: Pope, Penders, Ramsdale on January shortlist",
-      "summary": "Ipswich Town manager Gary O'Neil says his side must defend far better after conceding three times in the opening nine minutes of their 3-0 defeat to Newcastle. The loss extended Ipswich's winless run to nine games and left them in the Premier League relegation zone on goal difference. O'Neil insisted he is not thinking about his future and said the players are giving everything. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797591135.458738,
-      "expires_at": 1797677535.458738
-    },
-    {
       "key": "6c0339bbe594885aef387a2aba1b32f6f3975792c729f3a19647cd35ca8d4693",
       "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
       "summary": "",
@@ -1967,6 +1940,15 @@
       "status": "posted",
       "recorded_at": 1797677406.8328898,
       "expires_at": 1797763806.8328898
+    },
+    {
+      "key": "775963955ee935538e3990b1305ddeea537002990d6a909c2222c29c15ac59b2",
+      "title": "Mauricio Pochettino reveals Marcus Rashford meeting after Man Utd star's 3am nightclub visit",
+      "summary": "Mauricio Pochettino has revealed he held a private meeting with Marcus Rashford after the striker was filmed at a London nightclub at 3.30am following Manchester United's 2-1 defeat at Crystal Palace. Pochettino said Rashford came to his office on Tuesday and that he was happy with the conversation, stressing the need for discipline and changed habits. Rashford, back from a hip injury, is in contention to start against Arsenal on Sunday. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797677714.9226062,
+      "expires_at": 1797764114.9226062
     }
   ]
 }
