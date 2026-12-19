@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "dda044affabdad41756d50df45b9f8b0ba63f42c2b1d8af401de2d7eb70782ec",
-      "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
-      "summary": "Rotherham United will spend Christmas Day bottom of the Football League unless they win at Port Vale on Saturday. The Millers have won just three of 18 league games under Alex Bruce and are in danger of dropping out of the EFL for the first time in 101 years. Fans have criticised the board, with growing calls for owner Tony Stewart to sell the club. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797583058.9813929,
-      "expires_at": 1797669458.9813929
-    },
-    {
       "key": "c3bf8b90dc5c85a034d9881eb140e8dec03e6289b8226cf28aa539c16abae75b",
       "title": "Today’s Papers – Lazio and Inter for the Scudetto, Napoli’s endless crisis",
       "summary": "Italian newspapers focus on the Serie A title race, with Lazio and Inter set to face Frosinone and Lecce respectively before Tuesday's Supercoppa. Napoli are in a training retreat ahead of a decisive trip to Atalanta, while Roma and Juventus meet amid a transfer duel for Manchester City full-back Rayan Ait-Nouri. ⚽",
@@ -1743,6 +1734,15 @@
       "status": "non_news",
       "recorded_at": 1797669002.0894456,
       "expires_at": 1797755402.0894456
+    },
+    {
+      "key": "ec471db565b5714885d80c722896d311788f7e4e14db008cb58d44d87cb4db6a",
+      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797669623.3541527,
+      "expires_at": 1797756023.3541527
     }
   ]
 }
