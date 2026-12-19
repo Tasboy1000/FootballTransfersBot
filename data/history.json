@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "017a7ccb1808f1fc1bcc6d48c6340dd95f0b8326b51ed03f7557aac009c69285",
-      "title": "Everton join race for 13-goal attacking sensation attracting interest across Europe",
-      "summary": "Everton are reportedly interested in signing 18-year-old Norwegian striker Marcus Reed from Aalesunds FK. Borussia Dortmund are preparing an offer, with Benfica and Brighton also linked. Reed scored 11 goals and provided two assists in 17 Eliteserien appearances last season, and Aalesunds are said to want around €10m. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797615632.1179442,
-      "expires_at": 1797702032.1179442
-    },
-    {
       "key": "2e801728ceb67f0063691ce07ceed79e1fdaac0101a7d3aef75a69c653beac32",
       "title": "Montrose 'extremely disappointed' at 10-match Lyons ban",
       "summary": "Montrose have expressed \"extreme disappointment\" after winger Blair Lyons was banned for 10 matches for alleged use of offensive, abusive and insulting language. Lyons was sent off in the Scottish League 1 defeat by East Fife on 8 November and strongly denies the charge. The club says the mandatory minimum sanction will keep him sidelined until mid-March. ⚽",
@@ -2125,6 +2116,22 @@
       "status": "posted",
       "recorded_at": 1797701813.3982,
       "expires_at": 1797788213.3982
+    },
+    {
+      "key": "81b28a088a904c2a2f803fbb7933906c567743523ad138d7a310f4cd37deb312",
+      "title": "Improving Newcastle are Premier League's best away team",
+      "summary": "Newcastle's 4-1 win at Brentford was their fifth away victory of the season, taking them to 16 points on the road, the most in the Premier League. Harvey Barnes scored twice after Brentford goalkeeper Caoimhin Kelleher was sent off early. The result leaves Newcastle level on 25 points with Brentford. ⚽",
+      "poll": {
+        "question": "Can Newcastle finish in the top four this season?",
+        "options": [
+          "Yes, they're contenders",
+          "No, too inconsistent",
+          "Only if they strengthen in January"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797702121.2697823,
+      "expires_at": 1797788521.2697823
     }
   ]
 }
