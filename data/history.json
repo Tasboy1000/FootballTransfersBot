@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "6dfdc72471a4ce0309936fd4b7dff92b49e606b147757bc255f983dd47a9cb25",
-      "title": "Tottenham eye attacking upgrade with move for £200k-a-wk star with £30m release clause",
-      "summary": "Tottenham have reportedly been offered the chance to sign Besiktas striker Dusan Vlahovic in January, with a release clause of around £30m in his contract. The 26-year-old has scored 14 goals in 13 Turkish Super Lig appearances this season, though his wages of close to £200,000 per week could complicate a deal. No agreement has been reported. ⚽",
-      "poll": {
-        "question": "Should Tottenham sign Dusan Vlahovic in January?",
-        "options": [
-          "Yes, he's a proven goalscorer",
-          "No, wages are too high"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797608739.4521303,
-      "expires_at": 1797695139.4521303
-    },
-    {
       "key": "a70289befa3492ffadc63a5222d5525ca01b4417cc73f1c27902e0df1e48f0cd",
       "title": "Endrick transfer claims echo what Higuain, Ronaldo and Kaka said before Serie A moves",
       "summary": "",
@@ -2129,6 +2114,22 @@
       "status": "non_news",
       "recorded_at": 1797695001.237545,
       "expires_at": 1797781401.237545
+    },
+    {
+      "key": "478b75cb1a544321d0ffc0507e8ed6003a91efb1a3fecf85fe5840b9831db175",
+      "title": "Serie A official line-ups: Milan vs. Como",
+      "summary": "Milan host Como at San Siro in a Serie A clash with only two points separating the sides in the race for the top four. Ruben Amorim starts Christian Pulisic, Alphadjo Cisse and Goncalo Ramos in an attack-heavy line-up, while Como field Nico Paz, Maxence Caqueret and Tasos Douvikas. Milan are without Adrien Rabiot, Matteo Gabbia, Pervis Estupinan, Samuel Chukwueze and Alexis Saelemaekers. ⚽",
+      "poll": {
+        "question": "Who will win Milan vs Como?",
+        "options": [
+          "Milan",
+          "Como",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797695310.8790686,
+      "expires_at": 1797781710.8790686
     }
   ]
 }
