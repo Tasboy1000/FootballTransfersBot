@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "393226f650f5ffdc3a5b6ef110f774fb4bfaf93d67c370650085590008b37bf9",
-      "title": "“Talks ongoing” – Mikel Arteta issues positive update on important Arsenal deal",
-      "summary": "Arsenal manager Mikel Arteta says contract talks with captain Martin Odegaard are ongoing and hopes a new deal can be agreed before the summer. Arteta said he is leaving negotiations to the club and sporting director Andrea Berta, adding that Arsenal are \"very happy\" with the midfielder. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797604699.2383354,
-      "expires_at": 1797691099.2383354
-    },
-    {
       "key": "06ed6616b5bc0f698a3f3457e269d092188179e190c091b2e525dc7af46ae3b0",
       "title": "Where to watch Arsenal vs Manchester United plus kick-off time and team news",
       "summary": "",
@@ -2164,6 +2155,24 @@
       "status": "posted",
       "recorded_at": 1797691012.8628907,
       "expires_at": 1797777412.8628907
+    },
+    {
+      "key": "0534297c9d9ac4894debe2261d47c521e91614e0a73d87b5a7da6e5c977d1c58",
+      "title": "Who has been the Premier League's best manager so far in a season of surprises?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797691317.8324728,
+      "expires_at": 1797777717.8324728
+    },
+    {
+      "key": "2670db2ecb87fd6549a125285681764bfd2227d6a1c58eb563c57021e33f8a44",
+      "title": "Mavropanos scores again as West Ham win at Birmingham",
+      "summary": "West Ham won 2-0 at Birmingham in the Championship, with Konstantinos Mavropanos heading his eighth league goal of the season and Josh Ajala scoring on his full league debut. The result gave Scott Parker's side a first away win in five trips and a second straight victory, while Birmingham have now gone three home games without a win. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797691320.3801854,
+      "expires_at": 1797777720.3801854
     }
   ]
 }
