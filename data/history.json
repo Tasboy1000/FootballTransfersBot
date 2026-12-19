@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "482e062e4c9e49126312f3bf36fec8e91dae0801e964bd2e39c1b6beccd65e8b",
-      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797600692.6189594,
-      "expires_at": 1797687092.6189594
-    },
-    {
       "key": "0be358bdcdd0afa18c93fbf6ee90616b593881defbe7f82e080e3d97e36faad1",
       "title": "Three Manchester United stars uncertain to be fit to play vs Arsenal this weekend",
       "summary": "",
@@ -2129,6 +2120,24 @@
       "status": "posted",
       "recorded_at": 1797687023.1376052,
       "expires_at": 1797773423.1376052
+    },
+    {
+      "key": "feac1eed85275a473dbd0eb759809a2f8ed3260917132f46fe15ae691d759bc0",
+      "title": "Man City vs Hull City LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797687327.9166374,
+      "expires_at": 1797773727.9166374
+    },
+    {
+      "key": "83983ee3f62195214ce33a2644863e52468ed34df0b1ece3f0864bb48714082e",
+      "title": "Bournemouth vs Coventry team news LIVE!",
+      "summary": "Coventry striker Taiwo Awoniyi has been ruled out until February with tendon damage in the ankle injury he suffered in mid-November, manager Frank Lampard confirmed. Haji Wright has rejoined full training after a pre-season thigh problem and is being integrated gradually, though Lampard said he is not yet ready for squads. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797687330.0909705,
+      "expires_at": 1797773730.0909705
     }
   ]
 }
