@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "907098f9331be015a5315c4120f9641bb6f3b61432e69e600649e55dba216bc9",
-      "title": "'Irritated & angry' - Frank rants about Palace's schedule",
-      "summary": "Crystal Palace manager Thomas Frank has criticised the club's fixture schedule, saying Palace will play 14 matches in 45 days between 27 December and 9 February, two days fewer rest than Manchester City and Liverpool over the same period. Frank called the situation \"an absolute disaster\" for player welfare and urged the Premier League to help by moving fixtures against Coventry and Brentford. Palace reached the Carabao Cup semi-finals by beating Sunderland and will face Liverpool over two legs. ⚽",
-      "poll": {
-        "question": "Should Carabao Cup semi-finals be one-legged ties?",
-        "options": [
-          "Yes, one leg",
-          "No, keep two legs"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797611572.2442524,
-      "expires_at": 1797697972.2442524
-    },
-    {
       "key": "372a3c9c9d8faaebfee9abfe9773db660376dddd8dbb7c11e40d7d6413de57b8",
       "title": "Fabregas highlights Milan’s ‘different’ approach under Amorim and Lazio-Leicester similarity",
       "summary": "Como coach Cesc Fabregas says Milan are improving under Ruben Amorim and have a different approach from last season, praising their physicality and talent ahead of Saturday's Serie A meeting at San Siro. Fabregas also called Lazio genuine title contenders, comparing their run to Leicester's Premier League title season. ⚽",
@@ -2172,6 +2157,15 @@
       "status": "non_news",
       "recorded_at": 1797697767.1915689,
       "expires_at": 1797784167.1915689
+    },
+    {
+      "key": "58b1cf68cc713d47627b68bcefa64d7f63b3a0d67cb6e8c66560812f9b75bd09",
+      "title": "Fabregas explains Como ‘concern and opportunity for change’ against Milan",
+      "summary": "Cesc Fabregas says Como face both a concern and an opportunity to change as they prepare to face Milan at San Siro. He praised Milan's talent, youth and organisation, and confirmed Assane Diao will play on the right after returning to training. Como are two points behind Milan and have not beaten them since January 1985. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797698076.5553784,
+      "expires_at": 1797784476.5553784
     }
   ]
 }
