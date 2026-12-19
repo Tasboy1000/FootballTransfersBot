@@ -1815,6 +1815,22 @@
       "status": "posted",
       "recorded_at": 1797656904.8596096,
       "expires_at": 1797743304.8596096
+    },
+    {
+      "key": "23bc73d0bfaea157af2b4922d64c40cb2df129513008bc9196a0610682695dcd",
+      "title": "Man United have got 5 transfer green lights for January targets worth £159million",
+      "summary": "Manchester United are reportedly tracking several January targets, including Al-Nassr defender Mohamed Simakan, valued at around £45m, and Tottenham striker Richarlison, who could be available for about £20m. Espanyol's Fernandez has a £29m release clause, while Monaco's Folarin Balogun and Crystal Palace's Jean-Philippe Mateta are also linked. United sit 19th in the Premier League under Mauricio Pochettino. ⚽",
+      "poll": {
+        "question": "Which position should Manchester United prioritise in January?",
+        "options": [
+          "Centre-back",
+          "Striker",
+          "Both equally"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797657214.3025079,
+      "expires_at": 1797743614.3025079
     }
   ]
 }
