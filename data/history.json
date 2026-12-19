@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "29869415a84b9047e97e1728a0ef6c286186cf5649e4dfacd33ae1cb0848bd71",
-      "title": "Arsenal to face PSG in Champions League play-off",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797598845.366296,
-      "expires_at": 1797685245.366296
-    },
-    {
-      "key": "bec4817c013ff866f894842dddcaabfb79aee53e14759b50150863ef4648fd42",
-      "title": "Gary Neville names three Man Utd players who would get into Arsenal's starting XI",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797598846.3545487,
-      "expires_at": 1797685246.3545487
-    },
-    {
-      "key": "b931799fd2161221e3e20a74846ae82e23dd515b7fb668264077ec7883ee9045",
-      "title": "Man City auditors admit £90m error in their own accounts after investigation opened",
-      "summary": "BDO, the auditor under investigation by the Financial Reporting Council over its work on Manchester City's accounts, has admitted a £90m error in its own annual accounts. The firm said the mistake was a presentation error in a note to the accounts. The FRC is examining BDO's audits of City between May 2010 and June 2018, while City's appeal against the Premier League verdict is being heard. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797598848.7714806,
-      "expires_at": 1797685248.7714806
-    },
-    {
       "key": "15a0d70e507b3ab3b8cd136642683f5eea50dfa10e349af447f948f6a858eb8f",
       "title": "FA executives handed pay increases as organisation notes risks of Man City case",
       "summary": "The FA's annual report shows chief executive Mark Bullingham's total pay rose eight per cent to £958,000 for the year ending July 31, while chair Debbie Hewitt was paid £265,000. The report flagged the Manchester City financial misconduct appeal as a principal risk, warning it could have significant financial, reputational and operational implications for the FA and the wider game. ⚽",
@@ -2073,6 +2046,30 @@
       "status": "duplicate",
       "recorded_at": 1797684868.783653,
       "expires_at": 1797771268.783653
+    },
+    {
+      "key": "267651083ad651b180aaa187c2a57aedcb188e09200225cc65fb5aebd9680f68",
+      "title": "Serie A Liveblog: Roma-Juventus, Milan-Como, Sassuolo-Parma",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797685481.1980963,
+      "expires_at": 1797771881.1980963
+    },
+    {
+      "key": "686f6b97dc5e0640e43c64a2eefebf2c875d87b883aadee7a0fb1e51e11814ed",
+      "title": "Shock as Arsenal working on bid to bring former star back on loan",
+      "summary": "Arsenal are reportedly working on a loan move for Bayern Munich winger Serge Gnabry to add attacking cover for the second half of the season. Gnabry, who came through at Arsenal before joining Bayern, is seen as a short-term option with other targets such as Antonio Nusa considered too expensive. No agreement has been reported. ⚽",
+      "poll": {
+        "question": "Would Serge Gnabry be a good loan signing for Arsenal?",
+        "options": [
+          "Yes, useful cover",
+          "No, past his best"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797685484.167414,
+      "expires_at": 1797771884.167414
     }
   ]
 }
