@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2222b2a19a069865d4aa01ade9b0e69974bb0ab6780b22da131afff632c27850",
-      "title": "Curtis' new Rangers deal 'means everything'",
-      "summary": "Rangers winger Findlay Curtis has signed a new contract keeping him at Ibrox until the summer of 2029, with the club holding an option for a further year. The 20-year-old, who has been with Rangers since the age of six, said committing his future to the club \"means everything\". Manager Derek McInnes praised Curtis's appetite to learn and said he is a good example of the academy pathway. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797614073.3960056,
-      "expires_at": 1797700473.3960056
-    },
-    {
       "key": "f8f563d48213e480920ec00df56ee6afa283c89a70ffb225095a9dbeda1ffffb",
       "title": "USMNT close in on Mauricio Pochettino replacement who rejected other international role for job",
       "summary": "US Soccer is close to appointing Roberto Martinez as the new United States head coach, with board approval expected to follow. Martinez, who left Portugal after the 2026 World Cup, reportedly turned down an approach from Qatar to take the role. He would replace Mauricio Pochettino, who joined Manchester United in November. ⚽",
@@ -2097,6 +2088,15 @@
       "status": "posted",
       "recorded_at": 1797700255.1270652,
       "expires_at": 1797786655.1270652
+    },
+    {
+      "key": "bab1455f110ee6a63283cae70136ed85a0f16b32f395926fdd9aade7c77ef35e",
+      "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
+      "summary": "Tatsuhiro Sakamoto's late header earned Coventry City a 1-1 draw at Bournemouth, a first away point of the Premier League season for Frank Lampard's side. Antonio Silva had given Bournemouth the lead just before half-time. Coventry move up to 14th, four points above the relegation zone, while Bournemouth's winless run extends to five matches. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797700563.751827,
+      "expires_at": 1797786963.751827
     }
   ]
 }
