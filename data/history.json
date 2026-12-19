@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3224d501d064d6f76949492508cbb98ab910caf898fc9a096a39a152a66e7784",
-      "title": "Man United news LIVE: Mauricio Pochettino cancels deal as Sir Jim Ratcliffe selects replacement",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797580577.4981735,
-      "expires_at": 1797666977.4981735
-    },
-    {
       "key": "a80ebf0c2949ea9d6c676818e746af701facd5c73f5628ed37f488727af4f750",
       "title": "Fergie, freedom and a Flower of Evil - Cantona on his new documentary",
       "summary": "",
@@ -1794,6 +1785,15 @@
       "status": "posted",
       "recorded_at": 1797666818.0337996,
       "expires_at": 1797753218.0337996
+    },
+    {
+      "key": "3224d501d064d6f76949492508cbb98ab910caf898fc9a096a39a152a66e7784",
+      "title": "Man United news LIVE: Mauricio Pochettino cancels deal as Sir Jim Ratcliffe selects replacement",
+      "summary": "Mikel Arteta says Arsenal are prepared for a \"dangerous\" Manchester United side ahead of Sunday's Premier League meeting at the Emirates. Arteta praised Mauricio Pochettino's work ethic and coaching quality, adding that Arsenal have focused on improving as a team during the week. He also referenced last year's meeting at the Emirates as a warning of what United can do. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797667127.0278654,
+      "expires_at": 1797753527.0278654
     }
   ]
 }
