@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "3d3f55b8b9d9b72e4168c2bbb268fed26cfdf8cb7465258cbd97f2eb9726f20a",
-      "title": "Arsenal make breakthrough in pursuit of £84m-rated Chelsea, Liverpool and Tottenham target",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797609667.9946094,
-      "expires_at": 1797696067.9946094
-    },
-    {
-      "key": "10bac8f815ebe7f91ea21bdbace14e9f832a8bdc3fbe1c7f96a190c1c006d743",
-      "title": "Andoni Iraola swerves one question as he reveals Liverpool's January transfer strategy",
-      "summary": "Liverpool head coach Andoni Iraola says the club is working on its plans for the January transfer window and will be ready for what he called a tricky market. Iraola declined to discuss Monaco midfielder Lamine Camara, who has been linked with Liverpool and Chelsea, and said the club must be alert in every position. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797609671.6304517,
-      "expires_at": 1797696071.6304517
-    },
-    {
       "key": "db8f695dc6bc4a9b1998432287f470bb152f689b751fa9ca684c3d8bf10f61b2",
       "title": "Hull City under investigation by Independent Football Regulator following potential rule infringement",
       "summary": "The Independent Football Regulator has opened an investigation into Hull City over a potential infringement of the Football Governance Act 2025. The IFR said the probe relates to rules requiring clubs to notify and seek approval before using an interest in their home ground as security for a loan. Hull, sixth in the Premier League, will have the chance to respond if issued a warning notice. ⚽",
@@ -2139,6 +2121,15 @@
       "status": "non_news",
       "recorded_at": 1797695615.6415398,
       "expires_at": 1797782015.6415398
+    },
+    {
+      "key": "f5aadbc0826016513199aed8efa8cac4c59ec3d403235d5592cc2df0a38be1c3",
+      "title": "Serie A | Sassuolo 4-1 Parma: Late surge decides relegation battle",
+      "summary": "Sassuolo beat Parma 4-1 in a Serie A relegation battle, scoring three times in the closing minutes after Sebastiano Esposito's 68th-minute penalty had cancelled out Emanuele Valeri's opener. Kristian Thorstvedt put Sassuolo ahead in the 89th minute, Valeri scored an own goal, and Benja Dominguez added a fourth in stoppage time. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797696230.773739,
+      "expires_at": 1797782630.773739
     }
   ]
 }
