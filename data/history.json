@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b3b14ec99be4afecea187c474c53aee7cb54c399d09f456e497f69dbb328530a",
-      "title": "Swindon leave 'mediocre' training ground",
-      "summary": "New Swindon Town boss Andy Woodman has moved the squad's training sessions to the County Ground, describing the club's Beversbrook training ground as sub-standard. Woodman, appointed less than two weeks ago, said he will not accept mediocrity and wants to create a no-excuse culture. Swindon lost 2-0 at Fleetwood in his first game in charge. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797593297.972417,
-      "expires_at": 1797679697.972417
-    },
-    {
       "key": "039cde99c6ff2e2a02d2a8eead0f8db8c42b009d053a78dc60f1e08657e5309f",
       "title": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
       "summary": "",
@@ -1955,6 +1946,15 @@
       "status": "posted",
       "recorded_at": 1797679596.9471476,
       "expires_at": 1797765996.9471476
+    },
+    {
+      "key": "b309d926b31cb49c8032a4018f9f1597dca1edd566ed38283dc184cab7efeae9",
+      "title": "“In certain moments…” – Arsenal boss Arteta discusses Man United relegation prospects",
+      "summary": "Mikel Arteta says Manchester United have been unlucky this season and should have taken more from recent games, playing down talk of relegation ahead of Sunday's Premier League meeting at the Emirates. Arteta said he has huge respect for United, Mauricio Pochettino and the club, but warned his players that United remain dangerous, citing last year's game at Arsenal as a warning. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797679905.7831337,
+      "expires_at": 1797766305.7831337
     }
   ]
 }
