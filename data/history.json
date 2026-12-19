@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "894ba04c68de7be53761a5c4cf22ed650b52f983a36db73ce986f84f05550b44",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797575616.0651147,
-      "expires_at": 1797662016.0651147
-    },
-    {
-      "key": "048fd8e409c20fb36cd06a002e6d4915bc2d02a09ef6c17c1eb12f6c6bf4e82f",
-      "title": "Man United consider Spurs-linked executive for vacant sporting director role",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797575619.2472434,
-      "expires_at": 1797662019.2472434
-    },
-    {
       "key": "63dbccbbadf58f915425d2deed8f833938780f581082162689d1566b2bedc032",
       "title": "Chelsea make stance on a new striker clear ahead of January transfer window",
       "summary": "",
@@ -1838,6 +1820,15 @@
       "status": "non_news",
       "recorded_at": 1797661876.427327,
       "expires_at": 1797748276.427327
+    },
+    {
+      "key": "3b9472928d61ed119f7def41bd8424d2b09e70c815743c9c32aea992118d7698",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797662184.9074588,
+      "expires_at": 1797748584.9074588
     }
   ]
 }
