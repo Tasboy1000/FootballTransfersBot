@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "7f10ff861c31783768f186752d01e54a40c1912c5fbd14a90a208e7b657b2d5c",
-      "title": "Serie A | Frosinone 2-6 Lazio: Gattuso bulldozes Alvini in Friday night thriller",
-      "summary": "Lazio extended their unbeaten start to the Serie A season to 16 games with a 6-2 win at Frosinone. Fisayo Dele-Bashiru, Gustav Isaksen, Nicolò Rovella (twice), Mattia Zaccagni and Davide Frattesi scored for the leaders, with Antonio Raimondo and Romano Schmid replying for Frosinone. ⚽",
-      "poll": {
-        "question": "Can Lazio go the entire Serie A season unbeaten?",
-        "options": [
-          "Yes, they'll do it",
-          "No, they'll lose eventually"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797621841.6009173,
-      "expires_at": 1797708241.6009173
-    },
-    {
       "key": "8bbe4bfc0f656c6fac4ce829942f44454eb9cd3e56b125aac933cb1e07a07de3",
       "title": "Robbie Keane beaten to New York City job by former EFL boss in surprise appointment",
       "summary": "New York City FC have appointed Lee Johnson as their new head coach. Johnson, currently at City Football Group club Lommel SK, will stay for two more games before joining NYCFC during the Belgian winter break. He replaces Pascal Jansen, who was sacked after NYCFC failed to reach the MLS postseason, with Robbie Keane having missed out on the role. ⚽",
@@ -2205,6 +2190,15 @@
       "status": "posted",
       "recorded_at": 1797708008.7574308,
       "expires_at": 1797794408.7574308
+    },
+    {
+      "key": "399358bae4a73b8d1f291426bf5105f16c8e90bbcafc6f40e20f0026b238ce5d",
+      "title": "Gritti: ‘Roma need to focus on winning, Dybala assist as good as a goal’",
+      "summary": "Roma assistant manager Tullio Gritti says the side must return to winning ways against Juventus after back-to-back Serie A defeats. Gritti, standing in for the suspended Gian Piero Gasperini, said he is not worried by Paulo Dybala's goal drought, adding that an assist is just as good as a goal. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797708317.2427385,
+      "expires_at": 1797794717.2427385
     }
   ]
 }
