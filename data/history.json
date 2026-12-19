@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "99dbdafb38ab03e627b46a300922008881c82dba2e785e668580e2713ada45f6",
-      "title": "Football regulator opens investigation into Hull City",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797610635.876635,
-      "expires_at": 1797697035.876635
-    },
-    {
-      "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
-      "title": "Hull latest: Football regulator investigating club",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797610637.8566148,
-      "expires_at": 1797697037.8566148
-    },
-    {
       "key": "907098f9331be015a5315c4120f9641bb6f3b61432e69e600649e55dba216bc9",
       "title": "'Irritated & angry' - Frank rants about Palace's schedule",
       "summary": "Crystal Palace manager Thomas Frank has criticised the club's fixture schedule, saying Palace will play 14 matches in 45 days between 27 December and 9 February, two days fewer rest than Manchester City and Liverpool over the same period. Frank called the situation \"an absolute disaster\" for player welfare and urged the Premier League to help by moving fixtures against Coventry and Brentford. Palace reached the Carabao Cup semi-finals by beating Sunderland and will face Liverpool over two legs. ⚽",
@@ -2148,6 +2130,24 @@
       "status": "non_news",
       "recorded_at": 1797696845.3971071,
       "expires_at": 1797783245.3971071
+    },
+    {
+      "key": "a35e0dc4f7b4a468243abef66566f08df81250772226207781944f2a92b264da",
+      "title": "Mauricio Pochettino quietly axes forgotten Man Utd star ahead of January transfer window",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797697152.4821582,
+      "expires_at": 1797783552.4821582
+    },
+    {
+      "key": "51fbf28d6b8aa7e7b6a3ea961171435d0a98f887e8d81b7466b95858d17e6727",
+      "title": "Richarlison transfer back on as long-term admirers reignite interest in Tottenham striker",
+      "summary": "Trabzonspor have reignited their interest in signing Richarlison from Tottenham, having failed to complete a deal in the summer despite agreeing terms. The Brazilian forward has been omitted from Spurs' Premier League squad and has played just 68 minutes of senior football since August. Crystal Palace, Sunderland and Manchester United have also been linked with a January move. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797697155.095914,
+      "expires_at": 1797783555.095914
     }
   ]
 }
