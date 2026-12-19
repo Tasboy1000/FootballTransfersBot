@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0a9ab4bd2ccf018f925aed38b8f941d204c607e34fc35b9a5af1caf1dacfc738",
-      "title": "Every Glazer's stance on selling and Man United rule that puts Sir Jim Ratcliffe at risk",
-      "summary": "A report claims four of the six Glazer siblings would be open to selling Manchester United, while co-chairmen Avram and Joel are less inclined. The family's Class B shares carry 67.9 per cent of voting power, and under the club's governance structure the Glazers could revoke Ineos's control of football operations. Sir Jim Ratcliffe's 28.9 per cent stake could also be subject to a drag-along right in the event of a full sale. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797605625.347695,
-      "expires_at": 1797692025.347695
-    },
-    {
       "key": "80110694ab29328a414a275ba87961a77d21270d2179f7001d862306c045826b",
       "title": "11 players could miss Liverpool vs Tottenham as Andoni Iraola issues major update",
       "summary": "Liverpool captain Virgil van Dijk is a major doubt for Saturday's Premier League game against Tottenham after missing the last two matches with a knee injury, with Andoni Iraola saying it will be \"difficult\" for him to feature. Ryan Gravenberch is training alone with a foot problem, while Conor Bradley, Hugo Ekitike and Giovanni Leoni are long-term absentees. Tottenham are without Tosin Adarabioyo, Mykhaylo Mudryk, Savio, Wilson Odobert and Xavi Simons, though Sandro Tonali and Jan Paul van Hecke are expected to return. ⚽",
@@ -2130,6 +2121,15 @@
       "status": "posted",
       "recorded_at": 1797691320.3801854,
       "expires_at": 1797777720.3801854
+    },
+    {
+      "key": "fb792a34c537e36f545fd9d2ffbf51f722818728c2b45ce5fe618ef2362dc87f",
+      "title": "Yoane Wissa hit with ban for over-celebrating goal which didn’t even count",
+      "summary": "Newcastle striker Yoane Wissa was shown a yellow card for removing his shirt to celebrate a goal against former club Brentford, only for VAR to rule the effort offside. The booking was his fifth of the season, so Wissa is suspended for Newcastle's Boxing Day match against Manchester City. Newcastle won 4-1 at the Gtech Community Stadium. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797692240.0879142,
+      "expires_at": 1797778640.0879142
     }
   ]
 }
