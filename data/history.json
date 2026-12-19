@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "f8f563d48213e480920ec00df56ee6afa283c89a70ffb225095a9dbeda1ffffb",
-      "title": "USMNT close in on Mauricio Pochettino replacement who rejected other international role for job",
-      "summary": "US Soccer is close to appointing Roberto Martinez as the new United States head coach, with board approval expected to follow. Martinez, who left Portugal after the 2026 World Cup, reportedly turned down an approach from Qatar to take the role. He would replace Mauricio Pochettino, who joined Manchester United in November. ⚽",
-      "poll": {
-        "question": "Is Roberto Martinez the right choice for the USMNT?",
-        "options": [
-          "Yes, strong appointment",
-          "No, better options available",
-          "Too early to say"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797614384.9386005,
-      "expires_at": 1797700784.9386005
-    },
-    {
       "key": "4595742370480f627cb712d774860cab09a632d8f043fac7753bd7a3d90a74bb",
       "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
       "summary": "Liverpool midfielder Trey Nyoni has signed a new long-term contract running until 2032 after establishing himself in the first team this season. The 19-year-old scored his first Anfield goal in Wednesday's 4-2 Carabao Cup win over Bournemouth and has already played over 1,000 minutes this campaign. ⚽",
@@ -2097,6 +2081,15 @@
       "status": "posted",
       "recorded_at": 1797700563.751827,
       "expires_at": 1797786963.751827
+    },
+    {
+      "key": "2841ae93e8c0ffb7ec244c2960520470fa577ddc6768d278347c8a19cc08013f",
+      "title": "Gianluigi Donnarumma howler stuns Enzo Maresca back into Man City reality",
+      "summary": "Manchester City beat Hull City 2-1 in the Premier League, with Erling Haaland scoring twice. Gianluigi Donnarumma's late error gifted Hull a goal and made for a tense finish at the Etihad. City next travel to Newcastle on Boxing Day. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797700871.302974,
+      "expires_at": 1797787271.302974
     }
   ]
 }
