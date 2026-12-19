@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8baa8c20ccb0753e46f880c2678287ed78f088263ed22fdcd6de873ac33422cc",
-      "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797627114.3840122,
-      "expires_at": 1797713514.3840122
-    },
-    {
       "key": "9b2ea41450b8a085cb27751c3a12d01a48bfdc7b2c08c5ca348aff0acfefca72",
       "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
       "summary": "Federico Chiesa wants to seal a loan move away from Liverpool in January, with Lazio, Roma and Como interested. Real Madrid hope to confirm the signing of 16-year-old JJ Gabriel from Manchester United next week. Bayern Munich, AC Milan and Galatasaray are among the clubs interested in Bruno Fernandes as he considers his Manchester United future. ⚽",
@@ -2412,6 +2403,15 @@
       "status": "posted",
       "recorded_at": 1797713259.8909945,
       "expires_at": 1797799659.8909945
+    },
+    {
+      "key": "5832a73838b0a3237e651898125450b127ffcb9262c854c97bfbf5200ee3a762",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "summary": "Arsenal, Manchester United, Tottenham and Everton have reportedly held internal discussions over a move for Al-Hilal striker Ollie Watkins. Manchester United are also assessing left-back options including Alejandro Balde, Renato Veiga and Antonee Robinson, while Real Madrid and Bayern Munich are monitoring Liverpool's Dominik Szoboszlai. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797713567.7993965,
+      "expires_at": 1797799967.7993965
     }
   ]
 }
