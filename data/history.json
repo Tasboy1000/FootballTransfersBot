@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "8f1eef1a31d962906fb859997c3f108fa9b8e585326b4d242aab13c04e0d6ef4",
-      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-      "summary": "Manchester United's 11 points from 15 games is their worst start to a season since 1930-31, and some fans on BBC Radio 5 Live said they would accept relegation if it forced the Glazers to sell. A senior source close to the ownership situation rejected claims the Glazers and Sir Jim Ratcliffe are looking to sell, saying the focus is on avoiding relegation and strengthening in January. United are assessing defensive options, with reports linking them to Al-Nassr's Mohamed Simakan not being dismissed. ⚽",
-      "poll": {
-        "question": "Would relegation be worth it if it forced the Glazers to sell?",
-        "options": [
-          "Yes, change is needed",
-          "No, never accept relegation"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797581819.151089,
-      "expires_at": 1797668219.151089
-    },
-    {
       "key": "480475b2c0ebb1c4fbc06d4b20dcf4fbbc9b896c029bd1937e3c5b7b213d5a20",
       "title": "Man United considering triggering star’s €23m release clause as Pochettino keen on transfer",
       "summary": "Manchester United are reportedly considering triggering the €23m release clause of Fenerbahce left-back Archie Brown in January. Mauricio Pochettino is said to be a fan of the 24-year-old English defender, who has impressed in Turkey. United are also monitoring other left-back options including RB Leipzig's David Raum and Barcelona's Alejandro Balde. ⚽",
@@ -1776,6 +1761,15 @@
       "status": "non_news",
       "recorded_at": 1797668051.3933656,
       "expires_at": 1797754451.3933656
+    },
+    {
+      "key": "ff9ac2592c604351878ce1b9b0846b050cfb1ddbe5e5949a264957b7c4b96603",
+      "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
+      "summary": "Rangers striker Danilo's future at Botafogo is uncertain after the club's relegation, with the Brazilian side needing to decide whether to trigger a permanent transfer clause. Rangers are reportedly leaning towards signing Badredine Bouanani permanently from Stuttgart for a £15.5m option-to-buy fee. Celtic and Rangers are also said to be in contention to sign Manchester City teenager Cavan Sullivan on loan. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797668383.1038806,
+      "expires_at": 1797754783.1038806
     }
   ]
 }
