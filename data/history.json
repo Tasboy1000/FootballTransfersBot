@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8bbe4bfc0f656c6fac4ce829942f44454eb9cd3e56b125aac933cb1e07a07de3",
-      "title": "Robbie Keane beaten to New York City job by former EFL boss in surprise appointment",
-      "summary": "New York City FC have appointed Lee Johnson as their new head coach. Johnson, currently at City Football Group club Lommel SK, will stay for two more games before joining NYCFC during the Belgian winter break. He replaces Pascal Jansen, who was sacked after NYCFC failed to reach the MLS postseason, with Robbie Keane having missed out on the role. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797622152.1682377,
-      "expires_at": 1797708552.1682377
-    },
-    {
       "key": "c3749b73e2de9b76c6a227c08317e599483112df4d95fba6c81215e330eaeae9",
       "title": "Arsenal handed fresh opportunity to sign €60m-rated Brazilian sensation",
       "summary": "Arsenal could revisit a move for Real Madrid striker Endrick next summer after Jose Mourinho blocked AC Milan's January pursuit, according to TEAMtalk. Milan had been close to a deal worth up to €60m, but Mourinho wants to keep Endrick as cover for Kylian Mbappe. Arsenal previously walked away over Real Madrid's demand for a buy-back clause. ⚽",
@@ -2199,6 +2190,15 @@
       "status": "posted",
       "recorded_at": 1797708317.2427385,
       "expires_at": 1797794717.2427385
+    },
+    {
+      "key": "89c07b3e920dd50cb66e32d3a71e1ce2a0d6f866147603740bcf5f1afe96317c",
+      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "summary": "Cody Gakpo scored twice as Liverpool beat Tottenham at Anfield in the Premier League, with James Maddison equalising for Spurs in between. Gakpo's opener came after a Bruno Fernandes error, and his header sealed the win. Liverpool were without Virgil van Dijk, while Ronald Araujo's booking rules him out of the Boxing Day fixture. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797708624.9815578,
+      "expires_at": 1797795024.9815578
     }
   ]
 }
