@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f2a9499e8a669287216c2d60ea7a1d4d43d61c8bc98ad9eb9a81b180052121c8",
-      "title": "Enzo Maresca confirms January transfer talks as he speaks out on Man City 115 charges impact",
-      "summary": "Enzo Maresca says Manchester City will discuss January plans with club bosses next week but are not currently planning to sign anyone. He does not believe the ongoing 115 charges case will deter potential signings, and expects some fringe players to ask to leave. City's appeal verdict is expected before the end of the January window. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797589898.3170784,
-      "expires_at": 1797676298.3170784
-    },
-    {
       "key": "c594540093bee7dbe8569314b7d4f35f6f99f61bf240b0b9e290be420bd1b1b6",
       "title": "“I’d be taking a look at” – Man United urged to sign a familiar name to improve attack",
       "summary": "",
@@ -1967,6 +1958,15 @@
       "status": "posted",
       "recorded_at": 1797676159.4623575,
       "expires_at": 1797762559.4623575
+    },
+    {
+      "key": "f2a9499e8a669287216c2d60ea7a1d4d43d61c8bc98ad9eb9a81b180052121c8",
+      "title": "Enzo Maresca confirms January transfer talks as he speaks out on Man City 115 charges impact",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797676466.590928,
+      "expires_at": 1797762866.590928
     }
   ]
 }
