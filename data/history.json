@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6c00b166017cbe4fc39a7103b6f0532c29e36f37fb2ccab381eec55b2a639db0",
-      "title": "MLS Cup win could ‘wake up’ Vancouver officials amid Whitecaps’ stadium and relocation uncertainty",
-      "summary": "Vancouver Whitecaps face New England Revolution in the MLS Cup final on Friday, with Thomas Müller leading their attack after scoring nine goals in the regular season. MLS commissioner Don Garber said the final could \"wake up\" Vancouver officials amid the club's stadium and ownership uncertainty, with the Whitecaps' BC Place lease ending in May. The club has been up for sale since December 2024 and has struggled to find a buyer committed to keeping it in Vancouver. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797588954.9301448,
-      "expires_at": 1797675354.9301448
-    },
-    {
       "key": "cc7c9ec0c74c939a7a8b48cc0858f0a216e237dd2dab84fbc54bef0c9f354665",
       "title": "Journalist explains why Arsenal star could be manager’s dream transfer target",
       "summary": "Journalist Christian Falk says Bayern Munich have not opened talks for Arsenal forward Kai Havertz, but claims the player can imagine a move to Munich in future. Havertz's Arsenal contract runs until summer 2028, and Falk suggests Bayern's interest in versatile German internationals could keep the link alive. ⚽",
@@ -1933,6 +1924,33 @@
       "status": "posted",
       "recorded_at": 1797675224.1761093,
       "expires_at": 1797761624.1761093
+    },
+    {
+      "key": "6c00b166017cbe4fc39a7103b6f0532c29e36f37fb2ccab381eec55b2a639db0",
+      "title": "MLS Cup win could ‘wake up’ Vancouver officials amid Whitecaps’ stadium and relocation uncertainty",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797675531.1201348,
+      "expires_at": 1797761931.1201348
+    },
+    {
+      "key": "ad728cb60b8d1d56594d1b8265ed6718cad4a077fa359101f25dfe7af1f4a809",
+      "title": "Why the Scottish Premiership is Europe's most entertaining league",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797675532.0647044,
+      "expires_at": 1797761932.0647044
+    },
+    {
+      "key": "b3ab4e83b92155a9b873cb47d7d6db3e600efd86745afabea99d8777ade0df26",
+      "title": "Phil Parkinson reveals secret to Wrexham’s remarkable turnaround amid Premier League push",
+      "summary": "Wrexham manager Phil Parkinson says improved squad chemistry and a renewed mindset have driven the club's turnaround after a slow start to the Championship season. Wrexham have taken 15 points from their last eight matches to climb to 14th, three points off the play-off places. Parkinson cited new signings settling in and players stepping up amid injuries as key factors. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797675535.1955264,
+      "expires_at": 1797761935.1955264
     }
   ]
 }
