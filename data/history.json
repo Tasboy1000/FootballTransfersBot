@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "010e61322c51d3ff99fa96f62499cd8c0b003ac0f058c2704fc66159f297c929",
-      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-      "summary": "Bayern Munich ended 2026 with a comfortable home win over Werder Bremen in the Bundesliga, with Luis Diaz and Dayot Upamecano on target. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797630799.8111932,
-      "expires_at": 1797717199.8111932
-    },
-    {
       "key": "99d989079390cc8406fd9004d6afbbec347adeb1085f274064d0b1a78831711b",
       "title": "West Brom beat lacklustre Sheff Utd to go third",
       "summary": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves after a 2-0 win over Sheffield United at the Hawthorns. Harry Whitwell headed the opener and Rabby Nzingoula added a second after the break as the Baggies went third ahead of the weekend fixtures. Sheffield United, unbeaten in six before the game, managed a first shot only in the 75th minute and stay eighth. ⚽",
@@ -2449,6 +2440,15 @@
       "status": "posted",
       "recorded_at": 1797716998.104999,
       "expires_at": 1797803398.104999
+    },
+    {
+      "key": "d6d23e80fec75eab6beb1d5db3e02adf2bb3a8e28f2e77c05186c80d33a644aa",
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797717305.3843951,
+      "expires_at": 1797803705.3843951
     }
   ]
 }
