@@ -2376,6 +2376,33 @@
       "status": "posted",
       "recorded_at": 1797712642.747778,
       "expires_at": 1797799042.747778
+    },
+    {
+      "key": "a32de3884ffab41085a379d9d3ae26e9aea87396e8248161898832fa50245489",
+      "title": "Man Utd used to poach Arsenal's best players - now they should target fourth-choice outcast",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797712948.5617363,
+      "expires_at": 1797799348.5617363
+    },
+    {
+      "key": "662f45699718405685260ae16f12255e71a83b8c216a5e6b791bb1ce941425eb",
+      "title": "'It's a clear foul!' Maddison and Redknapp agree on Spurs' penalty appeal",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797712949.5462654,
+      "expires_at": 1797799349.5462654
+    },
+    {
+      "key": "2e04c4c3fe581014fde43aedbe3078803833d9ab6bb86df3d17526f754630874",
+      "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797712950.855401,
+      "expires_at": 1797799350.855401
     }
   ]
 }
