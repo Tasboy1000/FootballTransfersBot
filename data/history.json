@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "46ef32a6df45c306a4e1a00235324675c021db94907e6dbedf49cec82019c627",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797618425.1844313,
-      "expires_at": 1797704825.1844313
-    },
-    {
       "key": "37dbed530ef2874073ff7d23064ea5478a06cd384f161388b44836cc88405b43",
       "title": "JJ Gabriel saga set to end as Real Madrid close in on agreement to sign wantaway Man United starlet",
       "summary": "Manchester United and Real Madrid are close to an agreement for 16-year-old JJ Gabriel to join the Spanish club in January, talkSPORT reports. United will receive a higher compensation fee and retain a sell-on clause, with the club prioritising Gabriel's welfare. Gabriel, who joined United in 2020, announced his departure in November and has been training in Madrid. ⚽",
@@ -2153,6 +2144,22 @@
       "status": "duplicate",
       "recorded_at": 1797704609.4782417,
       "expires_at": 1797791009.4782417
+    },
+    {
+      "key": "4696e085af58880446ce2aee19935ae03de06c00dd8763920ee50439cd5bb5d6",
+      "title": "Phil Foden has to leave Man City in January after 18 years at the club",
+      "summary": "Phil Foden has been urged to leave Manchester City in January to revive his career after falling down the pecking order. The 26-year-old has started just five Premier League games this season and was a late substitute in Saturday's 2-1 win over Hull. Foden, who joined City's academy at eight, has scored once in the league this term. ⚽",
+      "poll": {
+        "question": "Should Phil Foden leave Manchester City?",
+        "options": [
+          "Yes, in January",
+          "Yes, next summer",
+          "No, stay and fight"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797704919.6688411,
+      "expires_at": 1797791319.6688411
     }
   ]
 }
