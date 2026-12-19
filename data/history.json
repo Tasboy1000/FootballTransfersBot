@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "9d08bdae1381b39d37a7da3445c330c8517e354c92c22d113bcf142c92985efa",
-      "title": "Ravanelli: Fearful Juventus players are ‘betraying’ Spalletti",
-      "summary": "Former Juventus striker Fabrizio Ravanelli says the club's players are \"betraying\" coach Luciano Spalletti amid a poor run of results. Juventus lost 2-1 at home to Monza on Monday and sit seventh in Serie A, nine points off a Champions League place. Ravanelli told Tuttosport the side lacks identity and plays with fear ahead of their trip to Roma. ⚽",
-      "poll": {
-        "question": "Who is most to blame for Juventus's poor form?",
-        "options": [
-          "The players",
-          "Luciano Spalletti",
-          "The club hierarchy"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797595146.216912,
-      "expires_at": 1797681546.216912
-    },
-    {
       "key": "d3929fe8b4f24a246d142c8fb4e6196575524541de0f184bddcfb82f76b18342",
       "title": "Liverpool star Ronald Araujo reveals mental health struggles and sleeping pill problem",
       "summary": "",
@@ -1961,6 +1945,22 @@
       "status": "non_news",
       "recorded_at": 1797681479.9186532,
       "expires_at": 1797767879.9186532
+    },
+    {
+      "key": "cc1c2c3e6257229c445e9c2c4b88a114e48adcb14f08402e9fa2b954e4667d51",
+      "title": "Journalist says Arsenal “relaxed” despite potentially worrying transfer situation",
+      "summary": "Arsenal are reportedly relaxed about Kai Havertz's future despite no new contract talks being held, with his current deal running to summer 2028. Sky Germany journalist Florian Plettenberg says a Bayern Munich move cannot be ruled out if Arsenal are open to a sale in summer 2027, though no talks have taken place between Bayern and Havertz. ⚽",
+      "poll": {
+        "question": "Should Arsenal extend Kai Havertz's contract?",
+        "options": [
+          "Yes, extend his deal",
+          "No, sell him",
+          "Wait and see"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797681790.3594816,
+      "expires_at": 1797768190.3594816
     }
   ]
 }
