@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "521645ae901b22c08bffc3992075191655ef35afd5a16641bb9c65c0fa01778c",
-      "title": "“I’ve been told…” – Man United given “realistic” chance of signing versatile star this January",
-      "summary": "Manchester United have been given a realistic chance of signing RB Leipzig left-back David Raum this January, according to talkSPORT journalists Ben Jacobs and Kevin Hatchard. Raum, Leipzig's captain, is reportedly open to a mid-season move and has shown no sign of signing a new contract, with his current deal expiring in the summer. No bid or agreement has been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797577176.700107,
-      "expires_at": 1797663576.700107
-    },
-    {
       "key": "f867fecdebbd3d8324d1762a21bf919c036338c772f82f5a06fb3d38b44073c9",
       "title": "Chelsea trial gives Blues a closer look at teenager on Manchester rivals’ radar",
       "summary": "Chelsea have taken Senegal youth international Souleymane Faye on trial, with Manchester United and Manchester City also interested in the midfielder, according to The Guardian. Faye is reported to have impressed during his September spell at Chelsea, but no pre-contract offer has been made and he cannot sign for an English club until he turns 18. Rennes, Auxerre and Red Bull Salzburg are also said to be monitoring him. ⚽",
@@ -1812,6 +1803,15 @@
       "status": "duplicate",
       "recorded_at": 1797662802.3718185,
       "expires_at": 1797749202.3718185
+    },
+    {
+      "key": "d327e1b4d4ead36b9f6889401251d09896f284b9096da857174ff31c5512b8f2",
+      "title": "talkSPORT tips – Best football bets and expert advice for Saturday December 19",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797663727.9086723,
+      "expires_at": 1797750127.9086723
     }
   ]
 }
