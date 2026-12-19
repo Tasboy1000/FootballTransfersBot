@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "73e4929a386f465b60e404772a35eb506ffe0714b09c86d04c3244163aa2fd9a",
-      "title": "Club chief makes clear statement on €100m Arsenal transfer target",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797596993.589015,
-      "expires_at": 1797683393.589015
-    },
-    {
       "key": "23649fd5593d810c2445c409bea36119fc5d48dec3ca188396ca69f52469ee3d",
       "title": "Predict 6: Win £50k this weekend in talkSPORT’s free to play Premier League predictor game",
       "summary": "",
@@ -1986,6 +1977,15 @@
       "status": "posted",
       "recorded_at": 1797683324.7366228,
       "expires_at": 1797769724.7366228
+    },
+    {
+      "key": "b3b14ec99be4afecea187c474c53aee7cb54c399d09f456e497f69dbb328530a",
+      "title": "Swindon leave 'mediocre' training ground",
+      "summary": "New Swindon Town boss Andy Woodman has moved the squad's training sessions to the County Ground, describing the club's Beversbrook training ground as sub-standard. Woodman, appointed after Ian Holloway's departure, said he will not accept mediocrity and wants to set new standards at the club. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797683631.0643106,
+      "expires_at": 1797770031.0643106
     }
   ]
 }
