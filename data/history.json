@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e524b95cf830e4618acb205a5ff433397a95ed2878b35d831850d034bf667498",
-      "title": "Man City should get unprecedented help from the Premier League – if they win appeal over charges",
-      "summary": "Manchester City's appeal against the Premier League's financial rules verdict is under way, with a decision expected in the New Year. TalkSPORT's Adrian Durham has argued that City should be awarded points if the appeal succeeds, claiming the guilty verdict has affected their form. City deny wrongdoing and could face fines, points deductions or expulsion if the appeal fails. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797591755.4934626,
-      "expires_at": 1797678155.4934626
-    },
-    {
       "key": "30429cee320689afa96d98033e37d53b73e5eacff52fa35ddc38407e4f49a6c8",
       "title": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
       "summary": "Mauricio Pochettino says Manchester United remain one of the most attractive clubs in the world despite sitting 19th in the Premier League. He wants January signings who can make an immediate impact, saying the club cannot bring in players who will only perform in two years. Pochettino also rejected the idea that United must spend over £100m to survive, citing Tottenham's 2019 Champions League run without signings. ⚽",
@@ -1949,6 +1940,24 @@
       "status": "posted",
       "recorded_at": 1797678027.5210123,
       "expires_at": 1797764427.5210123
+    },
+    {
+      "key": "5499159e49a23c54f34a99de084720dcb694bb6a6e4ecc82371b760af5dd90ef",
+      "title": "Brentford vs Newcastle team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797678334.4453256,
+      "expires_at": 1797764734.4453256
+    },
+    {
+      "key": "79e351cef724f048c3a841eaa5bea442dcc0cf7178b5bfe3bb9d7ee8accd3ea3",
+      "title": "Why Chivu lost his head at referees despite Inter being 5-1 up against Lecce",
+      "summary": "Inter coach Cristian Chivu was booked in the 88th minute of his side's 5-1 win at Lecce after protesting a refereeing decision. According to La Gazzetta dello Sport, Chivu was angered that Federico Dimarco was stopped from taking a quick throw-in. Chivu later referenced a goal Inter conceded from a throw-in in their recent 4-4 draw with Frosinone. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797678344.0742555,
+      "expires_at": 1797764744.0742555
     }
   ]
 }
