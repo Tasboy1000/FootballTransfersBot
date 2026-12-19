@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "23649fd5593d810c2445c409bea36119fc5d48dec3ca188396ca69f52469ee3d",
-      "title": "Predict 6: Win £50k this weekend in talkSPORT’s free to play Premier League predictor game",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797597304.9201982,
-      "expires_at": 1797683704.9201982
-    },
-    {
-      "key": "7d044efdc2b8b3d627fa9552c7a09a84361e1b04ce8bd827b46fadbbb30aa7d6",
-      "title": "Players will be happy to join Man City - Maresca",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797597306.215813,
-      "expires_at": 1797683706.215813
-    },
-    {
       "key": "ed59316e8a6db091488f1b6da06bd2d7264bb65b189202261d404d2bf3dc6bf7",
       "title": "Zanetti hails ‘world-class’ Zaniolo and reveals Alaba’s help amid Udinese crisis",
       "summary": "Udinese coach Paolo Zanetti has called Nicolò Zaniolo 'world-class' and 'probably the best player' he has ever coached, praising his commitment amid the club's Serie A crisis. Zanetti also credited David Alaba for taking responsibility after Udinese's 3-2 home defeat to Frosinone. Udinese sit bottom of Serie A with nine points from 15 games and visit Genoa on Sunday. ⚽",
@@ -1986,6 +1968,57 @@
       "status": "posted",
       "recorded_at": 1797683631.0643106,
       "expires_at": 1797770031.0643106
+    },
+    {
+      "key": "566bd710521f7dd02bd9eb59f43f5a1d99d143774fe079041cf067f1eb8f0def",
+      "title": "Crystal Palace boss Thomas Frank rages at Premier League and EFL in extraordinary rant",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797683936.332192,
+      "expires_at": 1797770336.332192
+    },
+    {
+      "key": "23649fd5593d810c2445c409bea36119fc5d48dec3ca188396ca69f52469ee3d",
+      "title": "Predict 6: Win £50k this weekend in talkSPORT’s free to play Premier League predictor game",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797683937.8878648,
+      "expires_at": 1797770337.8878648
+    },
+    {
+      "key": "25951560881768258d866adc1539b7a865a12b2a3407e764db90e7d0cd83b0f8",
+      "title": "Harry McKirdy recalls brutal six-word putdown from Ange Postecoglou",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797683939.9004054,
+      "expires_at": 1797770339.9004054
+    },
+    {
+      "key": "6bbdbb7a05849b31cf9d9b0eb401b976cf32b2e156ff0feeb386ad927479f1f4",
+      "title": "Brighton vs Chelsea team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797683939.9095619,
+      "expires_at": 1797770339.9095619
+    },
+    {
+      "key": "104800979513d2d3df7bfb9c63be3a55a90c437f84fc3672c2389ae67ddcd35b",
+      "title": "Arsenal legend gives fans January transfer window warning",
+      "summary": "Former Arsenal midfielder Ray Parlour says he does not expect the club to make any January signings, though he believes Mikel Arteta could look to strengthen in attack, particularly on the left wing. Arsenal have been linked with RB Leipzig's Antonio Nusa, but Leipzig's sporting director has ruled out a winter exit for the Norway international. ⚽",
+      "poll": {
+        "question": "Should Arsenal sign a left winger in January?",
+        "options": [
+          "Yes, they need one",
+          "No, wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797683943.337778,
+      "expires_at": 1797770343.337778
     }
   ]
 }
