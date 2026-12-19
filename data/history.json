@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0b05c92da80cc96afcf4bc84699767d4966c7b76cb6a078ce4b441976b3d1b72",
-      "title": "Hull City under investigation by Independent Football Regulator",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797617496.0684528,
-      "expires_at": 1797703896.0684528
-    },
-    {
       "key": "642584bc14254903e50648d5fc29b780c6aed21845a7240559e09564806e7964",
       "title": "Max Dowman may be stuck on Arsenal's bench, but three-hour academy visit showed his true class",
       "summary": "",
@@ -2135,6 +2126,15 @@
       "status": "duplicate",
       "recorded_at": 1797703663.5132408,
       "expires_at": 1797790063.5132408
+    },
+    {
+      "key": "24d2be50fae6b5a43bd145ced6855d77a9a53d52ba62556c33fe9e24aaceb4aa",
+      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797703971.7240474,
+      "expires_at": 1797790371.7240474
     }
   ]
 }
