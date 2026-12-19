@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "3e4f9004591cff32ad4805eae2f173b5367a3d16c49ba9479299f01af2a744c5",
-      "title": "Leeds and Everton eye €35m move for impressive Premier League striker",
-      "summary": "Leeds United and Everton are reportedly among several Premier League clubs interested in Sunderland striker Wilson Isidor. Sunderland are said to want between €30m and €35m for the 26-year-old, who is under contract until 2030. No bid has been reported. ⚽",
-      "poll": {
-        "question": "Would Wilson Isidor be a good signing for Leeds or Everton?",
-        "options": [
-          "Yes, for Leeds",
-          "Yes, for Everton",
-          "No, too expensive"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797612822.2044628,
-      "expires_at": 1797699222.2044628
-    },
-    {
       "key": "50997edd561d0658b420c09fbc22dbce9b9d73a85d019ae9530de21b100c9886",
       "title": "EFL club eye 30,000-seater stadium move half a mile from current home",
       "summary": "Leyton Orient have submitted an indicative expression of interest in building a new 30,000-capacity stadium at Eton Manor on Queen Elizabeth Olympic Park, half a mile from their current Brisbane Road home. The League One club hope to move in time for their 150th anniversary in 2031, with the site also proposed to host their men's and women's teams. ⚽",
@@ -2138,6 +2122,15 @@
       "status": "posted",
       "recorded_at": 1797699020.8766859,
       "expires_at": 1797785420.8766859
+    },
+    {
+      "key": "5d8d52ab56ed3e559602f2d214d1c0cbf37e6c4700d418c51f23174fcf931c80",
+      "title": "Napoli leave out Rrahmani, De Bruyne and Lucca amid transfer reports",
+      "summary": "Napoli have left Amir Rrahmani and Lorenzo Lucca out of their squad for Sunday's Serie A trip to Atalanta amid transfer reports, while Kevin De Bruyne remains sidelined by injury. Rrahmani has been widely linked with a January move to Besiktas, and reports say Massimiliano Allegri chose to omit him given his desire to leave. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797699329.4405317,
+      "expires_at": 1797785729.4405317
     }
   ]
 }
