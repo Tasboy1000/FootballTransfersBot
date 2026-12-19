@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5e5e0927bccc5df0755f40d6600680315e60163357cae3959ad7bec801e33219",
-      "title": "Liverpool close to major breakthrough as Euro giants face losing battle for attacker",
-      "summary": "Liverpool are reportedly close to agreeing a new long-term contract with winger Rio Ngumoha, with the deal expected to run until 2031. Talks have taken longer than expected over concerns about first-team opportunities, but Liverpool are said to be confident of resolving the remaining issues despite interest from Bayern Munich. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797622769.4849613,
-      "expires_at": 1797709169.4849613
-    },
-    {
       "key": "9f24bfa5c00d50ed9ec672278f50c35683d56e783444bf0c1816f48631584755",
       "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
       "summary": "",
@@ -2199,6 +2190,24 @@
       "status": "posted",
       "recorded_at": 1797708933.4212356,
       "expires_at": 1797795333.4212356
+    },
+    {
+      "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
+      "title": "Man City latest: 'Donnarumma problem looms over Maresca'",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797709240.2740977,
+      "expires_at": 1797795640.2740977
+    },
+    {
+      "key": "ade6b2291b7ca16edc2c553623792e2020f0b37a33e5910b5e1de679c1ca72e0",
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "summary": "Cody Gakpo scored twice as Liverpool beat Tottenham 2-1 at Anfield to move up to third in the Premier League. Gakpo opened the scoring after a Bruno Fernandes error before James Maddison equalised just after half-time, and Gakpo headed the winner seven minutes from time. Liverpool are now five points behind leaders Arsenal. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797709243.1848252,
+      "expires_at": 1797795643.1848252
     }
   ]
 }
