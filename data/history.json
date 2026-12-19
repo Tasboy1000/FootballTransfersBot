@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "288fa8c5f0501e286a5ef0be50d970004516543836cd03aee6bcd3d2a001c52c",
-      "title": "Serie A: Lecce vs. Inter – probable line-ups, where to watch on TV",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797584912.0346563,
-      "expires_at": 1797671312.0346563
-    },
-    {
       "key": "4a80901beb8e0c52f5bd05c1b81d8f592d7de8b9365edcc1cd9f479752bc2c86",
       "title": "“Direct contact” made as club rival Arsenal for forward transfer",
       "summary": "Everton have reportedly made direct contact with Bayer Leverkusen over a move for striker Christian Kofane, according to Fabrizio Romano. The 20-year-old Cameroon international has also been linked with Arsenal and Manchester United, and is said to be keen on a Premier League switch in 2027. No agreement has been reported. ⚽",
@@ -1822,6 +1813,22 @@
       "status": "posted",
       "recorded_at": 1797671182.8723013,
       "expires_at": 1797757582.8723013
+    },
+    {
+      "key": "93eb8528f5c9c1ece5f10ecde2c8f4d5d2849b742824cb48bb4ec787c3490568",
+      "title": "Man United on red alert as striker wanted by Ruben Amorim now drops bombshell statement",
+      "summary": "Real Madrid striker Endrick has said he wants to leave in search of more playing time, telling reporters after the Copa del Rey win over Real Avila that he is confident he can move and play more matches. Manchester United have previously monitored the 20-year-old, while AC Milan have been linked. Jose Mourinho has insisted Endrick will stay at Real Madrid. ⚽",
+      "poll": {
+        "question": "Where should Endrick go in January?",
+        "options": [
+          "Manchester United",
+          "AC Milan",
+          "Stay at Real Madrid"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797671492.426791,
+      "expires_at": 1797757892.426791
     }
   ]
 }
