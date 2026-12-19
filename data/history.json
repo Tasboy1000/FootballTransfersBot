@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "23f74802850a2ebfbe98f323b28cfc0fc67a276534094d38381a047ba66a9852",
-      "title": "Vivell plays key role as Manchester United pursue £45m-rated defensive target",
-      "summary": "Manchester United are reportedly exploring a move for Al-Nassr defender Mohamed Simakan, with recruitment chief Christopher Vivell playing a key role in talks. A loan with an option to buy is said to be under consideration, with the 26-year-old valued at around £45m. Inter and AC Milan are also reported to be interested. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797606240.7468233,
-      "expires_at": 1797692640.7468233
-    },
-    {
       "key": "684ea2ac4abfc4df62e9e3dd7b58ca51208abc61d89bdf946d37001727ad5c01",
       "title": "De Zerbi confirms Tonali injury boost for Tottenham ahead of Liverpool clash",
       "summary": "Tottenham coach Roberto De Zerbi has confirmed Sandro Tonali is available for Saturday's Premier League trip to Liverpool after recovering from a minor injury. Tonali missed Monday's 2-0 defeat to Hull City because he was not fit to play the full 90 minutes. Jan Paul van Hecke is also available, while Tosin Adarabioyo is out injured. ⚽",
@@ -2130,6 +2121,15 @@
       "status": "posted",
       "recorded_at": 1797692548.01793,
       "expires_at": 1797778948.01793
+    },
+    {
+      "key": "70e2dcbd9656e28798aeb9056244a3da76162e1f093ff4cc677d81613e715b1c",
+      "title": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797692853.4391685,
+      "expires_at": 1797779253.4391685
     }
   ]
 }
