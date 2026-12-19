@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b8e6fae9bd150e18fb4bfbd89f97e5c4e6037d16b60e8c6c2a3b88864f5a528c",
-      "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797599460.7103891,
-      "expires_at": 1797685860.7103891
-    },
-    {
-      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
-      "title": "Spurs latest: 'Club has right to match future Lankshear offers'",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797599461.6173484,
-      "expires_at": 1797685861.6173484
-    },
-    {
       "key": "482e062e4c9e49126312f3bf36fec8e91dae0801e964bd2e39c1b6beccd65e8b",
       "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
       "summary": "",
@@ -2104,6 +2086,15 @@
       "status": "posted",
       "recorded_at": 1797685794.904276,
       "expires_at": 1797772194.904276
+    },
+    {
+      "key": "194816dfb65613a38043163e088607dfeadf331a78731c00c14d90ed03aa1de5",
+      "title": "Report: Di Francesco resigns from Lecce job after one win in nine matches",
+      "summary": "Eusebio Di Francesco has reportedly resigned as Lecce head coach after just one win in the last nine Serie A matches. The decision came shortly after Friday's 5-1 home defeat to Inter, which left Lecce 15th in the table and at risk of falling into the relegation zone this weekend. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797686102.2481883,
+      "expires_at": 1797772502.2481883
     }
   ]
 }
