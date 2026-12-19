@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "dce9b5222c804ca45edc6d73aff665315ea493ea1641a34cdca4407676433a8e",
-      "title": "Man Utd close to seven-figure JJ Gabriel deal as Real Madrid agree to transfer demands",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797628341.3362634,
-      "expires_at": 1797714741.3362634
-    },
-    {
       "key": "bcd279e1c77a9a30bb7e1cb1fcddf7578266fb668fa6c48c2c58ad0ca576634c",
       "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
       "summary": "",
@@ -2421,6 +2412,15 @@
       "status": "duplicate",
       "recorded_at": 1797714180.702813,
       "expires_at": 1797800580.702813
+    },
+    {
+      "key": "9e398bdb00a162fd07cab518617d0b14df65b539a234edd0accc937c1f548a09",
+      "title": "Bradley Barcola surpasses Mohamed Salah and comes agonisingly close to matching Philippe Coutinho’s Liverpool record",
+      "summary": "Bradley Barcola's first-time cross set up Cody Gakpo's winner in Liverpool's 2-1 Premier League victory over Tottenham at Anfield. The assist took Barcola to five Premier League assists in 13 appearances, reaching the mark faster than Mohamed Salah and one game behind Philippe Coutinho's Liverpool record. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797714797.1632137,
+      "expires_at": 1797801197.1632137
     }
   ]
 }
