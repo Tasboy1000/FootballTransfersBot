@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1b8b4ad8ba2773a7f7d9f88d631a02a97df129fdc047adf6a4cd9c856f056b26",
-      "title": "Gattuso: ‘Thinking Lazio are suddenly great would be a mistake, I want Europe’",
-      "summary": "Gennaro Gattuso says Lazio must not get carried away after their 6-2 win at Frosinone kept them unbeaten at the top of Serie A. Gattuso called the scoreline slightly misleading, praised Frosinone's opening spell and said his side must manage games better after conceding twice late on. He insisted talk of the title is premature and that qualifying for Europe is the target. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797625889.6897936,
-      "expires_at": 1797712289.6897936
-    },
-    {
       "key": "8baa8c20ccb0753e46f880c2678287ed78f088263ed22fdcd6de873ac33422cc",
       "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
       "summary": "",
@@ -2352,6 +2343,30 @@
       "status": "posted",
       "recorded_at": 1797711719.6766899,
       "expires_at": 1797798119.6766899
+    },
+    {
+      "key": "3790cee3e1a1b80c2c1608e27e887ecbbc94a2353f3a3e11ef65d51c7a6cdf21",
+      "title": "Liverpool deserved win in 'high-level' game - Iraola",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797712331.0894802,
+      "expires_at": 1797798731.0894802
+    },
+    {
+      "key": "cef8d1481650deb457e942fc928af673023a2bfbcc15c76c3fba93252d03a209",
+      "title": "Journalist claims Arsenal should sign “proven” Premier League star they’ve looked at in the past",
+      "summary": "Sky Sports journalist Lyall Thomas has suggested Arsenal could target Newcastle winger Harvey Barnes to strengthen the left side of their attack. Thomas said Arsenal have looked at Barnes in the past and described him as a proven Premier League goalscorer, with Antonio Nusa also linked. Barnes has scored six goals in 15 league matches this season. ⚽",
+      "poll": {
+        "question": "Would Harvey Barnes be a good January signing for Arsenal?",
+        "options": [
+          "Yes, proven and affordable",
+          "No, not the level they need"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797712334.3455875,
+      "expires_at": 1797798734.3455875
     }
   ]
 }
