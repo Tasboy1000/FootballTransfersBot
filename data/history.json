@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "8768108d0e5d579427306b1e4cf7e7cc5dcff533d2710ea8091564e48a8c54e9",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797666196.7661064,
-      "expires_at": 1797752596.7661064
-    },
-    {
-      "key": "083342b57331085e7251734c3ccb3a8a3966d7dc63540ebc49b1e7382621912e",
-      "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797666198.18952,
-      "expires_at": 1797752598.18952
-    },
-    {
       "key": "68895f0a1aceb2dafa624cd1e6f4295e67336cc60d52079a66227884a757b297",
       "title": "Manchester United struggling to fight off transfer suitors for star player",
       "summary": "Manchester United are reportedly struggling to fend off interest in Bruno Fernandes despite triggering a one-year contract extension. Bayern Munich, Barcelona, AC Milan, Juventus and Galatasaray are said to be keen, with a sale in 2027 not ruled out. Fernandes has not agreed a longer-term deal at Old Trafford. ⚽",
@@ -2512,6 +2494,15 @@
       "status": "posted",
       "recorded_at": 1797750734.727479,
       "expires_at": 1797837134.727479
+    },
+    {
+      "key": "bea78642b5683314f7833701533ee65b92277c81e2439927b49e3c5ba71f149e",
+      "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
+      "summary": "Celtic will reportedly only sell winger Haissem Hassan in January if they can recoup the £9m fee paid to Real Oviedo, a price likely too high for Al Ahly. Bournemouth right-back Julian Araujo is set to join Monterrey on a six-month loan with an option to buy. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797752873.4564965,
+      "expires_at": 1797839273.4564965
     }
   ]
 }
