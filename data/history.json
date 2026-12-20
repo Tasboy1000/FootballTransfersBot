@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f9ab68b929cdc5b04d5acd89c2d3261470a170630c30439c728628a85e5a3a91",
-      "title": "African nation ask FIFA to give them automatic World Cup spot due to CIVIL WAR",
-      "summary": "Sudan's football association has written to FIFA requesting an automatic place at the 2030 World Cup, citing the country's civil war and its founding role in African football. SFA president Mutasim Jaafar Sir Al-Khatim said the request is also based on football's ability to promote peace and national unity. FIFA has not responded to the proposal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797687943.4445193,
-      "expires_at": 1797774343.4445193
-    },
-    {
       "key": "8d9beb41aa6b7e286d5a64362fd1613d487b8344cfe70690e28e18d337f2b05a",
       "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
       "summary": "",
@@ -1875,6 +1866,15 @@
       "status": "posted",
       "recorded_at": 1797774129.146559,
       "expires_at": 1797860529.146559
+    },
+    {
+      "key": "6270c0d0f0cec18cb950b78520ec02d788c401dfcd3c85834673463cba7c7d23",
+      "title": "Official: Lecce and Di Francesco end contract by mutual consent",
+      "summary": "Lecce have confirmed that coach Eusebio Di Francesco has left the club by mutual consent after a run of four wins, one draw and 12 defeats this season. The decision follows a 5-1 home loss to Inter and ends his tenure with 15 wins, nine draws and 33 defeats in all competitions. Fabio Liverani is among the candidates to replace him. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797774439.0952737,
+      "expires_at": 1797860839.0952737
     }
   ]
 }
