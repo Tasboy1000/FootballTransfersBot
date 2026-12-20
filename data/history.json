@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "78cb1deaa3252b8cbc9a8f1118c3e4b27573ae8118a3e1329ef6a9cd0d0c64cf",
-      "title": "Video: Gattuso gives Landi a playful slap after returning from Italy U17 World Cup glory",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797680558.4657993,
-      "expires_at": 1797766958.4657993
-    },
-    {
-      "key": "8595db85d0d8f1bcd4005cfa68b800d833982a7ff05b494c198638e3a1877f4f",
-      "title": "Ex-Man United forward Antony accused of psychological violence as new charges filed",
-      "summary": "Prosecutors in Sao Paulo have filed charges against former Manchester United winger Antony for psychological violence and two counts of bodily injury relating to allegations made by his ex-girlfriend Gabriela Cavallin. Antony, now at Real Betis, denies the accusations, and a judge has yet to decide whether to accept the charges. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797680560.9609811,
-      "expires_at": 1797766960.9609811
-    },
-    {
       "key": "b2122f735ed0b206f7350424889ba8fae05dda2e07f440ae9e24fe69bf13eca4",
       "title": "Door 'even more closed' on Endrick exit - Mourinho",
       "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only decreased after the striker publicly asked to exit over a lack of playing time. Mourinho said the door was closed before and is \"even more so now\", adding that Endrick has shown professionalism despite his frustration. The 20-year-old has made 10 appearances this season, eight as a substitute. ⚽",
@@ -2128,6 +2110,15 @@
       "status": "posted",
       "recorded_at": 1797766705.8305478,
       "expires_at": 1797853105.8305478
+    },
+    {
+      "key": "fd7a7f7019cec5db94c3706c75d8cd7cb0f9dcea903ac028f7376e6d1c699c9e",
+      "title": "Juventus eye move for Atalanta left-back Bernasconi",
+      "summary": "Juventus have identified Atalanta left-back Lorenzo Bernasconi as a potential January target, according to Tuttosport. The clubs held talks in the summer, when Atalanta valued the defender at €25m, and Juventus are exploring a loan with an option to buy. Atalanta have not opened the door to a sale, and Juventus are also monitoring Destiny Udogie and Rayan Ait-Nouri. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797767012.4375305,
+      "expires_at": 1797853412.4375305
     }
   ]
 }
