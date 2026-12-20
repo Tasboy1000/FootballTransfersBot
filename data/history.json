@@ -1,49 +1,6 @@
 {
   "entries": [
     {
-      "key": "f00d7d143283f2e1dd78d97fe738b577def6889a28944d3184595e39691be91f",
-      "title": "Mark Chapman’s furious BBC fallout, heartbreaking loss of wife and new lover",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797685789.1885242,
-      "expires_at": 1797772189.1885242
-    },
-    {
-      "key": "eac6ca30b2f2d5812fe381eb4aa977ecfb129c9b50cd6d5f5a464d4ec9af52f2",
-      "title": "Leeds vs Fulham LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797685790.2623,
-      "expires_at": 1797772190.2623
-    },
-    {
-      "key": "ed9a583cbe0d6a7639cfca6ddedc40bb66ea13838eeeda87680370ee4c128ecf",
-      "title": "Ex-Man Utd star set for shock management switch from League One to 26-time title winners",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797685791.4308875,
-      "expires_at": 1797772191.4308875
-    },
-    {
-      "key": "c731900d3ff516e1fc1a447281188acab26bbd170233de9883924f95dbafbd2e",
-      "title": "Capello gives in-depth analysis of Roma vs. Juventus: ‘Still thinking about the Scudetto’",
-      "summary": "Fabio Capello says Saturday's Serie A meeting between Roma and Juventus is a must-win for both clubs, but for different reasons. He believes Roma can still challenge for the Scudetto, while Juventus, 18 points off top spot, need points to stay in the top-four race. Capello also highlighted Donyell Malen as Juventus's biggest threat and called Roma goalkeeper Mile Svilar the best in Serie A. ⚽",
-      "poll": {
-        "question": "Who will win Roma vs Juventus?",
-        "options": [
-          "Roma",
-          "Juventus",
-          "Draw"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797685794.904276,
-      "expires_at": 1797772194.904276
-    },
-    {
       "key": "194816dfb65613a38043163e088607dfeadf331a78731c00c14d90ed03aa1de5",
       "title": "Report: Di Francesco resigns from Lecce job after one win in nine matches",
       "summary": "Eusebio Di Francesco has reportedly resigned as Lecce head coach after just one win in the last nine Serie A matches. The decision came shortly after Friday's 5-1 home defeat to Inter, which left Lecce 15th in the table and at risk of falling into the relegation zone this weekend. ⚽",
