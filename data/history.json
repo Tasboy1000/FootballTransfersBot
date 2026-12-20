@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bc9a76ad995af8c749f83ae19a1b8de7b7dad7c24e9e4337ae34f54634925245",
-      "title": "Official: Juventus confirm 23-man squad for Roma and make decision on Yildiz",
-      "summary": "Juventus have named a 23-man squad for Saturday's Serie A trip to Roma, with Kenan Yildiz left at home due to a fever. Yildiz had only just returned from a metatarsal injury as a late substitute against Monza. Khephren Thuram, Manuel Locatelli and Kamil Grabara remain out long-term, while Juan Cabal is expected back in 2027. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797677406.8328898,
-      "expires_at": 1797763806.8328898
-    },
-    {
       "key": "775963955ee935538e3990b1305ddeea537002990d6a909c2222c29c15ac59b2",
       "title": "Mauricio Pochettino reveals Marcus Rashford meeting after Man Utd star's 3am nightclub visit",
       "summary": "Mauricio Pochettino has revealed he held a private meeting with Marcus Rashford after the striker was filmed at a London nightclub at 3.30am following Manchester United's 2-1 defeat at Crystal Palace. Pochettino said Rashford came to his office on Tuesday and that he was happy with the conversation, stressing the need for discipline and changed habits. Rashford, back from a hip injury, is in contention to start against Arsenal on Sunday. ⚽",
@@ -2155,6 +2146,21 @@
       "status": "non_news",
       "recorded_at": 1797763631.5436375,
       "expires_at": 1797850031.5436375
+    },
+    {
+      "key": "a0e0024992fc0aef84b9052d98b04c0d1081609d9ca9ef5598898acad08e00ca",
+      "title": "Chiesa offered route back to Serie A if Liverpool can agree terms of his exit",
+      "summary": "Lazio are reportedly considering a January loan move for Liverpool winger Federico Chiesa, but the clubs would need to agree on how to split his wages. Reports suggest Chiesa's salary from January to June is around €3.5m and Liverpool would have to cover a large part of it. No formal offer has been reported. ⚽",
+      "poll": {
+        "question": "Should Liverpool let Federico Chiesa leave on loan in January?",
+        "options": [
+          "Yes, he needs minutes",
+          "No, keep him as cover"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797763942.0162501,
+      "expires_at": 1797850342.0162501
     }
   ]
 }
