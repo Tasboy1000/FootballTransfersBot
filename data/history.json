@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "313a08b422ab1455114b146875b708049fa94d50e67a6f369602700455629174",
-      "title": "Mario Gila injury will force Milan to rethink January transfer strategy",
-      "summary": "Milan will be without defender Mario Gila for an estimated seven to nine months after he suffered a dislocated kneecap and a complete rupture of his patellar tendon in the 1-1 draw with Como. The injury is expected to force a rethink of Milan's January transfer plans, with at least one new defender needed and the pursuit of Endrick likely shelved. Matteo Gabbia is also out until February, while Fikayo Tomori's contract expires in June. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797721021.3034053,
-      "expires_at": 1797807421.3034053
-    },
-    {
       "key": "6b0972dabfd1ef8a325027d05f604d49f34af1a928c5b6305a518a3370c8b912",
       "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
       "summary": "",
@@ -953,6 +944,21 @@
       "status": "duplicate",
       "recorded_at": 1797807239.0268776,
       "expires_at": 1797893639.0268776
+    },
+    {
+      "key": "4e298622ac9146a29ad4a8b7e233f49f120b284cabc2ff9a1c6c84305afcb841",
+      "title": "Sarri: ‘Atalanta showed determination and Krstovic is a devil’ after 2-2 with Napoli",
+      "summary": "Atalanta coach Maurizio Sarri praised his side's determination after they twice came from behind to draw 2-2 with Napoli in Serie A. Sarri called striker Nikola Krstovic, who scored his fourth goal in as many league games, \"a devil\" and said Atalanta's character is improving even if their quality dipped. The result extends Atalanta's unbeaten run to 10 competitive matches. ⚽",
+      "poll": {
+        "question": "Can Atalanta challenge for the Serie A title this season?",
+        "options": [
+          "Yes, they are contenders",
+          "No, top four at best"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797807551.9044383,
+      "expires_at": 1797893951.9044383
     }
   ]
 }
