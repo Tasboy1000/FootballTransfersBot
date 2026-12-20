@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "30429cee320689afa96d98033e37d53b73e5eacff52fa35ddc38407e4f49a6c8",
-      "title": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
-      "summary": "Mauricio Pochettino says Manchester United remain attractive to players despite sitting 19th in the Premier League, insisting the club's history and global fan base make it a draw for January targets. He wants signings who can perform immediately rather than long-term projects, but rejected the idea that spending over £100m is the only way to survive, citing Tottenham's run to the Champions League final without signings. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797678653.5529711,
-      "expires_at": 1797765053.5529711
-    },
-    {
       "key": "cd7f4347a6ee609c03633dc61c8f45bd3941be5ff19dbff1a7677e33b858cea5",
       "title": "Enzo Maresca has one 'shame' about Man City job that will not change",
       "summary": "Enzo Maresca says he is happy as Manchester City manager but regrets the lack of training time caused by a congested fixture list. He said sessions are mostly video and tactical work, adding that players new to three games a week must adapt. City face Everton over two legs in the Carabao Cup semi-finals and travel to Exeter in the FA Cup. ⚽",
@@ -2125,6 +2116,24 @@
       "status": "duplicate",
       "recorded_at": 1797764860.7833817,
       "expires_at": 1797851260.7833817
+    },
+    {
+      "key": "ecc126b39263906ea51cf1b243b3b2f91108b8577deaf544fa36f15174ae7e6e",
+      "title": "Napoli defender Rrahmani linked with Beşiktaş switch",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797765168.3657389,
+      "expires_at": 1797851568.3657389
+    },
+    {
+      "key": "e47ebdbaf3eeeb82bbfed87584af6b2068f8aa27de3d3b5095d26041ed14d9db",
+      "title": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797765168.3806098,
+      "expires_at": 1797851568.3806098
     }
   ]
 }
