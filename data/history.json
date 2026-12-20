@@ -1,57 +1,6 @@
 {
   "entries": [
     {
-      "key": "566bd710521f7dd02bd9eb59f43f5a1d99d143774fe079041cf067f1eb8f0def",
-      "title": "Crystal Palace boss Thomas Frank rages at Premier League and EFL in extraordinary rant",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797683936.332192,
-      "expires_at": 1797770336.332192
-    },
-    {
-      "key": "23649fd5593d810c2445c409bea36119fc5d48dec3ca188396ca69f52469ee3d",
-      "title": "Predict 6: Win £50k this weekend in talkSPORT’s free to play Premier League predictor game",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797683937.8878648,
-      "expires_at": 1797770337.8878648
-    },
-    {
-      "key": "25951560881768258d866adc1539b7a865a12b2a3407e764db90e7d0cd83b0f8",
-      "title": "Harry McKirdy recalls brutal six-word putdown from Ange Postecoglou",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797683939.9004054,
-      "expires_at": 1797770339.9004054
-    },
-    {
-      "key": "6bbdbb7a05849b31cf9d9b0eb401b976cf32b2e156ff0feeb386ad927479f1f4",
-      "title": "Brighton vs Chelsea team news LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797683939.9095619,
-      "expires_at": 1797770339.9095619
-    },
-    {
-      "key": "104800979513d2d3df7bfb9c63be3a55a90c437f84fc3672c2389ae67ddcd35b",
-      "title": "Arsenal legend gives fans January transfer window warning",
-      "summary": "Former Arsenal midfielder Ray Parlour says he does not expect the club to make any January signings, though he believes Mikel Arteta could look to strengthen in attack, particularly on the left wing. Arsenal have been linked with RB Leipzig's Antonio Nusa, but Leipzig's sporting director has ruled out a winter exit for the Norway international. ⚽",
-      "poll": {
-        "question": "Should Arsenal sign a left winger in January?",
-        "options": [
-          "Yes, they need one",
-          "No, wait until summer"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797683943.337778,
-      "expires_at": 1797770343.337778
-    },
-    {
       "key": "b2001b68243973a7b184ee88a9858d8d0611f55f7a30a0840f24b1409c2a6596",
       "title": "Man Utd boss Pochettino happy with Rashford talks",
       "summary": "",
@@ -2045,6 +1994,15 @@
       "status": "non_news",
       "recorded_at": 1797770076.3686218,
       "expires_at": 1797856476.3686218
+    },
+    {
+      "key": "71bc5069c60b0b033e848f5895990be806600c1fcf3c40e310072607072b2886",
+      "title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797770382.8530874,
+      "expires_at": 1797856782.8530874
     }
   ]
 }
