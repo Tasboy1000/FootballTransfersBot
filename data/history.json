@@ -1961,6 +1961,15 @@
       "status": "posted",
       "recorded_at": 1797771333.4283636,
       "expires_at": 1797857733.4283636
+    },
+    {
+      "key": "c0ed34b5764990dbcedc9908ac0b83dd92698506af12cfd7bee1e5b7995f7ce6",
+      "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797771640.3375826,
+      "expires_at": 1797858040.3375826
     }
   ]
 }
