@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "5499159e49a23c54f34a99de084720dcb694bb6a6e4ecc82371b760af5dd90ef",
-      "title": "Brentford vs Newcastle team news LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797678334.4453256,
-      "expires_at": 1797764734.4453256
-    },
-    {
-      "key": "79e351cef724f048c3a841eaa5bea442dcc0cf7178b5bfe3bb9d7ee8accd3ea3",
-      "title": "Why Chivu lost his head at referees despite Inter being 5-1 up against Lecce",
-      "summary": "Inter coach Cristian Chivu was booked in the 88th minute of his side's 5-1 win at Lecce after protesting a refereeing decision. According to La Gazzetta dello Sport, Chivu was angered that Federico Dimarco was stopped from taking a quick throw-in. Chivu later referenced a goal Inter conceded from a throw-in in their recent 4-4 draw with Frosinone. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797678344.0742555,
-      "expires_at": 1797764744.0742555
-    },
-    {
       "key": "30429cee320689afa96d98033e37d53b73e5eacff52fa35ddc38407e4f49a6c8",
       "title": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
       "summary": "Mauricio Pochettino says Manchester United remain attractive to players despite sitting 19th in the Premier League, insisting the club's history and global fan base make it a draw for January targets. He wants signings who can perform immediately rather than long-term projects, but rejected the idea that spending over £100m is the only way to survive, citing Tottenham's run to the Champions League final without signings. ⚽",
@@ -2134,6 +2116,15 @@
       "status": "duplicate",
       "recorded_at": 1797764248.0931385,
       "expires_at": 1797850648.0931385
+    },
+    {
+      "key": "a634248f2f8a4771a0f97cb6ddc960c447f0989f10a43fca180c462658514a06",
+      "title": "Matheus Cunha makes shock relegation admission ahead of Arsenal trip",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797764860.7833817,
+      "expires_at": 1797851260.7833817
     }
   ]
 }
