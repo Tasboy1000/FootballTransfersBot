@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ff9ac2592c604351878ce1b9b0846b050cfb1ddbe5e5949a264957b7c4b96603",
-      "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
-      "summary": "Rangers striker Danilo's future at Botafogo is uncertain after the club's relegation, with the Brazilian side needing to decide whether to trigger a permanent transfer clause. Rangers are reportedly leaning towards signing Badredine Bouanani permanently from Stuttgart for a £15.5m option-to-buy fee. Celtic and Rangers are also said to be in contention to sign Manchester City teenager Cavan Sullivan on loan. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797668383.1038806,
-      "expires_at": 1797754783.1038806
-    },
-    {
       "key": "9022591dac7f63ac57f4ade2a02784b451350e5b4574b45d73a805228655f108",
       "title": "Today’s Papers – Lazio keep Inter at a distance, Spalletti faces final verdict",
       "summary": "Italian papers focus on Lazio's 6-2 win at Frosinone and Inter's 5-1 victory at Lecce, with Gattuso's side five points clear at the top of Serie A. Luciano Spalletti faces a decisive night with Juventus amid doubts over his future, while Roma's Gian Piero Gasperini criticised his touchline ban. Reports also suggest Jose Mourinho is blocking Endrick's proposed move to Milan. ⚽",
@@ -2485,6 +2476,15 @@
       "status": "non_news",
       "recorded_at": 1797754129.7178376,
       "expires_at": 1797840529.7178376
+    },
+    {
+      "key": "723805852d3dc071a76bc8fc77755374ccf776ac612fbd18c6d90bfcde9a9c84",
+      "title": "Mauricio Pochettino puts Man Utd flops through DOUBLE training sessions - 'It was tough'",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797755048.1291056,
+      "expires_at": 1797841448.1291056
     }
   ]
 }
