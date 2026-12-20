@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0e83979d8cf775e377fe9dbd77c452effb7a819c5def1a3962c83f4d46373511",
-      "title": "Earps saves ANOTHER penalty in London City win at Villa",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797695001.237545,
-      "expires_at": 1797781401.237545
-    },
-    {
       "key": "478b75cb1a544321d0ffc0507e8ed6003a91efb1a3fecf85fe5840b9831db175",
       "title": "Serie A official line-ups: Milan vs. Como",
       "summary": "Milan host Como at San Siro in a Serie A clash with only two points separating the sides in the race for the top four. Ruben Amorim starts Christian Pulisic, Alphadjo Cisse and Goncalo Ramos in an attack-heavy line-up, while Como field Nico Paz, Maxence Caqueret and Tasos Douvikas. Milan are without Adrien Rabiot, Matteo Gabbia, Pervis Estupinan, Samuel Chukwueze and Alexis Saelemaekers. ⚽",
@@ -1896,6 +1887,21 @@
       "status": "posted",
       "recorded_at": 1797780975.0379024,
       "expires_at": 1797867375.0379024
+    },
+    {
+      "key": "c980d26d4e3cd6c5bfe804566356c321bcd0d0a593601596ab6e49c4b9b8b04e",
+      "title": "Manchester United learn asking price for 24-year-old Premier League defender",
+      "summary": "Manchester United have reportedly been told Tottenham could sell Destiny Udogie if a suitable offer arrives, with a £30m valuation mentioned ahead of the January window. The 24-year-old left-back has made just four Premier League starts this season and is under contract until 2030. Milan, Juventus and Roma are also said to be monitoring him. ⚽",
+      "poll": {
+        "question": "Should Man United sign Destiny Udogie in January?",
+        "options": [
+          "Yes, for £30m",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797781595.707153,
+      "expires_at": 1797867995.707153
     }
   ]
 }
