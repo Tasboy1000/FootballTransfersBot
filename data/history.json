@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a44bc98601b020604d3460490f5379d596d8f0bd75bab92bb19543decd2aa2ed",
-      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
-      "summary": "Rangers say they are \"deeply concerned\" about the process behind the decision not to award a penalty for a challenge on Tuur Rommens during Sunday's Premier Sports Cup final win over Hibernian. The club claim officials spent only a few seconds on the VAR check and did not stop play for a review, calling it a clear failure of process. Rangers say they have raised their concerns with the Scottish FA. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797677087.2166488,
-      "expires_at": 1797763487.2166488
-    },
-    {
       "key": "bc9a76ad995af8c749f83ae19a1b8de7b7dad7c24e9e4337ae34f54634925245",
       "title": "Official: Juventus confirm 23-man squad for Roma and make decision on Yildiz",
       "summary": "Juventus have named a 23-man squad for Saturday's Serie A trip to Roma, with Kenan Yildiz left at home due to a fever. Yildiz had only just returned from a metatarsal injury as a late substitute against Monza. Khephren Thuram, Manuel Locatelli and Kamil Grabara remain out long-term, while Juan Cabal is expected back in 2027. ⚽",
@@ -2155,6 +2146,15 @@
       "status": "duplicate",
       "recorded_at": 1797763324.6837578,
       "expires_at": 1797849724.6837578
+    },
+    {
+      "key": "14e9ce7d985b0420956012b6923768ad77e4cf20411c9908a7ae6c75d61c0da6",
+      "title": "Aberdeen vs Celtic team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797763631.5436375,
+      "expires_at": 1797850031.5436375
     }
   ]
 }
