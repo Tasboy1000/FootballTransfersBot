@@ -1,48 +1,6 @@
 {
   "entries": [
     {
-      "key": "3f1efeaf6bdbd0b10da110e46d6529bd7fac9e182fbd28c142800e723ee19680",
-      "title": "Coventry score late to earn first away point of season at Bournemouth",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797701180.5114896,
-      "expires_at": 1797787580.5114896
-    },
-    {
-      "key": "8435b771241b16e63f2174a1cbbf1959562fb381bb908226c192b4308b0e6951",
-      "title": "Man City player ratings vs Hull with three 8/10s but Gianluigi Donnarumma poor",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797701181.8841057,
-      "expires_at": 1797787581.8841057
-    },
-    {
-      "key": "732e4aca32a66b8f956d1625c1f8169bc6427fdfa6afb325fe21a90001dd59f3",
-      "title": "Haaland sees off Hull despite scare after Donnarumma error",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797701183.0403905,
-      "expires_at": 1797787583.0403905
-    },
-    {
-      "key": "03ac143c8a679ea05e6de43598018c80ca235986f0d606e5d1c4baed1723cff8",
-      "title": "Leeds beat 10-man Fulham as VAR takes centre-stage",
-      "summary": "Leeds beat 10-man Fulham 3-0 to record a fourth straight Premier League win for the first time in 25 years and climb to fourth. Dominic Calvert-Lewin scored twice, either side of a Dan James goal, after Fulham's Antonee Robinson was sent off. VAR was again central, with Leeds awarded a contentious penalty and Fulham frustrated by two earlier decisions. ⚽",
-      "poll": {
-        "question": "Should Leeds have been awarded a penalty against Fulham?",
-        "options": [
-          "Yes, handball",
-          "No, foul on Tete first"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797701186.7991045,
-      "expires_at": 1797787586.7991045
-    },
-    {
       "key": "b12a20ce9ac0adfdc90a4843083cb05b4a85da4ab3d6d7a908de90b53ee97302",
       "title": "Rangers release furious statement hitting out at ‘clear failure of process’",
       "summary": "",
@@ -1697,6 +1655,15 @@
       "status": "posted",
       "recorded_at": 1797781905.5073366,
       "expires_at": 1797868305.5073366
+    },
+    {
+      "key": "516d7b7c5615fff95f6c943c7708869b2c3deb861c49969567de3aef8d3292cf",
+      "title": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797787767.4176643,
+      "expires_at": 1797874167.4176643
     }
   ]
 }
