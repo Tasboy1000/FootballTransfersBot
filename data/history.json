@@ -2521,6 +2521,15 @@
       "status": "non_news",
       "recorded_at": 1797725315.1076596,
       "expires_at": 1797811715.1076596
+    },
+    {
+      "key": "17ad2f52ef701f0f2db105103d9acb9e270eb68915b82b3af897d19347987f43",
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797725623.251074,
+      "expires_at": 1797812023.251074
     }
   ]
 }
