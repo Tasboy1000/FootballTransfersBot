@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1e1e588b6ed6b82fb67f84c69f3a41d12c04c5a3c0fae82bd0edad7bb095c568",
-      "title": "Spalletti: ‘Juventus have peaks, but problem is keeping level consistently’",
-      "summary": "Luciano Spalletti says Juventus still need to find consistency despite their 3-0 win at Roma. He said the team has shown peaks but struggles to maintain that level, pointing to two saves from Guglielmo Vicario while leading 2-0. Randal Kolo Muani, Nick Woltemade and Francisco Conceicao scored as Juventus climbed to joint sixth. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797719470.371534,
-      "expires_at": 1797805870.371534
-    },
-    {
       "key": "acfde01c1073dc40edf8b356217ce0254641480dacafba398b13d8a043adc2d7",
       "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
       "summary": "",
@@ -947,6 +938,32 @@
       "status": "non_news",
       "recorded_at": 1797790567.4223776,
       "expires_at": 1797876967.4223776
+    },
+    {
+      "key": "a5db64c1283a2bb99276a805e2b8f19fe47e63518e5e5decb6fd9fc8528b1afe",
+      "title": "Match of the Day",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797805995.1643748,
+      "expires_at": 1797892395.1643748
+    },
+    {
+      "key": "8ee6a84446d3bbd02ed6af6fec1e7f38424e87fdd6e6c3362a36b7077e7a00a9",
+      "title": "State of play as European football enters winter break",
+      "summary": "Europe's major leagues have paused for the winter break, with Barcelona eight points clear in La Liga and Paris St-Germain nine ahead in Ligue 1. In the Bundesliga only two points separate leaders Bayer Leverkusen from fourth-placed Bayern Munich, while Lazio lead Serie A by five points. La Liga, Serie A and Ligue 1 resume on 2 January, with the Bundesliga returning the following week. ⚽",
+      "poll": {
+        "question": "Which title race will be the most exciting in the second half of the season?",
+        "options": [
+          "La Liga",
+          "Bundesliga",
+          "Serie A",
+          "Ligue 1"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797805997.982108,
+      "expires_at": 1797892397.982108
     }
   ]
 }
