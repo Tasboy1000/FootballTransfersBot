@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "70a8de35abc403b40ffdaa9b56fe050473d3fbaef26d59f3031eb0609eb4ff0a",
-      "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797689171.5521734,
-      "expires_at": 1797775571.5521734
-    },
-    {
-      "key": "01fba2145ae76f5cdf7add43325941d3f40ac714e2498ac2eee3a5456a739bf6",
-      "title": "Mauricio Pochettino shuts down £100m question with hint on Man Utd's transfer window plans",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797689173.2344742,
-      "expires_at": 1797775573.2344742
-    },
-    {
-      "key": "bbd67bf70f1f262621330b737618ce10eeb151bc71fb2ed15c8b9aedf8a57fe7",
-      "title": "Mauricio Pochettino declares Man United January transfer demand but dismisses £100m theory",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797689175.4273407,
-      "expires_at": 1797775575.4273407
-    },
-    {
-      "key": "b931799fd2161221e3e20a74846ae82e23dd515b7fb668264077ec7883ee9045",
-      "title": "Man City auditors admit £90m error in their own accounts after investigation opened",
-      "summary": "BDO, the firm that audited Manchester City's accounts, has admitted a £90m error in its own annual accounts, overstating revenue in its deal advisory business by about 70 per cent. The admission comes after the Financial Reporting Council opened an investigation into BDO's audits of City's accounts between May 2010 and June 2018. City deny wrongdoing and their appeal against the Premier League verdict is being heard, with a decision expected in the New Year. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797689177.3226295,
-      "expires_at": 1797775577.3226295
-    },
-    {
       "key": "745835c255f133632636d2958fdb6bb8b4a31d441f85730d473e04af5dce9cc1",
       "title": "Virgil van Dijk injury latest as Andoni Iraola issues update on Liverpool captain",
       "summary": "Liverpool captain Virgil van Dijk is a major doubt for Saturday's Premier League game against Tottenham after missing the Carabao Cup win over Bournemouth with a knee injury. Andoni Iraola said it will be \"difficult\" for Van Dijk to feature, though he is improving. Ryan Gravenberch remains out, still feeling pain in his boots. ⚽",
@@ -1871,6 +1835,15 @@
       "status": "posted",
       "recorded_at": 1797775371.5705097,
       "expires_at": 1797861771.5705097
+    },
+    {
+      "key": "dc84615c594c3026cee558c3daa2134a333a159005d78f0878f4f260ed53f19c",
+      "title": "Duran stars as Celtic cruise to win at Aberdeen",
+      "summary": "Camilo Duran scored his 21st goal of the season as Celtic won 3-0 at Aberdeen to move top of the Scottish Premiership. Joel van den Berg doubled the lead before half-time and substitute Luke McCowan sealed the win late on. Celtic are a point above Rangers, who host Hearts later on Sunday. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797775686.811691,
+      "expires_at": 1797862086.811691
     }
   ]
 }
