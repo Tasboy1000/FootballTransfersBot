@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "3f6be7b7816bdf8b19791806ef02e9067995e4d94017bda937f44c4f11e040b4",
-      "title": "Birmingham vs West Ham team news LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797683322.0303104,
-      "expires_at": 1797769722.0303104
-    },
-    {
-      "key": "2c213a150e6a0c8762b2435919953811d326dde68dc25144273d1c6cd28ddc64",
-      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
-      "summary": "Real Madrid will face third-tier CE Europa away in the Copa del Rey last 16, with the tie set to be played on Europa's artificial pitch at the Nou Sardenya. Barcelona travel to Sporting Gijón, while Atlético Madrid visit Rayo Majadahonda. The single-leg ties are scheduled for 5-7 January. 🏆",
-      "poll": {
-        "question": "Which Copa del Rey last-16 tie is most likely to produce an upset?",
-        "options": [
-          "CE Europa vs Real Madrid",
-          "Sporting Gijón vs Barcelona",
-          "Rayo Majadahonda vs Atlético"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797683324.7366228,
-      "expires_at": 1797769724.7366228
-    },
-    {
       "key": "b3b14ec99be4afecea187c474c53aee7cb54c399d09f456e497f69dbb328530a",
       "title": "Swindon leave 'mediocre' training ground",
       "summary": "New Swindon Town boss Andy Woodman has moved the squad's training sessions to the County Ground, describing the club's Beversbrook training ground as sub-standard. Woodman, appointed after Ian Holloway's departure, said he will not accept mediocrity and wants to set new standards at the club. ⚽",
@@ -2052,6 +2027,15 @@
       "status": "posted",
       "recorded_at": 1797767930.9901547,
       "expires_at": 1797854330.9901547
+    },
+    {
+      "key": "94204aa6f002217042d9e7d386ee760ed7cc25c284cab1eb71a1b221e0715ae0",
+      "title": "Kevin De Bruyne left out of Napoli squad ahead of £2.5m January transfer",
+      "summary": "Kevin De Bruyne was left out of Napoli's squad for their Serie A match against Atalanta, with the club citing a knock picked up against Milan. The 35-year-old is reportedly set to join PSV Eindhoven in January for around £2.5m plus add-ons, ending a difficult spell in Naples. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797769770.2390306,
+      "expires_at": 1797856170.2390306
     }
   ]
 }
