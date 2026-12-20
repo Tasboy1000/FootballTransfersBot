@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "17ab1de619b51ffd7dcb798ccb862c73fc32a4d7eee58ffd0223db472b595836",
-      "title": "JJ Gabriel transfer fee boost as two Man United demands met and deal nearly done",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797672424.1654525,
-      "expires_at": 1797758824.1654525
-    },
-    {
-      "key": "9a62bdd54fba105f5415ccb8d36c21a6b2a01c29770487b476f38d296ddbc156",
-      "title": "Manchester United are two results away from the ultimate embarrassment",
-      "summary": "Manchester United sit 19th in the Premier League and could be bottom of the table on Christmas Day if results go against them this weekend. United face Arsenal on Sunday, while Crystal Palace play Sunderland earlier in the day. Only four teams have survived relegation after being bottom at Christmas in Premier League history. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797672427.5631268,
-      "expires_at": 1797758827.5631268
-    },
-    {
       "key": "86054bd67269cf09ebe51c5f433d4a4713d1d898da9a82a84ee6f3ddeaa85e57",
       "title": "Serie A: Roma vs. Juventus – probable line-ups, where to watch on TV",
       "summary": "",
@@ -2254,6 +2236,15 @@
       "status": "non_news",
       "recorded_at": 1797758414.7711992,
       "expires_at": 1797844814.7711992
+    },
+    {
+      "key": "229227b5afbd2e8b7f484d7077b8759ad5bb719ae76e0b380fc8fc365e77d50f",
+      "title": "Man United news LIVE: Mauricio Pochettino axes player as four stars missing for Arsenal",
+      "summary": "Former Stoke City manager Tony Pulis says Manchester United must prioritise signing players with the right mentality in January to help Mauricio Pochettino in a relegation battle. Pulis warned that United cannot rely on an open, possession-based approach with the current squad, saying it risks taking the club down. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797759028.5719733,
+      "expires_at": 1797845428.5719733
     }
   ]
 }
