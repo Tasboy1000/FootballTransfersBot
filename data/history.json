@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
-      "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
-      "summary": "Liverpool head coach Andoni Iraola has defended Alexander Isak amid a five-game league scoring drought, saying he hopes the striker performs against Tottenham on Saturday. Iraola also praised Trey Nyoni, noting the 19-year-old is now finishing games and building physicality. He expects a difficult test against Roberto De Zerbi's Tottenham, who press well and play in the opposition half. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797690095.1176293,
-      "expires_at": 1797776495.1176293
-    },
-    {
       "key": "e8fe80dab1148527e4ab6729e94d5683c6770fdb70456fa90379b105df0b9974",
       "title": "Report: Ancelotti questioning future as Brazil national team head coach",
       "summary": "Reports in Brazil claim Carlo Ancelotti is reassessing his future as Brazil head coach 18 months into the job, with O Globo citing disagreements with the CBF over results and the team's 2026 World Cup performance. Brazil were eliminated by Norway in the round of 16 and drew with Australia and lost to Japan in autumn friendlies. Ancelotti, under contract until 2030, would reportedly owe around €4.95m if he leaves. ⚽",
@@ -1856,6 +1847,15 @@
       "status": "non_news",
       "recorded_at": 1797776308.7112541,
       "expires_at": 1797862708.7112541
+    },
+    {
+      "key": "7c865ee764d85a9816de2e4a35ce74fa989da17945963eb33a64d758f2f733a5",
+      "title": "WSL: Man City thrash Everton; Russo nets in Arsenal win",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797776619.2930734,
+      "expires_at": 1797863019.2930734
     }
   ]
 }
