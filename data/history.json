@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9dd909be7b542b6d49c3d322e18bd9199efd6c8f17ff3d43a9105159e0392855",
-      "title": "Ollie Watkins separated from Crysencio Summerville by manager after furious on-pitch row",
-      "summary": "Ollie Watkins and Crysencio Summerville had to be separated by Al Hilal manager Simone Inzaghi after a heated on-pitch argument following the club's 1-0 win over Abha Club. Inzaghi said the dispute was normal and had been resolved in the dressing room. The win sent Al Hilal level on points with Al Nassr at the top of the Saudi Pro League. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797675848.2958593,
-      "expires_at": 1797762248.2958593
-    },
-    {
       "key": "c085738ae99e8fb98412f3f70dc4669ac99ea9bae3714866f489cc838ce87067",
       "title": "Fabio Carvalho in talks with Brentford’s Premier League rivals",
       "summary": "Hull City are in talks with Brentford over a January move for attacking midfielder Fabio Carvalho, talkSPORT reports. Carvalho has played just 25 minutes in the Premier League this season after returning from a serious knee injury and is pushing for a move. The 24-year-old previously spent half a season on loan at Hull in 2024, scoring nine goals in 20 Championship games. ⚽",
@@ -2174,6 +2165,21 @@
       "status": "posted",
       "recorded_at": 1797762099.1428323,
       "expires_at": 1797848499.1428323
+    },
+    {
+      "key": "ad0a305ff6213142afbb952efc700428690aeb428175289daa85acbb92d27d4e",
+      "title": "Van Dijk emerges as top target of European giants amid contract uncertainty at Liverpool",
+      "summary": "AC Milan are reportedly monitoring Virgil van Dijk's contract situation at Liverpool, with the defender's deal expiring in June 2027. Tuttosport describes the 35-year-old as a dream signing for Milan owner Gerry Cardinale, though no approach has been reported. Van Dijk said in November he would leave at the end of the season if no new deal is agreed. ⚽",
+      "poll": {
+        "question": "Should Liverpool extend Virgil van Dijk's contract?",
+        "options": [
+          "Yes, keep him",
+          "No, move on"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797762407.2752585,
+      "expires_at": 1797848807.2752585
     }
   ]
 }
