@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e8fe80dab1148527e4ab6729e94d5683c6770fdb70456fa90379b105df0b9974",
-      "title": "Report: Ancelotti questioning future as Brazil national team head coach",
-      "summary": "Reports in Brazil claim Carlo Ancelotti is reassessing his future as Brazil head coach 18 months into the job, with O Globo citing disagreements with the CBF over results and the team's 2026 World Cup performance. Brazil were eliminated by Norway in the round of 16 and drew with Australia and lost to Japan in autumn friendlies. Ancelotti, under contract until 2030, would reportedly owe around €4.95m if he leaves. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797691012.8628907,
-      "expires_at": 1797777412.8628907
-    },
-    {
       "key": "0534297c9d9ac4894debe2261d47c521e91614e0a73d87b5a7da6e5c977d1c58",
       "title": "Who has been the Premier League's best manager so far in a season of surprises?",
       "summary": "",
@@ -1874,6 +1865,21 @@
       "status": "duplicate",
       "recorded_at": 1797777238.1808052,
       "expires_at": 1797863638.1808052
+    },
+    {
+      "key": "0a14980de60a02a5c8bf6645f34a2405a0ab303eeebaeac93f1b10deff1232a2",
+      "title": "Fiorentina fans stage angry protest after 3-1 defeat",
+      "summary": "Fiorentina fans protested against coach Paolo Vanoli, the players and club officials after the 3-1 home defeat to Bologna, leaving the Curva before full time. The loss was Fiorentina's fourth in five Serie A games and left them in the relegation zone, with Vanoli now under pressure. Supporters also targeted transfer chief Fabio Paratici, and Fabio Grosso was already sacked in September. ⚽",
+      "poll": {
+        "question": "Should Fiorentina sack Paolo Vanoli?",
+        "options": [
+          "Yes, change needed",
+          "No, give him time"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797777554.2602823,
+      "expires_at": 1797863954.2602823
     }
   ]
 }
