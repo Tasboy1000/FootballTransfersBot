@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "478b75cb1a544321d0ffc0507e8ed6003a91efb1a3fecf85fe5840b9831db175",
-      "title": "Serie A official line-ups: Milan vs. Como",
-      "summary": "Milan host Como at San Siro in a Serie A clash with only two points separating the sides in the race for the top four. Ruben Amorim starts Christian Pulisic, Alphadjo Cisse and Goncalo Ramos in an attack-heavy line-up, while Como field Nico Paz, Maxence Caqueret and Tasos Douvikas. Milan are without Adrien Rabiot, Matteo Gabbia, Pervis Estupinan, Samuel Chukwueze and Alexis Saelemaekers. ⚽",
-      "poll": {
-        "question": "Who will win Milan vs Como?",
-        "options": [
-          "Milan",
-          "Como",
-          "Draw"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797695310.8790686,
-      "expires_at": 1797781710.8790686
-    },
-    {
       "key": "010b865711325ef33eb9104a8b2368ae1bcab47c05a9fba79b2f39de1dae344c",
       "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
       "summary": "",
@@ -1902,6 +1886,15 @@
       "status": "posted",
       "recorded_at": 1797781595.707153,
       "expires_at": 1797867995.707153
+    },
+    {
+      "key": "07003f5fa8bfc531c71d69922971b93b06256b6cd6dbd0d2390f79b1215b3d55",
+      "title": "Armstrong pulls one back for Everton!",
+      "summary": "Everton pulled a goal back through Armstrong in their Premier League match against Nottingham Forest. Forest had earlier taken the lead through Liam Delap, who doubled their advantage. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797781905.5073366,
+      "expires_at": 1797868305.5073366
     }
   ]
 }
