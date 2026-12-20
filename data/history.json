@@ -1,69 +1,6 @@
 {
   "entries": [
     {
-      "key": "ab86690cb3e84e8399300fcbc358f9fa962a69c2896a3cf7c5e62c4d3fae2ac6",
-      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797670860.9472437,
-      "expires_at": 1797757260.9472437
-    },
-    {
-      "key": "a54a852bb22395dd8b37e85add31081ae021908620aa06d70d2af2c20d526252",
-      "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797670862.1217554,
-      "expires_at": 1797757262.1217554
-    },
-    {
-      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
-      "title": "Arsenal latest: Man Utd too good to go down, says Arteta",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797670863.9808118,
-      "expires_at": 1797757263.9808118
-    },
-    {
-      "key": "eced68b4975e95e82469ce4e61b8a8200aa14e8506a5ba651b8e38902eba153a",
-      "title": "Transfer news LIVE: Havertz open to Arsenal exit, Man Utd in talks for £45m star, Nusa agreement",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797670865.4467154,
-      "expires_at": 1797757265.4467154
-    },
-    {
-      "key": "e178e46b1c9a411380624f5a460b682f3160c08db3397074968f147adb3239eb",
-      "title": "Palace latest: Mateta '100 per cent' stays for season, says Frank",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797670866.717064,
-      "expires_at": 1797757266.717064
-    },
-    {
-      "key": "708b505726c3bab5f460090312aaa4dfd8544284b31a8cc34874d3bff1b20cdb",
-      "title": "Where to watch Liverpool vs Tottenham plus kick-off time and team news",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797670866.729521,
-      "expires_at": 1797757266.729521
-    },
-    {
-      "key": "dda044affabdad41756d50df45b9f8b0ba63f42c2b1d8af401de2d7eb70782ec",
-      "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
-      "summary": "Rotherham United will spend Christmas Day bottom of the Football League unless they win at Port Vale on Saturday. The Millers have won just three of 18 league games under Alex Bruce and are in danger of dropping out of the EFL for the first time in 101 years. Fans have criticised the board, with growing calls for owner Tony Stewart to sell the club. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797670869.9521215,
-      "expires_at": 1797757269.9521215
-    },
-    {
       "key": "b4ba110ae2ede649e4f703ab9be44cfc778cd5ecb7f9ca9107cbd09b9ac0d1b0",
       "title": "Mourinho drops cheeky Endrick transfer hint with two photos amid Milan speculation",
       "summary": "",
@@ -2437,6 +2374,15 @@
       "status": "posted",
       "recorded_at": 1797755661.651774,
       "expires_at": 1797842061.651774
+    },
+    {
+      "key": "43fbd3b65b23a96c83a9f3f2c6458fe2c1e283362584c54faa4865820c91df83",
+      "title": "Today’s Papers – Spalletti’s Juventus silence Roma, Gila season over",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797757495.2870286,
+      "expires_at": 1797843895.2870286
     }
   ]
 }
