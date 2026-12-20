@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "48dd59ff4e68ad5aea3ff6d492778e20b1131a2c77dd5adcffecdd5a55524113",
-      "title": "Fabrizio Romano: “Arsenal don’t want another Morgan Rogers” as Chelsea eye another transfer hijack",
-      "summary": "Fabrizio Romano says Arsenal are in contact over RB Leipzig winger Antonio Nusa, with the German club's asking price expected to exceed €100m after starting around €70m-€80m. Romano claims Arsenal want to avoid a repeat of the Morgan Rogers pursuit, when Chelsea hijacked the deal, and that other Premier League clubs plus PSG are also tracking Nusa. ⚽",
-      "poll": {
-        "question": "Should Arsenal pay over €100m for Antonio Nusa?",
-        "options": [
-          "Yes, sign him",
-          "No, too expensive"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797673664.3262937,
-      "expires_at": 1797760064.3262937
-    },
-    {
       "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
       "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
       "summary": "Tottenham boss Roberto De Zerbi has again said Richarlison must take responsibility for his situation after the forward was left out of the club's 25-man Premier League squad. Richarlison asked to leave after starting Spurs' opening game and has not played competitively since October. De Zerbi said the Brazilian was in his plans before the season but \"decided a different way\" and he had to accept it. ⚽",
@@ -2234,6 +2219,15 @@
       "status": "posted",
       "recorded_at": 1797759950.0116189,
       "expires_at": 1797846350.0116189
+    },
+    {
+      "key": "05a95f5a03aa39d18ed45ceef96dd50ca26c1e4eb90a879b2f731051a6c04685",
+      "title": "Opinion: The Arsenal weakness Man United can target despite sitting 19th",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797760255.4175746,
+      "expires_at": 1797846655.4175746
     }
   ]
 }
