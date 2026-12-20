@@ -1,41 +1,6 @@
 {
   "entries": [
     {
-      "key": "482e062e4c9e49126312f3bf36fec8e91dae0801e964bd2e39c1b6beccd65e8b",
-      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797688861.7599437,
-      "expires_at": 1797775261.7599437
-    },
-    {
-      "key": "29869415a84b9047e97e1728a0ef6c286186cf5649e4dfacd33ae1cb0848bd71",
-      "title": "Arsenal to face PSG in Champions League play-off",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797688863.352675,
-      "expires_at": 1797775263.352675
-    },
-    {
-      "key": "bec4817c013ff866f894842dddcaabfb79aee53e14759b50150863ef4648fd42",
-      "title": "Gary Neville names three Man Utd players who would get into Arsenal's starting XI",
-      "summary": "Gary Neville has argued that some Manchester United players would get into Arsenal's starting XI ahead of Sunday's Premier League meeting at the Emirates. Neville suggested Matheus Cunha could feature on Arsenal's left side, while agreeing Kai Havertz would keep his place over United's attacking options. He also predicted Arsenal would win 2-1. ⚽",
-      "poll": {
-        "question": "Which Man Utd player would get into Arsenal's XI?",
-        "options": [
-          "Matheus Cunha",
-          "Bryan Mbeumo",
-          "Kobbie Mainoo",
-          "None of them"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797688865.8698757,
-      "expires_at": 1797775265.8698757
-    },
-    {
       "key": "70a8de35abc403b40ffdaa9b56fe050473d3fbaef26d59f3031eb0609eb4ff0a",
       "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
       "summary": "",
@@ -1891,6 +1856,21 @@
       "status": "posted",
       "recorded_at": 1797775060.528828,
       "expires_at": 1797861460.528828
+    },
+    {
+      "key": "0b7b46eba604dfedfb8494bd119fff81d6f31aa8aff609591050539e646f088e",
+      "title": "Man Utd and Tottenham offered chance to sign 27-goal European goalscoring sensation",
+      "summary": "Manchester United and Tottenham have reportedly been offered the chance to sign Benfica striker Vangelis Pavlidis in January, with intermediaries approaching Premier League clubs. The 28-year-old Greece international has scored 27 goals in 26 appearances this season. Benfica are said to be reluctant to sell mid-season, and no bid has been reported. ⚽",
+      "poll": {
+        "question": "Which club needs Vangelis Pavlidis more?",
+        "options": [
+          "Manchester United",
+          "Tottenham"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797775371.5705097,
+      "expires_at": 1797861771.5705097
     }
   ]
 }
