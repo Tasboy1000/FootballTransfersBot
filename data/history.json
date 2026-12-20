@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8d9beb41aa6b7e286d5a64362fd1613d487b8344cfe70690e28e18d337f2b05a",
-      "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797688248.7520428,
-      "expires_at": 1797774648.7520428
-    },
-    {
       "key": "482e062e4c9e49126312f3bf36fec8e91dae0801e964bd2e39c1b6beccd65e8b",
       "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
       "summary": "",
@@ -1875,6 +1866,15 @@
       "status": "posted",
       "recorded_at": 1797774439.0952737,
       "expires_at": 1797860839.0952737
+    },
+    {
+      "key": "9068be0c19aeba181bc55bed4b4b8183dae05c5fd9586de7b004d46e330d20c8",
+      "title": "Andy Robertson drops hint over what really led to star's Liverpool exit",
+      "summary": "Andy Robertson has suggested he was not offered a new contract before leaving Liverpool as a free agent in the summer. The Scotland left-back, now at Tottenham, said his departure came because his deal had expired and that he wants regular playing time. Robertson, 32, spent nine years at Anfield and won two Premier League titles and the Champions League. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797774747.1964042,
+      "expires_at": 1797861147.1964042
     }
   ]
 }
