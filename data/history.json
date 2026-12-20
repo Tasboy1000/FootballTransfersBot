@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7d856b7a82adc3a94952df817906f2c2b3ea2287748854820409011b9f39e32d",
-      "title": "Brentford v Newcastle United: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797681479.9186532,
-      "expires_at": 1797767879.9186532
-    },
-    {
       "key": "cc1c2c3e6257229c445e9c2c4b88a114e48adcb14f08402e9fa2b954e4667d51",
       "title": "Journalist says Arsenal “relaxed” despite potentially worrying transfer situation",
       "summary": "Arsenal are reportedly relaxed about Kai Havertz's future despite no new contract talks being held, with his current deal running to summer 2028. Sky Germany journalist Florian Plettenberg says a Bayern Munich move cannot be ruled out if Arsenal are open to a sale in summer 2027, though no talks have taken place between Bayern and Havertz. ⚽",
@@ -2104,6 +2095,15 @@
       "status": "posted",
       "recorded_at": 1797767318.5588162,
       "expires_at": 1797853718.5588162
+    },
+    {
+      "key": "fc998f89c54336ef4733d31eab0743b5b8e14e34320b21e4c88cebe68a4d8f84",
+      "title": "Calabro and Giampaolo among Lecce targets to replace Di Francesco",
+      "summary": "Lecce are drawing up a shortlist to replace Eusebio Di Francesco after agreeing to terminate his contract following Friday's 5-1 home defeat to Inter. Fabio Liverani is the frontrunner, with Antonio Calabro and Marco Giampaolo also under consideration. Davide Ballardini and Fabio Cannavaro have reportedly been contacted as well. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797767930.9901547,
+      "expires_at": 1797854330.9901547
     }
   ]
 }
