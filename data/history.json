@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "775963955ee935538e3990b1305ddeea537002990d6a909c2222c29c15ac59b2",
-      "title": "Mauricio Pochettino reveals Marcus Rashford meeting after Man Utd star's 3am nightclub visit",
-      "summary": "Mauricio Pochettino has revealed he held a private meeting with Marcus Rashford after the striker was filmed at a London nightclub at 3.30am following Manchester United's 2-1 defeat at Crystal Palace. Pochettino said Rashford came to his office on Tuesday and that he was happy with the conversation, stressing the need for discipline and changed habits. Rashford, back from a hip injury, is in contention to start against Arsenal on Sunday. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797677714.9226062,
-      "expires_at": 1797764114.9226062
-    },
-    {
       "key": "425a5e1298ed2804c2050566c59068fb3e36333ddeaa747a273bbdb8488ad367",
       "title": "Football Daily",
       "summary": "",
@@ -2161,6 +2152,15 @@
       "status": "posted",
       "recorded_at": 1797763942.0162501,
       "expires_at": 1797850342.0162501
+    },
+    {
+      "key": "0e6aedd31cc1110cb7451c439b2627ef57ac24cac65631b58a4717c77a674c08",
+      "title": "Fàbregas gives verdict on Como performance against Milan",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797764248.0931385,
+      "expires_at": 1797850648.0931385
     }
   ]
 }
