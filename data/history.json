@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b2122f735ed0b206f7350424889ba8fae05dda2e07f440ae9e24fe69bf13eca4",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only decreased after the striker publicly asked to exit over a lack of playing time. Mourinho said the door was closed before and is \"even more so now\", adding that Endrick has shown professionalism despite his frustration. The 20-year-old has made 10 appearances this season, eight as a substitute. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797680867.1066222,
-      "expires_at": 1797767267.1066222
-    },
-    {
       "key": "6ace61074b1b2daa82dc94b6292dff95efc175af703a77dfe1fcf84d22e31b11",
       "title": "Report: Rrahmani asks to leave Napoli amidst interest from Besiktas",
       "summary": "Amir Rrahmani has reportedly told Napoli he wants to leave, with his agents informing the club on Thursday. Besiktas are said to be interested in the 32-year-old Kosovo centre-back, though no agreement between the clubs has been reached. Rrahmani has made 222 appearances for Napoli since joining in 2020. ⚽",
@@ -2119,6 +2110,15 @@
       "status": "posted",
       "recorded_at": 1797767012.4375305,
       "expires_at": 1797853412.4375305
+    },
+    {
+      "key": "23c431e443635a83b4b52882133ecd7d1a1224f9b1a214aaff79f8fccaf8183e",
+      "title": "Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid",
+      "summary": "Chelsea reportedly sent scouts to watch Paris FC midfielder Rudy Matondo against Paris Saint-Germain, with Barcelona and Real Madrid also monitoring the 18-year-old. Paris FC have received no formal offer and value the France Under-19 international at around €40m. Matondo signed a contract extension through 2030 in October. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797767318.5588162,
+      "expires_at": 1797853718.5588162
     }
   ]
 }
