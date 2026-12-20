@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0cd094f43d13edc0794dbd8a8b2f2f32393e00e45efeaa1473e130d63a596097",
-      "title": "Gary Neville shares theory on Glazers selling Man Utd - 'Conversation's been happening'",
-      "summary": "Gary Neville believes the Glazers could be forced to sell Manchester United because the club may need fresh investment, especially if they miss out on Champions League football. He said the ownership would likely have to put £50m-£75m into the January window and questioned whether they would fund that. United sit 19th in the Premier League amid fan protests against the ownership. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797673044.4776597,
-      "expires_at": 1797759444.4776597
-    },
-    {
       "key": "00fad6b97a3cc814ca0537dda223c5e8b2254546686e6d07610c7d0c1b012914",
       "title": "Do Celtic face goalkeeping conundrum for critical spell?",
       "summary": "Celtic manager Martin O'Neill faces a goalkeeping dilemma after Sam Johnstone's error in the 3-2 Europa League win over Omonia, with Viljami Sinisalo benched for two months. Sinisalo has outperformed Johnstone in league metrics this season, and the winter transfer window looms before a crucial Old Firm trip to Rangers on 3 January. ⚽",
@@ -2234,6 +2225,15 @@
       "status": "posted",
       "recorded_at": 1797759336.6530488,
       "expires_at": 1797845736.6530488
+    },
+    {
+      "key": "89c60ecb9268d5f6e4a4cdc2965fe69a1e654c6382fe7d2b4603503fbcda5554",
+      "title": "Milan coach Amorim reveals what has changed since he left Man Utd",
+      "summary": "Milan coach Ruben Amorim says his difficult spell at Manchester United made him a better coach, admitting his ego is \"much smaller\" than it was in England. Amorim, sacked by United in January and appointed by Milan in June, said he wants to use his time to rewatch games and improve the team. Milan sit third in Serie A after draws with Napoli and Como left them seven points behind leaders Lazio. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797759643.2512598,
+      "expires_at": 1797846043.2512598
     }
   ]
 }
