@@ -977,6 +977,15 @@
       "status": "posted",
       "recorded_at": 1797807885.1833253,
       "expires_at": 1797894285.1833253
+    },
+    {
+      "key": "60f419e70bc13f6d434b0229730677b2990b2314853f408d3bf6fecd489be574",
+      "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797808195.4454114,
+      "expires_at": 1797894595.4454114
     }
   ]
 }
