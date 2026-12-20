@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "80f13de71be1f6a0c93928c950071f8b35afbf70ad230331465a79a6322dcdca",
-      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
-      "summary": "Hibernian threw away a two-goal lead to draw 2-2 with St Johnstone at Easter Road, with Grant Hanley's own goal and Cheick Diabate's 91st-minute header denying them a second home league win in 13 Scottish Premiership games. Head coach Marink Reedijk said Hibs were \"thief of our own wallets again\" and called for honesty from staff and players. Hibs remain just above the bottom on goal difference ahead of their derby at Hearts on 27 December. ⚽",
-      "poll": {
-        "question": "Will Hibs beat the drop this season?",
-        "options": [
-          "Yes, comfortably",
-          "Yes, just about",
-          "No, they will be relegated"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797720709.6702454,
-      "expires_at": 1797807109.6702454
-    },
-    {
       "key": "313a08b422ab1455114b146875b708049fa94d50e67a6f369602700455629174",
       "title": "Mario Gila injury will force Milan to rethink January transfer strategy",
       "summary": "Milan will be without defender Mario Gila for an estimated seven to nine months after he suffered a dislocated kneecap and a complete rupture of his patellar tendon in the 1-1 draw with Como. The injury is expected to force a rethink of Milan's January transfer plans, with at least one new defender needed and the pursuit of Endrick likely shelved. Matteo Gabbia is also out until February, while Fikayo Tomori's contract expires in June. ⚽",
@@ -960,6 +944,15 @@
       "status": "posted",
       "recorded_at": 1797806622.025789,
       "expires_at": 1797893022.025789
+    },
+    {
+      "key": "15e7035361c485ef99605a5b65f933027251c0b89a7f1f6851245791625fa557",
+      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797807239.0268776,
+      "expires_at": 1797893639.0268776
     }
   ]
 }
