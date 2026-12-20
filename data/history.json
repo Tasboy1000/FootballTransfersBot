@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8ef5208bfc26f518ec6377ddeb917c15e44b5db5798c3880c1ec75ed67e731cb",
-      "title": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
-      "summary": "Manchester United have reportedly identified former Inter sporting director Piero Ausilio as their top target to replace Jason Wilcox, who left the club by mutual consent on 1 December. Ausilio spent 28 years at Inter, including 12 as sporting director, overseeing deals for players such as Lautaro Martinez, Nicolo Barella and Marcus Thuram. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797684563.326423,
-      "expires_at": 1797770963.326423
-    },
-    {
       "key": "039cde99c6ff2e2a02d2a8eead0f8db8c42b009d053a78dc60f1e08657e5309f",
       "title": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
       "summary": "",
@@ -1943,6 +1934,15 @@
       "status": "non_news",
       "recorded_at": 1797770382.8530874,
       "expires_at": 1797856782.8530874
+    },
+    {
+      "key": "569dd4a83dc994e166a9b39cd2fcd47bddd353b4f1751b7f58cce6b4460d884c",
+      "title": "Man Utd 'take drastic action' amid fresh fears protests will cause Arsenal disruption",
+      "summary": "Manchester United reportedly used decoy security guards at Stockport station to prevent supporters disrupting the squad's trip to London for Sunday's Premier League game at Arsenal. The squad travelled from a different station instead. United have taken extra security measures since fans blockaded the team bus before the win over Coventry, which delayed kick-off by 95 minutes. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797770996.8576472,
+      "expires_at": 1797857396.8576472
     }
   ]
 }
