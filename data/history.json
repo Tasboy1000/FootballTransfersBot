@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "18e2c25a5a732c1eddb4feced0528a92e47ac3135361f12b0bcb313247f8cecf",
-      "title": "The people in football with a mission to save lives",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797661876.427327,
-      "expires_at": 1797748276.427327
-    },
-    {
       "key": "3b9472928d61ed119f7def41bd8424d2b09e70c815743c9c32aea992118d7698",
       "title": "Who am I? Plus today's other quizzes",
       "summary": "",
@@ -2480,6 +2471,15 @@
       "status": "non_news",
       "recorded_at": 1797747058.0321507,
       "expires_at": 1797833458.0321507
+    },
+    {
+      "key": "2513406a1b36500617620e3f3160e9255f59d2bc10bdf5bdb2315948421fccbd",
+      "title": "Pochettino praises Man United player’s ‘unbelievable’ attitude before Arsenal clash",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797748585.6614423,
+      "expires_at": 1797834985.6614423
     }
   ]
 }
