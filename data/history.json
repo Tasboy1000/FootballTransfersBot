@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "86054bd67269cf09ebe51c5f433d4a4713d1d898da9a82a84ee6f3ddeaa85e57",
-      "title": "Serie A: Roma vs. Juventus – probable line-ups, where to watch on TV",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797672732.986949,
-      "expires_at": 1797759132.986949
-    },
-    {
-      "key": "88c60218c44b04dd5b67cbde2e00d0e14c00cee2fbbe6fe42a32acbbb3b39b93",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797672734.0641203,
-      "expires_at": 1797759134.0641203
-    },
-    {
-      "key": "1ef2d2fc2f613ed051622ca96d8af6d37440a8a18db790cdc74ca1c45a128e43",
-      "title": "Vrancken's Hearts keep believing to secure landmark win",
-      "summary": "Hearts secured a place in the Conference League play-off with a 2-0 win at Pafos, finishing above Mjallby on goals scored. Claudio Braga's early penalty and Rogers Mato's late goal sealed the result. Hearts will face either Nordsjaelland or Copenhagen in February. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797672736.7808878,
-      "expires_at": 1797759136.7808878
-    },
-    {
       "key": "0cd094f43d13edc0794dbd8a8b2f2f32393e00e45efeaa1473e130d63a596097",
       "title": "Gary Neville shares theory on Glazers selling Man Utd - 'Conversation's been happening'",
       "summary": "Gary Neville believes the Glazers could be forced to sell Manchester United because the club may need fresh investment, especially if they miss out on Champions League football. He said the ownership would likely have to put £50m-£75m into the January window and questioned whether they would fund that. United sit 19th in the Premier League amid fan protests against the ownership. ⚽",
@@ -2245,6 +2218,22 @@
       "status": "posted",
       "recorded_at": 1797759028.5719733,
       "expires_at": 1797845428.5719733
+    },
+    {
+      "key": "eb7ba7603f6e2ad32c2d382aec7daec56fc58de4b375907bf0ae0912b44722bf",
+      "title": "Man United trolley dash in January transfer window might not benefit Mauricio Pochettino",
+      "summary": "Manchester United have been warned against a frantic January spending spree as they sit 19th in the Premier League and face a relegation battle. Journalist Kevin Hatchard said United need two or three high-quality signings who can make an immediate impact, but insisted a trolley dash would not necessarily help. United are expected to target a centre-back and a striker, with Al Nassr's Mohamed Simakan reportedly the subject of exploratory contact over a loan with an option to buy. ⚽",
+      "poll": {
+        "question": "How should Man United approach the January window?",
+        "options": [
+          "Spend big on several signings",
+          "Two or three targeted deals",
+          "Loan moves only"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797759336.6530488,
+      "expires_at": 1797845736.6530488
     }
   ]
 }
