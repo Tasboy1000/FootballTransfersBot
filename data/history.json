@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "dc365f70579dbb570217dac22121cf81418af37ef33a5158a7bfe6cde67cb266",
-      "title": "Ollie Watkins considered for Premier League return just months after Saudi transfer",
-      "summary": "Arsenal, Manchester United, Tottenham and Everton are reportedly considering a January move for Ollie Watkins, who joined Al Hilal from Aston Villa for £51m in August. The England striker has scored 15 goals in 17 appearances in Saudi Arabia but is said to have struggled to settle, and was recently involved in an on-pitch row with teammate Crysencio Summerville. No bid has been reported. ⚽",
-      "poll": {
-        "question": "Which club should Ollie Watkins join in January?",
-        "options": [
-          "Arsenal",
-          "Manchester United",
-          "Tottenham",
-          "Everton"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797694388.3211432,
-      "expires_at": 1797780788.3211432
-    },
-    {
       "key": "df2c30bfc4fd5f4203717edee3f986e4289856ec4a7f1c034e48d41cd7e8a342",
       "title": "Mourinho: ‘Endrick door is closed, Milan are being unethical’ pursuing Real Madrid talent",
       "summary": "",
@@ -1905,6 +1888,23 @@
       "status": "posted",
       "recorded_at": 1797780662.3596265,
       "expires_at": 1797867062.3596265
+    },
+    {
+      "key": "af9aaddce9991bcd46e6633d9a499ce858254d25aae3be1eb86140cdcc32f941",
+      "title": "Arsenal move ahead of Liverpool and Man United in race for €100m-rated midfield sensation",
+      "summary": "Arsenal are reportedly leading the race to sign Porto midfielder Victor Froholdt, ahead of Liverpool, Manchester United and Real Madrid. Porto recently extended the 20-year-old's contract to 2031 and raised his release clause to €100m, and are unwilling to negotiate a January exit below that figure. No formal offers have been made. ⚽",
+      "poll": {
+        "question": "Which club is the best fit for Victor Froholdt?",
+        "options": [
+          "Arsenal",
+          "Liverpool",
+          "Manchester United",
+          "Real Madrid"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797780975.0379024,
+      "expires_at": 1797867375.0379024
     }
   ]
 }
