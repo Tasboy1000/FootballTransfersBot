@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b13139be3a68ffe676d0d08f231e386e7cdb1acc60608f5fc20b385f3077ac1c",
-      "title": "'Not many places better than Villa' -  McGinn ahead of Rogers & Martinez reunion",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797674598.78289,
-      "expires_at": 1797760998.78289
-    },
-    {
-      "key": "fd8c24f9afbbfe839d21134f4d9960150632d96fed66e51f36b2dafd0fede0fe",
-      "title": "Turki Alalshikh issues Derby County takeover update after teasing 'big announcement'",
-      "summary": "Turki Alalshikh has posted on social media about a \"big announcement\" amid ongoing talks to buy Derby County, then clarified it was not about the takeover, saying he has a small surgery and needs a few days in London. The Saudi official recently visited Pride Park and the club's training ground but did not meet owner David Clowes. Derby boss John Eustace has called for openness and honesty around the bid. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797674601.423293,
-      "expires_at": 1797761001.423293
-    },
-    {
       "key": "5f172cd36c46b10d273b6aad7f8cc0620f477fc5b06979b6829f23ad714d04ff",
       "title": "David Beckham's true thoughts on the Glazers after receiving Man United takeover approval",
       "summary": "",
@@ -2219,6 +2201,15 @@
       "status": "duplicate",
       "recorded_at": 1797760870.0091033,
       "expires_at": 1797847270.0091033
+    },
+    {
+      "key": "135c14963be2d1fcff59da41ddb688dda6050016f48c27072077cca78ec64b15",
+      "title": "Mikel Arteta reveals Mauricio Pochettino's classy gesture ahead of Arsenal vs Man Utd",
+      "summary": "Mikel Arteta has revealed how Mauricio Pochettino looked after him when he arrived at Paris Saint-Germain as a teenager in 2001, describing the Argentine as a protective figure and a major influence on his career. The two will meet as managers on Sunday when Arsenal host Manchester United in the Premier League. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797761179.5311654,
+      "expires_at": 1797847579.5311654
     }
   ]
 }
