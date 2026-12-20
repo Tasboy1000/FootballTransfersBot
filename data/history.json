@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fb792a34c537e36f545fd9d2ffbf51f722818728c2b45ce5fe618ef2362dc87f",
-      "title": "Yoane Wissa hit with ban for over-celebrating goal which didn’t even count",
-      "summary": "Newcastle striker Yoane Wissa was shown a yellow card for removing his shirt to celebrate a goal against former club Brentford, only for VAR to rule the effort offside. The booking was his fifth of the season, so Wissa is suspended for Newcastle's Boxing Day match against Manchester City. Newcastle won 4-1 at the Gtech Community Stadium. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797692240.0879142,
-      "expires_at": 1797778640.0879142
-    },
-    {
       "key": "b6694c0f8da2689f85a0a5b77cae6da1b9f36965221e547ed81ea14096d865e7",
       "title": "Rivera makes peace with Milan and Cardinale after 125th anniversary snub",
       "summary": "Milan legend Gianni Rivera has reportedly reconciled with the club and owner Gerry Cardinale after meeting in Milan on Saturday. Rivera, Milan's third-highest scorer, had criticised the club for omitting him from its 125th anniversary celebrations and for no longer inviting him to San Siro. Cardinale said the meeting went \"very well\" and that the club plans to organise something special for Rivera. ⚽",
@@ -1889,6 +1880,31 @@
       "status": "posted",
       "recorded_at": 1797778489.6304584,
       "expires_at": 1797864889.6304584
+    },
+    {
+      "key": "8e778b455a6d2a6f02ec893455e8b7e56701df231ac667ba0fea1e41ea9a507b",
+      "title": "'He can't be kept out!' - Ndoye gives Forest deserved lead before HT",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797778797.421084,
+      "expires_at": 1797865197.421084
+    },
+    {
+      "key": "00cdc7561563e32e7922993c83d4a4850656a8bb7cf024fbd51d03f9f15740c7",
+      "title": "Liverpool star decides on transfer exit with Andoni Iraola's feelings clear",
+      "summary": "Federico Chiesa has reportedly decided to leave Liverpool in January, with his agent set to discuss a loan move. The 29-year-old winger has played just two minutes this season under Andoni Iraola and is said to be willing to take a pay cut to return to Serie A, with Lazio, Roma and Como among the possible destinations. ⚽",
+      "poll": {
+        "question": "Where should Federico Chiesa go on loan in January?",
+        "options": [
+          "Lazio",
+          "Roma",
+          "Como"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797778800.250282,
+      "expires_at": 1797865200.250282
     }
   ]
 }
