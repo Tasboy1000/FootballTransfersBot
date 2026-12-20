@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "039cde99c6ff2e2a02d2a8eead0f8db8c42b009d053a78dc60f1e08657e5309f",
-      "title": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797684868.783653,
-      "expires_at": 1797771268.783653
-    },
-    {
       "key": "267651083ad651b180aaa187c2a57aedcb188e09200225cc65fb5aebd9680f68",
       "title": "Serie A Liveblog: Roma-Juventus, Milan-Como, Sassuolo-Parma",
       "summary": "",
@@ -1961,6 +1952,15 @@
       "status": "posted",
       "recorded_at": 1797771023.6956341,
       "expires_at": 1797857423.6956341
+    },
+    {
+      "key": "3ef99d10a4149896257a9a714e80ef0f0129918109465f0a155e6f4e6736b85c",
+      "title": "Caqueret death threats after Gila injury and apology to Milan defender",
+      "summary": "Como midfielder Maxence Caqueret has apologised to Milan defender Mario Gila after the tackle that left Gila with a dislocated kneecap and a complete rupture of his patellar tendon. Caqueret said the injury happened in a game situation with no intention to hurt Gila, and reports say he has since received abuse and death threats online. Gila is expected to have surgery and could be out for up to nine months. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797771333.4283636,
+      "expires_at": 1797857733.4283636
     }
   ]
 }
