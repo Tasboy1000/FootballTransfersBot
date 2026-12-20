@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "745835c255f133632636d2958fdb6bb8b4a31d441f85730d473e04af5dce9cc1",
-      "title": "Virgil van Dijk injury latest as Andoni Iraola issues update on Liverpool captain",
-      "summary": "Liverpool captain Virgil van Dijk is a major doubt for Saturday's Premier League game against Tottenham after missing the Carabao Cup win over Bournemouth with a knee injury. Andoni Iraola said it will be \"difficult\" for Van Dijk to feature, though he is improving. Ryan Gravenberch remains out, still feeling pain in his boots. ⚽",
-      "poll": {
-        "question": "Can Liverpool cope without Virgil van Dijk against Tottenham?",
-        "options": [
-          "Yes, Gomez can step up",
-          "No, Spurs will exploit it"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797689788.6993997,
-      "expires_at": 1797776188.6993997
-    },
-    {
       "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
       "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
       "summary": "Liverpool head coach Andoni Iraola has defended Alexander Isak amid a five-game league scoring drought, saying he hopes the striker performs against Tottenham on Saturday. Iraola also praised Trey Nyoni, noting the 19-year-old is now finishing games and building physicality. He expects a difficult test against Roberto De Zerbi's Tottenham, who press well and play in the opposition half. ⚽",
@@ -1853,6 +1838,24 @@
       "status": "posted",
       "recorded_at": 1797775998.5414195,
       "expires_at": 1797862398.5414195
+    },
+    {
+      "key": "31d368fef4b2debd10d21ae5efc99d01cb7cd537955959aaad5da70d4f92c106",
+      "title": "Wayne Rooney's comments create awkward situation for son Kai at Man United",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797776306.6984386,
+      "expires_at": 1797862706.6984386
+    },
+    {
+      "key": "39f09abd367394d02a8dd1c59d31964c6513eb7d1dc5fa87f496d8edff336543",
+      "title": "Rangers vs Hearts team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797776308.7112541,
+      "expires_at": 1797862708.7112541
     }
   ]
 }
