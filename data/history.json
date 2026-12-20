@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2ce819271d21c75b19590bd406c809ac8ab221f08d7815461fb5e575302bd246",
-      "title": "Pressure mounts on Spalletti as Juventus prepare for key Serie A fixtures",
-      "summary": "Pressure is mounting on Juventus coach Luciano Spalletti with the club seventh in Serie A, nine points off the top four, after 15 rounds. Juventus face a tough run including away games against Roma, Bologna and Inter, plus a home derby with Torino. Spalletti's side have taken just 11 points from 24 available against teams in the bottom half of the table. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797674292.008513,
-      "expires_at": 1797760692.008513
-    },
-    {
       "key": "b13139be3a68ffe676d0d08f231e386e7cdb1acc60608f5fc20b385f3077ac1c",
       "title": "'Not many places better than Villa' -  McGinn ahead of Rogers & Martinez reunion",
       "summary": "",
@@ -2219,6 +2210,15 @@
       "status": "non_news",
       "recorded_at": 1797760255.4175746,
       "expires_at": 1797846655.4175746
+    },
+    {
+      "key": "b0eb91318241aef498e707ef16f6244a626d26fd0a99e32454aac682efdcfce1",
+      "title": "Dybala rallies Roma teammates after Juventus thrashing",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797760870.0091033,
+      "expires_at": 1797847270.0091033
     }
   ]
 }
