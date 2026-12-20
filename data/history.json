@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "24d2be50fae6b5a43bd145ced6855d77a9a53d52ba62556c33fe9e24aaceb4aa",
-      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797703971.7240474,
-      "expires_at": 1797790371.7240474
-    },
-    {
       "key": "f1643ced3bf6f8ff845365eb585f05800ffa3bd760e72bb99af0e2b2d5c4b8a4",
       "title": "Matheus Cunha makes admission on Man Utd team-mates - 'I can't look you in the eye'",
       "summary": "",
@@ -1531,6 +1522,15 @@
       "status": "non_news",
       "recorded_at": 1797787767.4176643,
       "expires_at": 1797874167.4176643
+    },
+    {
+      "key": "ae265518a09a1b6a5e76cbe982c2fd02ca36cf5730de5c37130fd7f4993b63ca",
+      "title": "Spurs make WSL strides as Man Utd seek forward power",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797790567.4223776,
+      "expires_at": 1797876967.4223776
     }
   ]
 }
