@@ -959,6 +959,15 @@
       "status": "posted",
       "recorded_at": 1797807551.9044383,
       "expires_at": 1797893951.9044383
+    },
+    {
+      "key": "00f59d4152d81a949175174e0fa98867ce414e944629ec6c6f5ff2dea2f3de16",
+      "title": "Ipswich sack manager O'Neil after just six months",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797807573.362417,
+      "expires_at": 1797893973.362417
     }
   ]
 }
