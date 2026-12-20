@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "6c00b166017cbe4fc39a7103b6f0532c29e36f37fb2ccab381eec55b2a639db0",
-      "title": "MLS Cup win could ‘wake up’ Vancouver officials amid Whitecaps’ stadium and relocation uncertainty",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797675531.1201348,
-      "expires_at": 1797761931.1201348
-    },
-    {
-      "key": "ad728cb60b8d1d56594d1b8265ed6718cad4a077fa359101f25dfe7af1f4a809",
-      "title": "Why the Scottish Premiership is Europe's most entertaining league",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797675532.0647044,
-      "expires_at": 1797761932.0647044
-    },
-    {
-      "key": "b3ab4e83b92155a9b873cb47d7d6db3e600efd86745afabea99d8777ade0df26",
-      "title": "Phil Parkinson reveals secret to Wrexham’s remarkable turnaround amid Premier League push",
-      "summary": "Wrexham manager Phil Parkinson says improved squad chemistry and a renewed mindset have driven the club's turnaround after a slow start to the Championship season. Wrexham have taken 15 points from their last eight matches to climb to 14th, three points off the play-off places. Parkinson cited new signings settling in and players stepping up amid injuries as key factors. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797675535.1955264,
-      "expires_at": 1797761935.1955264
-    },
-    {
       "key": "9dd909be7b542b6d49c3d322e18bd9199efd6c8f17ff3d43a9105159e0392855",
       "title": "Ollie Watkins separated from Crysencio Summerville by manager after furious on-pitch row",
       "summary": "Ollie Watkins and Crysencio Summerville had to be separated by Al Hilal manager Simone Inzaghi after a heated on-pitch argument following the club's 1-0 win over Abha Club. Inzaghi said the dispute was normal and had been resolved in the dressing room. The win sent Al Hilal level on points with Al Nassr at the top of the Saudi Pro League. ⚽",
@@ -2186,6 +2159,21 @@
       "status": "posted",
       "recorded_at": 1797761791.9028578,
       "expires_at": 1797848191.9028578
+    },
+    {
+      "key": "b38ed51b0f6af39a863f4b18e551ef052606ac57cbed7dc970f81f48a1e97928",
+      "title": "Man United learn what it would take to land Roma striker Malen in January",
+      "summary": "Manchester United and Arsenal are reportedly monitoring Roma forward Donyell Malen, with Roma said to want around £80m to sell the Netherlands international in January. Malen, 27, joined Roma permanently from Aston Villa in May and is under contract until June 2030. No bid has been reported by either club. ⚽",
+      "poll": {
+        "question": "Would Donyell Malen be worth £80m to Manchester United?",
+        "options": [
+          "Yes, sign him",
+          "No, too expensive"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797762099.1428323,
+      "expires_at": 1797848499.1428323
     }
   ]
 }
