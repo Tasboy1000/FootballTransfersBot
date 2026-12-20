@@ -1871,6 +1871,24 @@
       "status": "posted",
       "recorded_at": 1797778178.208846,
       "expires_at": 1797864578.208846
+    },
+    {
+      "key": "023b4cf5d36ecb590a66e970e25c8d0fa48f1a46bc15ba25d3ad54b724f995ab",
+      "title": "Marcus Rashford 'returns for Man United' as Mauricio Pochettino makes Arsenal changes",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797778486.1212604,
+      "expires_at": 1797864886.1212604
+    },
+    {
+      "key": "43a21562c8cc5baae4100cedf144fd4ca191547299ddfee150e88a8e245d7ebd",
+      "title": "'Disappointing and embarrassing' - what now for Bristol City?",
+      "summary": "Bristol City fell into the Championship relegation zone for the first time since 2017 after a 4-1 home defeat to Cardiff City, their fifth straight loss and ninth game without a win. Interim boss Louis Carey is still awaiting a permanent successor to Michael Skubala, with the club searching for a new manager ahead of the Boxing Day trip to QPR. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797778489.6304584,
+      "expires_at": 1797864889.6304584
     }
   ]
 }
