@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "92e2ef81e3407a88b5508b873ffe4d5d36a1d5449a9f34b70771c5d5364d5400",
-      "title": "29 players face Boxing Day suspension but Manchester United and Arsenal are safe",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797679592.546366,
-      "expires_at": 1797765992.546366
-    },
-    {
-      "key": "518fed2b7295790d47b1ee7d39132dc40d0f5ee5d370847d40c5d30a713bd332",
-      "title": "Manchester United issue team news update as Mauricio Pochettino drops Shea Lacey hint",
-      "summary": "Mauricio Pochettino has praised Shea Lacey's attitude and talent but says Manchester United must be careful not to put too much pressure on the 19-year-old winger. Pochettino said Lacey can start some games but that being involved is helping him, and he was coy on the fitness of Lisandro Martinez, Matthijs de Ligt and Matheus Cunha ahead of Sunday's trip to Arsenal. ⚽",
-      "poll": {
-        "question": "Should Shea Lacey start for Manchester United at Arsenal?",
-        "options": [
-          "Yes, start him",
-          "No, keep him on the bench"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797679596.9471476,
-      "expires_at": 1797765996.9471476
-    },
-    {
       "key": "b309d926b31cb49c8032a4018f9f1597dca1edd566ed38283dc184cab7efeae9",
       "title": "“In certain moments…” – Arsenal boss Arteta discusses Man United relegation prospects",
       "summary": "Mikel Arteta says Manchester United have been unlucky this season and should have taken more from recent games, playing down talk of relegation ahead of Sunday's Premier League meeting at the Emirates. Arteta said he has huge respect for United, Mauricio Pochettino and the club, but warned his players that United remain dangerous, citing last year's game at Arsenal as a warning. ⚽",
@@ -2116,6 +2092,24 @@
       "status": "non_news",
       "recorded_at": 1797765168.3806098,
       "expires_at": 1797851568.3806098
+    },
+    {
+      "key": "af297c190191675e46812ef42aa4c1ca78651ee6b1a4cd69be74ae6b7e6fe022",
+      "title": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797766088.0356057,
+      "expires_at": 1797852488.0356057
+    },
+    {
+      "key": "f99aa66384ad14ba3622eacbe16d63859df5bcf02ab7114db7c0f24e52f21a21",
+      "title": "Serie B side Catanzaro to use AI to monitor squad fitness and workload",
+      "summary": "Serie B side Catanzaro have launched an artificial intelligence platform to monitor players' physical condition, medical care and performance. The system, developed with Mip Technologies, combines medical, physiotherapy, nutrition and fitness data in one digital hub to help tailor workloads and spot early signs of fatigue. Players will also use their phones to check personal data and complete daily wellbeing questionnaires. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797766092.8684409,
+      "expires_at": 1797852492.8684409
     }
   ]
 }
