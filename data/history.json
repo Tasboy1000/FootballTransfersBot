@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b309d926b31cb49c8032a4018f9f1597dca1edd566ed38283dc184cab7efeae9",
-      "title": "“In certain moments…” – Arsenal boss Arteta discusses Man United relegation prospects",
-      "summary": "Mikel Arteta says Manchester United have been unlucky this season and should have taken more from recent games, playing down talk of relegation ahead of Sunday's Premier League meeting at the Emirates. Arteta said he has huge respect for United, Mauricio Pochettino and the club, but warned his players that United remain dangerous, citing last year's game at Arsenal as a warning. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797679905.7831337,
-      "expires_at": 1797766305.7831337
-    },
-    {
       "key": "78cb1deaa3252b8cbc9a8f1118c3e4b27573ae8118a3e1329ef6a9cd0d0c64cf",
       "title": "Video: Gattuso gives Landi a playful slap after returning from Italy U17 World Cup glory",
       "summary": "",
@@ -2110,6 +2101,24 @@
       "status": "posted",
       "recorded_at": 1797766092.8684409,
       "expires_at": 1797852492.8684409
+    },
+    {
+      "key": "2dbaf6ba5167ddb36e216f6b67f4b49e3f60b54afd35dfd3f92a553f9ddb29e6",
+      "title": "WSL: Man City vs Everton LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797766397.2376928,
+      "expires_at": 1797852797.2376928
+    },
+    {
+      "key": "5b67f289bbf897985c30c6cf7a358a6be8b8781852b455ea7442e2496cf1bf68",
+      "title": "Cleverley leaves Plymouth to take over at Rosenborg",
+      "summary": "Tom Cleverley has left Plymouth Argyle to become head coach of Norwegian side Rosenborg, taking assistant Damon Lathrope with him. The 37-year-old had been in charge at Home Park since summer 2025, winning 38 of his 82 games, and leaves with Plymouth mid-table in League One. Kevin Nancekivell will take interim charge while the club searches for a successor. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797766399.1319816,
+      "expires_at": 1797852799.1319816
     }
   ]
 }
