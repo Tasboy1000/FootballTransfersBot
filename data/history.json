@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "00fad6b97a3cc814ca0537dda223c5e8b2254546686e6d07610c7d0c1b012914",
-      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-      "summary": "Celtic manager Martin O'Neill faces a goalkeeping dilemma after Sam Johnstone's error in the 3-2 Europa League win over Omonia, with Viljami Sinisalo benched for two months. Sinisalo has outperformed Johnstone in league metrics this season, and the winter transfer window looms before a crucial Old Firm trip to Rangers on 3 January. ⚽",
-      "poll": {
-        "question": "Who should be Celtic's number one goalkeeper?",
-        "options": [
-          "Viljami Sinisalo",
-          "Sam Johnstone",
-          "Sign a new keeper"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797673354.0532198,
-      "expires_at": 1797759754.0532198
-    },
-    {
       "key": "48dd59ff4e68ad5aea3ff6d492778e20b1131a2c77dd5adcffecdd5a55524113",
       "title": "Fabrizio Romano: “Arsenal don’t want another Morgan Rogers” as Chelsea eye another transfer hijack",
       "summary": "Fabrizio Romano says Arsenal are in contact over RB Leipzig winger Antonio Nusa, with the German club's asking price expected to exceed €100m after starting around €70m-€80m. Romano claims Arsenal want to avoid a repeat of the Morgan Rogers pursuit, when Chelsea hijacked the deal, and that other Premier League clubs plus PSG are also tracking Nusa. ⚽",
@@ -2234,6 +2218,22 @@
       "status": "posted",
       "recorded_at": 1797759643.2512598,
       "expires_at": 1797846043.2512598
+    },
+    {
+      "key": "83ccbbaba68c745108af07a5b52e8bff39348c34668c7794a28f5a4dcd87d7c0",
+      "title": "Latest: Man City defender seeks more minutes as Juventus make contact",
+      "summary": "Juventus have reportedly contacted the representatives of Manchester City defender Rayan Ait-Nouri as they look to strengthen their left flank in January, with Roma also interested. The 25-year-old has struggled for minutes under Enzo Maresca, with no Premier League appearances this season, and is said to be seeking a move. No bid has been reported and City, who have him under contract until 2030, retain the final say. ⚽",
+      "poll": {
+        "question": "Should Man City let Ait-Nouri leave in January?",
+        "options": [
+          "Yes, on loan",
+          "Yes, permanent sale",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797759950.0116189,
+      "expires_at": 1797846350.0116189
     }
   ]
 }
