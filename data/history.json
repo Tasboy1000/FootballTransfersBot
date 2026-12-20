@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b3b14ec99be4afecea187c474c53aee7cb54c399d09f456e497f69dbb328530a",
-      "title": "Swindon leave 'mediocre' training ground",
-      "summary": "New Swindon Town boss Andy Woodman has moved the squad's training sessions to the County Ground, describing the club's Beversbrook training ground as sub-standard. Woodman, appointed after Ian Holloway's departure, said he will not accept mediocrity and wants to set new standards at the club. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797683631.0643106,
-      "expires_at": 1797770031.0643106
-    },
-    {
       "key": "566bd710521f7dd02bd9eb59f43f5a1d99d143774fe079041cf067f1eb8f0def",
       "title": "Crystal Palace boss Thomas Frank rages at Premier League and EFL in extraordinary rant",
       "summary": "",
@@ -2036,6 +2027,24 @@
       "status": "posted",
       "recorded_at": 1797769770.2390306,
       "expires_at": 1797856170.2390306
+    },
+    {
+      "key": "18da814c0999a9196982414dc735ba807680a504b7e0309dd3ff7ed92e101175",
+      "title": "Sunderland vs Crystal Palace team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797770075.5718262,
+      "expires_at": 1797856475.5718262
+    },
+    {
+      "key": "a25ce0910222989cce63d1c21e63f1ef21e1d8a60de9f6b388176b4f39c0ba00",
+      "title": "Brighton vs Ipswich team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797770076.3686218,
+      "expires_at": 1797856476.3686218
     }
   ]
 }
