@@ -1875,6 +1875,22 @@
       "status": "posted",
       "recorded_at": 1797774747.1964042,
       "expires_at": 1797861147.1964042
+    },
+    {
+      "key": "e2b8a2ea4a8cf523b244c0cdeb0e0222036c235bf682d2ac4cf130ea40a70610",
+      "title": "Manchester United star could be handed lifeline by Bayern Munich, claims Premier League hero",
+      "summary": "Jurgen Klinsmann has suggested Joshua Zirkzee could be an option for Bayern Munich in January as they seek attacking cover for the injured Harry Kane. Manchester United are reportedly actively trying to offload Zirkzee, with Como, Napoli, Juventus and Everton among the clubs sounded out. Bayern have slipped to third in the Bundesliga during Kane's absence. ⚽",
+      "poll": {
+        "question": "Should Bayern Munich sign Joshua Zirkzee in January?",
+        "options": [
+          "Yes, they need a striker",
+          "No, aim higher",
+          "Only on loan"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797775060.528828,
+      "expires_at": 1797861460.528828
     }
   ]
 }
