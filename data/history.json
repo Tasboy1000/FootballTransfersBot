@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "da6ad23163ae6329c6b336c6605b1a16409153d1b2bbc6882b9419aa93135e84",
-      "title": "Transfer news LIVE: Man Utd close to JJ Gabriel windfall, Arsenal sweat on Nusa deal, Liverpool latest",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797669002.0894456,
-      "expires_at": 1797755402.0894456
-    },
-    {
       "key": "ec471db565b5714885d80c722896d311788f7e4e14db008cb58d44d87cb4db6a",
       "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
       "summary": "",
@@ -2476,6 +2467,21 @@
       "status": "duplicate",
       "recorded_at": 1797755048.1291056,
       "expires_at": 1797841448.1291056
+    },
+    {
+      "key": "da6ad23163ae6329c6b336c6605b1a16409153d1b2bbc6882b9419aa93135e84",
+      "title": "Transfer news LIVE: Man Utd dealt Richarlison blow, Nusa sends Arsenal message, Liverpool exit decision",
+      "summary": "Borussia Dortmund captain Nico Schlotterbeck is among the centre-backs linked with a move to Manchester United. The left-footed Germany international has helped Dortmund top the Bundesliga, but the club have no interest in selling him after he signed a new contract earlier this year. ⚽",
+      "poll": {
+        "question": "Should Man Utd pursue Nico Schlotterbeck?",
+        "options": [
+          "Yes, bid for him",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797755661.651774,
+      "expires_at": 1797842061.651774
     }
   ]
 }
