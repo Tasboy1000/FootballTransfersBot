@@ -2503,6 +2503,21 @@
       "status": "posted",
       "recorded_at": 1797752873.4564965,
       "expires_at": 1797839273.4564965
+    },
+    {
+      "key": "e8c0f68887b1ceb673e19a1e2ff2fe99b44426681aed6f27487a1653050c3fc1",
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "summary": "Real Madrid have won all six of their Champions League matches this season, scoring 22 goals, but sit 11 points behind Barcelona in La Liga with a game in hand. Their shot conversion rate is notably higher in Europe (20.2%) than domestically (14.1%), while they have conceded more goals per game in the Champions League. Jose Mourinho has refused to concede the title race, saying his side will keep fighting while it remains mathematically possible. ⚽",
+      "poll": {
+        "question": "Can Real Madrid still catch Barcelona in La Liga?",
+        "options": [
+          "Yes, they will win the title",
+          "No, Barcelona are too far ahead"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797753213.9682887,
+      "expires_at": 1797839613.9682887
     }
   ]
 }
