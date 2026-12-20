@@ -2503,6 +2503,24 @@
       "status": "posted",
       "recorded_at": 1797721021.3034053,
       "expires_at": 1797807421.3034053
+    },
+    {
+      "key": "6b0972dabfd1ef8a325027d05f604d49f34af1a928c5b6305a518a3370c8b912",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797725314.368865,
+      "expires_at": 1797811714.368865
+    },
+    {
+      "key": "b4e30fdeffa2d36df85d68142c7e7f0b9924f07f26e6edf42c57c6e262a20bc8",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797725315.1076596,
+      "expires_at": 1797811715.1076596
     }
   ]
 }
