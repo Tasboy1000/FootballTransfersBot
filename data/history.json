@@ -1,85 +1,6 @@
 {
   "entries": [
     {
-      "key": "8a3fa2d45745f7d88049fdef0e8211abd3f80e3b97f0b7dbff3537f41004b995",
-      "title": "Brazil striker Endrick wants to leave Real Madrid",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797671799.4706898,
-      "expires_at": 1797758199.4706898
-    },
-    {
-      "key": "d335918520a93ee1987ded761ef9f0d73f2085142d05086a22b2642db4bfd1f6",
-      "title": "Nick Cushing may not set pulses racing but is a safe-hands choice for Arsenal | Tom Garry",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797671799.4850028,
-      "expires_at": 1797758199.4850028
-    },
-    {
-      "key": "17db88e6f488dd53d367f01d883926ecb95360ba4454442652d30302286ad0d3",
-      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797671800.3534276,
-      "expires_at": 1797758200.3534276
-    },
-    {
-      "key": "a7b26496009e6b482e7fd31f108ccf650679198691d50a3fdf4772a5ffdd67a6",
-      "title": "Listen: Managerial drama, title dreams and Christmas villains",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797671801.5819345,
-      "expires_at": 1797758201.5819345
-    },
-    {
-      "key": "bb365db6d9f922074993b07d00580a3ab2ec711a679fd26e6ad1e15158e8f858",
-      "title": "Man United news: Squad ‘annoyed’ by £47m transfer as Glazers set ultimatum",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797671803.6846976,
-      "expires_at": 1797758203.6846976
-    },
-    {
-      "key": "2fab5ab73076d4c8211890b74cd735c14a80664246a30b09414355885755fd22",
-      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797671804.7093701,
-      "expires_at": 1797758204.7093701
-    },
-    {
-      "key": "5508c2473b1e7ca3a4994ee077ad30c441be2b09ca09a6619510400b0d6781f2",
-      "title": "talkSPORT tips – Best football bets and expert advice for Friday 18 December",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797671804.722081,
-      "expires_at": 1797758204.722081
-    },
-    {
-      "key": "cf048d101aac800befb66ed05205f3b1a57ec3c4539417bdb615dde2573226a3",
-      "title": "Five players set to miss Arsenal vs Man United as key man ruled out",
-      "summary": "Arsenal host Manchester United on Sunday with Bukayo Saka ruled out as he continues his recovery from a thigh injury, though Martin Zubimendi could feature after returning to training. United are expected to be without Carlos Baleba, Manuel Ugarte, Leny Yoro and Benjamin Sesko, while Matheus Cunha, Matthijs de Ligt, Ayden Heaven and Lisandro Martinez face late checks. ⚽",
-      "poll": {
-        "question": "Who will win Arsenal vs Manchester United?",
-        "options": [
-          "Arsenal",
-          "Manchester United",
-          "Draw"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797671807.9734247,
-      "expires_at": 1797758207.9734247
-    },
-    {
       "key": "ebc347178d602a36087e79daf3fd5ea7a0a2f04ba0626b56d876223a86306172",
       "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
       "summary": "Ronald Araujo has opened up about his difficult spell at Barcelona, revealing he took sleeping tablets for over a year and stepped away from football for a month to seek help. The defender, now on loan at Liverpool, said asking for support was \"the best decision of my life\" and that he is enjoying his football again. ⚽",
@@ -2333,6 +2254,15 @@
       "status": "duplicate",
       "recorded_at": 1797757495.2870286,
       "expires_at": 1797843895.2870286
+    },
+    {
+      "key": "0a2a858c78d8f2407c3cbe477db384e05cc608bb83390415e35f8954749d6eb5",
+      "title": "Serie A: Atalanta vs. Napoli – Probable line-ups and where to watch on TV",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797758414.7711992,
+      "expires_at": 1797844814.7711992
     }
   ]
 }
