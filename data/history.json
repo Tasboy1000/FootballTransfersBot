@@ -2471,6 +2471,24 @@
       "status": "duplicate",
       "recorded_at": 1797748585.6614423,
       "expires_at": 1797834985.6614423
+    },
+    {
+      "key": "83ab975d5c39cb19c565b947320e5c9fe244ad1894c85163e3d194ebec732102",
+      "title": "James Maddison explains why Spurs should have had a penalty at Anfield",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797749198.1566734,
+      "expires_at": 1797835598.1566734
+    },
+    {
+      "key": "d1f5b0a6e669a8da55a6f627a8756b7f04a98ee0f4aaf5e294d3407422714721",
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797749199.0268898,
+      "expires_at": 1797835599.0268898
     }
   ]
 }
