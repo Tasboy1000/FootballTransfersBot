@@ -2480,6 +2480,22 @@
       "status": "non_news",
       "recorded_at": 1797749199.0268898,
       "expires_at": 1797835599.0268898
+    },
+    {
+      "key": "bc233b1e312fc220df1a24639b6de7dc77b7b2f2736cdf5b3853a15c9e192a98",
+      "title": "Report: Chelsea linked with €100m summer move for Serie A attacking sensation",
+      "summary": "Chelsea are reportedly considering a move worth around €100m for Juventus forward Kenan Yildiz in the summer of 2027, according to TuttoJuve. Juventus have no intention of selling the 21-year-old, who signed a contract extension until June 2030 in February. No formal bid has been reported. ⚽",
+      "poll": {
+        "question": "Would Kenan Yildiz be a good signing for Chelsea?",
+        "options": [
+          "Yes, worth €100m",
+          "No, too expensive",
+          "Not sure"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797749813.0368104,
+      "expires_at": 1797836213.0368104
     }
   ]
 }
