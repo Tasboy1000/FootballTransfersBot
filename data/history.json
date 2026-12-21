@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "18da814c0999a9196982414dc735ba807680a504b7e0309dd3ff7ed92e101175",
-      "title": "Sunderland vs Crystal Palace team news LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797770075.5718262,
-      "expires_at": 1797856475.5718262
-    },
-    {
-      "key": "a25ce0910222989cce63d1c21e63f1ef21e1d8a60de9f6b388176b4f39c0ba00",
-      "title": "Brighton vs Ipswich team news LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797770076.3686218,
-      "expires_at": 1797856476.3686218
-    },
-    {
       "key": "71bc5069c60b0b033e848f5895990be806600c1fcf3c40e310072607072b2886",
       "title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
       "summary": "",
