@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "8e778b455a6d2a6f02ec893455e8b7e56701df231ac667ba0fea1e41ea9a507b",
-      "title": "'He can't be kept out!' - Ndoye gives Forest deserved lead before HT",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797778797.421084,
-      "expires_at": 1797865197.421084
-    },
-    {
-      "key": "00cdc7561563e32e7922993c83d4a4850656a8bb7cf024fbd51d03f9f15740c7",
-      "title": "Liverpool star decides on transfer exit with Andoni Iraola's feelings clear",
-      "summary": "Federico Chiesa has reportedly decided to leave Liverpool in January, with his agent set to discuss a loan move. The 29-year-old winger has played just two minutes this season under Andoni Iraola and is said to be willing to take a pay cut to return to Serie A, with Lazio, Roma and Como among the possible destinations. ⚽",
-      "poll": {
-        "question": "Where should Federico Chiesa go on loan in January?",
-        "options": [
-          "Lazio",
-          "Roma",
-          "Como"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797778800.250282,
-      "expires_at": 1797865200.250282
-    },
-    {
       "key": "da0bc3ee471937a9e7b37fb264ac3d4d0ac9f2519e9260898b937ff5a4a1d270",
       "title": "Paratici: ‘Fiorentina not afraid of relegation, certainly continue with Vanoli’",
       "summary": "Fiorentina director Fabio Paratici says the club are not afraid of relegation and will certainly continue with coach Paolo Vanoli after fans protested following the 3-1 home defeat to Bologna. Paratici admitted 12 points from 16 Serie A games is unacceptable and said the club, staff and players all share responsibility. He declined to discuss the January transfer market. ⚽",
@@ -1128,6 +1103,15 @@
       "status": "posted",
       "recorded_at": 1797865192.3549583,
       "expires_at": 1797951592.3549583
+    },
+    {
+      "key": "235cad867344afbfb3cb0591028d4923670b4dc7f78c23997d819a2e19576d70",
+      "title": "Cannavaro new candidate for Lecce job if he quits Uzbekistan",
+      "summary": "Lecce are searching for a new coach after parting company with Eusebio Di Francesco by mutual consent, following a 5-1 home defeat to Inter. Fabio Cannavaro has emerged as a candidate but would need to terminate his contract with Uzbekistan, while Fabio Liverani and Marco Giampaolo are also linked. Lecce have four wins, one draw and 11 defeats in Serie A this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797865502.794782,
+      "expires_at": 1797951902.794782
     }
   ]
 }
