@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "0b7b46eba604dfedfb8494bd119fff81d6f31aa8aff609591050539e646f088e",
-      "title": "Man Utd and Tottenham offered chance to sign 27-goal European goalscoring sensation",
-      "summary": "Manchester United and Tottenham have reportedly been offered the chance to sign Benfica striker Vangelis Pavlidis in January, with intermediaries approaching Premier League clubs. The 28-year-old Greece international has scored 27 goals in 26 appearances this season. Benfica are said to be reluctant to sell mid-season, and no bid has been reported. ⚽",
-      "poll": {
-        "question": "Which club needs Vangelis Pavlidis more?",
-        "options": [
-          "Manchester United",
-          "Tottenham"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797775371.5705097,
-      "expires_at": 1797861771.5705097
-    },
-    {
       "key": "dc84615c594c3026cee558c3daa2134a333a159005d78f0878f4f260ed53f19c",
       "title": "Duran stars as Celtic cruise to win at Aberdeen",
       "summary": "Camilo Duran scored his 21st goal of the season as Celtic won 3-0 at Aberdeen to move top of the Scottish Premiership. Joel van den Berg doubled the lead before half-time and substitute Luke McCowan sealed the win late on. Celtic are a point above Rangers, who host Hearts later on Sunday. ⚽",
@@ -1168,6 +1153,15 @@
       "status": "duplicate",
       "recorded_at": 1797861769.8577654,
       "expires_at": 1797948169.8577654
+    },
+    {
+      "key": "c0d50238900c1adf47c69997c3a33107cb025288842085e983c7fcaf4030101d",
+      "title": "Richarlison set to undergo medical for £10m transfer as Tottenham career nears end",
+      "summary": "Richarlison is set to undergo a medical with Trabzonspor ahead of a move worth around £10m, with Tottenham also holding a 20 per cent sell-on clause. The 29-year-old Brazilian has played only two senior matches this season after being left out of Spurs' Premier League squad. He joined Tottenham from Everton in 2022. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797862084.739748,
+      "expires_at": 1797948484.739748
     }
   ]
 }
