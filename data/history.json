@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "23c431e443635a83b4b52882133ecd7d1a1224f9b1a214aaff79f8fccaf8183e",
-      "title": "Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid",
-      "summary": "Chelsea reportedly sent scouts to watch Paris FC midfielder Rudy Matondo against Paris Saint-Germain, with Barcelona and Real Madrid also monitoring the 18-year-old. Paris FC have received no formal offer and value the France Under-19 international at around €40m. Matondo signed a contract extension through 2030 in October. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797767318.5588162,
-      "expires_at": 1797853718.5588162
-    },
-    {
       "key": "fc998f89c54336ef4733d31eab0743b5b8e14e34320b21e4c88cebe68a4d8f84",
       "title": "Calabro and Giampaolo among Lecce targets to replace Di Francesco",
       "summary": "Lecce are drawing up a shortlist to replace Eusebio Di Francesco after agreeing to terminate his contract following Friday's 5-1 home defeat to Inter. Fabio Liverani is the frontrunner, with Antonio Calabro and Marco Giampaolo also under consideration. Davide Ballardini and Fabio Cannavaro have reportedly been contacted as well. ⚽",
@@ -1081,6 +1072,22 @@
       "status": "non_news",
       "recorded_at": 1797853074.987433,
       "expires_at": 1797939474.987433
+    },
+    {
+      "key": "158e71eb43dbaaea0632faf50cafab02d28b119e0b77846943b4d342667dde71",
+      "title": "Juventus learn asking price for in-form Woltemade but considering options",
+      "summary": "Juventus are reportedly keen to keep Nick Woltemade beyond his season-long loan from Newcastle, but a permanent deal could cost upwards of €50m. The loan contains no purchase option, and Juventus may instead seek to extend the loan or include a player in any deal. Woltemade has scored eight goals in 21 appearances this season. ⚽",
+      "poll": {
+        "question": "How should Juventus handle Nick Woltemade's future?",
+        "options": [
+          "Sign him permanently",
+          "Extend the loan",
+          "Let him return to Newcastle"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797854008.5859258,
+      "expires_at": 1797940408.5859258
     }
   ]
 }
