@@ -1731,6 +1731,21 @@
       "status": "posted",
       "recorded_at": 1797889081.3882947,
       "expires_at": 1797975481.3882947
+    },
+    {
+      "key": "8c69cfcf156f8656ef88f4b7ffa0c32aca8a282ae212635b5114a4e5f3c9d0a2",
+      "title": "Aston Villa handed red card reprieve after losing star that left Unai Emery raging",
+      "summary": "Aston Villa beat Chelsea 2-0 with Alysson scoring twice, but the match was dominated by red card drama. Joao Gomes was sent off for a second yellow after a challenge on Moises Caicedo, a decision that left Unai Emery furious and was upheld by VAR. Alysson's straight red for a foul on Pep Chavarria was later downgraded to a yellow after a pitchside review. ⚽",
+      "poll": {
+        "question": "Was Joao Gomes' second yellow card the right decision?",
+        "options": [
+          "Yes, correct call",
+          "No, never a yellow"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797890625.545561,
+      "expires_at": 1797977025.545561
     }
   ]
 }
