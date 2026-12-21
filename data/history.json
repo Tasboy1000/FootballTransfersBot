@@ -1166,6 +1166,22 @@
       "status": "posted",
       "recorded_at": 1797869818.4684343,
       "expires_at": 1797956218.4684343
+    },
+    {
+      "key": "d7200765802cf6de3bc2af238865a62bde52ba14ed13b805199fbddc578d722b",
+      "title": "‘Ready to leave the club’: Fabrizio Romano confirms Liverpool fan favourite has made January transfer decision",
+      "summary": "Federico Chiesa has decided to explore a move away from Liverpool in the January transfer window, according to Fabrizio Romano. The 29-year-old Italian is said to be prioritising a return to Serie A, with several European clubs interested. Chiesa has made just one brief Premier League appearance this season. ⚽",
+      "poll": {
+        "question": "Which Serie A club should Chiesa join?",
+        "options": [
+          "Lazio",
+          "Roma",
+          "Como"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797870127.19606,
+      "expires_at": 1797956527.19606
     }
   ]
 }
