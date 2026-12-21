@@ -1661,6 +1661,22 @@
       "status": "posted",
       "recorded_at": 1797886272.423667,
       "expires_at": 1797972672.423667
+    },
+    {
+      "key": "49169cc34b469c5a3c5f44d235412ef2dfbe9ab0d86d674abd8153d124b0bf61",
+      "title": "Liverpool submit initial offer for Real Madrid star with 16 G/A in 21 games who wants to leave in January",
+      "summary": "Liverpool have reportedly submitted an initial loan offer to Real Madrid for Endrick ahead of the January window. The 20-year-old Brazilian has publicly said he wants to leave in search of playing time, but Jose Mourinho is said to be opposed to a mid-season exit. AC Milan are also reportedly interested in the forward. ⚽",
+      "poll": {
+        "question": "Where should Endrick go in January?",
+        "options": [
+          "Liverpool",
+          "AC Milan",
+          "Stay at Real Madrid"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797886583.8421228,
+      "expires_at": 1797972983.8421228
     }
   ]
 }
