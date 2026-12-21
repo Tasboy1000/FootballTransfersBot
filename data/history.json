@@ -1484,6 +1484,22 @@
       "status": "duplicate",
       "recorded_at": 1797880349.4202466,
       "expires_at": 1797966749.4202466
+    },
+    {
+      "key": "79ef126db87e2e6ff963399cfa7030aa245840b103e97cf1d91007d50aaafdcb",
+      "title": "Udinese favourites for Dovbyk after failure of Bologna loan spell",
+      "summary": "Udinese are favourites to take Roma-owned striker Artem Dovbyk on loan for the rest of the season after his spell at Bologna failed to produce regular playing time. Udinese technical director Gianluca Nani said Dovbyk and Federico Bonazzoli are among several attacking targets, with Valencia and Real Sociedad also interested. ⚽",
+      "poll": {
+        "question": "Where should Artem Dovbyk go on loan?",
+        "options": [
+          "Udinese",
+          "Valencia",
+          "Real Sociedad"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797880660.3083315,
+      "expires_at": 1797967060.3083315
     }
   ]
 }
