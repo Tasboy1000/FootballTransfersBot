@@ -1276,6 +1276,22 @@
       "status": "posted",
       "recorded_at": 1797873825.8810878,
       "expires_at": 1797960225.8810878
+    },
+    {
+      "key": "550d2ddb926bdcdbb94b0dbc5eda9a737a6810193df865a70f002b5c385e3788",
+      "title": "Manchester United plot ambitious January move for Ollie Watkins as two Premier League clubs monitor situation",
+      "summary": "Manchester United are reportedly targeting Ollie Watkins in January, though talkSPORT says a deal would be difficult to complete. Al Hilal do not wish to sell the striker, who joined from Aston Villa for £51m in August and has scored 16 goals in 18 appearances. Everton and Newcastle are also said to be monitoring the situation. ⚽",
+      "poll": {
+        "question": "Should Man United push to sign Ollie Watkins in January?",
+        "options": [
+          "Yes, he's proven in the Premier League",
+          "No, look elsewhere",
+          "Only on a loan deal"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797874135.753891,
+      "expires_at": 1797960535.753891
     }
   ]
 }
