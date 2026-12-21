@@ -1590,6 +1590,23 @@
       "status": "posted",
       "recorded_at": 1797883789.5568595,
       "expires_at": 1797970189.5568595
+    },
+    {
+      "key": "f706040166ba2bc2317f7623235dfab8099aa04163e760e50ee27fcc0d7f6b4e",
+      "title": "Man City appeal hearing concludes with decision expected in January",
+      "summary": "Manchester City's appeal hearing against the ruling that they breached 114 Premier League financial rules has concluded, with a decision expected in January. The three-person appeal board must notify both parties within 30 days of the hearing ending, putting 20 January as the expected deadline, though the Christmas break could affect the timetable. City, found guilty in September of inflating revenues by £830m through sponsorship agreements, deny wrongdoing and argue the commission made errors of law and fact. ⚽",
+      "poll": {
+        "question": "How do you expect City's appeal to go?",
+        "options": [
+          "Appeal upheld",
+          "Appeal rejected",
+          "Points deduction reduced",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797884408.5084212,
+      "expires_at": 1797970808.5084212
     }
   ]
 }
