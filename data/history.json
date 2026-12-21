@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c0ed34b5764990dbcedc9908ac0b83dd92698506af12cfd7bee1e5b7995f7ce6",
-      "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797771640.3375826,
-      "expires_at": 1797858040.3375826
-    },
-    {
       "key": "8e48235c00b444780ab79ac6edf6d19aa7ffea3900be1766a338f4ecfc09ab57",
       "title": "Tottenham handed striker transfer warning as move for Premier League rival mooted",
       "summary": "Former Chelsea striker Tony Cascarino has warned Tottenham that signing a Premier League striker in January may not solve their scoring problems. He questioned whether reported targets such as Jean-Philippe Mateta and Brian Brobbey would be an upgrade on Dominic Solanke, who missed chances in the 2-1 defeat at Liverpool. ⚽",
@@ -1148,6 +1139,21 @@
       "status": "posted",
       "recorded_at": 1797858049.5037625,
       "expires_at": 1797944449.5037625
+    },
+    {
+      "key": "b92ac9cc785542c998f90bd738919efcb5769789e8e19529e02450ab02f1fede",
+      "title": "Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench",
+      "summary": "Jose Mourinho has suggested Vinicius Junior will remain at Real Madrid beyond the January window, saying he expects to have the winger available for the Champions League knockout rounds. Mourinho admitted leaving Vinicius on the bench for the 3-0 win at Deportivo was an extremely difficult decision and praised his teamwork. Vinicius has scored three goals in 14 La Liga appearances this season. ⚽",
+      "poll": {
+        "question": "Should Real Madrid keep Vinicius Junior in January?",
+        "options": [
+          "Yes, keep him",
+          "No, sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797858360.4106703,
+      "expires_at": 1797944760.4106703
     }
   ]
 }
