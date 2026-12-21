@@ -1106,6 +1106,24 @@
       "status": "posted",
       "recorded_at": 1797854941.2953236,
       "expires_at": 1797941341.2953236
+    },
+    {
+      "key": "3b3b3bd35037b6f1b8e19e550c24bdaaa49959a391b114513abf8236acd48716",
+      "title": "Roy Keane left fuming by what Bruno Fernandes said after Man United’s defeat to Arsenal",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797855249.0874557,
+      "expires_at": 1797941649.0874557
+    },
+    {
+      "key": "aebebc662476b996ecce28df077edc3b3533d08307a7d3d5307b498c184d32ab",
+      "title": "#AskKaveh: Your questions answered on Man Utd & City, Arsenal and more!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797855249.9088829,
+      "expires_at": 1797941649.9088829
     }
   ]
 }
