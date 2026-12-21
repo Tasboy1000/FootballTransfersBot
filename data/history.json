@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "15e7035361c485ef99605a5b65f933027251c0b89a7f1f6851245791625fa557",
-      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797807239.0268776,
-      "expires_at": 1797893639.0268776
-    },
-    {
       "key": "4e298622ac9146a29ad4a8b7e233f49f120b284cabc2ff9a1c6c84305afcb841",
       "title": "Sarri: ‘Atalanta showed determination and Krstovic is a devil’ after 2-2 with Napoli",
       "summary": "Atalanta coach Maurizio Sarri praised his side's determination after they twice came from behind to draw 2-2 with Napoli in Serie A. Sarri called striker Nikola Krstovic, who scored his fourth goal in as many league games, \"a devil\" and said Atalanta's character is improving even if their quality dipped. The result extends Atalanta's unbeaten run to 10 competitive matches. ⚽",
@@ -1760,6 +1751,24 @@
       "status": "posted",
       "recorded_at": 1797893414.0523975,
       "expires_at": 1797979814.0523975
+    },
+    {
+      "key": "c29594b52757126e3b0653b1dcf5412415997a62043dc67981599a01caee680d",
+      "title": "Alysson double helps ten-man Villa beat Chelsea to extend unbeaten run",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797893722.328025,
+      "expires_at": 1797980122.328025
+    },
+    {
+      "key": "15f9395707338d36882e52c5b1ec86f6e67261891f1bb220f4bdac760d0795ec",
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797893723.5369394,
+      "expires_at": 1797980123.5369394
     }
   ]
 }
