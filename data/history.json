@@ -1448,6 +1448,24 @@
       "status": "posted",
       "recorded_at": 1797879116.367783,
       "expires_at": 1797965516.367783
+    },
+    {
+      "key": "c8c75255e5a2af620958c900fabc921f967ceeeed3089c8da5cf44d950a23404",
+      "title": "Chelsea v Aston Villa: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797879423.6507454,
+      "expires_at": 1797965823.6507454
+    },
+    {
+      "key": "117f6478a49d0867b94fde5deef34da444236a95df5d84a8894b5098f45f450f",
+      "title": "Swansea agree fee for winger Ronald's Mexico move",
+      "summary": "Swansea City have agreed a fee with Mexican side Club Necaxa for Brazilian winger Ronald. The 25-year-old, who joined Swansea in January 2024 and made 126 appearances, announced his departure on social media. The move is expected to be completed when the transfer window opens on 1 January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797879426.5897808,
+      "expires_at": 1797965826.5897808
     }
   ]
 }
