@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b140f343b9b112942c0520b373626e9061055b75c42bc6dc7cb0c8b60071bcc9",
-      "title": "Serie A official line-ups: Fiorentina vs. Bologna",
-      "summary": "Fiorentina host Bologna in Serie A with Pedro Gonçalves and Wilfried Gnonto starting either side of Mateo Pellegrino, while Juan Miranda is fit for Bologna. Fiorentina are 17th on 11 points and without several injured players, while Bologna are missing a long list including Lewis Ferguson, Riccardo Orsolini and Artem Dovbyk. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797763019.5463343,
-      "expires_at": 1797849419.5463343
-    },
-    {
       "key": "137bcb9687a86a743deb6bc8549c3cc7c692146816ca1b0efc524e4bd4e9beba",
       "title": "Liverpool star Szoboszlai monitored by European giants months after renewal",
       "summary": "",
@@ -1036,6 +1027,21 @@
       "status": "posted",
       "recorded_at": 1797849344.1948147,
       "expires_at": 1797935744.1948147
+    },
+    {
+      "key": "f60731e8439630aed0838e24bcd74b1f0ef5d4785822e749568c4e87b064b738",
+      "title": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
+      "summary": "Chelsea manager Xabi Alonso has confirmed no discussions have taken place with Aston Villa over ending Alejandro Garnacho's season-long loan early. Chelsea have no straightforward recall clause, so any January return would require mutual agreement. Garnacho has played just 34 minutes across four Premier League appearances for Villa. ⚽",
+      "poll": {
+        "question": "Should Chelsea bring Alejandro Garnacho back in January?",
+        "options": [
+          "Yes, recall him",
+          "No, let him stay at Villa"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797849654.8644323,
+      "expires_at": 1797936054.8644323
     }
   ]
 }
