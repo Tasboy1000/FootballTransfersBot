@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "5e58cc082e5088cb4de047d0f2c2a3c2faefb471e6ba6b3a98a2a16e8834d273",
-      "title": "Napoli President De Laurentiis hurls insults at Lang, Marin and Ferrara",
-      "summary": "Napoli president Aurelio De Laurentiis publicly criticised Noa Lang and Rafa Marin after their errors contributed to a 2-2 draw at Atalanta, saying players with their heads in the clouds can play elsewhere. He also called DAZN Italia live to clash with pundit Ciro Ferrara over the comments. Napoli led twice through Rasmus Hojlund and Scott McTominay before being pegged back. ⚽",
-      "poll": {
-        "question": "Was De Laurentiis right to publicly criticise his players?",
-        "options": [
-          "Yes, accountability matters",
-          "No, keep it in-house"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797806622.025789,
-      "expires_at": 1797893022.025789
-    },
-    {
       "key": "15e7035361c485ef99605a5b65f933027251c0b89a7f1f6851245791625fa557",
       "title": "Bayern confident of Ngumoha deal - Monday's gossip",
       "summary": "",
@@ -1748,6 +1733,15 @@
       "status": "posted",
       "recorded_at": 1797892792.7730777,
       "expires_at": 1797979192.7730777
+    },
+    {
+      "key": "4c01ebc84b41c37913f1a715b29d9d8f6ee6b8bd2c5c0df851e8d10917270665",
+      "title": "Gary Neville and Jamie Carragher disagree on four stars in Premier League team of the season",
+      "summary": "Gary Neville and Jamie Carragher have named their Premier League teams of the season so far, agreeing on seven selections. Both included Declan Rice, Erling Haaland, Dominic Calvert-Lewin, Pascal Gross, Elliot Anderson, Tarik Muharemovic and Keane Lewis-Potter. Neville picked no Manchester United players, while Carragher's XI featured Harvey Barnes and Hull goalkeeper Konstantinos Tzolakis. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797893104.0091615,
+      "expires_at": 1797979504.0091615
     }
   ]
 }
