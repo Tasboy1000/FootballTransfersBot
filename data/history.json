@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "da6ad23163ae6329c6b336c6605b1a16409153d1b2bbc6882b9419aa93135e84",
-      "title": "Transfer news LIVE: Man Utd dealt Richarlison blow, Nusa sends Arsenal message, Liverpool exit decision",
-      "summary": "Borussia Dortmund captain Nico Schlotterbeck is among the centre-backs linked with a move to Manchester United. The left-footed Germany international has helped Dortmund top the Bundesliga, but the club have no interest in selling him after he signed a new contract earlier this year. ⚽",
-      "poll": {
-        "question": "Should Man Utd pursue Nico Schlotterbeck?",
-        "options": [
-          "Yes, bid for him",
-          "No, look elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797755661.651774,
-      "expires_at": 1797842061.651774
-    },
-    {
       "key": "43fbd3b65b23a96c83a9f3f2c6458fe2c1e283362584c54faa4865820c91df83",
       "title": "Today’s Papers – Spalletti’s Juventus silence Roma, Gila season over",
       "summary": "",
@@ -991,6 +976,15 @@
       "status": "non_news",
       "recorded_at": 1797840940.9608414,
       "expires_at": 1797927340.9608414
+    },
+    {
+      "key": "5d47091bbf40f55dbf6b392f9aca765d4af2a17dca26538b4c4a2774fae1332f",
+      "title": "“Such a top player” – Arteta reserved special praise for Arsenal star after Man United win",
+      "summary": "Mikel Arteta praised Kai Havertz after the forward scored the decisive goal in Arsenal's 3-2 win over Manchester United. Arteta said Havertz's intelligence and work off the ball made him \"such a top player\". The result leaves Arsenal six points clear of Manchester City at Christmas. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797842181.1995783,
+      "expires_at": 1797928581.1995783
     }
   ]
 }
