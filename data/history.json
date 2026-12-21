@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "023b4cf5d36ecb590a66e970e25c8d0fa48f1a46bc15ba25d3ad54b724f995ab",
-      "title": "Marcus Rashford 'returns for Man United' as Mauricio Pochettino makes Arsenal changes",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797778486.1212604,
-      "expires_at": 1797864886.1212604
-    },
-    {
-      "key": "43a21562c8cc5baae4100cedf144fd4ca191547299ddfee150e88a8e245d7ebd",
-      "title": "'Disappointing and embarrassing' - what now for Bristol City?",
-      "summary": "Bristol City fell into the Championship relegation zone for the first time since 2017 after a 4-1 home defeat to Cardiff City, their fifth straight loss and ninth game without a win. Interim boss Louis Carey is still awaiting a permanent successor to Michael Skubala, with the club searching for a new manager ahead of the Boxing Day trip to QPR. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797778489.6304584,
-      "expires_at": 1797864889.6304584
-    },
-    {
       "key": "8e778b455a6d2a6f02ec893455e8b7e56701df231ac667ba0fea1e41ea9a507b",
       "title": "'He can't be kept out!' - Ndoye gives Forest deserved lead before HT",
       "summary": "",
@@ -1120,6 +1102,32 @@
       "status": "non_news",
       "recorded_at": 1797864879.3514812,
       "expires_at": 1797951279.3514812
+    },
+    {
+      "key": "bdd556f4d0be9feb87dc2b660325d02e924975e6524970b12d712eb3622a1812",
+      "title": "Mancini sends five-word message after posing with Tevez, Messi and Aguero",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797865188.8414714,
+      "expires_at": 1797951588.8414714
+    },
+    {
+      "key": "a3866a52e41c7fc7ee76121b8e313ca980dd8d800af33bc252c3456aefae7850",
+      "title": "Martinez confirmed as new USA manager",
+      "summary": "Roberto Martinez has been confirmed as the new USA national team manager, signing a contract through to the 2030 World Cup. The 53-year-old Spaniard, previously in charge of Portugal, Belgium, Everton, Wigan and Swansea, replaces Mauricio Pochettino, who joined Manchester United in November. Martinez's first match is against Mexico in the Concacaf Nations League semi-finals on 25 March. ⚽",
+      "poll": {
+        "question": "How will Roberto Martinez fare as USA manager?",
+        "options": [
+          "Win a major trophy",
+          "Reach a World Cup semi-final",
+          "Solid but no silverware",
+          "Struggle to make an impact"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797865192.3549583,
+      "expires_at": 1797951592.3549583
     }
   ]
 }
