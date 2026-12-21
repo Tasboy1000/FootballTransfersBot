@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "c980d26d4e3cd6c5bfe804566356c321bcd0d0a593601596ab6e49c4b9b8b04e",
-      "title": "Manchester United learn asking price for 24-year-old Premier League defender",
-      "summary": "Manchester United have reportedly been told Tottenham could sell Destiny Udogie if a suitable offer arrives, with a £30m valuation mentioned ahead of the January window. The 24-year-old left-back has made just four Premier League starts this season and is under contract until 2030. Milan, Juventus and Roma are also said to be monitoring him. ⚽",
-      "poll": {
-        "question": "Should Man United sign Destiny Udogie in January?",
-        "options": [
-          "Yes, for £30m",
-          "No, look elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797781595.707153,
-      "expires_at": 1797867995.707153
-    },
-    {
       "key": "07003f5fa8bfc531c71d69922971b93b06256b6cd6dbd0d2390f79b1215b3d55",
       "title": "Armstrong pulls one back for Everton!",
       "summary": "Everton pulled a goal back through Armstrong in their Premier League match against Nottingham Forest. Forest had earlier taken the lead through Liam Delap, who doubled their advantage. ⚽",
@@ -1140,6 +1125,21 @@
       "status": "posted",
       "recorded_at": 1797867970.8352463,
       "expires_at": 1797954370.8352463
+    },
+    {
+      "key": "4d35579d246c47b0133e687c5b365320dbc33214ae5dab7c62d766d49a80b041",
+      "title": "Tresoldi targeted by Bayern Munich, as Germany try to shield 22-year-old from Italy temptation",
+      "summary": "Bayern Munich are reportedly leading the race to sign Club Brugge striker Nicolò Tresoldi, with Arsenal, Chelsea, Manchester City and Tottenham also interested. The 22-year-old, who has represented Germany at youth level but is also eligible for Italy, has scored 18 goals in 24 games this season. Any deal would reportedly cost around €40-50m. ⚽",
+      "poll": {
+        "question": "Which country should Nicolò Tresoldi represent?",
+        "options": [
+          "Italy",
+          "Germany"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797868280.2871306,
+      "expires_at": 1797954680.2871306
     }
   ]
 }
