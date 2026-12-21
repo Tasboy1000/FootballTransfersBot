@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "137bcb9687a86a743deb6bc8549c3cc7c692146816ca1b0efc524e4bd4e9beba",
-      "title": "Liverpool star Szoboszlai monitored by European giants months after renewal",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797763324.6837578,
-      "expires_at": 1797849724.6837578
-    },
-    {
       "key": "14e9ce7d985b0420956012b6923768ad77e4cf20411c9908a7ae6c75d61c0da6",
       "title": "Aberdeen vs Celtic team news LIVE!",
       "summary": "",
@@ -1042,6 +1033,31 @@
       "status": "posted",
       "recorded_at": 1797849654.8644323,
       "expires_at": 1797936054.8644323
+    },
+    {
+      "key": "74035398150a05f228240ffc135bc7aa979cdf28705b0a558d728943bdea98f2",
+      "title": "talkSPORT tips – Best football bets and expert advice for Monday 21 December",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797849961.086082,
+      "expires_at": 1797936361.086082
+    },
+    {
+      "key": "1966fc0ba3bb615f5170238edb8744a37abed7c68cbb42c81462bb7c55dc74ee",
+      "title": "Mauricio Pochettino urged to make one Man United player undroppable to beat relegation",
+      "summary": "Ally McCoist has urged Mauricio Pochettino to make Marcus Rashford a regular starter as Manchester United fight relegation. Rashford made his first start since September in the 3-2 defeat at Arsenal, playing the full 90 minutes and assisting Bruno Fernandes. McCoist said United look a better side with Rashford in the team and must play him regularly and hope he finds form. ⚽",
+      "poll": {
+        "question": "Should Marcus Rashford start every game for Man United?",
+        "options": [
+          "Yes, he must play",
+          "No, rotate him",
+          "Only until January signings arrive"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797849966.0560868,
+      "expires_at": 1797936366.0560868
     }
   ]
 }
