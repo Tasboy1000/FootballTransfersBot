@@ -1028,6 +1028,23 @@
       "status": "posted",
       "recorded_at": 1797843116.4024231,
       "expires_at": 1797929516.4024231
+    },
+    {
+      "key": "2b22434082378a15fc9eff60e729f804a1d5208be956dfc3d1f504e60899bd21",
+      "title": "Just in: Arsenal and Man City face intense battle for attacking full-back worth €50m",
+      "summary": "Arsenal and Manchester City are reportedly monitoring Feyenoord right-back Givairo Read, with Liverpool and Bayern Munich also interested. Feyenoord rejected offers from Nottingham Forest and Roma last summer and are said to value the 20-year-old at around €50m. No new bid has been reported and Read is under contract until June 2029. ⚽",
+      "poll": {
+        "question": "Which club would be the best move for Givairo Read?",
+        "options": [
+          "Arsenal",
+          "Manchester City",
+          "Liverpool",
+          "Bayern Munich"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797843736.8588188,
+      "expires_at": 1797930136.8588188
     }
   ]
 }
