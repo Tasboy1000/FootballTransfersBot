@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a634248f2f8a4771a0f97cb6ddc960c447f0989f10a43fca180c462658514a06",
-      "title": "Matheus Cunha makes shock relegation admission ahead of Arsenal trip",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797764860.7833817,
-      "expires_at": 1797851260.7833817
-    },
-    {
       "key": "ecc126b39263906ea51cf1b243b3b2f91108b8577deaf544fa36f15174ae7e6e",
       "title": "Napoli defender Rrahmani linked with Beşiktaş switch",
       "summary": "",
@@ -1075,6 +1066,24 @@
       "status": "posted",
       "recorded_at": 1797851213.2078571,
       "expires_at": 1797937613.2078571
+    },
+    {
+      "key": "cd6d89f36a8abedae8536f4f98f13f0b877b26aecb2b45bf07def310dde13d44",
+      "title": "Three Swiss Super League talents Serie A clubs should have on their radar",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797851523.02268,
+      "expires_at": 1797937923.02268
+    },
+    {
+      "key": "076dadcd91258f2df1c332662abdae89b4baa8b4625cb60452bca225c52760b0",
+      "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
+      "summary": "Burton Albion beat Blackpool 1-0 in League One, with Kyran Lofthouse scoring the only goal. Before the match, head coach Gary Bowyer had his squad take part in a team-building trip around Blackpool, including arcade games and seaside treats. The win ended Burton's three-game winless run. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797851525.864841,
+      "expires_at": 1797937925.864841
     }
   ]
 }
