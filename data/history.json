@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ae265518a09a1b6a5e76cbe982c2fd02ca36cf5730de5c37130fd7f4993b63ca",
-      "title": "Spurs make WSL strides as Man Utd seek forward power",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797790567.4223776,
-      "expires_at": 1797876967.4223776
-    },
-    {
       "key": "a5db64c1283a2bb99276a805e2b8f19fe47e63518e5e5decb6fd9fc8528b1afe",
       "title": "Match of the Day",
       "summary": "",
@@ -1385,6 +1376,15 @@
       "status": "posted",
       "recorded_at": 1797876947.505181,
       "expires_at": 1797963347.505181
+    },
+    {
+      "key": "ae8234fb5c901b85d252f31969d68978946270aa4644d69b60a2a7f1822d5592",
+      "title": "Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding",
+      "summary": "Manchester City winger Jeremy Doku has been fined £660 and given six penalty points after his Mercedes was caught speeding at 37mph in a 30mph zone in February. He was found guilty at Manchester Magistrates' Court of failing to provide information about the driver's identity. Doku, 24, signed a five-year contract extension with City in August. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797877255.28879,
+      "expires_at": 1797963655.28879
     }
   ]
 }
