@@ -1643,6 +1643,15 @@
       "status": "posted",
       "recorded_at": 1797885342.305414,
       "expires_at": 1797971742.305414
+    },
+    {
+      "key": "06e1c7e0e5efc0ae8f079a39a13a5dc9b95b835369a59ce525c855e5aa2f388f",
+      "title": "Man City learn 114-charge fate deadline as appeal wraps up with points deduction looming",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797885651.1715894,
+      "expires_at": 1797972051.1715894
     }
   ]
 }
