@@ -1764,6 +1764,24 @@
       "status": "non_news",
       "recorded_at": 1797891246.055222,
       "expires_at": 1797977646.055222
+    },
+    {
+      "key": "8fe907b476559d03d6e434444ae716828e628c9c1f85622601c8b7497bd2132a",
+      "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797891556.1830697,
+      "expires_at": 1797977956.1830697
+    },
+    {
+      "key": "6f4317445686f7285bb19c035edc6bc646acb44dc77a97b65f1a68612bc73f66",
+      "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797891557.3336296,
+      "expires_at": 1797977957.3336296
     }
   ]
 }
