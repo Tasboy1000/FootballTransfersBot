@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "2dbaf6ba5167ddb36e216f6b67f4b49e3f60b54afd35dfd3f92a553f9ddb29e6",
-      "title": "WSL: Man City vs Everton LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797766397.2376928,
-      "expires_at": 1797852797.2376928
-    },
-    {
-      "key": "5b67f289bbf897985c30c6cf7a358a6be8b8781852b455ea7442e2496cf1bf68",
-      "title": "Cleverley leaves Plymouth to take over at Rosenborg",
-      "summary": "Tom Cleverley has left Plymouth Argyle to become head coach of Norwegian side Rosenborg, taking assistant Damon Lathrope with him. The 37-year-old had been in charge at Home Park since summer 2025, winning 38 of his 82 games, and leaves with Plymouth mid-table in League One. Kevin Nancekivell will take interim charge while the club searches for a successor. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797766399.1319816,
-      "expires_at": 1797852799.1319816
-    },
-    {
       "key": "f29472b7e6e185e1850be5cd3905555a9726a52c7ffa57c134febedd927aadd9",
       "title": "Phil Foden to leave Man City for Bayern Munich? Plettenberg issues latest update",
       "summary": "Bayern Munich are not targeting Phil Foden for the January transfer window, according to Sky Germany journalist Florian Plettenberg, who says the Manchester City midfielder is not on their list of winter targets. Foden, under contract at City until 2030, came off the bench in the 2-1 win over Hull City. ⚽",
@@ -1090,6 +1072,33 @@
       "status": "non_news",
       "recorded_at": 1797852765.9653187,
       "expires_at": 1797939165.9653187
+    },
+    {
+      "key": "b26b1e5b14c06c8545dda32e0a65645a421cd90f6d7834793011b29a26078bfc",
+      "title": "Next Ipswich manager odds: Ex Wolves boss Pereira favourite to replace O’Neil AGAIN",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797853073.8705006,
+      "expires_at": 1797939473.8705006
+    },
+    {
+      "key": "c0db0fee6052165f088eb984c67e70f3f681f4b6b51e25905a16922cdcf39dec",
+      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797853074.974026,
+      "expires_at": 1797939474.974026
+    },
+    {
+      "key": "b68beb7ef7040397adbf1e61c3deb09efa66598d918776723ebba56e56cf51c0",
+      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797853074.987433,
+      "expires_at": 1797939474.987433
     }
   ]
 }
