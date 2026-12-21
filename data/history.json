@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "14a3c12ef8c476382d3168e5eef46f1e398a10b86ab2afb8e96bfbbcf45904a1",
-      "title": "Milan-Como referee Marinelli slammed by Italian media: ‘A disaster’",
-      "summary": "Italian media have criticised referee Livio Marinelli for his handling of Milan's 1-1 draw with Como, with Corriere dello Sport rating him 4.5. The paper's refereeing expert said Marinelli lost control after Mario Gila's injury and questioned the overturned penalty for handball against Trevoh Chalobah, which VAR corrected. The criticism echoes complaints from Mike Maignan and Gerry Cardinale after the match. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797761791.9028578,
-      "expires_at": 1797848191.9028578
-    },
-    {
       "key": "b38ed51b0f6af39a863f4b18e551ef052606ac57cbed7dc970f81f48a1e97928",
       "title": "Man United learn what it would take to land Roma striker Malen in January",
       "summary": "Manchester United and Arsenal are reportedly monitoring Roma forward Donyell Malen, with Roma said to want around £80m to sell the Netherlands international in January. Malen, 27, joined Roma permanently from Aston Villa in May and is under contract until June 2030. No bid has been reported by either club. ⚽",
@@ -1025,6 +1016,15 @@
       "status": "posted",
       "recorded_at": 1797848098.5741186,
       "expires_at": 1797934498.5741186
+    },
+    {
+      "key": "16a9dd083b1d2d9eb1759fcbc75f70c39ce224905d0e97324b32800ba025f89f",
+      "title": "Not Bruno Fernandes: Man United star on Bayern’s radar ahead of January window",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797848407.994724,
+      "expires_at": 1797934807.994724
     }
   ]
 }
