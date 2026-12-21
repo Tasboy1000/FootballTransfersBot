@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "b38ed51b0f6af39a863f4b18e551ef052606ac57cbed7dc970f81f48a1e97928",
-      "title": "Man United learn what it would take to land Roma striker Malen in January",
-      "summary": "Manchester United and Arsenal are reportedly monitoring Roma forward Donyell Malen, with Roma said to want around £80m to sell the Netherlands international in January. Malen, 27, joined Roma permanently from Aston Villa in May and is under contract until June 2030. No bid has been reported by either club. ⚽",
-      "poll": {
-        "question": "Would Donyell Malen be worth £80m to Manchester United?",
-        "options": [
-          "Yes, sign him",
-          "No, too expensive"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797762099.1428323,
-      "expires_at": 1797848499.1428323
-    },
-    {
       "key": "ad0a305ff6213142afbb952efc700428690aeb428175289daa85acbb92d27d4e",
       "title": "Van Dijk emerges as top target of European giants amid contract uncertainty at Liverpool",
       "summary": "AC Milan are reportedly monitoring Virgil van Dijk's contract situation at Liverpool, with the defender's deal expiring in June 2027. Tuttosport describes the 35-year-old as a dream signing for Milan owner Gerry Cardinale, though no approach has been reported. Van Dijk said in November he would leave at the end of the season if no new deal is agreed. ⚽",
@@ -1025,6 +1010,15 @@
       "status": "duplicate",
       "recorded_at": 1797848407.994724,
       "expires_at": 1797934807.994724
+    },
+    {
+      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
+      "title": "Spurs latest: Trabzonspor agree £10m Richarlison fee",
+      "summary": "Tottenham manager Roberto De Zerbi has backed Dominic Solanke to rediscover his goalscoring form despite the striker missing chances in the 2-1 defeat at Liverpool. De Zerbi said he speaks to Solanke almost every day and believes his overall performances have been strong. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797848721.4520955,
+      "expires_at": 1797935121.4520955
     }
   ]
 }
