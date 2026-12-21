@@ -1012,6 +1012,22 @@
       "status": "posted",
       "recorded_at": 1797842805.0438306,
       "expires_at": 1797929205.0438306
+    },
+    {
+      "key": "8c45e9565770fd2e45d5763c5a89111298a3dcfa329b1259e9b1d4a3c846d467",
+      "title": "Glazers ‘consider brutal Mauricio Pochettino sack plan’ as Man Utd crisis worsens",
+      "summary": "Manchester United are reportedly considering sacking Mauricio Pochettino to try to avoid relegation, with INEOS advisers said to be recommending his dismissal. The Glazers are said to be scrutinising the decision, and former Newcastle manager Eddie Howe is mentioned as a possible replacement. Pochettino has won one of his first six league games since succeeding Michael Carrick, leaving United bottom of the Premier League at Christmas. ⚽",
+      "poll": {
+        "question": "Should Man United sack Mauricio Pochettino now?",
+        "options": [
+          "Yes, appoint Eddie Howe",
+          "Yes, but a different manager",
+          "No, give him time"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797843116.4024231,
+      "expires_at": 1797929516.4024231
     }
   ]
 }
