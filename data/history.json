@@ -1234,6 +1234,21 @@
       "status": "posted",
       "recorded_at": 1797872590.0941226,
       "expires_at": 1797958990.0941226
+    },
+    {
+      "key": "a0cb1fcd1a674aca76a67b8934ee8f5126e2b8fd225f6966ae8283f69a2a6fe0",
+      "title": "Chivu: ‘Inter need courage with Lazio, but Supercoppa won’t affect rest of season’",
+      "summary": "Inter coach Cristian Chivu has called on his side to show courage and determination in Tuesday's Supercoppa Italiana final against Lazio at San Siro. Chivu said every final starts 50-50 and insisted the result will not affect Inter's season, with Lazio top of Serie A and unbeaten in Europe. ⚽",
+      "poll": {
+        "question": "Who will win the Supercoppa Italiana?",
+        "options": [
+          "Inter",
+          "Lazio"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797872899.5402374,
+      "expires_at": 1797959299.5402374
     }
   ]
 }
