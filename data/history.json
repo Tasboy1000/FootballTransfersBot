@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0e6aedd31cc1110cb7451c439b2627ef57ac24cac65631b58a4717c77a674c08",
-      "title": "Fàbregas gives verdict on Como performance against Milan",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797764248.0931385,
-      "expires_at": 1797850648.0931385
-    },
-    {
       "key": "a634248f2f8a4771a0f97cb6ddc960c447f0989f10a43fca180c462658514a06",
       "title": "Matheus Cunha makes shock relegation admission ahead of Arsenal trip",
       "summary": "",
@@ -1059,6 +1050,15 @@
       "status": "posted",
       "recorded_at": 1797850587.8857322,
       "expires_at": 1797936987.8857322
+    },
+    {
+      "key": "315c2fdd791a17fe846540f0e77987dcd4fea44c30d738f6a49cdf453b27be62",
+      "title": "Xabi Alonso sends clear message to Alejandro Garnacho with Aston Villa obligation extremely close",
+      "summary": "Chelsea manager Xabi Alonso has ruled out terminating Alejandro Garnacho's season-long loan at Aston Villa in January, saying any decision would wait until the summer. Garnacho has played just 34 minutes across four Premier League appearances for Villa, and his loan includes a conditional obligation to buy for around £43m that is reportedly close to being triggered. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797850899.367239,
+      "expires_at": 1797937299.367239
     }
   ]
 }
