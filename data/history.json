@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fc998f89c54336ef4733d31eab0743b5b8e14e34320b21e4c88cebe68a4d8f84",
-      "title": "Calabro and Giampaolo among Lecce targets to replace Di Francesco",
-      "summary": "Lecce are drawing up a shortlist to replace Eusebio Di Francesco after agreeing to terminate his contract following Friday's 5-1 home defeat to Inter. Fabio Liverani is the frontrunner, with Antonio Calabro and Marco Giampaolo also under consideration. Davide Ballardini and Fabio Cannavaro have reportedly been contacted as well. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797767930.9901547,
-      "expires_at": 1797854330.9901547
-    },
-    {
       "key": "94204aa6f002217042d9e7d386ee760ed7cc25c284cab1eb71a1b221e0715ae0",
       "title": "Kevin De Bruyne left out of Napoli squad ahead of £2.5m January transfer",
       "summary": "Kevin De Bruyne was left out of Napoli's squad for their Serie A match against Atalanta, with the club citing a knock picked up against Milan. The 35-year-old is reportedly set to join PSV Eindhoven in January for around £2.5m plus add-ons, ending a difficult spell in Naples. ⚽",
@@ -1097,6 +1088,15 @@
       "status": "posted",
       "recorded_at": 1797854318.0934517,
       "expires_at": 1797940718.0934517
+    },
+    {
+      "key": "d11895aa7122d50e84c4abf3ae7b86d753a93df040764d8ee9d0f2dd5576292d",
+      "title": "I block critics on social media - Kerkez",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797854625.2209427,
+      "expires_at": 1797941025.2209427
     }
   ]
 }
