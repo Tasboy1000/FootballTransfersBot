@@ -1191,6 +1191,15 @@
       "status": "posted",
       "recorded_at": 1797870435.9497123,
       "expires_at": 1797956835.9497123
+    },
+    {
+      "key": "12c057d262e111832fdaae16c578577cbe00f544c1b9ba3cb8cb273a96980ef1",
+      "title": "Manchester United and the reality of being bottom at Christmas",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797870742.6769552,
+      "expires_at": 1797957142.6769552
     }
   ]
 }
