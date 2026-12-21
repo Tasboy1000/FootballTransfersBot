@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b0eb91318241aef498e707ef16f6244a626d26fd0a99e32454aac682efdcfce1",
-      "title": "Dybala rallies Roma teammates after Juventus thrashing",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797760870.0091033,
-      "expires_at": 1797847270.0091033
-    },
-    {
       "key": "135c14963be2d1fcff59da41ddb688dda6050016f48c27072077cca78ec64b15",
       "title": "Mikel Arteta reveals Mauricio Pochettino's classy gesture ahead of Arsenal vs Man Utd",
       "summary": "Mikel Arteta has revealed how Mauricio Pochettino looked after him when he arrived at Paris Saint-Germain as a teenager in 2001, describing the Argentine as a protective figure and a major influence on his career. The two will meet as managers on Sunday when Arsenal host Manchester United in the Premier League. ⚽",
@@ -1004,6 +995,21 @@
       "status": "non_news",
       "recorded_at": 1797845926.7899432,
       "expires_at": 1797932326.7899432
+    },
+    {
+      "key": "eac559479c3b730487c1a830409d2da40d25cee803d2dbb14271e233168ae564",
+      "title": "David Moyes brutally calls out Everton star and admits he wants to sign replacement",
+      "summary": "David Moyes criticised Thierno Barry after Everton's 2-1 defeat at Nottingham Forest, saying he wanted the striker to stay on his feet and \"act like a 6ft 4in centre-forward\". Moyes admitted he would like to sign another forward in January and said he is concerned by Everton's six-game winless run in the Premier League. ⚽",
+      "poll": {
+        "question": "Should Everton sign a new striker in January?",
+        "options": [
+          "Yes, they need one",
+          "No, back Barry"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797847471.1021261,
+      "expires_at": 1797933871.1021261
     }
   ]
 }
