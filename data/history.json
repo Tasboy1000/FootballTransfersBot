@@ -1686,6 +1686,24 @@
       "status": "posted",
       "recorded_at": 1797886893.5329518,
       "expires_at": 1797973293.5329518
+    },
+    {
+      "key": "d49a534a76b1ce9507dc8dfd5dc62ffa44cbc2ff79f3a0766323b37a3be86e0d",
+      "title": "Man City appeal hearing update as football holds it’s breath on seismic verdict",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797887223.8345096,
+      "expires_at": 1797973623.8345096
+    },
+    {
+      "key": "1303f89d41228a67813f1727f79e9d256667ba4c7191b73972b060894afb4e50",
+      "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+      "summary": "Manchester United are reportedly interested in Espanyol striker Roberto Fernandez as they look to strengthen their attack in January. Arsenal are said to be considering a move for Porto midfielder Victor Froholdt, while Liverpool will not sell Rio Ngumoha to Bayern Munich in January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797887227.7261598,
+      "expires_at": 1797973627.7261598
     }
   ]
 }
