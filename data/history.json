@@ -1059,6 +1059,22 @@
       "status": "posted",
       "recorded_at": 1797850899.367239,
       "expires_at": 1797937299.367239
+    },
+    {
+      "key": "487da61884aa2c1b05e19b7a79967f8a2e3f9fe13fbb6b5f5dd0c56351b9f145",
+      "title": "‘Contacts have already taken place’: Fabrizio Romano drops exciting Liverpool transfer update",
+      "summary": "Liverpool have made contact over a potential January move for Monaco midfielder Lamine Camara, according to Fabrizio Romano. The 22-year-old Senegal international came close to joining Chelsea in September before the deal collapsed, and Monaco reportedly value him at around £59m. ⚽",
+      "poll": {
+        "question": "Should Liverpool sign Lamine Camara in January?",
+        "options": [
+          "Yes, strengthen midfield",
+          "No, back Trey Nyoni",
+          "Wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797851213.2078571,
+      "expires_at": 1797937613.2078571
     }
   ]
 }
