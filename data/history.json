@@ -1343,6 +1343,30 @@
       "status": "posted",
       "recorded_at": 1797876001.9879284,
       "expires_at": 1797962401.9879284
+    },
+    {
+      "key": "0ab683914ee0f89bbfcfdd1de29e67b6980c28fe6bcb55d32d4c7fc4d3b9d82c",
+      "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797876312.038979,
+      "expires_at": 1797962712.038979
+    },
+    {
+      "key": "84c9e8bfe543447819cc68a0bec6a15b781d8f28a30562ec2500c89a28c43d46",
+      "title": "Craig Bellamy desperately trying to convince England U21 star to switch allegiance to Wales",
+      "summary": "Wales manager Craig Bellamy says he will keep trying to persuade England U21 international Mikey Moore to switch international allegiance. Moore, 19, is eligible for Wales through a grandparent and has not yet played for England's senior side. The Tottenham forward, on loan at Koln, has four goal contributions in his last five games. ⚽",
+      "poll": {
+        "question": "Should Mikey Moore commit to Wales or wait for England?",
+        "options": [
+          "Wales",
+          "England"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797876316.5173945,
+      "expires_at": 1797962716.5173945
     }
   ]
 }
