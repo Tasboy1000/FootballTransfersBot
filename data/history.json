@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0a2a858c78d8f2407c3cbe477db384e05cc608bb83390415e35f8954749d6eb5",
-      "title": "Serie A: Atalanta vs. Napoli – Probable line-ups and where to watch on TV",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797758414.7711992,
-      "expires_at": 1797844814.7711992
-    },
-    {
       "key": "229227b5afbd2e8b7f484d7077b8759ad5bb719ae76e0b380fc8fc365e77d50f",
       "title": "Man United news LIVE: Mauricio Pochettino axes player as four stars missing for Arsenal",
       "summary": "Former Stoke City manager Tony Pulis says Manchester United must prioritise signing players with the right mentality in January to help Mauricio Pochettino in a relegation battle. Pulis warned that United cannot rely on an open, possession-based approach with the current squad, saying it risks taking the club down. ⚽",
@@ -1045,6 +1036,15 @@
       "status": "posted",
       "recorded_at": 1797844050.0834863,
       "expires_at": 1797930450.0834863
+    },
+    {
+      "key": "c0ecf1cadf7952919f271788cc5238ec8b553624a439dd67e77030104b0d9fa6",
+      "title": "Pocognoli on love for 'a good project' and not being 'rigid' with tactics",
+      "summary": "Scotland head coach Sebastien Pocognoli has discussed his background and his approach ahead of the Euro 2028 qualifying campaign, which begins in March with away games against Malta and Latvia. Pocognoli, who won the Belgian title with Union Saint-Gilloise, said he is open to adapting his tactics and that Scotland must improve their pace and finishing. He acknowledged the doubts after a mixed start of two wins, one draw and three defeats in six games. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797844999.3551865,
+      "expires_at": 1797931399.3551865
     }
   ]
 }
