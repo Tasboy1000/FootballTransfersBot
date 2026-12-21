@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "135c14963be2d1fcff59da41ddb688dda6050016f48c27072077cca78ec64b15",
-      "title": "Mikel Arteta reveals Mauricio Pochettino's classy gesture ahead of Arsenal vs Man Utd",
-      "summary": "Mikel Arteta has revealed how Mauricio Pochettino looked after him when he arrived at Paris Saint-Germain as a teenager in 2001, describing the Argentine as a protective figure and a major influence on his career. The two will meet as managers on Sunday when Arsenal host Manchester United in the Premier League. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797761179.5311654,
-      "expires_at": 1797847579.5311654
-    },
-    {
       "key": "14a3c12ef8c476382d3168e5eef46f1e398a10b86ab2afb8e96bfbbcf45904a1",
       "title": "Milan-Como referee Marinelli slammed by Italian media: ‘A disaster’",
       "summary": "Italian media have criticised referee Livio Marinelli for his handling of Milan's 1-1 draw with Como, with Corriere dello Sport rating him 4.5. The paper's refereeing expert said Marinelli lost control after Mario Gila's injury and questioned the overturned penalty for handball against Trevoh Chalobah, which VAR corrected. The criticism echoes complaints from Mike Maignan and Gerry Cardinale after the match. ⚽",
@@ -1010,6 +1001,21 @@
       "status": "posted",
       "recorded_at": 1797847471.1021261,
       "expires_at": 1797933871.1021261
+    },
+    {
+      "key": "c25ae6f1b933b0922ddd5959402b1b9acc9ebb24ab18d00e24827342658abe05",
+      "title": "Euro Debrief: We need to talk about Raphinha",
+      "summary": "Raphinha scored twice inside the first five minutes as Barcelona beat Real Sociedad 3-0 in La Liga, taking his league tally to 24 goals this season. Joao Cancelo also scored after Barcelona were reduced to 10 men. Kylian Mbappe struck twice on his 28th birthday as Real Madrid won 3-0 at Deportivo La Coruna, with Jude Bellingham also on target. ⚽",
+      "poll": {
+        "question": "Can Raphinha break Lionel Messi's 50-goal La Liga season record?",
+        "options": [
+          "Yes, he's on course",
+          "No, too far-fetched"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797847781.713312,
+      "expires_at": 1797934181.713312
     }
   ]
 }
