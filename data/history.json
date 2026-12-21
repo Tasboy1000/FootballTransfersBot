@@ -1200,6 +1200,22 @@
       "status": "duplicate",
       "recorded_at": 1797870742.6769552,
       "expires_at": 1797957142.6769552
+    },
+    {
+      "key": "0c9b55f7f5faee9826433ac744d8647e98f5dd7edc4b0edad65871992795b269",
+      "title": "Tottenham make contact for €45m-rated emerging talent from Germany",
+      "summary": "Tottenham have reportedly made contact over a move for Eintracht Frankfurt striker Younes Ebnoutalib, with Roberto De Zerbi keen to add attacking options in January. Frankfurt are said to be open to offers of up to €45m for the 23-year-old, who has scored 13 goals this season. The striker is reportedly reluctant to leave his boyhood club mid-season. ⚽",
+      "poll": {
+        "question": "Should Tottenham sign Younes Ebnoutalib in January?",
+        "options": [
+          "Yes, sign him now",
+          "Wait until summer",
+          "Look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797871053.4382925,
+      "expires_at": 1797957453.4382925
     }
   ]
 }
