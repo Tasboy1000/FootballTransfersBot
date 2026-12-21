@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "e2b8a2ea4a8cf523b244c0cdeb0e0222036c235bf682d2ac4cf130ea40a70610",
-      "title": "Manchester United star could be handed lifeline by Bayern Munich, claims Premier League hero",
-      "summary": "Jurgen Klinsmann has suggested Joshua Zirkzee could be an option for Bayern Munich in January as they seek attacking cover for the injured Harry Kane. Manchester United are reportedly actively trying to offload Zirkzee, with Como, Napoli, Juventus and Everton among the clubs sounded out. Bayern have slipped to third in the Bundesliga during Kane's absence. ⚽",
-      "poll": {
-        "question": "Should Bayern Munich sign Joshua Zirkzee in January?",
-        "options": [
-          "Yes, they need a striker",
-          "No, aim higher",
-          "Only on loan"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797775060.528828,
-      "expires_at": 1797861460.528828
-    },
-    {
       "key": "0b7b46eba604dfedfb8494bd119fff81d6f31aa8aff609591050539e646f088e",
       "title": "Man Utd and Tottenham offered chance to sign 27-goal European goalscoring sensation",
       "summary": "Manchester United and Tottenham have reportedly been offered the chance to sign Benfica striker Vangelis Pavlidis in January, with intermediaries approaching Premier League clubs. The 28-year-old Greece international has scored 27 goals in 26 appearances this season. Benfica are said to be reluctant to sell mid-season, and no bid has been reported. ⚽",
@@ -1148,6 +1132,42 @@
       "status": "posted",
       "recorded_at": 1797861150.3118336,
       "expires_at": 1797947550.3118336
+    },
+    {
+      "key": "771256c546e45b4995a42b3fd262587e2943791aa0cef2cb67a0923c9cd74ec1",
+      "title": "Richarlison verbally agrees Tottenham exit as three key transfer details emerge",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797861767.0864556,
+      "expires_at": 1797948167.0864556
+    },
+    {
+      "key": "0061ae63a2cbe8bec80029ca93298eb4b4409fd72bdd99428e5a680be8b6ab5c",
+      "title": "Supercomputer reveals shock 58-day Man United decline with strong relegation odds",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797861767.100122,
+      "expires_at": 1797948167.100122
+    },
+    {
+      "key": "54283692b905fe4b1a99aa43d0296f25fffe5a8b18b0842c9b90a4590d722190",
+      "title": "Mikel Arteta snaps back at reporter after Arsenal jibe with sarcastic response",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797861768.4811687,
+      "expires_at": 1797948168.4811687
+    },
+    {
+      "key": "9a36b3dc985bc62fa2e37931b337b5fe3d9fbd6d5369789aecdd96c00fddba03",
+      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797861769.8577654,
+      "expires_at": 1797948169.8577654
     }
   ]
 }
