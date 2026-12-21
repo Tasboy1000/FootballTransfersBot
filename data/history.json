@@ -1394,6 +1394,24 @@
       "status": "posted",
       "recorded_at": 1797877870.0922806,
       "expires_at": 1797964270.0922806
+    },
+    {
+      "key": "0327a0b1db43d9f00074256e27d1830a5b741be7049c316515393440c99410a3",
+      "title": "Man United hold direct discussions over January move for £45m-rated Frenchman",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797878177.4407725,
+      "expires_at": 1797964577.4407725
+    },
+    {
+      "key": "12cff8dbfdd2aea35c9fbc19ece3d4900f40982512c44c0c2c3f9412d3615875",
+      "title": "Chelsea vs Aston Villa team news LIVE!",
+      "summary": "Chelsea manager Xabi Alonso is optimistic Joao Pedro will return against Aston Villa on Monday after completing three good days of training following his injury absence since late October. Emmanuel Emegha is set for a spell out with a hamstring problem sustained in the 3-3 draw with Manchester City, while Moises Caicedo is available after a knock. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797878180.407507,
+      "expires_at": 1797964580.407507
     }
   ]
 }
