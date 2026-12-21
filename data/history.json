@@ -1020,6 +1020,22 @@
       "status": "posted",
       "recorded_at": 1797849032.9748313,
       "expires_at": 1797935432.9748313
+    },
+    {
+      "key": "f2755bc811c0a6ad871106ab8ac3c782c2ec114ab0daaf4540f1ad7216f3e1c1",
+      "title": "Newspaper names Milan’s three top targets to replace Gila",
+      "summary": "Milan are drawing up a shortlist of defenders to replace the injured Mario Gila, with Gazzetta dello Sport naming Alessandro Marcandalli, Tiago Gabriel and Ismaelo Ganiou as their top targets. Ganiou is reportedly valued at around €30m, while Sporting CP's Gonçalo Inácio is seen as a long-term target but unlikely to be sold in January. Gila is expected to be out for over ten months after his knee injury against Como. ⚽",
+      "poll": {
+        "question": "Who should Milan sign to replace Mario Gila?",
+        "options": [
+          "Alessandro Marcandalli",
+          "Tiago Gabriel",
+          "Ismaelo Ganiou"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797849344.1948147,
+      "expires_at": 1797935744.1948147
     }
   ]
 }
