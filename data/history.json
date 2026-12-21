@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "b9315a85b5a23b532ee8e13fa8c17041bf9ddf3b72cd22810c9cd677607b09df",
-      "title": "Sean Dyche tipped to become next manager of club in huge danger",
-      "summary": "Ipswich sacked manager Gary O'Neil after a 4-0 defeat to Brighton left the club 19th in the Premier League, one point above Manchester United. Former Everton and Burnley boss Sean Dyche has been tipped by Alan Pardew as a contender for the role, with Vitor Pereira, Anthony Barry, Carlos Corberan and Rudi Garcia also linked. ⚽",
-      "poll": {
-        "question": "Who should Ipswich appoint as their next manager?",
-        "options": [
-          "Sean Dyche",
-          "Vitor Pereira",
-          "Anthony Barry",
-          "Carlos Corberan"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797806310.1488492,
-      "expires_at": 1797892710.1488492
-    },
-    {
       "key": "5e58cc082e5088cb4de047d0f2c2a3c2faefb471e6ba6b3a98a2a16e8834d273",
       "title": "Napoli President De Laurentiis hurls insults at Lang, Marin and Ferrara",
       "summary": "Napoli president Aurelio De Laurentiis publicly criticised Noa Lang and Rafa Marin after their errors contributed to a 2-2 draw at Atalanta, saying players with their heads in the clouds can play elsewhere. He also called DAZN Italia live to clash with pundit Ciro Ferrara over the comments. Napoli led twice through Rasmus Hojlund and Scott McTominay before being pegged back. ⚽",
@@ -1756,6 +1739,15 @@
       "status": "duplicate",
       "recorded_at": 1797891557.3336296,
       "expires_at": 1797977957.3336296
+    },
+    {
+      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
+      "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
+      "summary": "Prince William has criticised the Premier League's financial rules as \"not fit for purpose\", saying they restrict clubs' ambition. The Aston Villa fan pointed to the sale of boyhood supporter Jacob Ramsey to Newcastle as a bitter pill to swallow and questioned whether owners will remain willing to be hamstrung by the rules.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797892792.7730777,
+      "expires_at": 1797979192.7730777
     }
   ]
 }
