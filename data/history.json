@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "2c6f3618d4cb77b67b0202decff3565643541d46ca50ade389a3db3584194ebc",
-      "title": "Football Italia Show: Juventus shock Roma, reaction from the Olimpico",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797750119.3412757,
-      "expires_at": 1797836519.3412757
-    },
-    {
-      "key": "c78406920f9630aea5d13e1a82cee9984b2f8791ae5ed472b0e39fdbafe214e7",
-      "title": "Tottenham yet to make contact over striker with €100m release clause",
-      "summary": "Tottenham have not contacted Porto over a January move for striker Samu Aghehowa, according to A Bola, despite reports linking him with a switch to north London. The 22-year-old Spain international has a contract until June 2029 with a €100m release clause, and Porto are reportedly considering a contract extension. Spurs are said to be weighing attacking options after their 2-1 defeat at Liverpool. ⚽",
-      "poll": {
-        "question": "Should Tottenham pay Samu Aghehowa's €100m release clause?",
-        "options": [
-          "Yes, sign him",
-          "No, too expensive",
-          "Look elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797750122.2363148,
-      "expires_at": 1797836522.2363148
-    },
-    {
       "key": "4faf3e506a25185b9042b8816978e8278683492d281b38fff6ebe881cfe2743a",
       "title": "Who am I? Plus today's other quizzes",
       "summary": "",
@@ -977,6 +952,15 @@
       "status": "non_news",
       "recorded_at": 1797835971.3845246,
       "expires_at": 1797922371.3845246
+    },
+    {
+      "key": "1d242765021f473279b79938f59cffcce0162fee1d057b2ed0f65ff869f83d97",
+      "title": "Bayern Munich feel signing Liverpool attacker could become a possibility soon",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797836592.608217,
+      "expires_at": 1797922992.608217
     }
   ]
 }
