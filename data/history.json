@@ -977,6 +977,22 @@
       "status": "non_news",
       "recorded_at": 1797829783.491489,
       "expires_at": 1797916183.491489
+    },
+    {
+      "key": "cb08493ffffdfec709e5e3b25c06f032d58fc7b156ac3c5ab52a0d32bc9c6b1b",
+      "title": "Mauricio Pochettino picks first January sacrifice as Man United offered left-back swap deal",
+      "summary": "Manchester United are reportedly considering letting Noussair Mazraoui leave in January as part of a swap deal with Fenerbahce that would bring left-back Archie Brown to Old Trafford. United are said to have limited funds for the window and also need a centre-back, with Luke Shaw currently covering at left-back. Young full-back Harry Amass could also be allowed to leave on loan. ⚽",
+      "poll": {
+        "question": "Would a Mazraoui-Brown swap deal be good business for Man United?",
+        "options": [
+          "Yes, it strengthens the squad",
+          "No, keep Mazraoui",
+          "Only if Brown starts"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797831638.909188,
+      "expires_at": 1797918038.909188
     }
   ]
 }
