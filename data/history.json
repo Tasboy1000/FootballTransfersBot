@@ -1509,6 +1509,24 @@
       "status": "posted",
       "recorded_at": 1797880688.2079606,
       "expires_at": 1797967088.2079606
+    },
+    {
+      "key": "74515ad3c88bd325af9b31a4874bef0c90f836cbf8dd616bb3370d56540523f8",
+      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797880997.3176591,
+      "expires_at": 1797967397.3176591
+    },
+    {
+      "key": "88125436c0c73b365339b7c9e0b578438434856bc10886f613dd0b4ad6de4ae3",
+      "title": "Ollie Watkins sends clear message to Man Utd over January transfer interest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797880998.5014548,
+      "expires_at": 1797967398.5014548
     }
   ]
 }
