@@ -1319,6 +1319,21 @@
       "status": "posted",
       "recorded_at": 1797874773.428706,
       "expires_at": 1797961173.428706
+    },
+    {
+      "key": "a780e4b07c18960b1d7ca5e625fa509a9895b9fd65ce8ae29ac16ceb991ceed2",
+      "title": "Arsenal willing to look past failed transfer that left Antonio Nusa devastated",
+      "summary": "Arsenal are reportedly prepared to move for RB Leipzig winger Antonio Nusa in January, despite his previous failed medical with Brentford. The 21-year-old Norway international is said to be Arsenal's top target for a left winger and is valued at around £84m. Nusa has scored 10 goals and provided 10 assists in 23 appearances this season. ⚽",
+      "poll": {
+        "question": "Should Arsenal pay £84m for Antonio Nusa?",
+        "options": [
+          "Yes, sign him",
+          "No, too expensive"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797875693.3064258,
+      "expires_at": 1797962093.3064258
     }
   ]
 }
