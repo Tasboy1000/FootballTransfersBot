@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "0a14980de60a02a5c8bf6645f34a2405a0ab303eeebaeac93f1b10deff1232a2",
-      "title": "Fiorentina fans stage angry protest after 3-1 defeat",
-      "summary": "Fiorentina fans protested against coach Paolo Vanoli, the players and club officials after the 3-1 home defeat to Bologna, leaving the Curva before full time. The loss was Fiorentina's fourth in five Serie A games and left them in the relegation zone, with Vanoli now under pressure. Supporters also targeted transfer chief Fabio Paratici, and Fabio Grosso was already sacked in September. ⚽",
-      "poll": {
-        "question": "Should Fiorentina sack Paolo Vanoli?",
-        "options": [
-          "Yes, change needed",
-          "No, give him time"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797777554.2602823,
-      "expires_at": 1797863954.2602823
-    },
-    {
       "key": "648a9efc2d48cf15a5d65cecbc91ed130775cc41b753427146d161e964043368",
       "title": "Mauricio Pochettino returns forgotten Man Utd star to starting XI for Arsenal clash",
       "summary": "Marcus Rashford is reportedly set to start Manchester United's Premier League match against Arsenal, his first league start since September after a hip injury. Rashford returned to the bench for last weekend's defeat to Crystal Palace and met Mauricio Pochettino on Tuesday, with the manager describing their conversation as positive. ⚽",
@@ -1117,6 +1102,15 @@
       "status": "posted",
       "recorded_at": 1797863954.528451,
       "expires_at": 1797950354.528451
+    },
+    {
+      "key": "c8b6476870fe5ebe3d0c170943fcaefb644e2f39c3fbe3192baf73662a8112f7",
+      "title": "Report Chiesa eager for Serie A after Liverpool nightmare, will keep Besiktas waiting",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797864262.315718,
+      "expires_at": 1797950662.315718
     }
   ]
 }
