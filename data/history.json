@@ -1075,6 +1075,21 @@
       "status": "duplicate",
       "recorded_at": 1797851833.9728775,
       "expires_at": 1797938233.9728775
+    },
+    {
+      "key": "1bb41aeb5560ccdbe6b2f83d404bdaa1f31a737e7dae15d38ebb24b030369737",
+      "title": "Troy Deeney slams Bruno Fernandes’ arrogance over delusional Man United relegation claim",
+      "summary": "Troy Deeney and Sam Matterface have criticised Bruno Fernandes and Manchester United for what they called arrogance and delusion after Fernandes insisted the club will not be relegated. Fernandes made the claim after the 3-2 defeat at Arsenal left United bottom of the Premier League at Christmas. United have lost nine league games this season and host Nottingham Forest on 27 December. ⚽",
+      "poll": {
+        "question": "Will Manchester United avoid relegation this season?",
+        "options": [
+          "Yes, they will stay up",
+          "No, they will go down"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797852148.261934,
+      "expires_at": 1797938548.261934
     }
   ]
 }
