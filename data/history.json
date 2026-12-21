@@ -1475,6 +1475,15 @@
       "status": "posted",
       "recorded_at": 1797880041.1340563,
       "expires_at": 1797966441.1340563
+    },
+    {
+      "key": "c6259243d37facd2c09fa3c995c86e7cc8dbb4a93893ecbcec115a6c4877e3d6",
+      "title": "Burnley under transfer embargo for late accounts",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797880349.4202466,
+      "expires_at": 1797966749.4202466
     }
   ]
 }
