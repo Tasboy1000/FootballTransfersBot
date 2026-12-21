@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fa96ce0e6ff2c5cc19b9f91e10197c14ad6d8411e956f843228fe8c3129d0a2d",
-      "title": "Arsenal vs Manchester United LIVE early team news ahead of huge Premier League fixture",
-      "summary": "Manchester United travel to Arsenal on Sunday knowing a defeat could leave them bottom of the Premier League at Christmas. Mauricio Pochettino's side are without Carlos Baleba, Benjamin Sesko, Leny Yoro and Manuel Ugarte through injury, while Ayden Heaven is available after a head clash with Harry Maguire. Late checks will be made on Matthijs de Ligt, Lisandro Martinez and Matheus Cunha. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797774129.146559,
-      "expires_at": 1797860529.146559
-    },
-    {
       "key": "6270c0d0f0cec18cb950b78520ec02d788c401dfcd3c85834673463cba7c7d23",
       "title": "Official: Lecce and Di Francesco end contract by mutual consent",
       "summary": "Lecce have confirmed that coach Eusebio Di Francesco has left the club by mutual consent after a run of four wins, one draw and 12 defeats this season. The decision follows a 5-1 home loss to Inter and ends his tenure with 15 wins, nine draws and 33 defeats in all competitions. Fabio Liverani is among the candidates to replace him. ⚽",
@@ -1157,6 +1148,15 @@
       "status": "posted",
       "recorded_at": 1797860530.0548174,
       "expires_at": 1797946930.0548174
+    },
+    {
+      "key": "c8afe01e693def943ab385886f4b640d0f3dd630ad9060392626db7d9abe73c6",
+      "title": "WSL latest: Buurman signs new deal at Chelsea",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797860836.6646647,
+      "expires_at": 1797947236.6646647
     }
   ]
 }
