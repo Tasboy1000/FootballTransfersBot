@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6270c0d0f0cec18cb950b78520ec02d788c401dfcd3c85834673463cba7c7d23",
-      "title": "Official: Lecce and Di Francesco end contract by mutual consent",
-      "summary": "Lecce have confirmed that coach Eusebio Di Francesco has left the club by mutual consent after a run of four wins, one draw and 12 defeats this season. The decision follows a 5-1 home loss to Inter and ends his tenure with 15 wins, nine draws and 33 defeats in all competitions. Fabio Liverani is among the candidates to replace him. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797774439.0952737,
-      "expires_at": 1797860839.0952737
-    },
-    {
       "key": "9068be0c19aeba181bc55bed4b4b8183dae05c5fd9586de7b004d46e330d20c8",
       "title": "Andy Robertson drops hint over what really led to star's Liverpool exit",
       "summary": "Andy Robertson has suggested he was not offered a new contract before leaving Liverpool as a free agent in the summer. The Scotland left-back, now at Tottenham, said his departure came because his deal had expired and that he wants regular playing time. Robertson, 32, spent nine years at Anfield and won two Premier League titles and the Champions League. ⚽",
@@ -1157,6 +1148,15 @@
       "status": "non_news",
       "recorded_at": 1797860836.6646647,
       "expires_at": 1797947236.6646647
+    },
+    {
+      "key": "b836b73d04c1a174649daba70a5313c89bb597a702d18b4bb4a8461d3788d3e8",
+      "title": "Commission decides Lazio and Monza unable to spend in January transfer window",
+      "summary": "An independent FIGC commission has ruled that Lazio and Monza cannot spend in the January transfer window until they raise further funds. Lazio are reportedly required to raise around €5m, a figure the club disputes, while Monza need roughly €15m and may have to sell a first-team player. Lazio were already under spending restrictions in the summer, limiting Gennaro Gattuso to loans, free transfers and low-cost deals. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797861150.3118336,
+      "expires_at": 1797947550.3118336
     }
   ]
 }
