@@ -1,32 +1,6 @@
 {
   "entries": [
     {
-      "key": "a5db64c1283a2bb99276a805e2b8f19fe47e63518e5e5decb6fd9fc8528b1afe",
-      "title": "Match of the Day",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797805995.1643748,
-      "expires_at": 1797892395.1643748
-    },
-    {
-      "key": "8ee6a84446d3bbd02ed6af6fec1e7f38424e87fdd6e6c3362a36b7077e7a00a9",
-      "title": "State of play as European football enters winter break",
-      "summary": "Europe's major leagues have paused for the winter break, with Barcelona eight points clear in La Liga and Paris St-Germain nine ahead in Ligue 1. In the Bundesliga only two points separate leaders Bayer Leverkusen from fourth-placed Bayern Munich, while Lazio lead Serie A by five points. La Liga, Serie A and Ligue 1 resume on 2 January, with the Bundesliga returning the following week. ⚽",
-      "poll": {
-        "question": "Which title race will be the most exciting in the second half of the season?",
-        "options": [
-          "La Liga",
-          "Bundesliga",
-          "Serie A",
-          "Ligue 1"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797805997.982108,
-      "expires_at": 1797892397.982108
-    },
-    {
       "key": "b9315a85b5a23b532ee8e13fa8c17041bf9ddf3b72cd22810c9cd677607b09df",
       "title": "Sean Dyche tipped to become next manager of club in huge danger",
       "summary": "Ipswich sacked manager Gary O'Neil after a 4-0 defeat to Brighton left the club 19th in the Premier League, one point above Manchester United. Former Everton and Burnley boss Sean Dyche has been tipped by Alan Pardew as a contender for the role, with Vitor Pereira, Anthony Barry, Carlos Corberan and Rudi Garcia also linked. ⚽",
