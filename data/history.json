@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "71bc5069c60b0b033e848f5895990be806600c1fcf3c40e310072607072b2886",
-      "title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797770382.8530874,
-      "expires_at": 1797856782.8530874
-    },
-    {
       "key": "569dd4a83dc994e166a9b39cd2fcd47bddd353b4f1751b7f58cce6b4460d884c",
       "title": "Man Utd 'take drastic action' amid fresh fears protests will cause Arsenal disruption",
       "summary": "Manchester United reportedly used decoy security guards at Stockport station to prevent supporters disrupting the squad's trip to London for Sunday's Premier League game at Arsenal. The squad travelled from a different station instead. United have taken extra security measures since fans blockaded the team bus before the win over Coventry, which delayed kick-off by 95 minutes. ⚽",
@@ -1140,6 +1131,23 @@
       "status": "posted",
       "recorded_at": 1797856188.3774498,
       "expires_at": 1797942588.3774498
+    },
+    {
+      "key": "cab7d9dde35c2fa871fc6857f40953b7bb8902404a3b96631fa192cc226c25e6",
+      "title": "The 4 players Man Utd have to sign in January to avoid embarrassing relegation",
+      "summary": "Manchester United are reportedly targeting defensive reinforcements in January, having contacted Al-Nassr over a loan move for centre-back Mohamed Simakan. Antonio Rudiger, Antonee Robinson and Jean-Philippe Mateta are also mentioned as possible targets as United look to address their relegation threat. ⚽",
+      "poll": {
+        "question": "Which signing would help Man United most in January?",
+        "options": [
+          "Mohamed Simakan",
+          "Antonio Rudiger",
+          "Antonee Robinson",
+          "Jean-Philippe Mateta"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797856806.9800484,
+      "expires_at": 1797943206.9800484
     }
   ]
 }
