@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "da0bc3ee471937a9e7b37fb264ac3d4d0ac9f2519e9260898b937ff5a4a1d270",
-      "title": "Paratici: ‘Fiorentina not afraid of relegation, certainly continue with Vanoli’",
-      "summary": "Fiorentina director Fabio Paratici says the club are not afraid of relegation and will certainly continue with coach Paolo Vanoli after fans protested following the 3-1 home defeat to Bologna. Paratici admitted 12 points from 16 Serie A games is unacceptable and said the club, staff and players all share responsibility. He declined to discuss the January transfer market. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797779113.144009,
-      "expires_at": 1797865513.144009
-    },
-    {
       "key": "c40169ef3cd884297567eaa205adb45352f9a27ce1fdd72673f7a82e480ac090",
       "title": "Arsenal v Manchester United: Premier League – live",
       "summary": "",
@@ -1112,6 +1103,33 @@
       "status": "posted",
       "recorded_at": 1797865502.794782,
       "expires_at": 1797951902.794782
+    },
+    {
+      "key": "a35358908e5a23035abcbc3719be3ae4b5b15244720fd365262baaf1f3347318",
+      "title": "No doubt Celtic still need McGregor, says Jackson",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797865809.8674388,
+      "expires_at": 1797952209.8674388
+    },
+    {
+      "key": "ff33145c9ea7970e2406d64b696b2823df3b58f2eee9bdeb24cc005b592644de",
+      "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797865811.3309364,
+      "expires_at": 1797952211.3309364
+    },
+    {
+      "key": "dca6244c4b5f56d5d34ff45f19efb47839d63652ec9a95a1ead9fd135e2ab2b1",
+      "title": "Man Utd's most significant transfer window ever - but can they spend?",
+      "summary": "Manchester United's January transfer plans prioritise a left-back, centre-back and striker as they sit bottom of the Premier League. Sky Sports reports United have contacted Al-Nassr over a loan for Mohamed Simakan, with Jarell Quansah, Calvin Bassey and Jarrad Branthwaite also on their list, while Lewis Hall and Antonee Robinson are left-back targets. Gary Neville says United need two or three reliable defenders, but former Aston Villa CEO Christian Purslow doubts they will spend in January and expects a summer rebuild. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797865814.580932,
+      "expires_at": 1797952214.580932
     }
   ]
 }
