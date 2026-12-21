@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "60f419e70bc13f6d434b0229730677b2990b2314853f408d3bf6fecd489be574",
-      "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797808195.4454114,
-      "expires_at": 1797894595.4454114
-    },
-    {
       "key": "4a2d5b377fafdc143f8aff288f20a8b89029cf3887247b5a7a924b8666f49122",
       "title": "Man Utd players need to acknowledge relegation battle - Rooney",
       "summary": "Wayne Rooney and Alan Shearer say Manchester United's players must accept they are in a Premier League relegation battle before they can turn things around under Mauricio Pochettino. The Match of the Day pundits made the comments with United facing Arsenal on Sunday. ⚽",
@@ -1736,6 +1727,21 @@
       "status": "duplicate",
       "recorded_at": 1797893723.5369394,
       "expires_at": 1797980123.5369394
+    },
+    {
+      "key": "78c5c216331ad06c545f4e91867f4683638b85781bb2bd0f8477178e38a6f6b7",
+      "title": "Man City are suffering after mind-boggling summer transfer mistake",
+      "summary": "Manchester City have been warned they are paying the price for selling James Trafford to Leeds United in the summer and sticking with Gianluigi Donnarumma as their No.1 goalkeeper. Donnarumma's error led to Hull City's goal in Saturday's 2-1 win and he has kept just four clean sheets in 16 Premier League appearances this season. City have conceded 21 league goals, the most of any club in the current top six. ⚽",
+      "poll": {
+        "question": "Should Manchester City drop Gianluigi Donnarumma?",
+        "options": [
+          "Yes, give Rulli a chance",
+          "No, back him to recover"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797894655.4151292,
+      "expires_at": 1797981055.4151292
     }
   ]
 }
