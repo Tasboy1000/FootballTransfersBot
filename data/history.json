@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "43fbd3b65b23a96c83a9f3f2c6458fe2c1e283362584c54faa4865820c91df83",
-      "title": "Today’s Papers – Spalletti’s Juventus silence Roma, Gila season over",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797757495.2870286,
-      "expires_at": 1797843895.2870286
-    },
-    {
       "key": "0a2a858c78d8f2407c3cbe477db384e05cc608bb83390415e35f8954749d6eb5",
       "title": "Serie A: Atalanta vs. Napoli – Probable line-ups and where to watch on TV",
       "summary": "",
@@ -1045,6 +1036,15 @@
       "status": "posted",
       "recorded_at": 1797843736.8588188,
       "expires_at": 1797930136.8588188
+    },
+    {
+      "key": "daa5512b4f0b47b02b61dca10de748d18d73d3b97b5ab86a0dac588002018b80",
+      "title": "How Allegri responded to De Laurentiis’ phone call live on TV",
+      "summary": "Massimiliano Allegri said he had \"no doubts\" Napoli president Aurelio De Laurentiis would back him after De Laurentiis called DAZN live on air to confirm the coach would stay. De Laurentiis had earlier criticised Noa Lang and Rafa Marin following the 2-2 draw at Atalanta. Napoli sit 10th in Serie A with 21 points from 16 games. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797844050.0834863,
+      "expires_at": 1797930450.0834863
     }
   ]
 }
