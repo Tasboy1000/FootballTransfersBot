@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "14e9ce7d985b0420956012b6923768ad77e4cf20411c9908a7ae6c75d61c0da6",
-      "title": "Aberdeen vs Celtic team news LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797763631.5436375,
-      "expires_at": 1797850031.5436375
-    },
-    {
       "key": "a0e0024992fc0aef84b9052d98b04c0d1081609d9ca9ef5598898acad08e00ca",
       "title": "Chiesa offered route back to Serie A if Liverpool can agree terms of his exit",
       "summary": "Lazio are reportedly considering a January loan move for Liverpool winger Federico Chiesa, but the clubs would need to agree on how to split his wages. Reports suggest Chiesa's salary from January to June is around €3.5m and Liverpool would have to cover a large part of it. No formal offer has been reported. ⚽",
@@ -1058,6 +1049,15 @@
       "status": "posted",
       "recorded_at": 1797849966.0560868,
       "expires_at": 1797936366.0560868
+    },
+    {
+      "key": "c9e3e6270ccf22f5036202f1b81e83ca0691dad430bb25808a691df5f0436459",
+      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "summary": "Tottenham have agreed to sell Brazil forward Richarlison to Turkish side Trabzonspor in a deal worth about £10m. The 29-year-old has not featured in the Premier League since August and was left out of Spurs' squad list. He joined Tottenham from Everton in 2022 in a deal worth around £60m. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797850275.1669292,
+      "expires_at": 1797936675.1669292
     }
   ]
 }
