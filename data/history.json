@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "e8c0f68887b1ceb673e19a1e2ff2fe99b44426681aed6f27487a1653050c3fc1",
-      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-      "summary": "Real Madrid have won all six of their Champions League matches this season, scoring 22 goals, but sit 11 points behind Barcelona in La Liga with a game in hand. Their shot conversion rate is notably higher in Europe (20.2%) than domestically (14.1%), while they have conceded more goals per game in the Champions League. Jose Mourinho has refused to concede the title race, saying his side will keep fighting while it remains mathematically possible. ⚽",
-      "poll": {
-        "question": "Can Real Madrid still catch Barcelona in La Liga?",
-        "options": [
-          "Yes, they will win the title",
-          "No, Barcelona are too far ahead"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797753213.9682887,
-      "expires_at": 1797839613.9682887
-    },
-    {
       "key": "55403e7655eeb0c20b95aaa1024ec3171ee2e59eb9f8f7f92b7f57ad8572e78f",
       "title": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
       "summary": "",
@@ -961,6 +946,15 @@
       "status": "posted",
       "recorded_at": 1797839075.7143834,
       "expires_at": 1797925475.7143834
+    },
+    {
+      "key": "268a861e30602a2106efaea3a6c548f99a19ba073dd86c54bb387307d6ffc52b",
+      "title": "Just in: Arsenal receive major update over long term full-back at Premier League club",
+      "summary": "Newcastle United are reportedly looking to accelerate talks over a new contract for full-back Tino Livramento, with discussions already underway. Arsenal and Manchester City have been linked with the 24-year-old, who is under contract until 2028, but Newcastle want to extend his stay rather than listen to offers. No new deal has been announced and no Arsenal bid has been reported. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797839696.0587134,
+      "expires_at": 1797926096.0587134
     }
   ]
 }
