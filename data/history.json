@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "487da61884aa2c1b05e19b7a79967f8a2e3f9fe13fbb6b5f5dd0c56351b9f145",
-      "title": "‘Contacts have already taken place’: Fabrizio Romano drops exciting Liverpool transfer update",
-      "summary": "Liverpool have made contact over a potential January move for Monaco midfielder Lamine Camara, according to Fabrizio Romano. The 22-year-old Senegal international came close to joining Chelsea in September before the deal collapsed, and Monaco reportedly value him at around £59m. ⚽",
-      "poll": {
-        "question": "Should Liverpool sign Lamine Camara in January?",
-        "options": [
-          "Yes, strengthen midfield",
-          "No, back Trey Nyoni",
-          "Wait until summer"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797851213.2078571,
-      "expires_at": 1797937613.2078571
-    },
-    {
       "key": "cd6d89f36a8abedae8536f4f98f13f0b877b26aecb2b45bf07def310dde13d44",
       "title": "Three Swiss Super League talents Serie A clubs should have on their radar",
       "summary": "",
@@ -1880,6 +1864,21 @@
       "status": "duplicate",
       "recorded_at": 1797936710.4314992,
       "expires_at": 1798023110.4314992
+    },
+    {
+      "key": "375e3c186edc6f1b76b822cd8d6099ca7da8f7dd3e1301e0c1b6be6a7bf219c5",
+      "title": "Juventus: Zhegrova seeks January exit, two more players face uncertain futures",
+      "summary": "Juventus are reportedly open to offers for Edon Zhegrova in January, with the winger ready to leave after limited playing time this season. Lloyd Kelly and Daniele Rugani could also depart, while the club prioritises signing a left-back. ⚽",
+      "poll": {
+        "question": "Should Juventus sell Edon Zhegrova in January?",
+        "options": [
+          "Yes, let him go",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797937646.2146904,
+      "expires_at": 1798024046.2146904
     }
   ]
 }
