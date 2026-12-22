@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "a0cb1fcd1a674aca76a67b8934ee8f5126e2b8fd225f6966ae8283f69a2a6fe0",
-      "title": "Chivu: ‘Inter need courage with Lazio, but Supercoppa won’t affect rest of season’",
-      "summary": "Inter coach Cristian Chivu has called on his side to show courage and determination in Tuesday's Supercoppa Italiana final against Lazio at San Siro. Chivu said every final starts 50-50 and insisted the result will not affect Inter's season, with Lazio top of Serie A and unbeaten in Europe. ⚽",
-      "poll": {
-        "question": "Who will win the Supercoppa Italiana?",
-        "options": [
-          "Inter",
-          "Lazio"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797872899.5402374,
-      "expires_at": 1797959299.5402374
-    },
-    {
       "key": "744cbbf676d23b3377b2224ce8303a72829b59a4b48d2dfc03fcd1601a20da45",
       "title": "Alejandro Garnacho: From the next Cristiano Ronaldo to Aston Villa and Chelsea reject",
       "summary": "",
@@ -1954,6 +1939,30 @@
       "status": "posted",
       "recorded_at": 1797959108.4294558,
       "expires_at": 1798045508.4294558
+    },
+    {
+      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
+      "title": "Liverpool latest: Bayern target Ngumoha provides update on his future",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797959415.9215853,
+      "expires_at": 1798045815.9215853
+    },
+    {
+      "key": "f1a630ed4fbe5d1ac6a5e3c80e3f5e10dfcf0ba54158fad9e9bd56d6cc923020",
+      "title": "Xabi Alonso urged to immediately bench new summer signing amid Chelsea struggles",
+      "summary": "Chelsea goalkeeper Emiliano Martinez has come under fire after conceding twice in Monday's 2-0 defeat to Aston Villa, with a Chelsea fan channel calling for Mike Penders to start instead. Martinez has conceded 24 goals in 12 Premier League appearances since his £7.5m summer move from Villa. The 34-year-old has also revealed he is still playing with pain from a finger injury sustained before the World Cup. ⚽",
+      "poll": {
+        "question": "Should Chelsea drop Emiliano Martinez for Mike Penders?",
+        "options": [
+          "Yes, start Penders",
+          "No, back Martinez"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797959420.9410133,
+      "expires_at": 1798045820.9410133
     }
   ]
 }
