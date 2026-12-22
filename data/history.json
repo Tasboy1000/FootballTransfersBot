@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "12c057d262e111832fdaae16c578577cbe00f544c1b9ba3cb8cb273a96980ef1",
-      "title": "Manchester United and the reality of being bottom at Christmas",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797870742.6769552,
-      "expires_at": 1797957142.6769552
-    },
-    {
       "key": "0c9b55f7f5faee9826433ac744d8647e98f5dd7edc4b0edad65871992795b269",
       "title": "Tottenham make contact for €45m-rated emerging talent from Germany",
       "summary": "Tottenham have reportedly made contact over a move for Eintracht Frankfurt striker Younes Ebnoutalib, with Roberto De Zerbi keen to add attacking options in January. Frankfurt are said to be open to offers of up to €45m for the 23-year-old, who has scored 13 goals this season. The striker is reportedly reluctant to leave his boyhood club mid-season. ⚽",
@@ -1875,6 +1866,42 @@
       "status": "posted",
       "recorded_at": 1797956939.5572267,
       "expires_at": 1798043339.5572267
+    },
+    {
+      "key": "e5ddd48a70a751f0da7880bd73d82246b42c1bfe8a5ae66df5fef17ac0fc5679",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797957246.9051926,
+      "expires_at": 1798043646.9051926
+    },
+    {
+      "key": "ba620a64f27a1c1412af46b61a512a20ecf06280a585a8cd491e7d9e4035d6e6",
+      "title": "Club legend Kerr returns to sign for Chelsea",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797957246.9134357,
+      "expires_at": 1798043646.9134357
+    },
+    {
+      "key": "fe9419e4614fd5ebb1daffd5bb8bec1b809cf6d4a6593675a097efbe51f5e277",
+      "title": "Man City get Carabao Cup semi-final confirmation as ALL Premier League fixtures in February moved",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797957248.3255525,
+      "expires_at": 1798043648.3255525
+    },
+    {
+      "key": "b7250ab2c657fcd352c9212f8f1d8fbbb8c4d84cb167e01d6469a0adc7f764b3",
+      "title": "Croci: Italy’s U17 World Cup golden ball winner attracting interest from Dortmund",
+      "summary": "Borussia Dortmund and Sporting CP are reportedly showing interest in Fiorentina teenager Federico Croci, the golden ball winner at the U17 World Cup. The 16-year-old scored five goals and provided two assists as Italy beat Spain in the final. Fiorentina are said to be determined to keep him despite a reported €20m valuation. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797957251.6492574,
+      "expires_at": 1798043651.6492574
     }
   ]
 }
