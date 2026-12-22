@@ -1856,6 +1856,15 @@
       "status": "non_news",
       "recorded_at": 1797931094.6950686,
       "expires_at": 1798017494.6950686
+    },
+    {
+      "key": "c5e9ad3b00d304c53bf02cec4c76bf81520eaea145e87b62a3619da35e8609c4",
+      "title": "Juventus and Napoli consider defender swap deal in January",
+      "summary": "Tuttosport reports Juventus and Napoli could discuss a January swap deal involving Federico Gatti and Mathias Olivera. Juventus have long admired Olivera, while Napoli are said to be targeting Gatti, who would reunite with former Juventus coach Massimiliano Allegri. The report suggests a loan deal with an option to buy could be explored.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797931408.1445706,
+      "expires_at": 1798017808.1445706
     }
   ]
 }
