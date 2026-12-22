@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "235cad867344afbfb3cb0591028d4923670b4dc7f78c23997d819a2e19576d70",
-      "title": "Cannavaro new candidate for Lecce job if he quits Uzbekistan",
-      "summary": "Lecce are searching for a new coach after parting company with Eusebio Di Francesco by mutual consent, following a 5-1 home defeat to Inter. Fabio Cannavaro has emerged as a candidate but would need to terminate his contract with Uzbekistan, while Fabio Liverani and Marco Giampaolo are also linked. Lecce have four wins, one draw and 11 defeats in Serie A this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797865502.794782,
-      "expires_at": 1797951902.794782
-    },
-    {
       "key": "a35358908e5a23035abcbc3719be3ae4b5b15244720fd365262baaf1f3347318",
       "title": "No doubt Celtic still need McGregor, says Jackson",
       "summary": "",
@@ -1833,6 +1824,15 @@
       "status": "posted",
       "recorded_at": 1797951643.8351042,
       "expires_at": 1798038043.8351042
+    },
+    {
+      "key": "c529380255774704285d054b8fba1c7fcd0b7c033626a52806728dd1e3762fd9",
+      "title": "Report: Juventus reach decision on Vicario transfer – Costs revealed",
+      "summary": "Juventus are reportedly set to make Guglielmo Vicario's loan from Tottenham permanent, according to Sky Sport Italia. The deal would cost around €8m plus up to €2m in bonuses. The 30-year-old goalkeeper has impressed individually despite Juventus sitting sixth in Serie A. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797951958.816517,
+      "expires_at": 1798038358.816517
     }
   ]
 }
