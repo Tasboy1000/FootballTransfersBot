@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d5fb501cee497cbac6e55b76786de7860d9e73fedfa08fa7dbed811ed5512854",
-      "title": "Football Daily",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797891246.055222,
-      "expires_at": 1797977646.055222
-    },
-    {
       "key": "8fe907b476559d03d6e434444ae716828e628c9c1f85622601c8b7497bd2132a",
       "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
       "summary": "",
@@ -2072,6 +2063,21 @@
       "status": "posted",
       "recorded_at": 1797977111.4555123,
       "expires_at": 1798063511.4555123
+    },
+    {
+      "key": "d4d544aea28ab5210747a032ef4aaf2c3f8665bcf629d2489edadbdea245db72",
+      "title": "Paul Scholes tells Man United to make shock move for striker, 38, as Ivan Toney deal ruled out",
+      "summary": "Paul Scholes has suggested Manchester United could sign Robert Lewandowski on a short-term loan in January to address their striker shortage. United sit bottom of the Premier League at Christmas, and talkSPORT reports a move for Ivan Toney is unlikely as Al Ahli do not intend to sell. Lewandowski, 38, joined Chicago Fire in the summer and their MLS season does not start until February. ⚽",
+      "poll": {
+        "question": "Would a short-term loan for Robert Lewandowski be a smart January move for Man United?",
+        "options": [
+          "Yes, they need goals",
+          "No, too old and risky"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797977728.0845563,
+      "expires_at": 1798064128.0845563
     }
   ]
 }
