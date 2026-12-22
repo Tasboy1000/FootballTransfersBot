@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "79ef126db87e2e6ff963399cfa7030aa245840b103e97cf1d91007d50aaafdcb",
-      "title": "Udinese favourites for Dovbyk after failure of Bologna loan spell",
-      "summary": "Udinese are favourites to take Roma-owned striker Artem Dovbyk on loan for the rest of the season after his spell at Bologna failed to produce regular playing time. Udinese technical director Gianluca Nani said Dovbyk and Federico Bonazzoli are among several attacking targets, with Valencia and Real Sociedad also interested. ⚽",
-      "poll": {
-        "question": "Where should Artem Dovbyk go on loan?",
-        "options": [
-          "Udinese",
-          "Valencia",
-          "Real Sociedad"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797880660.3083315,
-      "expires_at": 1797967060.3083315
-    },
-    {
-      "key": "5478cafef86b3474c800bd0f70376b269525b8129cfc7682730d59bc5c1a92bf",
-      "title": "Brazil legend reveals pride as son plays for England U16s",
-      "summary": "Thiago Silva has expressed his pride after watching his son Iago play for England Under-16s in a 1-1 draw with the Netherlands. Iago, born in Milan, is eligible for England having moved to the country before turning ten following Silva's 2020 move to Chelsea. Both Iago and his older brother Isago are in Chelsea's academy. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797880688.2079606,
-      "expires_at": 1797967088.2079606
-    },
-    {
       "key": "74515ad3c88bd325af9b31a4874bef0c90f836cbf8dd616bb3370d56540523f8",
       "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
       "summary": "",
@@ -1986,6 +1961,24 @@
       "status": "posted",
       "recorded_at": 1797966907.8343794,
       "expires_at": 1798053307.8343794
+    },
+    {
+      "key": "51daa5c21753d998b18d41bdd0ba8220ab5d3a746bc72f718a516f864b25efdd",
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797967214.239398,
+      "expires_at": 1798053614.239398
+    },
+    {
+      "key": "5478cafef86b3474c800bd0f70376b269525b8129cfc7682730d59bc5c1a92bf",
+      "title": "Brazil legend reveals pride as son plays for England U16s",
+      "summary": "Thiago Silva has expressed his pride after watching his son Iago play for England Under-16s in a 1-1 draw with the Netherlands. Iago, born in Milan, is eligible for England having moved there before turning ten, and is currently in Chelsea's academy. Silva won 113 caps for Brazil. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797967217.6199217,
+      "expires_at": 1798053617.6199217
     }
   ]
 }
