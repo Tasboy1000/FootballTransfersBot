@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "36a9478f7ff15eb338b487b77ccd58aecea0135a60c4567a6d12fd95d6cdfd78",
-      "title": "Gattuso: ‘Lazio must enjoy Supercoppa, I did some good things as a coach’",
-      "summary": "Gennaro Gattuso has urged Lazio to enjoy the moment ahead of Tuesday's Supercoppa Italiana final against Inter at San Siro. Lazio lead Serie A by five points and are the only unbeaten side in the league, while Gattuso confirmed Danilho Doekhi is a doubt with a calf issue. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797876638.435353,
-      "expires_at": 1797963038.435353
-    },
-    {
       "key": "6ff25f349b13ea190865a02034d3f06ebeb4a99155f7d29ee127d04dcc3cb3cc",
       "title": "Zaccagni: ‘Lazio feel no pressure against Inter, courage to take anyone on’",
       "summary": "Mattia Zaccagni says Lazio feel no pressure ahead of Tuesday's Supercoppa Italiana final against Inter at San Siro. The Lazio captain said the team has shown the courage to take on anyone this season and wants to enjoy the occasion. Lazio lead Serie A by five points, while Inter won both the Scudetto and Coppa Italia last season. ⚽",
@@ -1962,6 +1953,24 @@
       "status": "posted",
       "recorded_at": 1797962826.0929227,
       "expires_at": 1798049226.0929227
+    },
+    {
+      "key": "550007592b92590cc9b14e69f0ad1aa70c97b020e373b623e1e9404106a15f3b",
+      "title": "Maradona medical team found criminally liable for Napoli legend’s death in 2020",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797963133.5140705,
+      "expires_at": 1798049533.5140705
+    },
+    {
+      "key": "671a479095962e8f2dd594f79b3a3cfde90752fb21bf789f1c106f81664b1158",
+      "title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
+      "summary": "Liverpool have reportedly joined the race to sign Boca Juniors defender Facundo Herrera, with Manchester United considering a January approach for the 20-year-old. Arsenal, Inter Milan, Lazio and Chelsea have also been linked. Boca are keen to extend Herrera's contract beyond December 2028 and could raise his €18.7m release clause, while a deal may include a loan-back until the summer. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797963136.8245702,
+      "expires_at": 1798049536.8245702
     }
   ]
 }
