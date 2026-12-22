@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "0164fc37d4454c3e6e006864643fd64718a513ee0185a6f0738d44f5f16a3626",
-      "title": "Merson: The next six games will decide Chelsea's season",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797840939.2022536,
-      "expires_at": 1797927339.2022536
-    },
-    {
-      "key": "b6b9168c2547722ec4e42cf64981151997f4eb6397cc7819c2a15f9537995cd5",
-      "title": "Podcast: Weekend debrief - Rangers run riot, Celtic sharpen up & Hibs’ late collapse",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797840940.9608414,
-      "expires_at": 1797927340.9608414
-    },
-    {
       "key": "5d47091bbf40f55dbf6b392f9aca765d4af2a17dca26538b4c4a2774fae1332f",
       "title": "“Such a top player” – Arteta reserved special praise for Arsenal star after Man United win",
       "summary": "Mikel Arteta praised Kai Havertz after the forward scored the decisive goal in Arsenal's 3-2 win over Manchester United. Arteta said Havertz's intelligence and work off the ball made him \"such a top player\". The result leaves Arsenal six points clear of Manchester City at Christmas. ⚽",
@@ -1802,6 +1784,24 @@
       "status": "posted",
       "recorded_at": 1797927062.6657677,
       "expires_at": 1798013462.6657677
+    },
+    {
+      "key": "921199bc01768bb8c68ed01ad7fb437f6609d01bc5a05bd7581adbe3554afb7d",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797927370.4155076,
+      "expires_at": 1798013770.4155076
+    },
+    {
+      "key": "1f077d83ba17af44d5c62d14ab3fe9d99dccfff815fb9329050307b1f57f3c0c",
+      "title": "Man United transfer news: Watkins latest, Thiago 'contact made', trio put up for sale",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797927372.0074396,
+      "expires_at": 1798013772.0074396
     }
   ]
 }
