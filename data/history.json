@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "418abe2cfcfc73912bc3ab9247e19e1f91f1cc786c6c9577c3d207c15fbc2004",
-      "title": "Romeo Lavia takes swipe at Liverpool fans with bold claim involving Moises Caicedo",
-      "summary": "Chelsea midfielder Romeo Lavia has said criticism from Liverpool fans over his 2023 decision to join Chelsea rather than Anfield suggests they regret missing out on him and Moises Caicedo. Lavia said he finds the ongoing hostility amusing and takes it as a compliment. He and Caicedo both chose Chelsea over Liverpool that summer. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797871974.066285,
-      "expires_at": 1797958374.066285
-    },
-    {
       "key": "3606d84ffa26beccf871910c167a97c55603547419ee32cafc39fcee1d20ec5f",
       "title": "Moyes wants fresh competition for Barry with 20-year-old Bundesliga talent on Everton’s radar",
       "summary": "Everton have reportedly had an approach for Bayer Leverkusen striker Christian Kofane rejected, with the Bundesliga club unwilling to let the 20-year-old leave in January. David Moyes is keen to add competition for Thierno Barry, who has scored 13 goals this season. Kofane has six goals in 13 appearances for Leverkusen. ⚽",
@@ -1947,6 +1938,15 @@
       "status": "duplicate",
       "recorded_at": 1797957874.7708032,
       "expires_at": 1798044274.7708032
+    },
+    {
+      "key": "31965b787c8c7cef150a0db37e6bc11776453c17e521633ac8428d929d3a0248",
+      "title": "Ryan Giggs calls for Mauricio Pochettino to make one change to his Man Utd line-up",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797958490.1086524,
+      "expires_at": 1798044890.1086524
     }
   ]
 }
