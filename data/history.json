@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c6259243d37facd2c09fa3c995c86e7cc8dbb4a93893ecbcec115a6c4877e3d6",
-      "title": "Burnley under transfer embargo for late accounts",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797880349.4202466,
-      "expires_at": 1797966749.4202466
-    },
-    {
       "key": "79ef126db87e2e6ff963399cfa7030aa245840b103e97cf1d91007d50aaafdcb",
       "title": "Udinese favourites for Dovbyk after failure of Bologna loan spell",
       "summary": "Udinese are favourites to take Roma-owned striker Artem Dovbyk on loan for the rest of the season after his spell at Bologna failed to produce regular playing time. Udinese technical director Gianluca Nani said Dovbyk and Federico Bonazzoli are among several attacking targets, with Valencia and Real Sociedad also interested. ⚽",
@@ -1986,6 +1977,15 @@
       "status": "posted",
       "recorded_at": 1797966598.2266793,
       "expires_at": 1798052998.2266793
+    },
+    {
+      "key": "4d605813ad2cde19fba85cb72d89d6380f8eb0f8f80c213f512869f4f0527f24",
+      "title": "Cannavaro: ‘I am Italian and working for Serie A return’ after Lecce talks",
+      "summary": "Fabio Cannavaro has confirmed he held talks with Lecce but says he remains under contract as Uzbekistan coach. The World Cup winner said he is working towards a return to coaching in Serie A, where his only previous spell was six games at Udinese in 2024. Reports suggest Lecce are still considering other candidates, including Fabio Liverani. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797966907.8343794,
+      "expires_at": 1798053307.8343794
     }
   ]
 }
