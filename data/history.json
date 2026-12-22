@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c0ecf1cadf7952919f271788cc5238ec8b553624a439dd67e77030104b0d9fa6",
-      "title": "Pocognoli on love for 'a good project' and not being 'rigid' with tactics",
-      "summary": "Scotland head coach Sebastien Pocognoli has discussed his background and his approach ahead of the Euro 2028 qualifying campaign, which begins in March with away games against Malta and Latvia. Pocognoli, who won the Belgian title with Union Saint-Gilloise, said he is open to adapting his tactics and that Scotland must improve their pace and finishing. He acknowledged the doubts after a mixed start of two wins, one draw and three defeats in six games. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797844999.3551865,
-      "expires_at": 1797931399.3551865
-    },
-    {
       "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
       "title": "Everton latest: Moyes tells Barry to 'stop falling down' and hints at striker signing",
       "summary": "Everton reached the Carabao Cup semi-finals with a 4-0 win at Fleetwood, Thierno Barry scoring twice to take his tally to six in the competition. Assistant manager Alan Irvine, deputising for the banned David Moyes, said a two-legged tie against Manchester City is a great opportunity to end the club's wait for silverware. Barry, who has 13 goals this season, said Everton must now focus on the league. ⚽",
@@ -1865,6 +1856,24 @@
       "status": "posted",
       "recorded_at": 1797931408.1445706,
       "expires_at": 1798017808.1445706
+    },
+    {
+      "key": "9df79a6bfadd9f1f58c0f82a999c9576181a8160969c9da13fed22a0016667d1",
+      "title": "Premier League Boxing Day and New Year fixtures 2026/27 – full schedule with kick-off times, radio and television picks",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797931715.0240495,
+      "expires_at": 1798018115.0240495
+    },
+    {
+      "key": "aca21d755d159f7a947315bd9d33de57afb7e3d950b356529a90e01ffbe061b7",
+      "title": "‘The heart of our communities’: how youth hubs at football clubs can help Neets into work",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797931716.1060941,
+      "expires_at": 1798018116.1060941
     }
   ]
 }
