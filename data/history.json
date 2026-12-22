@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "25bd76dc56a1059467ae45980f098260060093b6f3b389b08832fe0f3deb3fd7",
-      "title": "Jean-Philippe Mateta's stance on Man Utd transfer as Ollie Watkins issue emerges",
-      "summary": "Manchester United are targeting a Premier League-proven striker in January, with Crystal Palace's Jean-Philippe Mateta and Al-Hilal's Ollie Watkins among the options. Mateta, who has six months left on his Palace contract, is reportedly open to a move to Old Trafford, though Thomas Frank has said the forward will stay. United sit bottom of the Premier League and are without the injured Benjamin Sesko. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797870435.9497123,
-      "expires_at": 1797956835.9497123
-    },
-    {
       "key": "12c057d262e111832fdaae16c578577cbe00f544c1b9ba3cb8cb273a96980ef1",
       "title": "Manchester United and the reality of being bottom at Christmas",
       "summary": "",
@@ -1875,6 +1866,15 @@
       "status": "posted",
       "recorded_at": 1797956631.1269274,
       "expires_at": 1798043031.1269274
+    },
+    {
+      "key": "db9ff91aac78b8912a9dff7144bc5d6ed0258f6e96d7604db7daf5645ac77174",
+      "title": "Tottenham beat Man United to major off-field signing days before January transfer window opens",
+      "summary": "Tottenham are reportedly close to appointing Piero Ausilio as their new sporting director, with talks said to be in their final stages. Ausilio recently left Inter Milan after a 28-year spell and is expected to arrive before the January transfer window. Manchester United were also reported to have made contact over the Italian. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797956939.5572267,
+      "expires_at": 1798043339.5572267
     }
   ]
 }
