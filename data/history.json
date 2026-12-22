@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "c8c75255e5a2af620958c900fabc921f967ceeeed3089c8da5cf44d950a23404",
-      "title": "Chelsea v Aston Villa: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797879423.6507454,
-      "expires_at": 1797965823.6507454
-    },
-    {
-      "key": "117f6478a49d0867b94fde5deef34da444236a95df5d84a8894b5098f45f450f",
-      "title": "Swansea agree fee for winger Ronald's Mexico move",
-      "summary": "Swansea City have agreed a fee with Mexican side Club Necaxa for Brazilian winger Ronald. The 25-year-old, who joined Swansea in January 2024 and made 126 appearances, announced his departure on social media. The move is expected to be completed when the transfer window opens on 1 January. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797879426.5897808,
-      "expires_at": 1797965826.5897808
-    },
-    {
       "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
       "title": "EFL latest: Burnley hit with transfer embargo",
       "summary": "Burnley have been hit with a transfer embargo, according to Sky Sports. The Championship club's restriction comes as Middlesbrough sit top of the table at Christmas, three points clear after their 1-0 win over Portsmouth. ⚽",
@@ -1960,6 +1942,33 @@
       "status": "posted",
       "recorded_at": 1797965647.7896035,
       "expires_at": 1798052047.7896035
+    },
+    {
+      "key": "6725c9dd538e396959ed7dfe999fe1781f4d548b64f16e20762f90328cf2370d",
+      "title": "Supercoppa Italiana: Inter vs. Lazio official line-ups",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797965952.9004421,
+      "expires_at": 1798052352.9004421
+    },
+    {
+      "key": "3449e5da19402947787265c610bc008369c3a11942ec30ad53095747512ae3e2",
+      "title": "Ruiz leaves Brighton after only four months",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797965954.2074366,
+      "expires_at": 1798052354.2074366
+    },
+    {
+      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
+      "title": "Transfer Centre LIVE! Send us your January transfer window questions",
+      "summary": "Tottenham head coach Roberto De Zerbi has backed Dominic Solanke to rediscover his form, saying the striker needs confidence rather than a January replacement. De Zerbi added that no recruitment decisions have been made yet. Richarlison has agreed a £10m move to Trabzonspor and is set to travel to Turkey for a medical. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797965957.6328664,
+      "expires_at": 1798052357.6328664
     }
   ]
 }
