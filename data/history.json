@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3606d84ffa26beccf871910c167a97c55603547419ee32cafc39fcee1d20ec5f",
-      "title": "Moyes wants fresh competition for Barry with 20-year-old Bundesliga talent on Everton’s radar",
-      "summary": "Everton have reportedly had an approach for Bayer Leverkusen striker Christian Kofane rejected, with the Bundesliga club unwilling to let the 20-year-old leave in January. David Moyes is keen to add competition for Thierno Barry, who has scored 13 goals this season. Kofane has six goals in 13 appearances for Leverkusen. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797872590.0941226,
-      "expires_at": 1797958990.0941226
-    },
-    {
       "key": "a0cb1fcd1a674aca76a67b8934ee8f5126e2b8fd225f6966ae8283f69a2a6fe0",
       "title": "Chivu: ‘Inter need courage with Lazio, but Supercoppa won’t affect rest of season’",
       "summary": "Inter coach Cristian Chivu has called on his side to show courage and determination in Tuesday's Supercoppa Italiana final against Lazio at San Siro. Chivu said every final starts 50-50 and insisted the result will not affect Inter's season, with Lazio top of Serie A and unbeaten in Europe. ⚽",
@@ -1947,6 +1938,22 @@
       "status": "duplicate",
       "recorded_at": 1797958490.1086524,
       "expires_at": 1798044890.1086524
+    },
+    {
+      "key": "96104a11d6c6aaae3db15a81d1aaba6d4692fe6b9b8738d02aef9d3eface6894",
+      "title": "Tottenham eye move for “top-class” ex-Premier League star as De Zerbi targets major upgrade",
+      "summary": "Tottenham are reportedly interested in signing Al-Hilal striker Ollie Watkins, with the club prepared to move in January or wait until the summer. Former Spurs scout Mick Brown said Tottenham have tracked Watkins for some time and view him as an upgrade on their current attacking options. Watkins, who joined Al-Hilal from Aston Villa last summer, has recently played down talk of a Premier League return. ⚽",
+      "poll": {
+        "question": "Should Tottenham sign Ollie Watkins?",
+        "options": [
+          "Yes, in January",
+          "Yes, in the summer",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797959108.4294558,
+      "expires_at": 1798045508.4294558
     }
   ]
 }
