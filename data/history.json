@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
-      "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
-      "summary": "Prince William has criticised the Premier League's financial rules as \"not fit for purpose\", saying they restrict clubs' ambition. The Aston Villa fan pointed to the sale of boyhood supporter Jacob Ramsey to Newcastle as a bitter pill to swallow and questioned whether owners will remain willing to be hamstrung by the rules.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797892792.7730777,
-      "expires_at": 1797979192.7730777
-    },
-    {
       "key": "4c01ebc84b41c37913f1a715b29d9d8f6ee6b8bd2c5c0df851e8d10917270665",
       "title": "Gary Neville and Jamie Carragher disagree on four stars in Premier League team of the season",
       "summary": "Gary Neville and Jamie Carragher have named their Premier League teams of the season so far, agreeing on seven selections. Both included Declan Rice, Erling Haaland, Dominic Calvert-Lewin, Pascal Gross, Elliot Anderson, Tarik Muharemovic and Keane Lewis-Potter. Neville picked no Manchester United players, while Carragher's XI featured Harvey Barnes and Hull goalkeeper Konstantinos Tzolakis. ⚽",
@@ -2096,6 +2087,15 @@
       "status": "duplicate",
       "recorded_at": 1797978346.15263,
       "expires_at": 1798064746.15263
+    },
+    {
+      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
+      "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797979265.2223754,
+      "expires_at": 1798065665.2223754
     }
   ]
 }
