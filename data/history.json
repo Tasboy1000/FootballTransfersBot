@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ae8234fb5c901b85d252f31969d68978946270aa4644d69b60a2a7f1822d5592",
-      "title": "Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding",
-      "summary": "Manchester City winger Jeremy Doku has been fined £660 and given six penalty points after his Mercedes was caught speeding at 37mph in a 30mph zone in February. He was found guilty at Manchester Magistrates' Court of failing to provide information about the driver's identity. Doku, 24, signed a five-year contract extension with City in August. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797877255.28879,
-      "expires_at": 1797963655.28879
-    },
-    {
       "key": "6130a9534b16224894920f301d99bc800b690547110961a69df922838d25d63f",
       "title": "Milan abandon Tomori sale plans, but contract expires in June 2027",
       "summary": "Milan have reportedly shelved plans to sell Fikayo Tomori in January after Mario Gila's season-ending knee injury, with the defender back in contention for playing time. Tomori's contract expires in June 2027, and his €3.5m-per-season salary is cited as the main reason Milan had wanted to move him on. A contract extension could depend on the 29-year-old accepting a pay cut. ⚽",
@@ -1962,6 +1953,24 @@
       "status": "posted",
       "recorded_at": 1797963136.8245702,
       "expires_at": 1798049536.8245702
+    },
+    {
+      "key": "535ac0421c1e8db08d8678633df683d51bdbeca5e773848f97a3ddf72d729c92",
+      "title": "Supercoppa Italiana Liveblog: Inter vs. Lazio",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797963752.4507658,
+      "expires_at": 1798050152.4507658
+    },
+    {
+      "key": "ae8234fb5c901b85d252f31969d68978946270aa4644d69b60a2a7f1822d5592",
+      "title": "Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding",
+      "summary": "Manchester City winger Jeremy Doku has been fined £660 and given six penalty points after his car was caught speeding at 37mph in a 30mph zone in February. Doku was found guilty at Manchester Magistrates' Court of failing to provide information about who was driving, and must also pay £85 in costs and a £264 victim surcharge. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797963754.6771026,
+      "expires_at": 1798050154.6771026
     }
   ]
 }
