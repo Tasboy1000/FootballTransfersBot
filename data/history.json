@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "49169cc34b469c5a3c5f44d235412ef2dfbe9ab0d86d674abd8153d124b0bf61",
-      "title": "Liverpool submit initial offer for Real Madrid star with 16 G/A in 21 games who wants to leave in January",
-      "summary": "Liverpool have reportedly submitted an initial loan offer to Real Madrid for Endrick ahead of the January window. The 20-year-old Brazilian has publicly said he wants to leave in search of playing time, but Jose Mourinho is said to be opposed to a mid-season exit. AC Milan are also reportedly interested in the forward. ⚽",
-      "poll": {
-        "question": "Where should Endrick go in January?",
-        "options": [
-          "Liverpool",
-          "AC Milan",
-          "Stay at Real Madrid"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797886583.8421228,
-      "expires_at": 1797972983.8421228
-    },
-    {
       "key": "a072ca7832527916d6001850d9cf684d73cc5b6e5f8797249692fbf256013317",
       "title": "Arsenal and Man Utd handed boost in pursuit of £60m Brazilian after fallout with manager",
       "summary": "Arsenal and Manchester United are reportedly monitoring Bournemouth striker Evanilson, whose future at the club is uncertain after a reported disagreement with manager Marco Rose. The 27-year-old Brazilian has six goals and five assists in the Premier League this season and is valued at around £50m-£60m. No bid has been reported and Bournemouth are unlikely to sell cheaply, with Evanilson under contract until 2029. ⚽",
@@ -2049,6 +2033,15 @@
       "status": "non_news",
       "recorded_at": 1797972491.6929862,
       "expires_at": 1798058891.6929862
+    },
+    {
+      "key": "0832fc17cc0cab9853de438f3a44e92a05800d28d372e9277f2618c93ea7f2e9",
+      "title": "Watch: Isaksen chip gives Lazio Supercoppa lead against Inter",
+      "summary": "Gustav Isaksen gave Lazio the lead against Inter in the Supercoppa Italiana final at San Siro, finishing a move created by loanee Davide Frattesi. The goal stood after a VAR check for offside. Christos Mandas had earlier kept Lazio level with a double save from Lautaro Martínez and Petar Sučić. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797973108.6201615,
+      "expires_at": 1798059508.6201615
     }
   ]
 }
