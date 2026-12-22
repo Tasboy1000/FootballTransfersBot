@@ -2060,6 +2060,24 @@
       "status": "posted",
       "recorded_at": 1797979575.7755876,
       "expires_at": 1798065975.7755876
+    },
+    {
+      "key": "d1103cbb5d596e588dc9c61e04175cc6d04f0e3aa876e02ef754f27639add3ba",
+      "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797980498.6393044,
+      "expires_at": 1798066898.6393044
+    },
+    {
+      "key": "bd06ade9afc78bf0d204a3456f6e865b50b5f69412708db474a7d8088ee90a9e",
+      "title": "Cole Palmer's £4.5m Surrey mansion burgled during Chelsea match while his girlfriend was home",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797980499.778034,
+      "expires_at": 1798066899.778034
     }
   ]
 }
