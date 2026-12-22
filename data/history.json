@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a072ca7832527916d6001850d9cf684d73cc5b6e5f8797249692fbf256013317",
-      "title": "Arsenal and Man Utd handed boost in pursuit of £60m Brazilian after fallout with manager",
-      "summary": "Arsenal and Manchester United are reportedly monitoring Bournemouth striker Evanilson, whose future at the club is uncertain after a reported disagreement with manager Marco Rose. The 27-year-old Brazilian has six goals and five assists in the Premier League this season and is valued at around £50m-£60m. No bid has been reported and Bournemouth are unlikely to sell cheaply, with Evanilson under contract until 2029. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797886893.5329518,
-      "expires_at": 1797973293.5329518
-    },
-    {
       "key": "d49a534a76b1ce9507dc8dfd5dc62ffa44cbc2ff79f3a0766323b37a3be86e0d",
       "title": "Man City appeal hearing update as football holds it’s breath on seismic verdict",
       "summary": "",
@@ -2042,6 +2033,21 @@
       "status": "posted",
       "recorded_at": 1797973108.6201615,
       "expires_at": 1798059508.6201615
+    },
+    {
+      "key": "0d332ba52d1db0b60d7ccd557d41aa8f72511439883a980c0f6ec2982a0a26b3",
+      "title": "Man Utd braced for another protest at Old Trafford with demands made over new stadium plans",
+      "summary": "Manchester United supporters plan to hold up 20,000 green-and-gold placards during Sunday's match against Nottingham Forest in protest at the club's owners and new stadium plans. A MUST survey showed backing for overhauling Old Trafford fell from 47 per cent in summer to 24 per cent in December, with 63 per cent now preferring to upgrade the current ground. The PBLUnited coalition is urging the club to pause its £2bn, 100,000-seat stadium proposals until fans and stakeholders are properly consulted. ⚽",
+      "poll": {
+        "question": "Should Man United build a new stadium or redevelop Old Trafford?",
+        "options": [
+          "Build a new stadium",
+          "Redevelop Old Trafford"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797973417.6699796,
+      "expires_at": 1798059817.6699796
     }
   ]
 }
