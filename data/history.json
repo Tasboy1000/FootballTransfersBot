@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "7202a254ec3c8e2bcb008b08489857c4f49414598039e0aba1f5af4123709303",
-      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797874442.7969525,
-      "expires_at": 1797960842.7969525
-    },
-    {
-      "key": "9881b5dac8e58c9f41b3220bbd292735d7645373cc3471f3a3f66e82ce1d55f8",
-      "title": "Boris Becker suffers black eye and 'looking like he's been 12 rounds with Mike Tyson'",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797874444.3915694,
-      "expires_at": 1797960844.3915694
-    },
-    {
-      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
-      "title": "Man Utd latest: Carra urges Poch to fix defence to avoid relegation",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797874446.3860939,
-      "expires_at": 1797960846.3860939
-    },
-    {
       "key": "ecec8527df89f0f7ccd14c5336995fd9b52f9ab64c2049beb3401e9cb4ad0734",
       "title": "Man United consider cashing in on versatile 24-year-old as Amorim plans reunion",
       "summary": "Manchester United are reportedly willing to consider offers for Amad Diallo in January as they plan squad changes under Mauricio Pochettino. The 24-year-old winger has struggled for regular starts this season, and AC Milan are said to be interested in a reunion with former United manager Ruben Amorim. No bid has been reported. ⚽",
@@ -1938,6 +1911,15 @@
       "status": "duplicate",
       "recorded_at": 1797960652.2781742,
       "expires_at": 1798047052.2781742
+    },
+    {
+      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
+      "title": "Man Utd latest: Poch targetting early January deals",
+      "summary": "Manchester United are not actively looking to sell first-team players in January, but departures could happen if the recruitment team can replace them with higher-quality signings. Lisandro Martinez is the most likely big-name exit, with his contract expiring at the end of the season and United unlikely to trigger their 12-month extension. Harry Amass is expected to leave on loan or permanently, with AC Milan, Marseille and Eintracht Frankfurt among the clubs interested. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797960963.8576264,
+      "expires_at": 1798047363.8576264
     }
   ]
 }
