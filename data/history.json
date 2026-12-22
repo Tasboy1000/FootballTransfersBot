@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b836b73d04c1a174649daba70a5313c89bb597a702d18b4bb4a8461d3788d3e8",
-      "title": "Commission decides Lazio and Monza unable to spend in January transfer window",
-      "summary": "An independent FIGC commission has ruled that Lazio and Monza cannot spend in the January transfer window until they raise further funds. Lazio are reportedly required to raise around €5m, a figure the club disputes, while Monza need roughly €15m and may have to sell a first-team player. Lazio were already under spending restrictions in the summer, limiting Gennaro Gattuso to loans, free transfers and low-cost deals. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797861150.3118336,
-      "expires_at": 1797947550.3118336
-    },
-    {
       "key": "771256c546e45b4995a42b3fd262587e2943791aa0cef2cb67a0923c9cd74ec1",
       "title": "Richarlison verbally agrees Tottenham exit as three key transfer details emerge",
       "summary": "",
@@ -1806,6 +1797,15 @@
       "status": "duplicate",
       "recorded_at": 1797947268.3640218,
       "expires_at": 1798033668.3640218
+    },
+    {
+      "key": "087daa0d5622d0b789630141db8bb27f4645b399578f645b60dd2e102e84bc89",
+      "title": "Transfer Notebook: Amad Diallo could move to Premier League rival as Man United plan January sales",
+      "summary": "Sunderland are interested in re-signing Manchester United winger Amad Diallo in January, with AC Milan also reportedly keen. United are open to selling the 24-year-old to help fund signings as they fight relegation. United are also willing to listen to offers for Noussair Mazraoui, but only if they can sign a replacement. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797947581.4423811,
+      "expires_at": 1798033981.4423811
     }
   ]
 }
