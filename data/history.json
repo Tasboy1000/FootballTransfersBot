@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d28683fb40cace2a7b287d0dd8ff20fe6c46461557b047ab1f685eee1c77d352",
-      "title": "West Ham latest: 'It's been a whirlwind' - Parker reflects on Hammers start",
-      "summary": "Scott Parker says he is working tirelessly to get West Ham where they need to be after six weeks in charge, during which he has overseen nine Championship games. The former Hammers captain, who previously won promotion with Fulham, Bournemouth and Burnley, said the challenge at West Ham is different to his previous jobs and that he puts greater pressure on himself than anyone else. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797864573.0940652,
-      "expires_at": 1797950973.0940652
-    },
-    {
       "key": "02b4aabd8405bb083baf4d6ffe12785b90327a2b188ba89aa48935104a036fc7",
       "title": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
       "summary": "",
@@ -1829,6 +1820,21 @@
       "status": "non_news",
       "recorded_at": 1797950686.3228254,
       "expires_at": 1798037086.3228254
+    },
+    {
+      "key": "d1345bcbb605de0736c9c3a40cef6096ff94e5a521538e23745818a5ca3e2509",
+      "title": "23-year-old wide player waiting for Liverpool move with La Liga future increasingly uncertain",
+      "summary": "Liverpool have reportedly emerged as the preferred destination for Barcelona defender Alejandro Balde, who is said to be open to a January move if the clubs can agree a deal. The 23-year-old Spain international has struggled for regular minutes under Hansi Flick, with Gerard Martin, Joao Cancelo and Xavi Espart preferred at left-back. AC Milan, Juventus and Roma have also been linked, but his salary could make a Premier League switch more realistic. ⚽",
+      "poll": {
+        "question": "Would Alejandro Balde be a good January signing for Liverpool?",
+        "options": [
+          "Yes, he'd strengthen the squad",
+          "No, they don't need him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797951018.9522755,
+      "expires_at": 1798037418.9522755
     }
   ]
 }
