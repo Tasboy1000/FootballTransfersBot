@@ -1,32 +1,6 @@
 {
   "entries": [
     {
-      "key": "bdd556f4d0be9feb87dc2b660325d02e924975e6524970b12d712eb3622a1812",
-      "title": "Mancini sends five-word message after posing with Tevez, Messi and Aguero",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797865188.8414714,
-      "expires_at": 1797951588.8414714
-    },
-    {
-      "key": "a3866a52e41c7fc7ee76121b8e313ca980dd8d800af33bc252c3456aefae7850",
-      "title": "Martinez confirmed as new USA manager",
-      "summary": "Roberto Martinez has been confirmed as the new USA national team manager, signing a contract through to the 2030 World Cup. The 53-year-old Spaniard, previously in charge of Portugal, Belgium, Everton, Wigan and Swansea, replaces Mauricio Pochettino, who joined Manchester United in November. Martinez's first match is against Mexico in the Concacaf Nations League semi-finals on 25 March. ⚽",
-      "poll": {
-        "question": "How will Roberto Martinez fare as USA manager?",
-        "options": [
-          "Win a major trophy",
-          "Reach a World Cup semi-final",
-          "Solid but no silverware",
-          "Struggle to make an impact"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797865192.3549583,
-      "expires_at": 1797951592.3549583
-    },
-    {
       "key": "235cad867344afbfb3cb0591028d4923670b4dc7f78c23997d819a2e19576d70",
       "title": "Cannavaro new candidate for Lecce job if he quits Uzbekistan",
       "summary": "Lecce are searching for a new coach after parting company with Eusebio Di Francesco by mutual consent, following a 5-1 home defeat to Inter. Fabio Cannavaro has emerged as a candidate but would need to terminate his contract with Uzbekistan, while Fabio Liverani and Marco Giampaolo are also linked. Lecce have four wins, one draw and 11 defeats in Serie A this season. ⚽",
@@ -1844,6 +1818,21 @@
       "status": "posted",
       "recorded_at": 1797951330.8531566,
       "expires_at": 1798037730.8531566
+    },
+    {
+      "key": "e6e091b9cfeed10ef44e1b11ffe5a7e3374f454571e26fcbc2dd000624b7dd1d",
+      "title": "Tottenham identify 22-year-old Spaniard as January target but face major transfer obstacle",
+      "summary": "Tottenham are reportedly considering a January move for Porto striker Samu Aghehowa as Roberto De Zerbi looks to strengthen his attack. However, reports in Portugal say Porto have received no formal approach and the 22-year-old Spaniard is happy at the club and open to a contract extension. His current deal runs to 2029 with a €100m release clause. ⚽",
+      "poll": {
+        "question": "Should Tottenham pursue Samu Aghehowa in January?",
+        "options": [
+          "Yes, sign him now",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797951643.8351042,
+      "expires_at": 1798038043.8351042
     }
   ]
 }
