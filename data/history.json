@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "550d2ddb926bdcdbb94b0dbc5eda9a737a6810193df865a70f002b5c385e3788",
-      "title": "Manchester United plot ambitious January move for Ollie Watkins as two Premier League clubs monitor situation",
-      "summary": "Manchester United are reportedly targeting Ollie Watkins in January, though talkSPORT says a deal would be difficult to complete. Al Hilal do not wish to sell the striker, who joined from Aston Villa for £51m in August and has scored 16 goals in 18 appearances. Everton and Newcastle are also said to be monitoring the situation. ⚽",
-      "poll": {
-        "question": "Should Man United push to sign Ollie Watkins in January?",
-        "options": [
-          "Yes, he's proven in the Premier League",
-          "No, look elsewhere",
-          "Only on a loan deal"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797874135.753891,
-      "expires_at": 1797960535.753891
-    },
-    {
       "key": "7202a254ec3c8e2bcb008b08489857c4f49414598039e0aba1f5af4123709303",
       "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
       "summary": "",
@@ -1945,6 +1929,15 @@
       "status": "posted",
       "recorded_at": 1797959729.890406,
       "expires_at": 1798046129.890406
+    },
+    {
+      "key": "6fed9451a3d9cee562b08d32bbc4f45478017f06d32c1afbb09ea5774de59c43",
+      "title": "Jude Bellingham in tears as he’s given rarely awarded honour",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797960652.2781742,
+      "expires_at": 1798047052.2781742
     }
   ]
 }
