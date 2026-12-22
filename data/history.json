@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "268a861e30602a2106efaea3a6c548f99a19ba073dd86c54bb387307d6ffc52b",
-      "title": "Just in: Arsenal receive major update over long term full-back at Premier League club",
-      "summary": "Newcastle United are reportedly looking to accelerate talks over a new contract for full-back Tino Livramento, with discussions already underway. Arsenal and Manchester City have been linked with the 24-year-old, who is under contract until 2028, but Newcastle want to extend his stay rather than listen to offers. No new deal has been announced and no Arsenal bid has been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797839696.0587134,
-      "expires_at": 1797926096.0587134
-    },
-    {
       "key": "c2d7768870c6e3767cf7437d033d1f58104d937cda8b0f4ac1e47b3838c564b4",
       "title": "O'Neill plays down McGregor injury fears - gossip",
       "summary": "Celtic manager Martin O'Neill has played down fears over captain Callum McGregor's injury after the 33-year-old missed Sunday's win at Aberdeen. O'Neill also backed 19-year-old Joel van den Berg to build on scoring his first Celtic goal at Pittodrie. ⚽",
@@ -1804,6 +1795,22 @@
       "status": "non_news",
       "recorded_at": 1797925204.715601,
       "expires_at": 1798011604.715601
+    },
+    {
+      "key": "8ffe33ee728faa7fbe7cbeae0a66ced698792ee6846cc67301123a5ea6db740b",
+      "title": "Latest: Haaland tells his agents the club he prefers to join if he leaves Man City",
+      "summary": "Erling Haaland has reportedly asked his agents to explore a possible exit from Manchester City next summer, with Barcelona said to be his preferred destination. The report claims his thinking is tied to uncertainty over City's financial breaches case, with the club's appeal hearing now concluded and a ruling expected in January. No agreement has been reached and City deny wrongdoing. ⚽",
+      "poll": {
+        "question": "If Haaland leaves Man City, where should he go?",
+        "options": [
+          "Barcelona",
+          "Real Madrid",
+          "Stay at City"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797926133.2742105,
+      "expires_at": 1798012533.2742105
     }
   ]
 }
