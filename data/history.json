@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "4d35579d246c47b0133e687c5b365320dbc33214ae5dab7c62d766d49a80b041",
-      "title": "Tresoldi targeted by Bayern Munich, as Germany try to shield 22-year-old from Italy temptation",
-      "summary": "Bayern Munich are reportedly leading the race to sign Club Brugge striker Nicolò Tresoldi, with Arsenal, Chelsea, Manchester City and Tottenham also interested. The 22-year-old, who has represented Germany at youth level but is also eligible for Italy, has scored 18 goals in 24 games this season. Any deal would reportedly cost around €40-50m. ⚽",
-      "poll": {
-        "question": "Which country should Nicolò Tresoldi represent?",
-        "options": [
-          "Italy",
-          "Germany"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797868280.2871306,
-      "expires_at": 1797954680.2871306
-    },
-    {
       "key": "d2b33c5c3ee2d91b3027d1cfa6b2ad4cc92cae16ce898d86ac4805e688efe260",
       "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
       "summary": "",
@@ -1869,6 +1854,15 @@
       "status": "duplicate",
       "recorded_at": 1797954469.5570955,
       "expires_at": 1798040869.5570955
+    },
+    {
+      "key": "86187861c038c4665f6dcb940d722b11c804390969f121352759020ca313fb88",
+      "title": "Where to watch Manchester United v Nottingham Forest on Boxing Day",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797954776.9807494,
+      "expires_at": 1798041176.9807494
     }
   ]
 }
