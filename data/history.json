@@ -1806,6 +1806,15 @@
       "status": "non_news",
       "recorded_at": 1797946031.139055,
       "expires_at": 1798032431.139055
+    },
+    {
+      "key": "c9e3e6270ccf22f5036202f1b81e83ca0691dad430bb25808a691df5f0436459",
+      "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797946340.8406472,
+      "expires_at": 1798032740.8406472
     }
   ]
 }
