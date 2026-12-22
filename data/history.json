@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "74035398150a05f228240ffc135bc7aa979cdf28705b0a558d728943bdea98f2",
-      "title": "talkSPORT tips – Best football bets and expert advice for Monday 21 December",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797849961.086082,
-      "expires_at": 1797936361.086082
-    },
-    {
-      "key": "1966fc0ba3bb615f5170238edb8744a37abed7c68cbb42c81462bb7c55dc74ee",
-      "title": "Mauricio Pochettino urged to make one Man United player undroppable to beat relegation",
-      "summary": "Ally McCoist has urged Mauricio Pochettino to make Marcus Rashford a regular starter as Manchester United fight relegation. Rashford made his first start since September in the 3-2 defeat at Arsenal, playing the full 90 minutes and assisting Bruno Fernandes. McCoist said United look a better side with Rashford in the team and must play him regularly and hope he finds form. ⚽",
-      "poll": {
-        "question": "Should Marcus Rashford start every game for Man United?",
-        "options": [
-          "Yes, he must play",
-          "No, rotate him",
-          "Only until January signings arrive"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797849966.0560868,
-      "expires_at": 1797936366.0560868
-    },
-    {
       "key": "c9e3e6270ccf22f5036202f1b81e83ca0691dad430bb25808a691df5f0436459",
       "title": "Tottenham agree to sell Richarlison to Trabzonspor",
       "summary": "Tottenham have agreed to sell Brazil forward Richarlison to Turkish side Trabzonspor in a deal worth about £10m. The 29-year-old has not featured in the Premier League since August and was left out of Spurs' squad list. He joined Tottenham from Everton in 2022 in a deal worth around £60m. ⚽",
@@ -1896,6 +1871,31 @@
       "status": "non_news",
       "recorded_at": 1797936085.4649477,
       "expires_at": 1798022485.4649477
+    },
+    {
+      "key": "098c40013445efce5760540a03ccd057ae3e0f65baba3e7f635488399d807918",
+      "title": "Man City appeal hearing concludes - this is what happens now",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797936395.7089763,
+      "expires_at": 1798022795.7089763
+    },
+    {
+      "key": "f0154d69e126a212610e9fddce0c9b26c17780f29a3567c7edb1dad2cd73a2da",
+      "title": "Ten-man Barcelona end 2026 with 12th straight win, eight points clear of Real Madrid",
+      "summary": "Barcelona beat Real Sociedad 3-0 to end 2026 with a 12th straight win, a new best under Hansi Flick, despite Gerard Martín's first-half red card. Raphinha scored twice inside five minutes and João Cancelo added a third. Real Madrid's 3-0 win at Deportivo, with two goals from Kylian Mbappé, keeps them eight points behind. ⚽",
+      "poll": {
+        "question": "Will Barcelona win LaLiga this season?",
+        "options": [
+          "Yes, comfortably",
+          "Yes, narrowly",
+          "No, Real Madrid will"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797936399.1027029,
+      "expires_at": 1798022799.1027029
     }
   ]
 }
