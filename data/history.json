@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c9e3e6270ccf22f5036202f1b81e83ca0691dad430bb25808a691df5f0436459",
-      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "summary": "Tottenham have agreed to sell Brazil forward Richarlison to Turkish side Trabzonspor in a deal worth about £10m. The 29-year-old has not featured in the Premier League since August and was left out of Spurs' squad list. He joined Tottenham from Everton in 2022 in a deal worth around £60m. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797850275.1669292,
-      "expires_at": 1797936675.1669292
-    },
-    {
       "key": "f3bb83068b12db26090682d163f18b5352e792bf5992637d5ac59f50c9bcedec",
       "title": "Materazzi: Pio Esposito must improve one thing to become ‘Ballon d’Or material’",
       "summary": "Inter legend Marco Materazzi says Francesco Pio Esposito could become Ballon d'Or material if he improves his speed, while praising the striker's defensive work in the 5-1 win at Lecce. Materazzi also backed Gennaro Gattuso, whose Lazio side lead Serie A by five points ahead of Tuesday's Supercoppa Italiana final against Inter. ⚽",
@@ -1896,6 +1887,24 @@
       "status": "posted",
       "recorded_at": 1797936399.1027029,
       "expires_at": 1798022799.1027029
+    },
+    {
+      "key": "59ea3deb7d83ea0f006271d096f9df0ee500ce9febc5e4c19e590830bddda78f",
+      "title": "Ipswich eye England assistant Anthony Barry for first-ever senior head coach job",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797936708.3696854,
+      "expires_at": 1798023108.3696854
+    },
+    {
+      "key": "54efd0257e5e7383330ec8cf3396ec1bc4acebf3dad030eb03bb564ce3b2bb3a",
+      "title": "Transfer news LIVE: Watkins on Man Utd radar amid relegation nightmare, Arsenal eye £84m move",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797936710.4314992,
+      "expires_at": 1798023110.4314992
     }
   ]
 }
