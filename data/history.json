@@ -1910,6 +1910,33 @@
       "status": "duplicate",
       "recorded_at": 1797933268.4166074,
       "expires_at": 1798019668.4166074
+    },
+    {
+      "key": "005d3cf80bb5a0b4da0d5977af43b88cd7045d2a6c3255bf02db3af062ba5a36",
+      "title": "Inside a Premier League’s players Christmas Day ‘on the water’ with ‘bucketloads of broccoli’",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797933579.6288376,
+      "expires_at": 1798019979.6288376
+    },
+    {
+      "key": "b7783332fb9f841dfbc33927f77eee1af76b6c17bcfe6a8583d85c08761aa148",
+      "title": "Which Premier League players are close to yellow-card suspensions?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797933580.5632856,
+      "expires_at": 1798019980.5632856
+    },
+    {
+      "key": "d5e8356aa442c2cbdde7afd445f4845666f1fe7648dbfd363505ffa8602fec64",
+      "title": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
+      "summary": "Wayne Rooney has backed Roy Keane's criticism of Manchester United's players, saying they must take responsibility for the club's poor season rather than blame pundits. United sit bottom of the Premier League at Christmas with two wins, and Rooney said the players need to show pride and care for the club. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797933584.2823129,
+      "expires_at": 1798019984.2823129
     }
   ]
 }
