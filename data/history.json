@@ -1872,6 +1872,24 @@
       "status": "duplicate",
       "recorded_at": 1797955392.2704127,
       "expires_at": 1798041792.2704127
+    },
+    {
+      "key": "dca8714a0644ce267131c2b6951001eb5a105dd52109fcf1578145fac367d0c8",
+      "title": "Historic ex-Premier League stadium confirmed as host for cup final",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797955702.3786554,
+      "expires_at": 1798042102.3786554
+    },
+    {
+      "key": "e038f614dbc915015fcf4a5c2f2abf6c8662fe8a5ceaa28d3818d60247be75d4",
+      "title": "Man Utd consider Toney move as January striker search intensifies",
+      "summary": "Manchester United are considering a January move for England striker Ivan Toney, with a source saying the Al Ahli forward would be interested in joining Old Trafford. Toney has scored 24 goals in 23 appearances this season, but other targets are reportedly ahead of him on United's shortlist. AC Milan and Marseille are among clubs interested in United left-back Harry Amass.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797955706.206177,
+      "expires_at": 1798042106.206177
     }
   ]
 }
