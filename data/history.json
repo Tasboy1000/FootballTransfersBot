@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "76b0add0846450d7be1a081cd371504d4cd3efd14ba7fad50a74bebe7d33048b",
-      "title": "Mauricio Pochettino sounds like a man who knows what he needs at Manchester United in January",
-      "summary": "Mauricio Pochettino has acknowledged that Manchester United are conceding too many goals and indicated that strengthening the defence is a priority for the January transfer window. United have kept no clean sheets in the Premier League this season and have conceded 35 goals in 16 league games, leaving them bottom at Christmas. Pochettino said the team must improve defensively after the 3-2 defeat at Arsenal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797854318.0934517,
-      "expires_at": 1797940718.0934517
-    },
-    {
       "key": "d11895aa7122d50e84c4abf3ae7b86d753a93df040764d8ee9d0f2dd5576292d",
       "title": "I block critics on social media - Kerkez",
       "summary": "",
@@ -1836,6 +1827,33 @@
       "status": "posted",
       "recorded_at": 1797940433.282062,
       "expires_at": 1798026833.282062
+    },
+    {
+      "key": "17119ceac1fa1d7bd58bd666934e24543a393443e718b8119bdf76778fc3628b",
+      "title": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797940739.924792,
+      "expires_at": 1798027139.924792
+    },
+    {
+      "key": "e2648638d9b6c93095bf0a414c6b4346a0cec09ef7a1e13ffda6d6053d44c04d",
+      "title": "Man United set to reignite interest in Premier League left-back in January",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797940743.2644691,
+      "expires_at": 1798027143.2644691
+    },
+    {
+      "key": "ba54a348eef9998aca10de18af1be1d5b489e77a19833780e840e921e31f0946",
+      "title": "David Squires on … Santa Haaland bringing joy to the football world",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797940744.2069988,
+      "expires_at": 1798027144.2069988
     }
   ]
 }
