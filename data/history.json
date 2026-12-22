@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b5422341baed4d74b734fb563e57c5db157143a6859d9972b3fa406a26d89270",
-      "title": "Liverpool scouts identify exciting Argentine talent who has already made club history",
-      "summary": "Liverpool are reportedly monitoring Newell's Old Boys midfielder Jeronimo Gomez Mattar, with Brighton also tracking the 18-year-old. The Argentine made his senior debut at 16 and became the youngest captain in the club's history. No formal offer has been made, with a potential deal reportedly costing around €9.3m including add-ons. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797889081.3882947,
-      "expires_at": 1797975481.3882947
-    },
-    {
       "key": "8c69cfcf156f8656ef88f4b7ffa0c32aca8a282ae212635b5114a4e5f3c9d0a2",
       "title": "Aston Villa handed red card reprieve after losing star that left Unai Emery raging",
       "summary": "Aston Villa beat Chelsea 2-0 with Alysson scoring twice, but the match was dominated by red card drama. Joao Gomes was sent off for a second yellow after a challenge on Moises Caicedo, a decision that left Unai Emery furious and was upheld by VAR. Alysson's straight red for a foul on Pep Chavarria was later downgraded to a yellow after a pitchside review. ⚽",
@@ -2072,6 +2063,15 @@
       "status": "duplicate",
       "recorded_at": 1797975266.2513878,
       "expires_at": 1798061666.2513878
+    },
+    {
+      "key": "a26372ca2983ea31cab089e26c16a77ad7a60657173996f61a65fa2aebcbcdfc",
+      "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
+      "summary": "Arsenal and Crystal Palace were knocked out of the EFL Trophy on Tuesday, leaving no Premier League under-21 sides in the competition. Arsenal lost 3-1 at Wycombe, while Palace were beaten 5-1 at holders Luton. Leicester beat Barnet 5-1 and Blackpool edged Notts County on penalties in the other ties. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797975575.3883774,
+      "expires_at": 1798061975.3883774
     }
   ]
 }
