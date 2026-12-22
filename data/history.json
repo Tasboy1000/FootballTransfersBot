@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "c25ae6f1b933b0922ddd5959402b1b9acc9ebb24ab18d00e24827342658abe05",
-      "title": "Euro Debrief: We need to talk about Raphinha",
-      "summary": "Raphinha scored twice inside the first five minutes as Barcelona beat Real Sociedad 3-0 in La Liga, taking his league tally to 24 goals this season. Joao Cancelo also scored after Barcelona were reduced to 10 men. Kylian Mbappe struck twice on his 28th birthday as Real Madrid won 3-0 at Deportivo La Coruna, with Jude Bellingham also on target. ⚽",
-      "poll": {
-        "question": "Can Raphinha break Lionel Messi's 50-goal La Liga season record?",
-        "options": [
-          "Yes, he's on course",
-          "No, too far-fetched"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797847781.713312,
-      "expires_at": 1797934181.713312
-    },
-    {
       "key": "f6a561ac0b222a41d7dd000b0dd04a1b2e08c81e59a783a10345eca69d353095",
       "title": "Orsato: Gila was ‘unlucky’, why Caqueret avoided red card",
       "summary": "Serie A refereeing chief Daniele Orsato says Milan defender Mario Gila was \"unlucky\" to suffer his serious knee injury against Como and that Maxence Caqueret's challenge did not constitute serious foul play, though it could have warranted a yellow card. Gila underwent surgery on Sunday and is expected to be out for around ten months. Orsato also defended Italy's more lenient refereeing approach this season. ⚽",
@@ -1922,6 +1907,15 @@
       "status": "posted",
       "recorded_at": 1797933584.2823129,
       "expires_at": 1798019984.2823129
+    },
+    {
+      "key": "4e68f8b0cdcc6e08daf24b564d650790005e35b539d216c1836e5606df4c3be1",
+      "title": "Patrice Evra urges Bruno Fernandes to QUIT Man Utd in January in brutal rant",
+      "summary": "Patrice Evra has urged Bruno Fernandes to leave Manchester United in January, saying the captain's attitude is a problem and that he is not a leader. Evra questioned Fernandes' body language and suggested United would benefit from other players taking more responsibility. Fernandes scored both goals in United's 3-2 defeat at Arsenal, which left them bottom of the Premier League at Christmas. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797934202.1449308,
+      "expires_at": 1798020602.1449308
     }
   ]
 }
