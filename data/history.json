@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1d242765021f473279b79938f59cffcce0162fee1d057b2ed0f65ff869f83d97",
-      "title": "Bayern Munich feel signing Liverpool attacker could become a possibility soon",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797836592.608217,
-      "expires_at": 1797922992.608217
-    },
-    {
       "key": "3c675a518291d71dd8810a8791be22f68212684104071377ab702605ba2dab18",
       "title": "Who am I? Plus today's other quizzes",
       "summary": "",
@@ -1770,6 +1761,15 @@
       "status": "posted",
       "recorded_at": 1797921190.7613413,
       "expires_at": 1798007590.7613413
+    },
+    {
+      "key": "176770c1540692ce68fa9a0252b82b19311a180fdfa752c7c766881c45225ccb",
+      "title": "talkSPORT tips – Best football bets and expert advice for Tuesday 22 December",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797923040.9949477,
+      "expires_at": 1798009440.9949477
     }
   ]
 }
