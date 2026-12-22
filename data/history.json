@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "b26b1e5b14c06c8545dda32e0a65645a421cd90f6d7834793011b29a26078bfc",
-      "title": "Next Ipswich manager odds: Ex Wolves boss Pereira favourite to replace O’Neil AGAIN",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797853073.8705006,
-      "expires_at": 1797939473.8705006
-    },
-    {
-      "key": "c0db0fee6052165f088eb984c67e70f3f681f4b6b51e25905a16922cdcf39dec",
-      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797853074.974026,
-      "expires_at": 1797939474.974026
-    },
-    {
-      "key": "b68beb7ef7040397adbf1e61c3deb09efa66598d918776723ebba56e56cf51c0",
-      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797853074.987433,
-      "expires_at": 1797939474.987433
-    },
-    {
       "key": "158e71eb43dbaaea0632faf50cafab02d28b119e0b77846943b4d342667dde71",
       "title": "Juventus learn asking price for in-form Woltemade but considering options",
       "summary": "Juventus are reportedly keen to keep Nick Woltemade beyond his season-long loan from Newcastle, but a permanent deal could cost upwards of €50m. The loan contains no purchase option, and Juventus may instead seek to extend the loan or include a player in any deal. Woltemade has scored eight goals in 21 appearances this season. ⚽",
@@ -1837,6 +1810,15 @@
       "status": "posted",
       "recorded_at": 1797939192.9172826,
       "expires_at": 1798025592.9172826
+    },
+    {
+      "key": "ffb35e5848480c726c72ddf7ca0712330aa06885f6b3803b0d71b02c43352522",
+      "title": "Wayne Rooney lands new job with his own TV show after I'm A Celeb success",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797939500.6051855,
+      "expires_at": 1798025900.6051855
     }
   ]
 }
