@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c8b6476870fe5ebe3d0c170943fcaefb644e2f39c3fbe3192baf73662a8112f7",
-      "title": "Report Chiesa eager for Serie A after Liverpool nightmare, will keep Besiktas waiting",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797864262.315718,
-      "expires_at": 1797950662.315718
-    },
-    {
       "key": "d28683fb40cace2a7b287d0dd8ff20fe6c46461557b047ab1f685eee1c77d352",
       "title": "West Ham latest: 'It's been a whirlwind' - Parker reflects on Hammers start",
       "summary": "Scott Parker says he is working tirelessly to get West Ham where they need to be after six weeks in charge, during which he has overseen nine Championship games. The former Hammers captain, who previously won promotion with Fulham, Bournemouth and Burnley, said the challenge at West Ham is different to his previous jobs and that he puts greater pressure on himself than anyone else. ⚽",
@@ -1829,6 +1820,15 @@
       "status": "posted",
       "recorded_at": 1797950376.7142854,
       "expires_at": 1798036776.7142854
+    },
+    {
+      "key": "a09d3ac796674633255bb58ad23f8f6f7fc8e60f03144224fc44abc88e2a2dbf",
+      "title": "Scotland forward Davidson to join Tottenham",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797950686.3228254,
+      "expires_at": 1798037086.3228254
     }
   ]
 }
