@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "d7200765802cf6de3bc2af238865a62bde52ba14ed13b805199fbddc578d722b",
-      "title": "‘Ready to leave the club’: Fabrizio Romano confirms Liverpool fan favourite has made January transfer decision",
-      "summary": "Federico Chiesa has decided to explore a move away from Liverpool in the January transfer window, according to Fabrizio Romano. The 29-year-old Italian is said to be prioritising a return to Serie A, with several European clubs interested. Chiesa has made just one brief Premier League appearance this season. ⚽",
-      "poll": {
-        "question": "Which Serie A club should Chiesa join?",
-        "options": [
-          "Lazio",
-          "Roma",
-          "Como"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797870127.19606,
-      "expires_at": 1797956527.19606
-    },
-    {
       "key": "25bd76dc56a1059467ae45980f098260060093b6f3b389b08832fe0f3deb3fd7",
       "title": "Jean-Philippe Mateta's stance on Man Utd transfer as Ollie Watkins issue emerges",
       "summary": "Manchester United are targeting a Premier League-proven striker in January, with Crystal Palace's Jean-Philippe Mateta and Al-Hilal's Ollie Watkins among the options. Mateta, who has six months left on his Palace contract, is reportedly open to a move to Old Trafford, though Thomas Frank has said the forward will stay. United sit bottom of the Premier League and are without the injured Benjamin Sesko. ⚽",
@@ -1882,6 +1866,15 @@
       "status": "posted",
       "recorded_at": 1797956015.8352273,
       "expires_at": 1798042415.8352273
+    },
+    {
+      "key": "e913936ee9a6d69cb1994499771ec295385f37d0ae9250c561db13af0cdcb46b",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "A court in Argentina has found six members of Diego Maradona's medical team criminally responsible for his death in 2020, with sentences ranging from three to 10 years. Three defendants were convicted of homicide with indirect intent and three of involuntary manslaughter. Maradona died aged 60 after suffering heart failure while recovering from brain surgery at home. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797956631.1269274,
+      "expires_at": 1798043031.1269274
     }
   ]
 }
