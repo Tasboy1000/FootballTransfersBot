@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7924861d0c3eb6863e8401802780f628677325c59234dcc5a37445c64295e49e",
-      "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
-      "summary": "Manchester United's January transfer plan prioritises a striker, centre-back and left-back as they sit bottom of the Premier League at Christmas. Ollie Watkins, Jean-Philippe Mateta, Mohamed Simakan and Renato Veiga are among the players linked, with Christopher Vivell leading recruitment. United are expected to spend more than the reported £50m kitty if needed, while Harry Amass and Joshua Zirkzee could leave. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797862395.564662,
-      "expires_at": 1797948795.564662
-    },
-    {
       "key": "5bc8f43a4ac6d3bda885031a5e7b6fb853844c5cd15dd5fa1c713b3fc8038fee",
       "title": "Bottom at Christmas with transfer issues - history says Man Utd need a miracle to stay up",
       "summary": "Manchester United are bottom of the Premier League at Christmas and face an uphill battle to avoid relegation, with only four of the previous 34 teams bottom on 25 December having survived. Mauricio Pochettino's side have conceded 35 goals in 16 league games and are expected to target defensive and forward reinforcements in January, though they may need to sell to balance the books. United last went down in 1974 and were relegated in both previous seasons they were bottom at Christmas, in 1930 and 1936. ⚽",
@@ -1796,6 +1787,15 @@
       "status": "posted",
       "recorded_at": 1797948516.3183498,
       "expires_at": 1798034916.3183498
+    },
+    {
+      "key": "522058adfac78057912078ac49a4894e2027a85b46c4daf113341fec9028d7e1",
+      "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797948823.988967,
+      "expires_at": 1798035223.988967
     }
   ]
 }
