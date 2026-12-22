@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "f60731e8439630aed0838e24bcd74b1f0ef5d4785822e749568c4e87b064b738",
-      "title": "Chelsea stance on terminating Alejandro Garnacho's Aston Villa loan revealed",
-      "summary": "Chelsea manager Xabi Alonso has confirmed no discussions have taken place with Aston Villa over ending Alejandro Garnacho's season-long loan early. Chelsea have no straightforward recall clause, so any January return would require mutual agreement. Garnacho has played just 34 minutes across four Premier League appearances for Villa. ⚽",
-      "poll": {
-        "question": "Should Chelsea bring Alejandro Garnacho back in January?",
-        "options": [
-          "Yes, recall him",
-          "No, let him stay at Villa"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797849654.8644323,
-      "expires_at": 1797936054.8644323
-    },
-    {
       "key": "74035398150a05f228240ffc135bc7aa979cdf28705b0a558d728943bdea98f2",
       "title": "talkSPORT tips – Best football bets and expert advice for Monday 21 December",
       "summary": "",
@@ -1902,6 +1887,15 @@
       "status": "duplicate",
       "recorded_at": 1797935442.9270003,
       "expires_at": 1798021842.9270003
+    },
+    {
+      "key": "82420c9185c3d8213068f647b17972f65af059a875a79fcdd5918e7fab30627c",
+      "title": "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797936085.4649477,
+      "expires_at": 1798022485.4649477
     }
   ]
 }
