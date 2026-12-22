@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "f706040166ba2bc2317f7623235dfab8099aa04163e760e50ee27fcc0d7f6b4e",
-      "title": "Man City appeal hearing concludes with decision expected in January",
-      "summary": "Manchester City's appeal hearing against the ruling that they breached 114 Premier League financial rules has concluded, with a decision expected in January. The three-person appeal board must notify both parties within 30 days of the hearing ending, putting 20 January as the expected deadline, though the Christmas break could affect the timetable. City, found guilty in September of inflating revenues by £830m through sponsorship agreements, deny wrongdoing and argue the commission made errors of law and fact. ⚽",
-      "poll": {
-        "question": "How do you expect City's appeal to go?",
-        "options": [
-          "Appeal upheld",
-          "Appeal rejected",
-          "Points deduction reduced",
-          "Too early to say"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797884408.5084212,
-      "expires_at": 1797970808.5084212
-    },
-    {
       "key": "8c7d71d683e560f185372ef366867c13be941718a50a17ff7ebfc81141633fb7",
       "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
       "summary": "Manchester City midfielder Mateo Kovacic has reportedly been offered to AC Milan for the January window, according to transfer pundit Matteo Moretto. Milan are said to have little interest in a mid-season move and would prefer to wait until Kovacic's contract expires in June 2027, when he could arrive as a free agent. ⚽",
@@ -2057,6 +2040,24 @@
       "status": "posted",
       "recorded_at": 1797970619.9323065,
       "expires_at": 1798057019.9323065
+    },
+    {
+      "key": "9909facf558f1508bf3cf493d5e72de85e1e206a37042cbaf43f83ceda709e13",
+      "title": "Tottenham to beat Manchester United to former Inter chief Ausilio",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797970927.5454135,
+      "expires_at": 1798057327.5454135
+    },
+    {
+      "key": "f706040166ba2bc2317f7623235dfab8099aa04163e760e50ee27fcc0d7f6b4e",
+      "title": "Man City appeal hearing concludes",
+      "summary": "Manchester City's appeal hearing against the ruling that they breached 114 Premier League financial rules has concluded, with a decision expected by around 20 January. City deny wrongdoing and argue the original commission made errors of law and fact. If the appeal fails, a separate sanction hearing would follow. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797970930.6318161,
+      "expires_at": 1798057330.6318161
     }
   ]
 }
