@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "cab7d9dde35c2fa871fc6857f40953b7bb8902404a3b96631fa192cc226c25e6",
-      "title": "The 4 players Man Utd have to sign in January to avoid embarrassing relegation",
-      "summary": "Manchester United are reportedly targeting defensive reinforcements in January, having contacted Al-Nassr over a loan move for centre-back Mohamed Simakan. Antonio Rudiger, Antonee Robinson and Jean-Philippe Mateta are also mentioned as possible targets as United look to address their relegation threat. ⚽",
-      "poll": {
-        "question": "Which signing would help Man United most in January?",
-        "options": [
-          "Mohamed Simakan",
-          "Antonio Rudiger",
-          "Antonee Robinson",
-          "Jean-Philippe Mateta"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797856806.9800484,
-      "expires_at": 1797943206.9800484
-    },
-    {
       "key": "f8bd674d9aaf95575515a431581924de3a658afa6f78dd3bdd8c27009caad73b",
       "title": "England assistant Barry on Ipswich job shortlist",
       "summary": "Ipswich Town have shortlisted England assistant manager Anthony Barry, Carlos Corberan and Vitor Pereira as they search for a successor to Gary O'Neil, the BBC understands. Nuno Espirito Santo, dismissed by West Ham last month, is not being pursued. Ipswich are 19th in the Premier League after Sunday's 4-0 defeat at Brighton and have not won in the league since 10 October. ⚽",
@@ -1838,6 +1821,15 @@
       "status": "posted",
       "recorded_at": 1797942933.695475,
       "expires_at": 1798029333.695475
+    },
+    {
+      "key": "d1621f92b7e5a40d20fa42bceb1b522133896310236f1e0117691d54afb886f9",
+      "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
+      "summary": "Roma are reportedly keeping Chelsea winger Jamie Gittens as their main attacking target for January, with Chelsea said to be open to a loan if fitness guarantees are given. For the left wing-back role, Tottenham's Destiny Udogie and Manchester United's Patrick Dorgu have emerged as options, though talks have yet to begin. Roma are working within a tight budget as sporting director Tony D'Amico looks to meet Gian Piero Gasperini's demands. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797943245.0983949,
+      "expires_at": 1798029645.0983949
     }
   ]
 }
