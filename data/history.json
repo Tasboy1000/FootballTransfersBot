@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c0d50238900c1adf47c69997c3a33107cb025288842085e983c7fcaf4030101d",
-      "title": "Richarlison set to undergo medical for £10m transfer as Tottenham career nears end",
-      "summary": "Richarlison is set to undergo a medical with Trabzonspor ahead of a move worth around £10m, with Tottenham also holding a 20 per cent sell-on clause. The 29-year-old Brazilian has played only two senior matches this season after being left out of Spurs' Premier League squad. He joined Tottenham from Everton in 2022. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797862084.739748,
-      "expires_at": 1797948484.739748
-    },
-    {
       "key": "7924861d0c3eb6863e8401802780f628677325c59234dcc5a37445c64295e49e",
       "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
       "summary": "Manchester United's January transfer plan prioritises a striker, centre-back and left-back as they sit bottom of the Premier League at Christmas. Ollie Watkins, Jean-Philippe Mateta, Mohamed Simakan and Renato Veiga are among the players linked, with Christopher Vivell leading recruitment. United are expected to spend more than the reported £50m kitty if needed, while Harry Amass and Joshua Zirkzee could leave. ⚽",
@@ -1788,6 +1779,23 @@
       "status": "posted",
       "recorded_at": 1797948204.715202,
       "expires_at": 1798034604.715202
+    },
+    {
+      "key": "f91e0650e03321f5ebb002a7225f4c4689a73291a93f682ceaa9afe066a9a05f",
+      "title": "Why Manzambi is such a fun addition to the Premier League",
+      "summary": "Johan Manzambi provided two assists in Aston Villa's 2-0 win at Chelsea, taking him to seven assists for the season, the most in the Premier League. The 21-year-old has also scored three goals in his debut top-flight campaign. ⚽",
+      "poll": {
+        "question": "How good can Johan Manzambi become?",
+        "options": [
+          "Villa legend",
+          "Top-four regular",
+          "World-class star",
+          "Still early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797948516.3183498,
+      "expires_at": 1798034916.3183498
     }
   ]
 }
