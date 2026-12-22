@@ -1795,6 +1795,24 @@
       "status": "non_news",
       "recorded_at": 1797898073.8446996,
       "expires_at": 1797984473.8446996
+    },
+    {
+      "key": "7be1718b37ec5bd8dccd8a7c29cc4dbf74f4927d3b6fc4657d80e2c2757a71ef",
+      "title": "Alysson outshines Estevao as Villa's Brazilian forward impresses again",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797898383.9183285,
+      "expires_at": 1797984783.9183285
+    },
+    {
+      "key": "019ae60098f04ea41103e5b74872d2a4d6983a780eae6ba11f8434b12ff00e04",
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797898386.1005702,
+      "expires_at": 1797984786.1005702
     }
   ]
 }
