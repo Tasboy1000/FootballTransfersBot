@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "b92ac9cc785542c998f90bd738919efcb5769789e8e19529e02450ab02f1fede",
-      "title": "Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench",
-      "summary": "Jose Mourinho has suggested Vinicius Junior will remain at Real Madrid beyond the January window, saying he expects to have the winger available for the Champions League knockout rounds. Mourinho admitted leaving Vinicius on the bench for the 3-0 win at Deportivo was an extremely difficult decision and praised his teamwork. Vinicius has scored three goals in 14 La Liga appearances this season. ⚽",
-      "poll": {
-        "question": "Should Real Madrid keep Vinicius Junior in January?",
-        "options": [
-          "Yes, keep him",
-          "No, sell him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797858360.4106703,
-      "expires_at": 1797944760.4106703
-    },
-    {
       "key": "73c3ff60af138b17659f5bdb8f6a816bfe90269c0527635e91bb58fbb254e0be",
       "title": "Supercoppa Italiana: Why Inter vs Lazio is at San Siro, extra time and penalty rules",
       "summary": "",
@@ -1812,6 +1797,15 @@
       "status": "posted",
       "recorded_at": 1797943864.7537804,
       "expires_at": 1798030264.7537804
+    },
+    {
+      "key": "95f3d487ca46cbb22c8be5300a69b1abe6a0fd48b3b30eb6932396252fa4b924",
+      "title": "Dzeko taunts Locatelli over Italy’s World Cup heartbreak against Bosnia",
+      "summary": "Edin Dzeko has responded to Manuel Locatelli's claim that Italy would beat Bosnia and Herzegovina in all ten rematches, writing that one game was enough. Bosnia beat Italy on penalties in the World Cup play-off final in March, and the sides have been drawn together in Euro 2028 qualifying. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797944792.4233088,
+      "expires_at": 1798031192.4233088
     }
   ]
 }
