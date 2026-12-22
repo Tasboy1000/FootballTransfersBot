@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "158e71eb43dbaaea0632faf50cafab02d28b119e0b77846943b4d342667dde71",
-      "title": "Juventus learn asking price for in-form Woltemade but considering options",
-      "summary": "Juventus are reportedly keen to keep Nick Woltemade beyond his season-long loan from Newcastle, but a permanent deal could cost upwards of €50m. The loan contains no purchase option, and Juventus may instead seek to extend the loan or include a player in any deal. Woltemade has scored eight goals in 21 appearances this season. ⚽",
-      "poll": {
-        "question": "How should Juventus handle Nick Woltemade's future?",
-        "options": [
-          "Sign him permanently",
-          "Extend the loan",
-          "Let him return to Newcastle"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797854008.5859258,
-      "expires_at": 1797940408.5859258
-    },
-    {
       "key": "76b0add0846450d7be1a081cd371504d4cd3efd14ba7fad50a74bebe7d33048b",
       "title": "Mauricio Pochettino sounds like a man who knows what he needs at Manchester United in January",
       "summary": "Mauricio Pochettino has acknowledged that Manchester United are conceding too many goals and indicated that strengthening the defence is a priority for the January transfer window. United have kept no clean sheets in the Premier League this season and have conceded 35 goals in 16 league games, leaving them bottom at Christmas. Pochettino said the team must improve defensively after the 3-2 defeat at Arsenal. ⚽",
@@ -1843,6 +1827,15 @@
       "status": "posted",
       "recorded_at": 1797940124.4066405,
       "expires_at": 1798026524.4066405
+    },
+    {
+      "key": "173e3e3a2839f871cbe964aecd4b4f4a3cd1e3887cb516a5b03a9703b12b3f8b",
+      "title": "Legia Warsaw fans get suspended jail over Villa clashes",
+      "summary": "Eight Legia Warsaw fans have been given suspended prison sentences for violent disorder before Aston Villa's Europa Conference League match in November 2023. Four police officers were injured in clashes outside Villa Park, and all eight men received football banning orders.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797940433.282062,
+      "expires_at": 1798026833.282062
     }
   ]
 }
