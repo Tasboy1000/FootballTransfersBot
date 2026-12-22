@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "583fa25593e49b8a430996d055e0674bb79d58a79de5f92b62617354115274cf",
-      "title": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
-      "summary": "Napoli president Aurelio De Laurentiis criticised Noa Lang and Rafa Marin after the 2-2 draw at Atalanta, saying their errors were not worthy of the shirt, while confirming Massimiliano Allegri stays. Milan are reportedly ready to move for a defender to replace Mario Gila, who has undergone surgery on his knee injury. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797842492.9982212,
-      "expires_at": 1797928892.9982212
-    },
-    {
       "key": "89cb636f01354c2a499dc7eb104475649700eecc2093b52ab537bea8bd2bcb89",
       "title": "Ref Watch LIVE! Send in your questions for Dermot",
       "summary": "",
@@ -1837,6 +1828,22 @@
       "status": "posted",
       "recorded_at": 1797928613.2717376,
       "expires_at": 1798015013.2717376
+    },
+    {
+      "key": "9ca096db4df29fc440d44beb729bb7020700c0732d80ef01f950ca25d09baa17",
+      "title": "Top for Christmas but will 2027 deliver for Boro?",
+      "summary": "Middlesbrough are top of the Championship at Christmas with 45 points from 22 games after Tommy Conway's winner against Portsmouth. Manager Kim Hellberg's side lead Wolves, West Brom and Stoke by three points as they chase a return to the Premier League. Striker Will Lankshear has scored 16 league goals, and former Boro midfielder Neil Maddison says adding attacking cover in January should be the priority. ⚽",
+      "poll": {
+        "question": "Will Middlesbrough win promotion to the Premier League this season?",
+        "options": [
+          "Yes, automatic promotion",
+          "Yes, via the play-offs",
+          "No, they will miss out"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797928922.5418317,
+      "expires_at": 1798015322.5418317
     }
   ]
 }
