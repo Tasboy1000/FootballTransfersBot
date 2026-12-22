@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c8afe01e693def943ab385886f4b640d0f3dd630ad9060392626db7d9abe73c6",
-      "title": "WSL latest: Buurman signs new deal at Chelsea",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797860836.6646647,
-      "expires_at": 1797947236.6646647
-    },
-    {
       "key": "b836b73d04c1a174649daba70a5313c89bb597a702d18b4bb4a8461d3788d3e8",
       "title": "Commission decides Lazio and Monza unable to spend in January transfer window",
       "summary": "An independent FIGC commission has ruled that Lazio and Monza cannot spend in the January transfer window until they raise further funds. Lazio are reportedly required to raise around €5m, a figure the club disputes, while Monza need roughly €15m and may have to sell a first-team player. Lazio were already under spending restrictions in the summer, limiting Gennaro Gattuso to loans, free transfers and low-cost deals. ⚽",
@@ -1806,6 +1797,15 @@
       "status": "duplicate",
       "recorded_at": 1797946340.8406472,
       "expires_at": 1798032740.8406472
+    },
+    {
+      "key": "186b05f8aad2d9d91664fb53f8fcc0219be895b18616b4622d7079dab32136b9",
+      "title": "Patrice Evra reveals £62m striker is desperate to join Man United – but they don’t want him",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797947268.3640218,
+      "expires_at": 1798033668.3640218
     }
   ]
 }
