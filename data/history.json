@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "39ff14170250441f4e4185e301eea0d8bac2ebfd740c2f8d2f1faf272be4da1b",
-      "title": "From Spain: Struggling Man United winger draws interest from La Liga & Serie A",
-      "summary": "Atlético Madrid are reportedly monitoring Manchester United winger Amad Diallo ahead of the January window, according to Mundo Deportivo. AC Milan have also been linked with the 24-year-old, who is under contract at Old Trafford until 2030. No bid or formal talks have been reported. ⚽",
-      "poll": {
-        "question": "Should Manchester United sell Amad Diallo in January?",
-        "options": [
-          "Yes, if the price is right",
-          "No, keep him",
-          "Only on loan"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797849032.9748313,
-      "expires_at": 1797935432.9748313
-    },
-    {
       "key": "f2755bc811c0a6ad871106ab8ac3c782c2ec114ab0daaf4540f1ad7216f3e1c1",
       "title": "Newspaper names Milan’s three top targets to replace Gila",
       "summary": "Milan are drawing up a shortlist of defenders to replace the injured Mario Gila, with Gazzetta dello Sport naming Alessandro Marcandalli, Tiago Gabriel and Ismaelo Ganiou as their top targets. Ganiou is reportedly valued at around €30m, while Sporting CP's Gonçalo Inácio is seen as a long-term target but unlikely to be sold in January. Gila is expected to be out for over ten months after his knee injury against Como. ⚽",
@@ -1916,6 +1900,24 @@
       "status": "posted",
       "recorded_at": 1797934824.8724499,
       "expires_at": 1798021224.8724499
+    },
+    {
+      "key": "eae98057b87efcb3bf25c8f9aa3737cedb072bcabd892dbc15d19b03af069d73",
+      "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797935440.9749873,
+      "expires_at": 1798021840.9749873
+    },
+    {
+      "key": "f6c1329d35ef0fe750a6075164ea5ab925f9f4d173a99e6a107ea26253a74231",
+      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797935442.9270003,
+      "expires_at": 1798021842.9270003
     }
   ]
 }
