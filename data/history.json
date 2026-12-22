@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "8c45e9565770fd2e45d5763c5a89111298a3dcfa329b1259e9b1d4a3c846d467",
-      "title": "Glazers ‘consider brutal Mauricio Pochettino sack plan’ as Man Utd crisis worsens",
-      "summary": "Manchester United are reportedly considering sacking Mauricio Pochettino to try to avoid relegation, with INEOS advisers said to be recommending his dismissal. The Glazers are said to be scrutinising the decision, and former Newcastle manager Eddie Howe is mentioned as a possible replacement. Pochettino has won one of his first six league games since succeeding Michael Carrick, leaving United bottom of the Premier League at Christmas. ⚽",
-      "poll": {
-        "question": "Should Man United sack Mauricio Pochettino now?",
-        "options": [
-          "Yes, appoint Eddie Howe",
-          "Yes, but a different manager",
-          "No, give him time"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797843116.4024231,
-      "expires_at": 1797929516.4024231
-    },
-    {
       "key": "2b22434082378a15fc9eff60e729f804a1d5208be956dfc3d1f504e60899bd21",
       "title": "Just in: Arsenal and Man City face intense battle for attacking full-back worth €50m",
       "summary": "Arsenal and Manchester City are reportedly monitoring Feyenoord right-back Givairo Read, with Liverpool and Bayern Munich also interested. Feyenoord rejected offers from Nottingham Forest and Roma last summer and are said to value the 20-year-old at around €50m. No new bid has been reported and Read is under contract until June 2029. ⚽",
@@ -1835,6 +1819,24 @@
       "status": "posted",
       "recorded_at": 1797929234.2405505,
       "expires_at": 1798015634.2405505
+    },
+    {
+      "key": "3a8cb2f6668543a5ee80fdff8f4830727e35cd97fc8e7307d24d415f90c8a65f",
+      "title": "Man Utd's stunning starting XI after January window with £229m transfers approved",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797929542.8131983,
+      "expires_at": 1798015942.8131983
+    },
+    {
+      "key": "da6ad23163ae6329c6b336c6605b1a16409153d1b2bbc6882b9419aa93135e84",
+      "title": "Transfer news LIVE: Man Utd to recall loan star, Watkins rejects return, Liverpool and Arsenal latest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797929544.3474457,
+      "expires_at": 1798015944.3474457
     }
   ]
 }
