@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f8bd674d9aaf95575515a431581924de3a658afa6f78dd3bdd8c27009caad73b",
-      "title": "England assistant Barry on Ipswich job shortlist",
-      "summary": "Ipswich Town have shortlisted England assistant manager Anthony Barry, Carlos Corberan and Vitor Pereira as they search for a successor to Gary O'Neil, the BBC understands. Nuno Espirito Santo, dismissed by West Ham last month, is not being pursued. Ipswich are 19th in the Premier League after Sunday's 4-0 defeat at Brighton and have not won in the league since 10 October. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797857117.6528049,
-      "expires_at": 1797943517.6528049
-    },
-    {
       "key": "52b7ea5919879811a99673a8ba27227c5a4393f38dfe2097f188eb092fb94433",
       "title": "15 former Italy internationals and Serie A stars involved in Tevez testimonial",
       "summary": "Carlos Tevez was given a farewell testimonial at Boca Juniors' La Bombonera on Sunday, with Lionel Messi scoring a hat-trick and Tevez netting four goals as his friends' team beat a Boca legends side 7-5. Former Italy internationals Gianluigi Buffon, Giorgio Chiellini and Leonardo Bonucci featured, along with Gabriel Batistuta, Roberto Mancini and ex-Juventus teammates Arturo Vidal and Patrice Evra. ⚽",
@@ -1830,6 +1821,15 @@
       "status": "posted",
       "recorded_at": 1797943245.0983949,
       "expires_at": 1798029645.0983949
+    },
+    {
+      "key": "14b7c8a284dc0bd46da2fbc965ecbfa1a2a4563e68ceb7e43247b87895d2ae42",
+      "title": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797943552.6807475,
+      "expires_at": 1798029952.6807475
     }
   ]
 }
