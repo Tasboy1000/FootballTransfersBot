@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "16a9dd083b1d2d9eb1759fcbc75f70c39ce224905d0e97324b32800ba025f89f",
-      "title": "Not Bruno Fernandes: Man United star on Bayern’s radar ahead of January window",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797848407.994724,
-      "expires_at": 1797934807.994724
-    },
-    {
       "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
       "title": "Spurs latest: Trabzonspor agree £10m Richarlison fee",
       "summary": "Tottenham manager Roberto De Zerbi has backed Dominic Solanke to rediscover his goalscoring form despite the striker missing chances in the 2-1 defeat at Liverpool. De Zerbi said he speaks to Solanke almost every day and believes his overall performances have been strong. ⚽",
@@ -1916,6 +1907,24 @@
       "status": "posted",
       "recorded_at": 1797934514.2407854,
       "expires_at": 1798020914.2407854
+    },
+    {
+      "key": "6cb2010b5fa5670041718a92bebd45ead1d49fc1cdd7e21bad4fdb6f4efbdd0d",
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797934821.5914366,
+      "expires_at": 1798021221.5914366
+    },
+    {
+      "key": "43c87661b6610fda3933175acf2a5547907dac310e10fe17fb903c8aa4a2374f",
+      "title": "Imps lost £1.9m in League One title-winning season",
+      "summary": "Lincoln City recorded an operating loss of £1.9m in the season they won the League One title and sealed promotion to the Championship after a 65-year absence. The club generated record revenue of just over £11m, helped by ticket sales, commercial income and player sales including Jovon Makama's £1.2m move to Norwich. Lincoln's wage bill rose by £2.3m to a club record £9.8m, with more than £800,000 in bonuses paid after finishing on 103 points. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797934824.8724499,
+      "expires_at": 1798021224.8724499
     }
   ]
 }
