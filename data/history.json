@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "06e1c7e0e5efc0ae8f079a39a13a5dc9b95b835369a59ce525c855e5aa2f388f",
-      "title": "Man City learn 114-charge fate deadline as appeal wraps up with points deduction looming",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797885651.1715894,
-      "expires_at": 1797972051.1715894
-    },
-    {
       "key": "57250abc62eb6f7ebb71b36ef5c17c4d18b959849ea599e0ccdb3e0397820aee",
       "title": "Report Emerson Palmieri agent met with Juventus for January 2027 bargain",
       "summary": "Juventus are reportedly considering a January move for Olympique Marseille left-back Emerson Palmieri, with his agent said to have met the club in Turin last week. The 32-year-old could be available for a minimal fee as his contract expires in June 2027, though he is recovering from knee surgery and expected back in early January. Juventus are seeking defensive cover after Juan Cabal's serious injury. ⚽",
@@ -2049,6 +2040,15 @@
       "status": "duplicate",
       "recorded_at": 1797971548.3325865,
       "expires_at": 1798057948.3325865
+    },
+    {
+      "key": "06e1c7e0e5efc0ae8f079a39a13a5dc9b95b835369a59ce525c855e5aa2f388f",
+      "title": "Man City learn 114-charge fate deadline as appeal wraps up with points deduction looming",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797972163.2114544,
+      "expires_at": 1798058563.2114544
     }
   ]
 }
