@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "e99d5841cfac17b85daf1fb12d32d19f95be4d0d084b37f068ab3e78a948fe20",
-      "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797866429.2388194,
-      "expires_at": 1797952829.2388194
-    },
-    {
-      "key": "3314f46ab6b99b129f6c95d6674a43e0714df7716a00afb65e4b2d42be5d6aa2",
-      "title": "Martinez named as Pochettino successor at USA",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797866431.0045512,
-      "expires_at": 1797952831.0045512
-    },
-    {
       "key": "5bf0dcaf7c2ceb4db59662ad5fd6fcf658a19c29e465e5eff8afe852f178828b",
       "title": "Lazio assure they will avoid transfer restrictions in January 2027 window",
       "summary": "Lazio have released a statement insisting the January transfer window will be \"free of specific restrictions\" after reports the club and Monza had failed to meet financial criteria. Lazio said they had not received any official communication on the matter and that president Claudio Lotito is expected to cover a reported €5m shortfall. Monza reportedly face a larger gap of around €15m. ⚽",
@@ -1824,6 +1806,15 @@
       "status": "posted",
       "recorded_at": 1797952584.019631,
       "expires_at": 1798038984.019631
+    },
+    {
+      "key": "84f69656d153e05adcbd49f3c28cebf10e05b3bc76637887a00ca2c8c579f955",
+      "title": "Top flight side dealt new stadium blow as traffic bosses want veto on plans",
+      "summary": "Dundee's plans for a new 12,500-capacity stadium near Camperdown Park have hit a setback after Transport Scotland opposed the application over traffic concerns. Managing director John Nelms said the club remains committed to the £100m-plus project and has written to Transport Scotland to clarify what it called misleading elements of the response. Dundee have played at Dens Park since 1899 and sit ninth in the Scottish Premiership at Christmas. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797952896.1415868,
+      "expires_at": 1798039296.1415868
     }
   ]
 }
