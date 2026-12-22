@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "0ab683914ee0f89bbfcfdd1de29e67b6980c28fe6bcb55d32d4c7fc4d3b9d82c",
-      "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797876312.038979,
-      "expires_at": 1797962712.038979
-    },
-    {
-      "key": "84c9e8bfe543447819cc68a0bec6a15b781d8f28a30562ec2500c89a28c43d46",
-      "title": "Craig Bellamy desperately trying to convince England U21 star to switch allegiance to Wales",
-      "summary": "Wales manager Craig Bellamy says he will keep trying to persuade England U21 international Mikey Moore to switch international allegiance. Moore, 19, is eligible for Wales through a grandparent and has not yet played for England's senior side. The Tottenham forward, on loan at Koln, has four goal contributions in his last five games. ⚽",
-      "poll": {
-        "question": "Should Mikey Moore commit to Wales or wait for England?",
-        "options": [
-          "Wales",
-          "England"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797876316.5173945,
-      "expires_at": 1797962716.5173945
-    },
-    {
       "key": "36a9478f7ff15eb338b487b77ccd58aecea0135a60c4567a6d12fd95d6cdfd78",
       "title": "Gattuso: ‘Lazio must enjoy Supercoppa, I did some good things as a coach’",
       "summary": "Gennaro Gattuso has urged Lazio to enjoy the moment ahead of Tuesday's Supercoppa Italiana final against Inter at San Siro. Lazio lead Serie A by five points and are the only unbeaten side in the league, while Gattuso confirmed Danilho Doekhi is a doubt with a calf issue. ⚽",
@@ -1962,6 +1938,30 @@
       "status": "posted",
       "recorded_at": 1797962206.124431,
       "expires_at": 1798048606.124431
+    },
+    {
+      "key": "237bbcc40cafac1a7f1859515ac54dd9dfe65bafaf20544bfee671ae68bd33ee",
+      "title": "Why is Crystal Palace v Arsenal at unusual time",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797962821.8247235,
+      "expires_at": 1798049221.8247235
+    },
+    {
+      "key": "84c9e8bfe543447819cc68a0bec6a15b781d8f28a30562ec2500c89a28c43d46",
+      "title": "Craig Bellamy desperately trying to convince England U21 star to switch allegiance to Wales",
+      "summary": "Wales manager Craig Bellamy says he will keep trying to persuade England U21 international Mikey Moore to switch international allegiance to Wales. Moore, 19, is eligible through a grandparent and has played 40 games across England's youth levels but not for the senior team. The Tottenham forward is on loan at Koln and has four goal contributions in his last five Bundesliga games. ⚽",
+      "poll": {
+        "question": "Should Mikey Moore commit to Wales or wait for England?",
+        "options": [
+          "Commit to Wales",
+          "Wait for England"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797962826.0929227,
+      "expires_at": 1798049226.0929227
     }
   ]
 }
