@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5bc8f43a4ac6d3bda885031a5e7b6fb853844c5cd15dd5fa1c713b3fc8038fee",
-      "title": "Bottom at Christmas with transfer issues - history says Man Utd need a miracle to stay up",
-      "summary": "Manchester United are bottom of the Premier League at Christmas and face an uphill battle to avoid relegation, with only four of the previous 34 teams bottom on 25 December having survived. Mauricio Pochettino's side have conceded 35 goals in 16 league games and are expected to target defensive and forward reinforcements in January, though they may need to sell to balance the books. United last went down in 1974 and were relegated in both previous seasons they were bottom at Christmas, in 1930 and 1936. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797863954.528451,
-      "expires_at": 1797950354.528451
-    },
-    {
       "key": "c8b6476870fe5ebe3d0c170943fcaefb644e2f39c3fbe3192baf73662a8112f7",
       "title": "Report Chiesa eager for Serie A after Liverpool nightmare, will keep Besiktas waiting",
       "summary": "",
@@ -1823,6 +1814,21 @@
       "status": "posted",
       "recorded_at": 1797950065.444617,
       "expires_at": 1798036465.444617
+    },
+    {
+      "key": "ec87194380d576b6aa2ac155c3807e19d5d73aa1097c248c5f5afa88aab1e182",
+      "title": "Ally McCoist points out key reason Rio Ngumoha would be crazy to swap Liverpool for Bayern Munich",
+      "summary": "Bayern Munich are reportedly plotting a move for Liverpool winger Rio Ngumoha, believing the 18-year-old could be open to leaving due to limited playing time. Liverpool want to secure his future with a new contract, with his current deal running to 2028. Ally McCoist said it would be \"crazy\" for Ngumoha to swap Liverpool for Bayern, noting he has the third-most minutes of any 18-year-old in Europe's top five leagues. ⚽",
+      "poll": {
+        "question": "Should Rio Ngumoha stay at Liverpool or join Bayern Munich?",
+        "options": [
+          "Stay at Liverpool",
+          "Join Bayern Munich"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797950376.7142854,
+      "expires_at": 1798036776.7142854
     }
   ]
 }
