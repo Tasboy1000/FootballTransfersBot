@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "994120db6582d895bae6d5f42cc9364ea3cfccc0914de56c7df73eaecf89933a",
-      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797885028.988311,
-      "expires_at": 1797971428.988311
-    },
-    {
-      "key": "cc02eb2e7c36bd4f6ebd6b1367ce67b5e8ada694ca36506201fa9775d35588f5",
-      "title": "BBC Women's Football Weekly",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797885028.9968016,
-      "expires_at": 1797971428.9968016
-    },
-    {
       "key": "cc33ec2f675509424b494d024d92bbd7a69ad4276303933dee577c12c899e064",
       "title": "Arsenal eye €35m Swiss sensation as Arteta considers fresh midfield addition",
       "summary": "Arsenal are reportedly monitoring Augsburg midfielder Fabian Rieder ahead of the January transfer window. The 24-year-old Switzerland international has impressed in the Bundesliga, and Augsburg could demand around €35m. No bid has been reported. ⚽",
@@ -2067,6 +2049,15 @@
       "status": "duplicate",
       "recorded_at": 1797971239.3649669,
       "expires_at": 1798057639.3649669
+    },
+    {
+      "key": "994120db6582d895bae6d5f42cc9364ea3cfccc0914de56c7df73eaecf89933a",
+      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797971548.3325865,
+      "expires_at": 1798057948.3325865
     }
   ]
 }
