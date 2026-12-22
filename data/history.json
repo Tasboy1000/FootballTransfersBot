@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5d47091bbf40f55dbf6b392f9aca765d4af2a17dca26538b4c4a2774fae1332f",
-      "title": "“Such a top player” – Arteta reserved special praise for Arsenal star after Man United win",
-      "summary": "Mikel Arteta praised Kai Havertz after the forward scored the decisive goal in Arsenal's 3-2 win over Manchester United. Arteta said Havertz's intelligence and work off the ball made him \"such a top player\". The result leaves Arsenal six points clear of Manchester City at Christmas. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797842181.1995783,
-      "expires_at": 1797928581.1995783
-    },
-    {
       "key": "583fa25593e49b8a430996d055e0674bb79d58a79de5f92b62617354115274cf",
       "title": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
       "summary": "Napoli president Aurelio De Laurentiis criticised Noa Lang and Rafa Marin after the 2-2 draw at Atalanta, saying their errors were not worthy of the shirt, while confirming Massimiliano Allegri stays. Milan are reportedly ready to move for a defender to replace Mario Gila, who has undergone surgery on his knee injury. ⚽",
@@ -1829,6 +1820,23 @@
       "status": "non_news",
       "recorded_at": 1797928301.08614,
       "expires_at": 1798014701.08614
+    },
+    {
+      "key": "dec1fbe3a1e25f4f6729eb39204584626ff29115a210ae1889519b6ea22e5fc7",
+      "title": "Neymar extends contract with Santos",
+      "summary": "Neymar has signed a one-year contract extension with Santos, keeping him at his boyhood club until December 2027. The 34-year-old rejoined Santos in January 2025 after leaving Al-Hilal and has scored 162 goals in 291 matches across two spells. Santos finished seventh in the Brazilian top flight, securing a place in the Copa Libertadores qualifying stage. ⚽",
+      "poll": {
+        "question": "How far can Neymar take Santos in the Copa Libertadores?",
+        "options": [
+          "Win the title",
+          "Reach the final",
+          "Quarter-finals or better",
+          "Group stage exit"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797928613.2717376,
+      "expires_at": 1798015013.2717376
     }
   ]
 }
