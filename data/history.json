@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "4c01ebc84b41c37913f1a715b29d9d8f6ee6b8bd2c5c0df851e8d10917270665",
-      "title": "Gary Neville and Jamie Carragher disagree on four stars in Premier League team of the season",
-      "summary": "Gary Neville and Jamie Carragher have named their Premier League teams of the season so far, agreeing on seven selections. Both included Declan Rice, Erling Haaland, Dominic Calvert-Lewin, Pascal Gross, Elliot Anderson, Tarik Muharemovic and Keane Lewis-Potter. Neville picked no Manchester United players, while Carragher's XI featured Harvey Barnes and Hull goalkeeper Konstantinos Tzolakis. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797893104.0091615,
-      "expires_at": 1797979504.0091615
-    },
-    {
       "key": "6e78aba7cd63d0ede3b85086f7aa4e68ae4af7bda6a42835f4604b4e6ff770f9",
       "title": "Chelsea's weakness ruthlessly exposed as Aston Villa survive red card drama thanks to Alysson",
       "summary": "",
@@ -2096,6 +2087,15 @@
       "status": "duplicate",
       "recorded_at": 1797979265.2223754,
       "expires_at": 1798065665.2223754
+    },
+    {
+      "key": "0bfc64585dde05331ac6f3ea775b10bf20f5c468d8b61b13aaae6f0f8487d9ce",
+      "title": "Cole Palmer’s mansion raided by thieves during Chelsea match while girlfriend was in house",
+      "summary": "Cole Palmer's Surrey home was burgled during Chelsea's 2-0 defeat to Aston Villa on Monday night while his girlfriend was inside. She was unhurt and valuables were taken; police have launched an investigation. Palmer, who began the match as a substitute, is reported to be increasing security at the property. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797979575.7755876,
+      "expires_at": 1798065975.7755876
     }
   ]
 }
