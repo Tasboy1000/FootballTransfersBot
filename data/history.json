@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "68d3c28290751726958e4bf03cf24c796e8974906d4967f4f8b3ca0865ed299c",
-      "title": "Heroes and Villains: Gary O’Neil lucky Ipswich spell didn’t end in more humiliating fashion",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797845926.7899432,
-      "expires_at": 1797932326.7899432
-    },
-    {
       "key": "eac559479c3b730487c1a830409d2da40d25cee803d2dbb14271e233168ae564",
       "title": "David Moyes brutally calls out Everton star and admits he wants to sign replacement",
       "summary": "David Moyes criticised Thierno Barry after Everton's 2-1 defeat at Nottingham Forest, saying he wanted the striker to stay on his feet and \"act like a 6ft 4in centre-forward\". Moyes admitted he would like to sign another forward in January and said he is concerned by Everton's six-game winless run in the Premier League. ⚽",
@@ -1874,6 +1865,24 @@
       "status": "posted",
       "recorded_at": 1797932027.2595577,
       "expires_at": 1798018427.2595577
+    },
+    {
+      "key": "c8e62f944fecd2707b86a2c340ff25af0603d9792f85c4626c0c82a95d9e7b10",
+      "title": "Approach made: Man United step up chase of 25-goal attacker to solve goal scoring issues",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797932335.5846982,
+      "expires_at": 1798018735.5846982
+    },
+    {
+      "key": "a4d26cbf458d64489f85d2063b39b74198be13c4657f615bc7f7c37b654098c3",
+      "title": "Distraught Jason Cundy arrives late and immediately dishes out furious Chelsea rant",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797932337.374411,
+      "expires_at": 1798018737.374411
     }
   ]
 }
