@@ -1770,6 +1770,22 @@
       "status": "non_news",
       "recorded_at": 1797923040.9949477,
       "expires_at": 1798009440.9949477
+    },
+    {
+      "key": "3fadd708c113bf5a2e4daf9158c7c1781e0819e2865942778e674ddf8eb148b0",
+      "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
+      "summary": "Roma are continuing talks over a January move for Chelsea winger Jamie Gittens, reportedly hoping to sign him on loan with an option to buy. Chelsea have not given the go-ahead and no agreement or fee has been reported. Gittens joined Chelsea from Borussia Dortmund in 2025 on a contract through 2032. ⚽",
+      "poll": {
+        "question": "Should Chelsea send Jamie Gittens out on loan in January?",
+        "options": [
+          "Yes, loan with option to buy",
+          "Yes, loan without option",
+          "No, keep him at Chelsea"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797923968.1146233,
+      "expires_at": 1798010368.1146233
     }
   ]
 }
