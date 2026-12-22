@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "daa5512b4f0b47b02b61dca10de748d18d73d3b97b5ab86a0dac588002018b80",
-      "title": "How Allegri responded to De Laurentiis’ phone call live on TV",
-      "summary": "Massimiliano Allegri said he had \"no doubts\" Napoli president Aurelio De Laurentiis would back him after De Laurentiis called DAZN live on air to confirm the coach would stay. De Laurentiis had earlier criticised Noa Lang and Rafa Marin following the 2-2 draw at Atalanta. Napoli sit 10th in Serie A with 21 points from 16 games. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797844050.0834863,
-      "expires_at": 1797930450.0834863
-    },
-    {
       "key": "c0ecf1cadf7952919f271788cc5238ec8b553624a439dd67e77030104b0d9fa6",
       "title": "Pocognoli on love for 'a good project' and not being 'rigid' with tactics",
       "summary": "Scotland head coach Sebastien Pocognoli has discussed his background and his approach ahead of the Euro 2028 qualifying campaign, which begins in March with away games against Malta and Latvia. Pocognoli, who won the Belgian title with Union Saint-Gilloise, said he is open to adapting his tactics and that Scotland must improve their pace and finishing. He acknowledged the doubts after a mixed start of two wins, one draw and three defeats in six games. ⚽",
@@ -1829,6 +1820,15 @@
       "status": "posted",
       "recorded_at": 1797929855.9598007,
       "expires_at": 1798016255.9598007
+    },
+    {
+      "key": "ce874b6dca11ff542ad144b7df9ae52c2840de300627676790c11f7aaf314064",
+      "title": "Full-back with past Pochettino connection emerges as top defensive target for Man United",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797930473.2471435,
+      "expires_at": 1798016873.2471435
     }
   ]
 }
