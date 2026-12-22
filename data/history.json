@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a02c2d4deec731ab052ac349a50219183cc617a56bb5191f4d118664ef10b9bc",
-      "title": "History shows what Man United should do to save their season - it's not what you might expect",
-      "summary": "Manchester United are looking to become only the fifth Premier League side to survive after being bottom on Christmas Day, following West Brom, Sunderland, Leicester and Wolves. Analysis of those escapes suggests January additions were rarely prolific scorers, with Sunderland, Leicester and Wolves all strengthening defensively. United, who have conceded 35 goals in 16 league games, are expected to prioritise defensive reinforcements in January. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797867970.8352463,
-      "expires_at": 1797954370.8352463
-    },
-    {
       "key": "4d35579d246c47b0133e687c5b365320dbc33214ae5dab7c62d766d49a80b041",
       "title": "Tresoldi targeted by Bayern Munich, as Germany try to shield 22-year-old from Italy temptation",
       "summary": "Bayern Munich are reportedly leading the race to sign Club Brugge striker Nicolò Tresoldi, with Arsenal, Chelsea, Manchester City and Tottenham also interested. The 22-year-old, who has represented Germany at youth level but is also eligible for Italy, has scored 18 goals in 24 games this season. Any deal would reportedly cost around €40-50m. ⚽",
@@ -1860,6 +1851,24 @@
       "status": "non_news",
       "recorded_at": 1797953852.0340312,
       "expires_at": 1798040252.0340312
+    },
+    {
+      "key": "1334a8a8a8b6d04086163ff4092321c0dcd0abaf0a1689f4656fa66f72319127",
+      "title": "Rangers hit with immediate ticket sanctions after pyro use",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797954467.7504401,
+      "expires_at": 1798040867.7504401
+    },
+    {
+      "key": "c7bfa0aa62ed815f702cf7c10729bec7633fe169d741a767f041762a5ee6211e",
+      "title": "Man Utd make double January transfer window decision with striker poised to leave",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797954469.5570955,
+      "expires_at": 1798040869.5570955
     }
   ]
 }
