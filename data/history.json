@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8ae8f9657e5860a9e1839d098eafe24a20597a382d5571836e7c1653e2bea5fe",
-      "title": "What Enzo Maresca said after Hull win will concern and delight Man City fans",
-      "summary": "Manchester City manager Enzo Maresca says he is happy with his side's position after their 2-1 win over Hull left them second in the Premier League at Christmas, six points behind Arsenal. Maresca backed goalkeeper Gianluigi Donnarumma despite a costly error and praised Rayan Cherki's return to the starting XI. City are also into the Carabao Cup semi-finals. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797869509.2082558,
-      "expires_at": 1797955909.2082558
-    },
-    {
       "key": "1d632c1e4e21ff0a55fb14389611c6b3aace9418b4dee7cff41ff214a0a03cc9",
       "title": "Monza’s ideal Gustavo Varela scenario can put Inter in strong position",
       "summary": "Monza face a January transfer embargo and may look to sell in-form striker Gustavo Varela now while keeping him on loan for the rest of the season. The 21-year-old has scored 15 goals in 16 competitive games since joining from Benfica and is valued at around €30m. Inter are reportedly open to that arrangement, with Napoli, Juventus and Premier League clubs keen to sign him immediately. ⚽",
@@ -1890,6 +1881,24 @@
       "status": "posted",
       "recorded_at": 1797955706.206177,
       "expires_at": 1798042106.206177
+    },
+    {
+      "key": "e916a9328be3a270c1e9617ad65ae01647495a7b34e1b3c32e24ee2bc3629a29",
+      "title": "Southampton hit with fresh Spygate punishment for 'inflaming' Middlesbrough tension",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797956012.8202763,
+      "expires_at": 1798042412.8202763
+    },
+    {
+      "key": "778a9f056e54442386510eb0b4c9801c9f00a7bae87785427276b56e08ba2d1c",
+      "title": "“Arsenal are watching him”: Romano delivers update on one of Europe’s most exciting young forwards",
+      "summary": "Fabrizio Romano says Arsenal are monitoring Bournemouth forward Eli Junior Kroupi, with PSG and Barcelona also interested. Romano expects the 20-year-old to leave Bournemouth next summer rather than in January, with the club valuing him at around £100m. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797956015.8352273,
+      "expires_at": 1798042415.8352273
     }
   ]
 }
