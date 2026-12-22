@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0d2d5a4b63bee88be0bab0f6929ab0dd8e1f012b990b1c41bc640d9bcad4200b",
-      "title": "EFL club hit with transfer embargo days before January window opens",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797881617.5418346,
-      "expires_at": 1797968017.5418346
-    },
-    {
       "key": "2a1cbc818f041f7025c9f4c848a858aafa5e3e2bb4b015602527c9a276fdab17",
       "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop | Michael Butler",
       "summary": "",
@@ -1985,6 +1976,15 @@
       "status": "posted",
       "recorded_at": 1797967835.7403078,
       "expires_at": 1798054235.7403078
+    },
+    {
+      "key": "586cf715e753369abc3af2e26c984de24f94fcd2dff2ab9500a22d197dcf03d0",
+      "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
+      "summary": "Arsenal are reportedly monitoring Benfica winger Gianluca Prestianni, with Aston Villa and Newcastle United also interested. The 20-year-old Argentine has 15 goals and eight assists in 27 appearances this season and has a €100m release clause. No formal offer has been reported. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797968143.5602973,
+      "expires_at": 1798054543.5602973
     }
   ]
 }
