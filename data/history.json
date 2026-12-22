@@ -1819,6 +1819,21 @@
       "status": "non_news",
       "recorded_at": 1797939500.6051855,
       "expires_at": 1798025900.6051855
+    },
+    {
+      "key": "ad8863d1114e98033405ebee60252d1e87e26b856b7608e651ed6b5bec1c38d2",
+      "title": "The tactical tweak that could save Man Utd from relegation",
+      "summary": "Mauricio Pochettino's half-time switch to a back three, with Patrick Dorgu replacing Mason Mount, helped Manchester United dominate the second half of their 3-2 defeat at Arsenal. United restricted Arsenal to two shots after the break and created nine of their own, with Bruno Fernandes pushed into a more advanced role. Pochettino's side remain bottom of the Premier League at Christmas. ⚽",
+      "poll": {
+        "question": "Should Pochettino stick with a back three for Man United's next game?",
+        "options": [
+          "Yes, keep the 3-4-3",
+          "No, return to a back four"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797939813.7259715,
+      "expires_at": 1798026213.7259715
     }
   ]
 }
