@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "8c69cfcf156f8656ef88f4b7ffa0c32aca8a282ae212635b5114a4e5f3c9d0a2",
-      "title": "Aston Villa handed red card reprieve after losing star that left Unai Emery raging",
-      "summary": "Aston Villa beat Chelsea 2-0 with Alysson scoring twice, but the match was dominated by red card drama. Joao Gomes was sent off for a second yellow after a challenge on Moises Caicedo, a decision that left Unai Emery furious and was upheld by VAR. Alysson's straight red for a foul on Pep Chavarria was later downgraded to a yellow after a pitchside review. ⚽",
-      "poll": {
-        "question": "Was Joao Gomes' second yellow card the right decision?",
-        "options": [
-          "Yes, correct call",
-          "No, never a yellow"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797890625.545561,
-      "expires_at": 1797977025.545561
-    },
-    {
       "key": "86cf4d56b620ce4fc04ecde7acfb744ea20f1da5e5153c7b95a0e0dc1ed78b88",
       "title": "Chelsea and Liverpool target €50m Real Madrid ace ahead of summer window",
       "summary": "Real Madrid have reportedly set a €50m asking price for defender Álvaro Carreras, with Chelsea, Liverpool, Juventus and Roma monitoring him. Chelsea saw a summer approach of around €30m rejected, and Madrid are said to want to keep the 23-year-old beyond January. ⚽",
@@ -2087,6 +2072,15 @@
       "status": "posted",
       "recorded_at": 1797976801.6618369,
       "expires_at": 1798063201.6618369
+    },
+    {
+      "key": "8c69cfcf156f8656ef88f4b7ffa0c32aca8a282ae212635b5114a4e5f3c9d0a2",
+      "title": "Why Joao Gomes sending off was not overturned as Villa later get VAR red card reprieve",
+      "summary": "Aston Villa's Joao Gomes will miss the Boxing Day clash with Leeds after his second yellow card against Chelsea was upheld by VAR, with the on-field decision not deemed a clear and obvious error. Villa later had Alysson's straight red card downgraded to a yellow following a VAR review. Unai Emery apologised to Gomes after the match, saying the dismissal was not fair. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797977111.4555123,
+      "expires_at": 1798063511.4555123
     }
   ]
 }
