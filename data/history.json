@@ -1863,6 +1863,15 @@
       "status": "non_news",
       "recorded_at": 1797955084.0834372,
       "expires_at": 1798041484.0834372
+    },
+    {
+      "key": "0fbcd7b2f5348a052a26aeaf80aab548a2b4fec0044cde3a4179505a38c6ac87",
+      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797955392.2704127,
+      "expires_at": 1798041792.2704127
     }
   ]
 }
