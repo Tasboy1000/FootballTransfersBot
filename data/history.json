@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "a780e4b07c18960b1d7ca5e625fa509a9895b9fd65ce8ae29ac16ceb991ceed2",
-      "title": "Arsenal willing to look past failed transfer that left Antonio Nusa devastated",
-      "summary": "Arsenal are reportedly prepared to move for RB Leipzig winger Antonio Nusa in January, despite his previous failed medical with Brentford. The 21-year-old Norway international is said to be Arsenal's top target for a left winger and is valued at around £84m. Nusa has scored 10 goals and provided 10 assists in 23 appearances this season. ⚽",
-      "poll": {
-        "question": "Should Arsenal pay £84m for Antonio Nusa?",
-        "options": [
-          "Yes, sign him",
-          "No, too expensive"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797875693.3064258,
-      "expires_at": 1797962093.3064258
-    },
-    {
       "key": "a71ed0a839f16c61a2c3b4e756d6800b39f54e217ed88d8e43f5a70df08eb7b0",
       "title": "El Aynaoui sale could help Roma finances but RB Leipzig seeking discount",
       "summary": "RB Leipzig are reportedly keen to make Neil El-Aynaoui's loan from Roma permanent but want to renegotiate the fee, with the summer option set at around €25m. Roma are said to be willing to accept a slight reduction to complete a January deal, which would help their financial fair play position. Roma CEO John Galantic has said a major January signing is very unlikely.",
@@ -1971,6 +1956,21 @@
       "status": "posted",
       "recorded_at": 1797961897.3739188,
       "expires_at": 1798048297.3739188
+    },
+    {
+      "key": "a780e4b07c18960b1d7ca5e625fa509a9895b9fd65ce8ae29ac16ceb991ceed2",
+      "title": "Arsenal willing to look past failed transfer that left Antonio Nusa devastated",
+      "summary": "Arsenal are reportedly prepared to sign RB Leipzig winger Antonio Nusa in January, with the 21-year-old identified as their top target for a left-sided attacker. Nusa previously failed a medical with Brentford in 2024 over knee and back concerns before joining Leipzig, where he has 10 goals and 10 assists in 23 appearances this season. He is valued at around £84m. ⚽",
+      "poll": {
+        "question": "Is Antonio Nusa worth £84m for Arsenal?",
+        "options": [
+          "Yes, sign him",
+          "No, too expensive"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797962206.124431,
+      "expires_at": 1798048606.124431
     }
   ]
 }
