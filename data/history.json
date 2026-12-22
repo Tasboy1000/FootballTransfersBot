@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "52b7ea5919879811a99673a8ba27227c5a4393f38dfe2097f188eb092fb94433",
-      "title": "15 former Italy internationals and Serie A stars involved in Tevez testimonial",
-      "summary": "Carlos Tevez was given a farewell testimonial at Boca Juniors' La Bombonera on Sunday, with Lionel Messi scoring a hat-trick and Tevez netting four goals as his friends' team beat a Boca legends side 7-5. Former Italy internationals Gianluigi Buffon, Giorgio Chiellini and Leonardo Bonucci featured, along with Gabriel Batistuta, Roberto Mancini and ex-Juventus teammates Arturo Vidal and Patrice Evra. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797857429.754838,
-      "expires_at": 1797943829.754838
-    },
-    {
       "key": "9cbd7e32fc22d276044a614cdf4072595e02fbb492b4d5853c97950cfc7938ae",
       "title": "Manchester United might have stumbled upon a solution to unlock their attack",
       "summary": "Marcus Rashford completed 90 minutes in the Premier League for the first time in 750 days during Manchester United's 3-2 defeat at Arsenal. Rashford provided an assist for Bruno Fernandes, having also assisted against Crystal Palace, and Mauricio Pochettino praised his performance as he builds fitness after a long injury absence. ⚽",
@@ -1830,6 +1821,15 @@
       "status": "non_news",
       "recorded_at": 1797943552.6807475,
       "expires_at": 1798029952.6807475
+    },
+    {
+      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
+      "title": "Spurs latest: Richarlison agrees to join Trabzonspor",
+      "summary": "Tottenham manager Roberto De Zerbi has backed Dominic Solanke to rediscover his goalscoring form despite the striker missing chances in the 2-1 defeat at Liverpool. De Zerbi said he speaks with Solanke almost daily about his confidence and believes his overall performances have been strong. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797943864.7537804,
+      "expires_at": 1798030264.7537804
     }
   ]
 }
