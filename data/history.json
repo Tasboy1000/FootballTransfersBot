@@ -1811,6 +1811,24 @@
       "status": "duplicate",
       "recorded_at": 1797927682.5822248,
       "expires_at": 1798014082.5822248
+    },
+    {
+      "key": "8636c58c5e1ffab9f8f5ddcf8db5fd598110ba3e65e8b610647ee8f6b908f6b0",
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797928299.8991783,
+      "expires_at": 1798014699.8991783
+    },
+    {
+      "key": "c556bb0ee3ab3e25e201cfe61690a350f396c59e8a9edc5c469a610a7d4decf3",
+      "title": "Podcast: Unsung Heroes to Superstars - the 2026 awards",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797928301.08614,
+      "expires_at": 1798014701.08614
     }
   ]
 }
