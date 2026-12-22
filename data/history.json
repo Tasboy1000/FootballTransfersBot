@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "74515ad3c88bd325af9b31a4874bef0c90f836cbf8dd616bb3370d56540523f8",
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797880997.3176591,
-      "expires_at": 1797967397.3176591
-    },
-    {
-      "key": "88125436c0c73b365339b7c9e0b578438434856bc10886f613dd0b4ad6de4ae3",
-      "title": "Ollie Watkins sends clear message to Man Utd over January transfer interest",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797880998.5014548,
-      "expires_at": 1797967398.5014548
-    },
-    {
       "key": "0d2d5a4b63bee88be0bab0f6929ab0dd8e1f012b990b1c41bc640d9bcad4200b",
       "title": "EFL club hit with transfer embargo days before January window opens",
       "summary": "",
@@ -1979,6 +1961,21 @@
       "status": "posted",
       "recorded_at": 1797967217.6199217,
       "expires_at": 1798053617.6199217
+    },
+    {
+      "key": "f2884e09c043cfd8063a2e3e3c61da2a6f6f056152782585f67bb1acf2fa11d4",
+      "title": "Gattuso: ‘Lazio will make Inter run back and suffer too’ in Supercoppa Italiana",
+      "summary": "Gennaro Gattuso says Lazio will not sit back against Inter in Tuesday's Supercoppa Italiana final at San Siro, insisting his side will \"make them run backwards and suffer a bit too.\" The one-off final replaces the four-team format, with a winner decided after 90 minutes, extra time or penalties. Lazio lead Serie A by five points and have not beaten Inter since August 2022. ⚽",
+      "poll": {
+        "question": "Who will win the Supercoppa Italiana final?",
+        "options": [
+          "Inter",
+          "Lazio"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797967527.5908587,
+      "expires_at": 1798053927.5908587
     }
   ]
 }
