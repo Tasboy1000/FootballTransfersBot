@@ -1824,6 +1824,24 @@
       "status": "posted",
       "recorded_at": 1797953519.855779,
       "expires_at": 1798039919.855779
+    },
+    {
+      "key": "5d7fb24a7233b332b85c0ccd75edf7ba8d6985e5baf8235d897471bdf2b137d7",
+      "title": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797953827.4968987,
+      "expires_at": 1798040227.4968987
+    },
+    {
+      "key": "ccc461da14f656447059d9b52e579035e0948eac6b67d64e2b0493d4ecfa7e4d",
+      "title": "Blackburn post loss of £15.8m despite player sales",
+      "summary": "Blackburn Rovers have posted a loss of £15.8m for the financial year ending 31 March, despite a £9.1m profit from player sales. Turnover fell from £24.3m to £22.7m while wages rose to £28.9m, pushing the wages-to-revenue ratio to 127%. Rovers finished 20th in the Championship last season, five points above the relegation zone. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797953830.0756168,
+      "expires_at": 1798040230.0756168
     }
   ]
 }
