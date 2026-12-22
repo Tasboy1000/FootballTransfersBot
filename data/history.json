@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
-      "title": "EFL latest: Burnley hit with transfer embargo",
-      "summary": "Burnley have been hit with a transfer embargo, according to Sky Sports. The Championship club's restriction comes as Middlesbrough sit top of the table at Christmas, three points clear after their 1-0 win over Portsmouth. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797880041.1340563,
-      "expires_at": 1797966441.1340563
-    },
-    {
       "key": "c6259243d37facd2c09fa3c995c86e7cc8dbb4a93893ecbcec115a6c4877e3d6",
       "title": "Burnley under transfer embargo for late accounts",
       "summary": "",
@@ -1978,6 +1969,23 @@
       "status": "posted",
       "recorded_at": 1797966289.4473712,
       "expires_at": 1798052689.4473712
+    },
+    {
+      "key": "85b56a82cf5f744f307e0ed833e629917dca736d3abea9cb2e9e43623a023da5",
+      "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
+      "summary": "Manchester United are preparing for a pivotal January window with Mauricio Pochettino set to play a hands-on role after gaining more power following the departure of sporting director Jason Wilcox. A centre-back is the priority, with talks reported over a loan for Al-Nassr's Mohamed Simakan that could become a £45m permanent deal, while Jean-Philippe Mateta, Ivan Toney and Roberto Fernandez are among the striker options. Joshua Zirkzee, Lisandro Martinez, Harry Amass, Ayden Heaven, Chido Obi and Amad Diallo could all leave. ⚽",
+      "poll": {
+        "question": "Which position should Man United prioritise most in January?",
+        "options": [
+          "Centre-back",
+          "Striker",
+          "Left-back",
+          "Midfielder"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797966598.2266793,
+      "expires_at": 1798052998.2266793
     }
   ]
 }
