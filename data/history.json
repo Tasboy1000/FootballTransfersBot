@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "91aa533edbc0356f42861320d8f1355b367888cee4f76fe6595d8663e2928eed",
-      "title": "Man Utd on red alert as Tottenham strike £10m Richarlison transfer agreement",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797851833.9728775,
-      "expires_at": 1797938233.9728775
-    },
-    {
       "key": "1bb41aeb5560ccdbe6b2f83d404bdaa1f31a737e7dae15d38ebb24b030369737",
       "title": "Troy Deeney slams Bruno Fernandes’ arrogance over delusional Man United relegation claim",
       "summary": "Troy Deeney and Sam Matterface have criticised Bruno Fernandes and Manchester United for what they called arrogance and delusion after Fernandes insisted the club will not be relegated. Fernandes made the claim after the 3-2 defeat at Arsenal left United bottom of the Premier League at Christmas. United have lost nine league games this season and host Nottingham Forest on 27 December. ⚽",
@@ -1861,6 +1852,15 @@
       "status": "posted",
       "recorded_at": 1797937646.2146904,
       "expires_at": 1798024046.2146904
+    },
+    {
+      "key": "8612e4e3c780bd8ab9bb5167e068b19adbe156c075ec32a51ec9ad3685abb02a",
+      "title": "Unai Emery says sorry to Aston Villa star for furious touchline outburst",
+      "summary": "Unai Emery has apologised to Joao Gomes after losing his temper when the midfielder was sent off in Aston Villa's 2-0 win at Chelsea. Gomes received a controversial second yellow for a foul on Moises Caicedo, his second dismissal of the season. Emery said the decision was harsh and told Gomes he was sorry in the dressing room. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1797938264.8381264,
+      "expires_at": 1798024664.8381264
     }
   ]
 }
