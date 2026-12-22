@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9976aea56905b72447d98e2e642c5066de327a72a5ecac97104dc964e4672461",
-      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-      "summary": "Alan Shearer and Wayne Rooney criticised the decision to award Manchester United a penalty in their 3-2 defeat at Arsenal, arguing referee Jarred Gillett should have been sent to the pitchside monitor by VAR. The Match of the Day pundits questioned why the Video Assistant Referee did not intervene over the Harry Maguire incident. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797811585.413726,
-      "expires_at": 1797897985.413726
-    },
-    {
       "key": "cc36e062e1ff1c4e26ad2511e981ba5deb4dc988162764d522131f268b68d70c",
       "title": "Mauricio Pochettino names Manchester United weakness he is trying to fix",
       "summary": "Mauricio Pochettino admitted Manchester United are conceding too many goals after their 3-2 defeat at Arsenal left them bottom of the Premier League on Christmas Day. United have kept no clean sheets in the league this season and only Crystal Palace have conceded more than their 35 goals in 16 games. Pochettino said the team must improve defensively but was pleased with their second-half performance against the champions. ⚽",
@@ -1795,6 +1786,15 @@
       "status": "posted",
       "recorded_at": 1797897443.3054216,
       "expires_at": 1797983843.3054216
+    },
+    {
+      "key": "f405babd9ff4d197046cdb47cc13581b35ec4c2750cc4f9ed49c7fe262a0053a",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797898073.8446996,
+      "expires_at": 1797984473.8446996
     }
   ]
 }
