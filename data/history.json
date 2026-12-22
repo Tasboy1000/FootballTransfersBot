@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b36135c80768f1e6d456eb1545c9ca6c21f15061efbc1840a971105b4e4b029e",
-      "title": "Ex-Man Utd and Arsenal star Ian Ure dies aged 87 as clubs pay tribute",
-      "summary": "Former Manchester United and Arsenal defender Ian Ure has died at the age of 87. Ure made 202 appearances for Arsenal after a record £62,500 move from Dundee in 1963, then joined United for £80,000 in 1969 and played 65 games. Both clubs paid tribute, with Dundee also sending condolences to his family and friends. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797878488.1176248,
-      "expires_at": 1797964888.1176248
-    },
-    {
       "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
       "title": "Transfer Centre LIVE! 'Not interested' - Watkins rules out PL return amid Man Utd links",
       "summary": "Ollie Watkins says he has no interest in returning to the Premier League despite confirming Manchester United and Tottenham are among the clubs interested in him. The England striker, who joined Al Hilal for £50m in August, said he is happy in Saudi Arabia and has no plans to leave. Watkins has scored 16 goals in 18 appearances for Al Hilal. ⚽",
@@ -1953,6 +1944,22 @@
       "status": "posted",
       "recorded_at": 1797964696.9939566,
       "expires_at": 1798051096.9939566
+    },
+    {
+      "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
+      "title": "Ipswich latest: England No. 2 Barry frontrunner to take over",
+      "summary": "Ipswich Town have sacked manager Gary O'Neil with immediate effect after Sunday's 4-0 defeat at Brighton left the club winless in 10 matches and in the Premier League relegation zone. The Tractor Boys have lost four in a row and set an unwanted top-flight record of 35 consecutive league games without a clean sheet. England assistant Barry is reportedly the frontrunner to take over. ⚽",
+      "poll": {
+        "question": "Who should Ipswich appoint as their next manager?",
+        "options": [
+          "Barry",
+          "A proven Premier League boss",
+          "An up-and-coming coach"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1797965007.7166388,
+      "expires_at": 1798051407.7166388
     }
   ]
 }
