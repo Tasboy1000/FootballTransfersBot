@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8c7d71d683e560f185372ef366867c13be941718a50a17ff7ebfc81141633fb7",
-      "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
-      "summary": "Manchester City midfielder Mateo Kovacic has reportedly been offered to AC Milan for the January window, according to transfer pundit Matteo Moretto. Milan are said to have little interest in a mid-season move and would prefer to wait until Kovacic's contract expires in June 2027, when he could arrive as a free agent. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797884720.2095704,
-      "expires_at": 1797971120.2095704
-    },
-    {
       "key": "994120db6582d895bae6d5f42cc9364ea3cfccc0914de56c7df73eaecf89933a",
       "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
       "summary": "",
@@ -2058,6 +2049,24 @@
       "status": "posted",
       "recorded_at": 1797970930.6318161,
       "expires_at": 1798057330.6318161
+    },
+    {
+      "key": "ddb662556b50dfeb3766d388408342519bff6d2d768ec3d9b7c5bfb784e4129b",
+      "title": "Chelsea told to re-sign former player who made one Premier League appearance for them",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1797971238.1620593,
+      "expires_at": 1798057638.1620593
+    },
+    {
+      "key": "f553e2448ace049d61d9c8d74948e469b84191e093f0bf7df1d3bd6b5c69fd13",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1797971239.3649669,
+      "expires_at": 1798057639.3649669
     }
   ]
 }
