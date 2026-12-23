@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "237bbcc40cafac1a7f1859515ac54dd9dfe65bafaf20544bfee671ae68bd33ee",
-      "title": "Why is Crystal Palace v Arsenal at unusual time",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797962821.8247235,
-      "expires_at": 1798049221.8247235
-    },
-    {
-      "key": "84c9e8bfe543447819cc68a0bec6a15b781d8f28a30562ec2500c89a28c43d46",
-      "title": "Craig Bellamy desperately trying to convince England U21 star to switch allegiance to Wales",
-      "summary": "Wales manager Craig Bellamy says he will keep trying to persuade England U21 international Mikey Moore to switch international allegiance to Wales. Moore, 19, is eligible through a grandparent and has played 40 games across England's youth levels but not for the senior team. The Tottenham forward is on loan at Koln and has four goal contributions in his last five Bundesliga games. ⚽",
-      "poll": {
-        "question": "Should Mikey Moore commit to Wales or wait for England?",
-        "options": [
-          "Commit to Wales",
-          "Wait for England"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797962826.0929227,
-      "expires_at": 1798049226.0929227
-    },
-    {
       "key": "550007592b92590cc9b14e69f0ad1aa70c97b020e373b623e1e9404106a15f3b",
       "title": "Maradona medical team found criminally liable for Napoli legend’s death in 2020",
       "summary": "",
@@ -1764,6 +1740,15 @@
       "status": "duplicate",
       "recorded_at": 1798048874.636394,
       "expires_at": 1798135274.636394
+    },
+    {
+      "key": "bf58960e9d2c93fc04199c5b345906b7d7b50a967e5a3b6df6b0eae250c130ec",
+      "title": "Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'",
+      "summary": "Former Leeds striker Billy Sharp says Dominic Calvert-Lewin can fire Leeds United towards European qualification, calling him the club's talisman. Calvert-Lewin has scored 10 goals in 15 matches this season, including a double in the win over Fulham and a goal in the 4-1 victory at Chelsea. Leeds sit fifth in the Premier League ahead of their Boxing Day trip to Aston Villa. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798049492.8560336,
+      "expires_at": 1798135892.8560336
     }
   ]
 }
