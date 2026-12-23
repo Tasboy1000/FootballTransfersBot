@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "994120db6582d895bae6d5f42cc9364ea3cfccc0914de56c7df73eaecf89933a",
-      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797971548.3325865,
-      "expires_at": 1798057948.3325865
-    },
-    {
       "key": "06e1c7e0e5efc0ae8f079a39a13a5dc9b95b835369a59ce525c855e5aa2f388f",
       "title": "Man City learn 114-charge fate deadline as appeal wraps up with points deduction looming",
       "summary": "",
@@ -1555,6 +1546,15 @@
       "status": "posted",
       "recorded_at": 1798056320.9776099,
       "expires_at": 1798142720.9776099
+    },
+    {
+      "key": "f362b3e1ec6371ad50dd2e67bc7b95db3ad5de927fc1cb336de9e15cd365e0da",
+      "title": "De Roon eager to extend Roma contract beyond 2027",
+      "summary": "Marten de Roon says he would be happy to extend his Roma contract beyond its June 2027 expiry, telling NOS he would \"certainly remain for another year\" if things continue well. The 35-year-old midfielder, who joined from Atalanta in the summer and reunited with Gian Piero Gasperini, has made 17 appearances with one goal this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798058173.2895753,
+      "expires_at": 1798144573.2895753
     }
   ]
 }
