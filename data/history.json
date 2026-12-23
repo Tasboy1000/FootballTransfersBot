@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a687fbb18f9109e7f983886ad07193595982722efc5c8f2fb03fc02ba4e76ba8",
-      "title": "Simonelli: ‘Even more exciting Supercoppa with top two in Serie A’",
-      "summary": "Lega Serie A president Ezio Simonelli says the Supercoppa Italiana final between Inter and Lazio is especially exciting as it pits the top two teams in Serie A against each other. The one-off final returns to Italy at San Siro after three years abroad, with the Final Four format scrapped. Inter can equal Juventus' record of nine Supercoppa titles with a win. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797969694.6767788,
-      "expires_at": 1798056094.6767788
-    },
-    {
       "key": "3c17111890df3475cf1e799fa7b08e0aafee7efcd5f2fc12b33795ce66b59a74",
       "title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
       "summary": "Liverpool and Manchester United are reportedly among the clubs monitoring Groningen striker Thom van Bergen, who has scored 13 goals and provided five assists in 17 Eredivisie appearances this season. Newcastle and Fulham have also been linked with the 22-year-old. Van Bergen said he is not getting carried away by the speculation and wants to keep developing at Groningen.",
@@ -1618,6 +1609,15 @@
       "status": "posted",
       "recorded_at": 1798055081.7594335,
       "expires_at": 1798141481.7594335
+    },
+    {
+      "key": "20d19624b1c29c691c88d7f40752538f493e1771979d9fe8ca79902435932b28",
+      "title": "Tchatchoua Wolverhampton situation a problem for Udinese",
+      "summary": "Udinese are in talks to bring Jackson Tchatchoua back to Serie A from Wolverhampton Wanderers, but a loan is reportedly ruled out because Wolves have reached their loan limit. The Cameroon international, who played for Hellas Verona from 2023 to 2025, has made 13 appearances for Wolves this season with eight starts. A permanent deal may be beyond Udinese at present. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798056320.9776099,
+      "expires_at": 1798142720.9776099
     }
   ]
 }
