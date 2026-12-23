@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "e6e091b9cfeed10ef44e1b11ffe5a7e3374f454571e26fcbc2dd000624b7dd1d",
-      "title": "Tottenham identify 22-year-old Spaniard as January target but face major transfer obstacle",
-      "summary": "Tottenham are reportedly considering a January move for Porto striker Samu Aghehowa as Roberto De Zerbi looks to strengthen his attack. However, reports in Portugal say Porto have received no formal approach and the 22-year-old Spaniard is happy at the club and open to a contract extension. His current deal runs to 2029 with a €100m release clause. ⚽",
-      "poll": {
-        "question": "Should Tottenham pursue Samu Aghehowa in January?",
-        "options": [
-          "Yes, sign him now",
-          "No, look elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797951643.8351042,
-      "expires_at": 1798038043.8351042
-    },
-    {
       "key": "c529380255774704285d054b8fba1c7fcd0b7c033626a52806728dd1e3762fd9",
       "title": "Report: Juventus reach decision on Vicario transfer – Costs revealed",
       "summary": "Juventus are reportedly set to make Guglielmo Vicario's loan from Tottenham permanent, according to Sky Sport Italia. The deal would cost around €8m plus up to €2m in bonuses. The 30-year-old goalkeeper has impressed individually despite Juventus sitting sixth in Serie A. ⚽",
@@ -1786,6 +1771,21 @@
       "status": "posted",
       "recorded_at": 1798038014.424504,
       "expires_at": 1798124414.424504
+    },
+    {
+      "key": "a03cf3d1edb9536a7ce66c34f04d7618e6d416d8991e102d3305840e2641a596",
+      "title": "Everton defender Michael Keane eyed up for Premier League switch next month",
+      "summary": "Crystal Palace are targeting Everton defender Michael Keane in January, with a fee of around £3m possible. Everton are reluctant to sell without signing a replacement first and could let the 33-year-old's contract expire in the summer. Palace, 18th in the Premier League after conceding 38 goals in 16 games, are also considering a return for Fulham's Joachim Andersen. ⚽",
+      "poll": {
+        "question": "Would Michael Keane be a good January signing for Crystal Palace?",
+        "options": [
+          "Yes, solid short-term fix",
+          "No, too old and slow"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798038324.8745358,
+      "expires_at": 1798124724.8745358
     }
   ]
 }
