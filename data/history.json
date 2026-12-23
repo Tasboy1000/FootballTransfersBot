@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "8636c58c5e1ffab9f8f5ddcf8db5fd598110ba3e65e8b610647ee8f6b908f6b0",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797928299.8991783,
-      "expires_at": 1798014699.8991783
-    },
-    {
-      "key": "c556bb0ee3ab3e25e201cfe61690a350f396c59e8a9edc5c469a610a7d4decf3",
-      "title": "Podcast: Unsung Heroes to Superstars - the 2026 awards",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797928301.08614,
-      "expires_at": 1798014701.08614
-    },
-    {
       "key": "dec1fbe3a1e25f4f6729eb39204584626ff29115a210ae1889519b6ea22e5fc7",
       "title": "Neymar extends contract with Santos",
       "summary": "Neymar has signed a one-year contract extension with Santos, keeping him at his boyhood club until December 2027. The 34-year-old rejoined Santos in January 2025 after leaving Al-Hilal and has scored 162 goals in 291 matches across two spells. Santos finished seventh in the Brazilian top flight, securing a place in the Copa Libertadores qualifying stage. ⚽",
@@ -1939,6 +1921,15 @@
       "status": "posted",
       "recorded_at": 1798014130.3990366,
       "expires_at": 1798100530.3990366
+    },
+    {
+      "key": "97a3bed45bc723f26ba1c8c2ec84ebfd85d1365f14b0f3f5d1affb40c63fe3ff",
+      "title": "Arsenal and Chelsea scouting Argentine sensation with €100m release clause",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798014747.3303015,
+      "expires_at": 1798101147.3303015
     }
   ]
 }
