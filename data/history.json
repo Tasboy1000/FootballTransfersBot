@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6e8d09595b6ce45bc94cf4c8b74992965abbbe59eaba7144509a99cea932cd8f",
-      "title": "Man United will be ‘forced to scrap’ design feature of new £2bn stadium",
-      "summary": "Manchester United's proposed new 100,000-seater stadium may have to drop its planned 'circus tent' canopy, according to reports, due to aviation concerns given the site's proximity to Manchester Airport and other airfields. The club is still in the early planning stages for the £2bn project near Old Trafford, with concepts subject to change ahead of a formal planning application. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797941366.237319,
-      "expires_at": 1798027766.237319
-    },
-    {
       "key": "876f21fd44cdf568e5e3ca8a5dae010c0b42abad68baa95050f3a353b2494177",
       "title": "Ferrara hits back at De Laurentiis again: ‘I don’t think he’s from Naples’",
       "summary": "",
@@ -1830,6 +1821,15 @@
       "status": "posted",
       "recorded_at": 1798027522.5877361,
       "expires_at": 1798113922.5877361
+    },
+    {
+      "key": "7dd42a61e746c308aa3348e24c907ba481eabbe6de049f53f39387b889be6ca0",
+      "title": "Brighton latest: Dunk out until new year but Mitoma set to return to full training",
+      "summary": "Brighton drew 1-1 at Panathinaikos to reach the Conference League last 16, with Charalampos Kostoulas scoring and Facundo Pellistri equalising. Fabian Hurzeler said his side \"finished the job\" in a tough environment. Lewis Dunk is out until the new year, while Kaoru Mitoma is set to return to full training. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798027831.5749454,
+      "expires_at": 1798114231.5749454
     }
   ]
 }
