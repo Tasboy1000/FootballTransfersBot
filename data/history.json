@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e5dea957fbb4c0c9789a8a610c1dd56d9a52cc4d6c4feb786bea962af1caac19",
-      "title": "BBC Women's Football Weekly",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797949441.387952,
-      "expires_at": 1798035841.387952
-    },
-    {
       "key": "7d29d1ba1c7740ad54faaf78db6f6a3583f193dee15e5a63936146905800c408",
       "title": "Lecce steer away from Cannavaro and look elsewhere after Di Francesco resignation",
       "summary": "Lecce are set to look elsewhere in their search for a new head coach after reports that Fabio Cannavaro will not take the job. Gianluca Di Marzio reports Lecce have not even contacted Cannavaro, who is expected to remain in charge of the Uzbekistan national team. Lecce are seeking a replacement for Eusebio Di Francesco, who resigned over the weekend. ⚽",
@@ -1816,6 +1807,15 @@
       "status": "duplicate",
       "recorded_at": 1798034312.2736287,
       "expires_at": 1798120712.2736287
+    },
+    {
+      "key": "daebd967dcfaea9f6289547189f78acfc9632dd2b47965f05fb85b0c0c1fa5b7",
+      "title": "Simon Jordan fires warning to Ipswich over decision which could cost £200million",
+      "summary": "Simon Jordan has warned Ipswich that appointing Anthony Barry as manager is a huge risk, suggesting relegation could cost the club £200m. Ipswich are closing in on the England assistant, who has never held a senior managerial role, after sacking Gary O'Neil. Danny Murphy also said Ipswich should favour a more experienced head.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798035855.1436758,
+      "expires_at": 1798122255.1436758
     }
   ]
 }
