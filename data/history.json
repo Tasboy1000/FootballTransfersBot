@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "1a81f8457f560b8f7c42343259fcfce35b314dc693921bbc0017ef683ef4839d",
-      "title": "Isaksen: Lazio ‘play with joy’ and ‘don’t set objectives’ after Supercoppa win",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797978344.2059243,
-      "expires_at": 1798064744.2059243
-    },
-    {
-      "key": "21d84ad7b4cb8bf403a11fc16c3e7c36b19454fcaff547666ddbfb54ae71bfdd",
-      "title": "Gattuso: ‘Lazio give me joy and hopefully I have time to earn career as coach’",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797978346.15263,
-      "expires_at": 1798064746.15263
-    },
-    {
       "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
       "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
       "summary": "",
@@ -1477,6 +1459,15 @@
       "status": "posted",
       "recorded_at": 1798064368.4475381,
       "expires_at": 1798150768.4475381
+    },
+    {
+      "key": "90e81a6639ab09e7c70b4421121656d02192283ebef1b7ea4100d85a32f8b676",
+      "title": "EFL club sign Edu’s son two months after shock appointment",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798064982.8127677,
+      "expires_at": 1798151382.8127677
     }
   ]
 }
