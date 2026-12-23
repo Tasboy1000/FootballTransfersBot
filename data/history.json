@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "c3feec2d6905cf424aadf1c17f1d979f0f35b0bcb3c621d2df6c679b63873c91",
-      "title": "Man United reopen transfer talks after 29-year-old star approves potential Old Trafford move",
-      "summary": "Manchester United have reportedly renewed contact with Crystal Palace over a January move for striker Jean-Philippe Mateta, with the 29-year-old said to have approved the prospect of joining Old Trafford. Mateta has seven goals and one assist in 13 appearances this season. Palace are reportedly reluctant to sell their leading scorer mid-season. ⚽",
-      "poll": {
-        "question": "Would Jean-Philippe Mateta be a good January signing for Man United?",
-        "options": [
-          "Yes, exactly what they need",
-          "No, too old and costly",
-          "Only if the price is right"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797957562.0067878,
-      "expires_at": 1798043962.0067878
-    },
-    {
       "key": "4f928402b4e95c055d849a937a7b8c96a24dea8fd4962576f385d5e7b1e6d56c",
       "title": "Four Manchester United games moved including Arsenal clash as Reds handed fresh schedule",
       "summary": "",
@@ -1769,6 +1753,24 @@
       "status": "posted",
       "recorded_at": 1798043886.7066715,
       "expires_at": 1798130286.7066715
+    },
+    {
+      "key": "5a687da5879af40ae9c651c3f7188df6f77baad526b6727bffc6a6ca686ed738",
+      "title": "“I think it will be difficult”: Andoni Iraola shares worrying Liverpool injury update ahead of busy January schedule",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798044194.7775316,
+      "expires_at": 1798130594.7775316
+    },
+    {
+      "key": "52de9afe8cb452109291c8bb3113093189699e0ddbe67e67c6db59a8fe55d745",
+      "title": "Oxford given January transfer fee restriction",
+      "summary": "Oxford United will be unable to pay fees for new signings in January after the EFL upheld a one-window fee restriction and a £3,500 fine over two late payments. The club can still recruit free transfers and loanees without loan fees. Oxford, second in League One, said they accepted the ruling despite appealing it. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798044197.5807753,
+      "expires_at": 1798130597.5807753
     }
   ]
 }
