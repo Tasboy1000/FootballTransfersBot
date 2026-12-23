@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0633a0b8bbd568ffe1d7069d510704bb032bd3bffde730aa593b84dcc566407d",
-      "title": "Serie A chief Simonelli running for FIGC vice president",
-      "summary": "Lega Serie A president Ezio Simonelli will run for the role of FIGC vice-president after Serie A clubs gave him a mandate at their meeting. Simonelli said Serie A cannot be excluded from the leadership of the Italian federation, calling the top flight the engine of Italian football. The FIGC elected Adriano Galliani as its new president on 14 December.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797964696.9939566,
-      "expires_at": 1798051096.9939566
-    },
-    {
       "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
       "title": "Ipswich latest: England No. 2 Barry frontrunner to take over",
       "summary": "Ipswich Town have sacked manager Gary O'Neil with immediate effect after Sunday's 4-0 defeat at Brighton left the club winless in 10 matches and in the Premier League relegation zone. The Tractor Boys have lost four in a row and set an unwanted top-flight record of 35 consecutive league games without a clean sheet. England assistant Barry is reportedly the frontrunner to take over. ⚽",
@@ -1758,6 +1749,15 @@
       "status": "duplicate",
       "recorded_at": 1798051041.1409805,
       "expires_at": 1798137441.1409805
+    },
+    {
+      "key": "59f454e210fa3b960be3594b6ed07cd1f3103895d3934285929ea901ece86591",
+      "title": "Report Maxi Araujo back on Milan radar for under €40m",
+      "summary": "Milan are reportedly reviving their interest in Sporting CP defender Maxi Araujo for January, hoping coach Ruben Amorim's relationship with the Uruguay international can help lower the asking price to under €40m. Sporting had previously demanded his €80m release clause. Milan need defensive cover after Mario Gila's season-ending injury, with Pervis Estupinan also expected to leave. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798051354.5925474,
+      "expires_at": 1798137754.5925474
     }
   ]
 }
