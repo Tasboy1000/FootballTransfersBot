@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3a7867a8e9ad8eaa3f56690d93bafe40dae46a0a86ac57f6da0e482bb418083e",
-      "title": "PSV submit fresh De Bruyne bid as Napoli duo’s future emerges after De Laurentiis outburst",
-      "summary": "PSV Eindhoven have reportedly submitted a new offer for Napoli's Kevin De Bruyne, raising their bid to €5m with €2m fixed and €3m in add-ons, while Napoli want €7m including at least €5m up front. Napoli are also in talks with Genoa over Lorenzo Lucca and Besiktas over Amir Rrahmani, and are said to be unwilling to sell Noa Lang for less than €25-30m. Rafa Marin is not expected to leave in January despite recent criticism from Aurelio De Laurentiis. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797934514.2407854,
-      "expires_at": 1798020914.2407854
-    },
-    {
       "key": "6cb2010b5fa5670041718a92bebd45ead1d49fc1cdd7e21bad4fdb6f4efbdd0d",
       "title": "Man Utd target Watkins has 'no interest' in Premier League return",
       "summary": "",
@@ -1816,6 +1807,24 @@
       "status": "posted",
       "recorded_at": 1798020659.82252,
       "expires_at": 1798107059.82252
+    },
+    {
+      "key": "0020241708d59cc51fdbf0166847c02c34920dfa26366fbf15e9b4098fb8d1db",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798020968.7053633,
+      "expires_at": 1798107368.7053633
+    },
+    {
+      "key": "43f0a22a1f5b51d31e0a5fb335e0610357d58c7e5d721cf344009f2f86aa5be3",
+      "title": "Ivan Toney on Man Utd's January radar but astronomical wages could prove stumbling block",
+      "summary": "Manchester United are considering a January move for Al-Ahli striker Ivan Toney, but his reported £1.2m-a-week wages could prove a major obstacle. United have not yet contacted Toney or Al-Ahli, and the 30-year-old is said to be settled in Saudi Arabia on a contract to 2028. Ollie Watkins and Jean-Philippe Mateta are among other forward targets as United sit bottom of the Premier League. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798020972.409436,
+      "expires_at": 1798107372.409436
     }
   ]
 }
