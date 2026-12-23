@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "ad8863d1114e98033405ebee60252d1e87e26b856b7608e651ed6b5bec1c38d2",
-      "title": "The tactical tweak that could save Man Utd from relegation",
-      "summary": "Mauricio Pochettino's half-time switch to a back three, with Patrick Dorgu replacing Mason Mount, helped Manchester United dominate the second half of their 3-2 defeat at Arsenal. United restricted Arsenal to two shots after the break and created nine of their own, with Bruno Fernandes pushed into a more advanced role. Pochettino's side remain bottom of the Premier League at Christmas. ⚽",
-      "poll": {
-        "question": "Should Pochettino stick with a back three for Man United's next game?",
-        "options": [
-          "Yes, keep the 3-4-3",
-          "No, return to a back four"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797939813.7259715,
-      "expires_at": 1798026213.7259715
-    },
-    {
       "key": "1226fdf7668b8b0e2d44d3c42b7e7461a06f0f2709414e371a90b90b397c5187",
       "title": "How much victory in the Supercoppa Italiana is worth for Inter and Lazio",
       "summary": "Inter and Lazio meet in the Supercoppa Italiana final at San Siro on Tuesday, with a total prize pot of around €7m from television rights and stadium revenue. The winner is set to receive roughly €4.5m, with the loser taking about €2.5m. This year's edition is a one-off final rather than the four-team format held in Saudi Arabia last season. ⚽",
@@ -1845,6 +1830,15 @@
       "status": "posted",
       "recorded_at": 1798025948.732383,
       "expires_at": 1798112348.732383
+    },
+    {
+      "key": "500606c3e2ffb7cf9b7ad2406c09a723742c7603077bb9f0fa238fc16dc78549",
+      "title": "What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter",
+      "summary": "A late touchline scuffle broke out in the 87th minute of Lazio's 2-1 Supercoppa Italiana win over Inter at San Siro. Inter's Manuel Akanji and Lazio's Romano Floriani Mussolini clashed over a throw-in, drawing in players and staff, with Gennaro Gattuso caught in the middle. Both players were shown yellow cards. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798026260.710782,
+      "expires_at": 1798112660.710782
     }
   ]
 }
