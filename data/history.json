@@ -1448,6 +1448,15 @@
       "status": "posted",
       "recorded_at": 1798068664.5704107,
       "expires_at": 1798155064.5704107
+    },
+    {
+      "key": "290cabfcc7a6607bd1cb05eaeceab922e7aac364a898fd9b9aced4cbfd69bb97",
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798069582.3827393,
+      "expires_at": 1798155982.3827393
     }
   ]
 }
