@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "087daa0d5622d0b789630141db8bb27f4645b399578f645b60dd2e102e84bc89",
-      "title": "Transfer Notebook: Amad Diallo could move to Premier League rival as Man United plan January sales",
-      "summary": "Sunderland are interested in re-signing Manchester United winger Amad Diallo in January, with AC Milan also reportedly keen. United are open to selling the 24-year-old to help fund signings as they fight relegation. United are also willing to listen to offers for Noussair Mazraoui, but only if they can sign a replacement. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797947581.4423811,
-      "expires_at": 1798033981.4423811
-    },
-    {
       "key": "9cd1db9f1b7044124d1f2ecd2aeb57ac41f8e311abdfb914559d8682318e3930",
       "title": "Every Premier League club's January transfer plans revealed",
       "summary": "Sky Sports has outlined every Premier League club's January transfer plans. Arsenal are prioritising a forward, with RB Leipzig's Antonio Nusa a target, while Aston Villa need to sell before buying and Bournemouth want to keep their key players. Brentford expect a quiet window and Brighton are eyeing investment signings. ⚽",
@@ -1842,6 +1833,24 @@
       "status": "posted",
       "recorded_at": 1798033695.0019472,
       "expires_at": 1798120095.0019472
+    },
+    {
+      "key": "5c23e6021a619e039fceb4a76835b32870a34c12b96ed91e0986c82cc9f47e30",
+      "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798034002.3280084,
+      "expires_at": 1798120402.3280084
+    },
+    {
+      "key": "3aaeb819381e3a4bd372eb0fa47398c8fbc92543fa7bd1c2861178fb24443356",
+      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+      "summary": "Celtic say they will \"robustly\" defend manager Martin O'Neill against what they call a \"misjudged\" SFA charge over his comments following the 3-1 defeat at Hearts. O'Neill criticised referee Nick Walsh for not awarding a penalty and will contest the charge at a hearing on 21 January. Celtic added they remain in contact with the SFA over \"a number of recent unusual decisions\" and VAR processes. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798034005.0097907,
+      "expires_at": 1798120405.0097907
     }
   ]
 }
