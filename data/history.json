@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "876f21fd44cdf568e5e3ca8a5dae010c0b42abad68baa95050f3a353b2494177",
-      "title": "Ferrara hits back at De Laurentiis again: ‘I don’t think he’s from Naples’",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797941675.1631618,
-      "expires_at": 1798028075.1631618
-    },
-    {
-      "key": "e3752a2092d616cac56579b1e95e22609e11868d680c20bbf07f7c584a453f89",
-      "title": "Christmas Day training, fixture quirks, Arsenal’s advantage - Man City’s defining fortnight",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797941676.4790246,
-      "expires_at": 1798028076.4790246
-    },
-    {
-      "key": "b79e7c3ba4c155e29c4be96fe1e7e1375a5e80a462423e7f72ea9ef207b8c961",
-      "title": "FREE £3 William Hill Shop Bet inside your Daily Mirror on Boxing Day!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797941676.4897203,
-      "expires_at": 1798028076.4897203
-    },
-    {
-      "key": "be12eae10d3926899245260815f731702843d9b587a8eb8e2ecee6667f4c0b4f",
-      "title": "'I lost my career overnight' - How Copping rebuilt after head injury",
-      "summary": "Former Peterborough United defender Bobby Copping has described how a head injury ended his playing career at 18 after he lost 95 per cent of his vision in a header during training in July 2020. Copping, now 25, has rebuilt his career off the pitch and is chief commercial officer at Lincoln City. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797941679.5864704,
-      "expires_at": 1798028079.5864704
-    },
-    {
       "key": "60f62b6c7a8f52a1344209443b006230f0dd3dae635613e63299d780ad5675e0",
       "title": "England superstar Bellingham honoured by hometown",
       "summary": "Jude Bellingham has received the Freedom of the Borough of Dudley at a ceremony at the Black Country Living Museum. The Real Madrid and England midfielder, born in Stourbridge, was honoured for his achievements, with pupils from his former primary school among those attending. ⚽",
@@ -1830,6 +1794,21 @@
       "status": "posted",
       "recorded_at": 1798027831.5749454,
       "expires_at": 1798114231.5749454
+    },
+    {
+      "key": "23018b1eb43f5292acefa87684e3cfc93a8834a58663b1de75b26b6bfba840e8",
+      "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
+      "summary": "Roma are reportedly preparing to offer Donyell Malen an improved contract to fend off interest from Manchester United and other European clubs. The proposal would make the Netherlands forward Roma's highest-paid player, with net wages rising from €3.7m to €4.5m per season. Malen has scored 19 goals in 21 appearances across all competitions this season. ⚽",
+      "poll": {
+        "question": "Should Donyell Malen stay at Roma or move to Man United?",
+        "options": [
+          "Stay at Roma",
+          "Join Man United"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798028140.334032,
+      "expires_at": 1798114540.334032
     }
   ]
 }
