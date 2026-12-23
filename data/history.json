@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "6725c9dd538e396959ed7dfe999fe1781f4d548b64f16e20762f90328cf2370d",
-      "title": "Supercoppa Italiana: Inter vs. Lazio official line-ups",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797965952.9004421,
-      "expires_at": 1798052352.9004421
-    },
-    {
-      "key": "3449e5da19402947787265c610bc008369c3a11942ec30ad53095747512ae3e2",
-      "title": "Ruiz leaves Brighton after only four months",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797965954.2074366,
-      "expires_at": 1798052354.2074366
-    },
-    {
-      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
-      "title": "Transfer Centre LIVE! Send us your January transfer window questions",
-      "summary": "Tottenham head coach Roberto De Zerbi has backed Dominic Solanke to rediscover his form, saying the striker needs confidence rather than a January replacement. De Zerbi added that no recruitment decisions have been made yet. Richarlison has agreed a £10m move to Trabzonspor and is set to travel to Turkey for a medical. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797965957.6328664,
-      "expires_at": 1798052357.6328664
-    },
-    {
       "key": "d80763203dca709c9d5eea544e3ab7cbad7ff8f6d87d7ff6eb58b46869c0f8c3",
       "title": "Arteta sends scouts to monitor €30m defender as Man United and Tottenham join race",
       "summary": "Arsenal have reportedly sent scouts to watch Villarreal defender Alex Freeman, with Manchester City, Manchester United and Tottenham also monitoring the 22-year-old United States international. Villarreal are expected to demand around €30m for Freeman, who joined from Orlando City in January 2026 and is under contract until 2032. No formal offers have been reported. ⚽",
@@ -1740,6 +1713,15 @@
       "status": "posted",
       "recorded_at": 1798052283.5824537,
       "expires_at": 1798138683.5824537
+    },
+    {
+      "key": "8d505b1ebfd61591012344fc466f80894fdd731418e803c28bde37d8314e2d0a",
+      "title": "Man Utd make contact to sign 28-year-old Champions League winner to fix key weakness",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798052599.1734083,
+      "expires_at": 1798138999.1734083
     }
   ]
 }
