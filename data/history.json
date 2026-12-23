@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b6519640a13e5a818d50aff4e52dd5aff616649f104557140964a97ee7473154",
-      "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
-      "summary": "A minute's silence will be held before Tuesday's Supercoppa Italiana final between Inter and Lazio at San Siro in tribute to the victims of the migrant shipwreck off Lampedusa. Nineteen people died and 32 were rescued after a dinghy carrying around 51 people hit rocks off the island over the weekend. Kick-off is scheduled for 21.00 CET. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797959729.890406,
-      "expires_at": 1798046129.890406
-    },
-    {
       "key": "6fed9451a3d9cee562b08d32bbc4f45478017f06d32c1afbb09ea5774de59c43",
       "title": "Jude Bellingham in tears as he’s given rarely awarded honour",
       "summary": "",
@@ -1777,6 +1768,15 @@
       "status": "posted",
       "recorded_at": 1798045775.6203313,
       "expires_at": 1798132175.6203313
+    },
+    {
+      "key": "7831d71e25998f6e88f56c68f5397b362d9822c0514ad57ae0d524f00efdf252",
+      "title": "New Premier League star requests mask for celebration if he scores against Chelsea",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798046393.8653421,
+      "expires_at": 1798132793.8653421
     }
   ]
 }
