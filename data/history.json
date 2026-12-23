@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "dca8714a0644ce267131c2b6951001eb5a105dd52109fcf1578145fac367d0c8",
-      "title": "Historic ex-Premier League stadium confirmed as host for cup final",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797955702.3786554,
-      "expires_at": 1798042102.3786554
-    },
-    {
-      "key": "e038f614dbc915015fcf4a5c2f2abf6c8662fe8a5ceaa28d3818d60247be75d4",
-      "title": "Man Utd consider Toney move as January striker search intensifies",
-      "summary": "Manchester United are considering a January move for England striker Ivan Toney, with a source saying the Al Ahli forward would be interested in joining Old Trafford. Toney has scored 24 goals in 23 appearances this season, but other targets are reportedly ahead of him on United's shortlist. AC Milan and Marseille are among clubs interested in United left-back Harry Amass.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797955706.206177,
-      "expires_at": 1798042106.206177
-    },
-    {
       "key": "e916a9328be3a270c1e9617ad65ae01647495a7b34e1b3c32e24ee2bc3629a29",
       "title": "Southampton hit with fresh Spygate punishment for 'inflaming' Middlesbrough tension",
       "summary": "",
@@ -1783,6 +1765,15 @@
       "status": "posted",
       "recorded_at": 1798042033.5945888,
       "expires_at": 1798128433.5945888
+    },
+    {
+      "key": "fbe14646f90a0886078fd2cca9c45d5b087bc170893e1dd029ebe5a19b4df897",
+      "title": "VOTE: Best Premier League goal of 2026",
+      "summary": "Sol Campbell has been inducted into the Premier League Hall of Fame, voted in by the existing 26 members. The former Arsenal and Tottenham defender made over 500 Premier League appearances and won two titles with Arsenal, including the 2003-04 Invincibles season. Campbell also played for Newcastle and Portsmouth. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798042342.5433857,
+      "expires_at": 1798128742.5433857
     }
   ]
 }
