@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b388067adbadef2fcc90bae061a8cdacf9c65b6309ff60c50aa5f928bfdd6fe4",
-      "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
-      "summary": "Juventus are reportedly set to make Guglielmo Vicario's loan from Tottenham permanent for around €8m plus up to €2m in bonuses. Tuttosport adds that Juventus could also move for Frosinone goalkeeper Lorenzo Palmisani in the summer, with the 22-year-old seen as a long-term successor to Vicario. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797953206.89217,
-      "expires_at": 1798039606.89217
-    },
-    {
       "key": "b7d3010754da2454075bc5f206da5037c6ff6552fd027cebdc55987994cb5aa1",
       "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
       "summary": "Liverpool will not consider loan offers for defender Giovanni Leoni in January, according to Fabrizio Romano. The 20-year-old Italian is closing in on a return to action after a serious knee injury sustained on his debut in September 2025 and has recently played for the club's U21 side. Liverpool are said to be pleased with his recovery and confident in his development. ⚽",
@@ -1804,6 +1795,15 @@
       "status": "duplicate",
       "recorded_at": 1798039563.0223653,
       "expires_at": 1798125963.0223653
+    },
+    {
+      "key": "49e5a310a54f602a09fbb0b8208c3e6814fb523951b2a64a4b94ef7e8ed2ca34",
+      "title": "Abraham has Frosinone medical in €4m deal, as Bologna ready to recall Raimondo",
+      "summary": "Frosinone are set to sign Hammarby striker Paulos Abraham, who is undergoing a medical ahead of a €4m move triggered by his release clause. The deal could prompt Bologna to recall Antonio Raimondo early from his loan after his 10 goals in 14 games this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798039873.283484,
+      "expires_at": 1798126273.283484
     }
   ]
 }
