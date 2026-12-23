@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
-      "title": "Ipswich latest: England No. 2 Barry frontrunner to take over",
-      "summary": "Ipswich Town have sacked manager Gary O'Neil with immediate effect after Sunday's 4-0 defeat at Brighton left the club winless in 10 matches and in the Premier League relegation zone. The Tractor Boys have lost four in a row and set an unwanted top-flight record of 35 consecutive league games without a clean sheet. England assistant Barry is reportedly the frontrunner to take over. ⚽",
-      "poll": {
-        "question": "Who should Ipswich appoint as their next manager?",
-        "options": [
-          "Barry",
-          "A proven Premier League boss",
-          "An up-and-coming coach"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797965007.7166388,
-      "expires_at": 1798051407.7166388
-    },
-    {
       "key": "ba231c868952d7282bbb0780e16acc3adf46e0ef76a68a2b64834962a6a07d40",
       "title": "Report Lucca ready for Genoa loan move after Napoli failure",
       "summary": "Napoli striker Lorenzo Lucca is reportedly close to a loan move to Genoa in January, with Genoa said to be the favourites ahead of Cagliari and clubs abroad. Lucca was left out of the squad for Sunday's 2-2 draw at Atalanta and has failed to score or assist in 17 appearances this season. He is said to favour staying in Italy and working under Genoa coach Daniele De Rossi. ⚽",
@@ -1758,6 +1742,15 @@
       "status": "posted",
       "recorded_at": 1798051354.5925474,
       "expires_at": 1798137754.5925474
+    },
+    {
+      "key": "8913afe2ecadda6747f97eb85f840b831938dde40e2f14f145028e0f5d7e7775",
+      "title": "Roberto De Zerbi names four potential replacements for James Maddison but rules out one Tottenham youngster",
+      "summary": "Tottenham boss Roberto De Zerbi has named Lucas Bergvall, Dejan Kulusevski, Mohammed Kudus and Mathys Tel as options to fill the No. 10 role while James Maddison's workload is managed after his return from injury. De Zerbi said teenager Luca Williams-Barnett is better suited to playing as a winger for now, adding that he wants to keep the youngster's role simple. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798051663.9801242,
+      "expires_at": 1798138063.9801242
     }
   ]
 }
