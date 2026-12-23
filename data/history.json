@@ -1812,6 +1812,24 @@
       "status": "posted",
       "recorded_at": 1798026884.6364717,
       "expires_at": 1798113284.6364717
+    },
+    {
+      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
+      "title": "Arsenal latest: Hincapie signs new six-year contract",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798027519.81457,
+      "expires_at": 1798113919.81457
+    },
+    {
+      "key": "5cfb6ec8299b5704df8ef0e8578bf964fad435d1a6717b4bd1462ac127babcab",
+      "title": "Five Manchester United players could agree transfer moves next week",
+      "summary": "Five Manchester United players are entering the final six months of their contracts, allowing them to negotiate pre-contract agreements with foreign clubs from 1 January. Harry Maguire and Lisandro Martinez have one-year options United have yet to trigger, while Luke Shaw has no such option and must agree new terms or leave. Harry Amass is expected to attract January interest, with United holding a one-year option to protect his value. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798027522.5877361,
+      "expires_at": 1798113922.5877361
     }
   ]
 }
