@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b7d3010754da2454075bc5f206da5037c6ff6552fd027cebdc55987994cb5aa1",
-      "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
-      "summary": "Liverpool will not consider loan offers for defender Giovanni Leoni in January, according to Fabrizio Romano. The 20-year-old Italian is closing in on a return to action after a serious knee injury sustained on his debut in September 2025 and has recently played for the club's U21 side. Liverpool are said to be pleased with his recovery and confident in his development. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797953519.855779,
-      "expires_at": 1798039919.855779
-    },
-    {
       "key": "5d7fb24a7233b332b85c0ccd75edf7ba8d6985e5baf8235d897471bdf2b137d7",
       "title": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
       "summary": "",
@@ -1804,6 +1795,15 @@
       "status": "posted",
       "recorded_at": 1798039873.283484,
       "expires_at": 1798126273.283484
+    },
+    {
+      "key": "828cc6a3ef9720e133c446ac0d0a46c7b892d8639eee9ae6213754ec90abe128",
+      "title": "Northampton sign son of former Arsenal midfielder Edu",
+      "summary": "Northampton Town have signed midfielder Luigi Gaspar, son of former Arsenal player and technical director Edu, on a contract until the end of the season. The 23-year-old London-born player came through Corinthians' academy, spent three years in Arsenal's youth setup and most recently played for Portimonense. Gaspar has yet to make a senior appearance and had been training with Northampton for four weeks. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798040182.2381427,
+      "expires_at": 1798126582.2381427
     }
   ]
 }
