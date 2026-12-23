@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "613bc06144ac01a72a952d91a552622c970d2ecf6930dca5a77d2bc1733e8740",
-      "title": "Man Utd face double transfer blow inside 24 hours as striker targets unlikely to move",
-      "summary": "Manchester United's January striker search has hit obstacles, with Espanyol sporting director Monchi saying the club are not contemplating selling Roberto Fernandez and that he is a key player for their season. Ollie Watkins has also ruled out a return to the Premier League, saying he is happy at Al-Hilal. United are short of forward options with Benjamin Sesko a long-term absentee. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797942933.695475,
-      "expires_at": 1798029333.695475
-    },
-    {
       "key": "d1621f92b7e5a40d20fa42bceb1b522133896310236f1e0117691d54afb886f9",
       "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
       "summary": "Roma are reportedly keeping Chelsea winger Jamie Gittens as their main attacking target for January, with Chelsea said to be open to a loan if fitness guarantees are given. For the left wing-back role, Tottenham's Destiny Udogie and Manchester United's Patrick Dorgu have emerged as options, though talks have yet to begin. Roma are working within a tight budget as sporting director Tony D'Amico looks to meet Gian Piero Gasperini's demands. ⚽",
@@ -1827,6 +1818,24 @@
       "status": "posted",
       "recorded_at": 1798029064.2470884,
       "expires_at": 1798115464.2470884
+    },
+    {
+      "key": "c2e1df45ca83f655a8d50c556f31ba6d07663c59e5074013597991a3a2daa434",
+      "title": "Enzo Maresca makes defiant 114 charges claim as Man City star agrees new deal despite appeal",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798029371.6083095,
+      "expires_at": 1798115771.6083095
+    },
+    {
+      "key": "49de79c4a6329049f165d39b98882945f6ef20fe7b9dfdbd3017e832c05bf661",
+      "title": "Man United should've had penalty vs Crystal Palace as Premier League panel admit mistake",
+      "summary": "The Premier League's Key Match Incident Panel has found Manchester United should have been awarded a penalty for a foul on Patrick Dorgu in their 2-1 defeat to Crystal Palace. The panel voted 3-2 that a spot-kick should have been given on-field, but 4-1 that VAR was right not to intervene as the offence was not a clear and obvious error. United remain bottom of the Premier League at Christmas. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798029374.735345,
+      "expires_at": 1798115774.735345
     }
   ]
 }
