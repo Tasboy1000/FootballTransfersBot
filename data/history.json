@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c529380255774704285d054b8fba1c7fcd0b7c033626a52806728dd1e3762fd9",
-      "title": "Report: Juventus reach decision on Vicario transfer – Costs revealed",
-      "summary": "Juventus are reportedly set to make Guglielmo Vicario's loan from Tottenham permanent, according to Sky Sport Italia. The deal would cost around €8m plus up to €2m in bonuses. The 30-year-old goalkeeper has impressed individually despite Juventus sitting sixth in Serie A. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797951958.816517,
-      "expires_at": 1798038358.816517
-    },
-    {
       "key": "98dbc8974e610e39a4787dc6d51c41ab3efaa68d999aeace97b7d1b994a9b12c",
       "title": "Jude Bellingham reduced to tears as England superstar given freedom of Dudley",
       "summary": "",
@@ -1786,6 +1777,15 @@
       "status": "posted",
       "recorded_at": 1798038324.8745358,
       "expires_at": 1798124724.8745358
+    },
+    {
+      "key": "f63efc153bd33ff85f39bc9d0c4b9948c37ab4bfe2daf6b0d9d0649a9cc7119f",
+      "title": "Chelsea face competition from European giants for highly-rated Argentine midfielder",
+      "summary": "Chelsea and Brighton are reportedly monitoring Talleres attacking midfielder Giovanni Baroni ahead of the January window. The 17-year-old, who turns 18 in January, has a €25m release clause and could be available for around €15m. Barcelona are also watching him, while Club Brugge have reportedly made an offer. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798038632.859926,
+      "expires_at": 1798125032.859926
     }
   ]
 }
