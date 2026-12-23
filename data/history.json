@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "85b56a82cf5f744f307e0ed833e629917dca736d3abea9cb2e9e43623a023da5",
-      "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
-      "summary": "Manchester United are preparing for a pivotal January window with Mauricio Pochettino set to play a hands-on role after gaining more power following the departure of sporting director Jason Wilcox. A centre-back is the priority, with talks reported over a loan for Al-Nassr's Mohamed Simakan that could become a £45m permanent deal, while Jean-Philippe Mateta, Ivan Toney and Roberto Fernandez are among the striker options. Joshua Zirkzee, Lisandro Martinez, Harry Amass, Ayden Heaven, Chido Obi and Amad Diallo could all leave. ⚽",
-      "poll": {
-        "question": "Which position should Man United prioritise most in January?",
-        "options": [
-          "Centre-back",
-          "Striker",
-          "Left-back",
-          "Midfielder"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797966598.2266793,
-      "expires_at": 1798052998.2266793
-    },
-    {
       "key": "4d605813ad2cde19fba85cb72d89d6380f8eb0f8f80c213f512869f4f0527f24",
       "title": "Cannavaro: ‘I am Italian and working for Serie A return’ after Lecce talks",
       "summary": "Fabio Cannavaro has confirmed he held talks with Lecce but says he remains under contract as Uzbekistan coach. The World Cup winner said he is working towards a return to coaching in Serie A, where his only previous spell was six games at Udinese in 2024. Reports suggest Lecce are still considering other candidates, including Fabio Liverani. ⚽",
@@ -1722,6 +1705,24 @@
       "status": "posted",
       "recorded_at": 1798052912.096968,
       "expires_at": 1798139312.096968
+    },
+    {
+      "key": "3314f46ab6b99b129f6c95d6674a43e0714df7716a00afb65e4b2d42be5d6aa2",
+      "title": "Ronaldo edges closer to goal 1,000 in Super Cup triumph",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798053220.3518953,
+      "expires_at": 1798139620.3518953
+    },
+    {
+      "key": "85632d3f5ed1c4b2ae442c368136b5f0960aeede8d2dde530a68de75f6eef6b8",
+      "title": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
+      "summary": "Manchester United will be without several key players for Sunday's Premier League clash with Nottingham Forest. Matthijs de Ligt and Lisandro Martinez could return, while Benjamin Sesko, Leny Yoro and Carlos Baleba are not expected back until January. Manuel Ugarte remains a long-term absentee with a knee ligament injury. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798053222.859436,
+      "expires_at": 1798139622.859436
     }
   ]
 }
