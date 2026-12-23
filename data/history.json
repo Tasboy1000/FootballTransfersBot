@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "586cf715e753369abc3af2e26c984de24f94fcd2dff2ab9500a22d197dcf03d0",
-      "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
-      "summary": "Arsenal are reportedly monitoring Benfica winger Gianluca Prestianni, with Aston Villa and Newcastle United also interested. The 20-year-old Argentine has 15 goals and eight assists in 27 appearances this season and has a €100m release clause. No formal offer has been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797968143.5602973,
-      "expires_at": 1798054543.5602973
-    },
-    {
       "key": "c81389102b3e1107c2cdcf77f7d17948082f9dca31060b377fa32d3b8666b539",
       "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
       "summary": "Inter president Beppe Marotta says his side are fired up for Tuesday's Supercoppa Italiana final against Lazio at San Siro, with the trophy decided in a one-off match after the Final Four format was scrapped. Marotta also said there is \"nothing concrete\" in reported transfer links and that Inter want to keep an Italian core in their squad. ⚽",
@@ -1699,6 +1690,15 @@
       "status": "duplicate",
       "recorded_at": 1798054459.2214732,
       "expires_at": 1798140859.2214732
+    },
+    {
+      "key": "783257bd257fa303ccd1b0fa4cf21d0dd83183a7e032013b2a9660add164b7ec",
+      "title": "Liverpool consider move for 18-year-old South American sensation attracting European interest",
+      "summary": "Liverpool are reportedly considering a €10m move for Newell's Old Boys midfielder Jeronimo Gomez Mattar, with Brighton also interested. The 18-year-old Argentine, who debuted at 16 and became the club's youngest captain, has a contract entering its final 12 months. Arsenal have also monitored his progress. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798054771.5944583,
+      "expires_at": 1798141171.5944583
     }
   ]
 }
