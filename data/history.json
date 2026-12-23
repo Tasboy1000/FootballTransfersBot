@@ -1983,6 +1983,15 @@
       "status": "posted",
       "recorded_at": 1798008513.285371,
       "expires_at": 1798094913.285371
+    },
+    {
+      "key": "191569ff92a5322a085948b8dfd62183a63dab7936cf8fc9d3d94c6a67668545",
+      "title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798008846.976658,
+      "expires_at": 1798095246.976658
     }
   ]
 }
