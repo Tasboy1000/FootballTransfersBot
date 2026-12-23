@@ -1827,6 +1827,15 @@
       "status": "posted",
       "recorded_at": 1798030301.2509851,
       "expires_at": 1798116701.2509851
+    },
+    {
+      "key": "f665451de1666ac1d2192f2d0074bbde476cee252ccdb483626a7ed0ce238a73",
+      "title": "Bolton defender Taylor charged with rape",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798030608.4153633,
+      "expires_at": 1798117008.4153633
     }
   ]
 }
