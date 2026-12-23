@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "186b05f8aad2d9d91664fb53f8fcc0219be895b18616b4622d7079dab32136b9",
-      "title": "Patrice Evra reveals £62m striker is desperate to join Man United – but they don’t want him",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797947268.3640218,
-      "expires_at": 1798033668.3640218
-    },
-    {
       "key": "087daa0d5622d0b789630141db8bb27f4645b399578f645b60dd2e102e84bc89",
       "title": "Transfer Notebook: Amad Diallo could move to Premier League rival as Man United plan January sales",
       "summary": "Sunderland are interested in re-signing Manchester United winger Amad Diallo in January, with AC Milan also reportedly keen. United are open to selling the 24-year-old to help fund signings as they fight relegation. United are also willing to listen to offers for Noussair Mazraoui, but only if they can sign a replacement. ⚽",
@@ -1842,6 +1833,15 @@
       "status": "posted",
       "recorded_at": 1798033386.3245275,
       "expires_at": 1798119786.3245275
+    },
+    {
+      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
+      "title": "Sunderland latest: Brobbey suffers 'significant' injury, says Le Bris",
+      "summary": "Sunderland manager Regis Le Bris says captain Granit Xhaka has suffered a setback in his recovery from injury and will continue rehabilitation in Germany. Chemsdine Talbi is set for two to four weeks out with a hamstring issue, while Wilson Isidor's problem is described as minor. Dan Ballard was due back in first-team training, and Enzo Le Fee will return at the end of the week after the birth of his child. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798033695.0019472,
+      "expires_at": 1798120095.0019472
     }
   ]
 }
