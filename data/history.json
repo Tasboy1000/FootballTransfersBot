@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "1334a8a8a8b6d04086163ff4092321c0dcd0abaf0a1689f4656fa66f72319127",
-      "title": "Rangers hit with immediate ticket sanctions after pyro use",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797954467.7504401,
-      "expires_at": 1798040867.7504401
-    },
-    {
-      "key": "c7bfa0aa62ed815f702cf7c10729bec7633fe169d741a767f041762a5ee6211e",
-      "title": "Man Utd make double January transfer window decision with striker poised to leave",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797954469.5570955,
-      "expires_at": 1798040869.5570955
-    },
-    {
       "key": "86187861c038c4665f6dcb940d722b11c804390969f121352759020ca313fb88",
       "title": "Where to watch Manchester United v Nottingham Forest on Boxing Day",
       "summary": "",
@@ -1792,6 +1774,15 @@
       "status": "posted",
       "recorded_at": 1798040798.2146657,
       "expires_at": 1798127198.2146657
+    },
+    {
+      "key": "6a0e5255eb24282acd46e0711db49f1016987c7a860e3a365575b569f112602b",
+      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+      "summary": "Liverpool manager Andoni Iraola says Hugo Ekitike and Conor Bradley are recovering slower than expected from their injuries. Ekitike, out since April with a ruptured Achilles, is unlikely to feature in the final two Champions League group games, while Bradley is expected to return to full training in early January. Iraola added that Giovanni Leoni is close to making his first appearance after his ACL injury. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798041107.1634476,
+      "expires_at": 1798127507.1634476
     }
   ]
 }
