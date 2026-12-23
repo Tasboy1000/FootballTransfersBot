@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d35bd0392cb9b778a746a090f2be0484d1c5480780be8e66c9fa753596eb8c11",
-      "title": "Report André ready for Napoli, while Rao recalled from Pisa loan",
-      "summary": "Napoli have exchanged contracts with Corinthians for midfielder André in a deal worth €10m plus up to €3m in add-ons, with the player set to sign a contract to June 2032. Napoli are also expected to recall 20-year-old winger Emanuele Rao from his loan at Pisa and keep him for the rest of the season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797961581.1721036,
-      "expires_at": 1798047981.1721036
-    },
-    {
       "key": "9bd758d3e8085a0d36aa8b96b61906d2bf98f8754721a136b3ad9ad1e98b6585",
       "title": "Everything you need to know about the Supercoppa Italiana: Form, team news, past winners",
       "summary": "",
@@ -1803,6 +1794,24 @@
       "status": "posted",
       "recorded_at": 1798047944.0332556,
       "expires_at": 1798134344.0332556
+    },
+    {
+      "key": "7d4fc39ad4d9cd5f3e33211e3bd3408dad4eb913dc9e4d572392c10bde08ba48",
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798048251.8874738,
+      "expires_at": 1798134651.8874738
+    },
+    {
+      "key": "ca8489561ef875fa42b87030d6b1a9f759ee6c6c90405d04a5296170ec98b9f2",
+      "title": "EFL club banned from signing players for a fee in January",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798048254.3604538,
+      "expires_at": 1798134654.3604538
     }
   ]
 }
