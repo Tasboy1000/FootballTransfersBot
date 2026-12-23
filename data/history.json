@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "e5ddd48a70a751f0da7880bd73d82246b42c1bfe8a5ae66df5fef17ac0fc5679",
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797957246.9051926,
-      "expires_at": 1798043646.9051926
-    },
-    {
-      "key": "ba620a64f27a1c1412af46b61a512a20ecf06280a585a8cd491e7d9e4035d6e6",
-      "title": "Club legend Kerr returns to sign for Chelsea",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797957246.9134357,
-      "expires_at": 1798043646.9134357
-    },
-    {
-      "key": "fe9419e4614fd5ebb1daffd5bb8bec1b809cf6d4a6593675a097efbe51f5e277",
-      "title": "Man City get Carabao Cup semi-final confirmation as ALL Premier League fixtures in February moved",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797957248.3255525,
-      "expires_at": 1798043648.3255525
-    },
-    {
-      "key": "b7250ab2c657fcd352c9212f8f1d8fbbb8c4d84cb167e01d6469a0adc7f764b3",
-      "title": "Croci: Italy’s U17 World Cup golden ball winner attracting interest from Dortmund",
-      "summary": "Borussia Dortmund and Sporting CP are reportedly showing interest in Fiorentina teenager Federico Croci, the golden ball winner at the U17 World Cup. The 16-year-old scored five goals and provided two assists as Italy beat Spain in the final. Fiorentina are said to be determined to keep him despite a reported €20m valuation. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797957251.6492574,
-      "expires_at": 1798043651.6492574
-    },
-    {
       "key": "c3feec2d6905cf424aadf1c17f1d979f0f35b0bcb3c621d2df6c679b63873c91",
       "title": "Man United reopen transfer talks after 29-year-old star approves potential Old Trafford move",
       "summary": "Manchester United have reportedly renewed contact with Crystal Palace over a January move for striker Jean-Philippe Mateta, with the 29-year-old said to have approved the prospect of joining Old Trafford. Mateta has seven goals and one assist in 13 appearances this season. Palace are reportedly reluctant to sell their leading scorer mid-season. ⚽",
@@ -1787,6 +1751,24 @@
       "status": "posted",
       "recorded_at": 1798043578.8045692,
       "expires_at": 1798129978.8045692
+    },
+    {
+      "key": "384afc4e467ba168e25c022ed16b1ffe23533558ac63f916699155b9e26cbd1f",
+      "title": "Buy Women’s Football News - January 2027 edition",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798043884.1528902,
+      "expires_at": 1798130284.1528902
+    },
+    {
+      "key": "0aadc857a4f9e708223aa36dbf00245e9fe44c6a6d4db0b2ade9e118689895a1",
+      "title": "Mikel Arteta issues challenge to Arsenal upon return to their happy place at Crystal Palace",
+      "summary": "Mikel Arteta says Arsenal face a \"very different\" test at Selhurst Park on Sunday, where they clinched the Premier League title last May. He expects Thomas Frank's Crystal Palace to provide a tough challenge as they fight for survival. Arteta also warned his defence must tighten up after conceding three goals in their last two games. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798043886.7066715,
+      "expires_at": 1798130286.7066715
     }
   ]
 }
