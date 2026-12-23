@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ffb35e5848480c726c72ddf7ca0712330aa06885f6b3803b0d71b02c43352522",
-      "title": "Wayne Rooney lands new job with his own TV show after I'm A Celeb success",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797939500.6051855,
-      "expires_at": 1798025900.6051855
-    },
-    {
       "key": "ad8863d1114e98033405ebee60252d1e87e26b856b7608e651ed6b5bec1c38d2",
       "title": "The tactical tweak that could save Man Utd from relegation",
       "summary": "Mauricio Pochettino's half-time switch to a back three, with Patrick Dorgu replacing Mason Mount, helped Manchester United dominate the second half of their 3-2 defeat at Arsenal. United restricted Arsenal to two shots after the break and created nine of their own, with Bruno Fernandes pushed into a more advanced role. Pochettino's side remain bottom of the Premier League at Christmas. ⚽",
@@ -1829,6 +1820,31 @@
       "status": "posted",
       "recorded_at": 1798025636.0634604,
       "expires_at": 1798112036.0634604
+    },
+    {
+      "key": "0ab08613553d59d67ae9f6f664f4a39f9f412e519c3825fe52b5ca0179567ae7",
+      "title": "What time is Hull City vs Liverpool and where to watch Boxing Day clash as Tigers top scorer ruled out",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798025943.1073694,
+      "expires_at": 1798112343.1073694
+    },
+    {
+      "key": "5054d3363a08a37bd3524e461664b85186174431083f75b815dd0667d72bb8c6",
+      "title": "Lazio win Supercoppa Italiana but Gattuso has another trend to reverse in Serie A",
+      "summary": "Lazio beat Inter 2-1 at San Siro on Tuesday to win the Supercoppa Italiana, with Gustav Isaksen scoring twice and Djed Spence pulling one back for Inter. Gattuso's side remain unbeaten after 16 Serie A fixtures, though only two of the last 10 Supercoppa winners have gone on to claim the Scudetto in the same season. Lazio meet Inter again in Serie A on 6 January. ⚽",
+      "poll": {
+        "question": "Can Lazio go on to win the Serie A title this season?",
+        "options": [
+          "Yes, they're the real deal",
+          "No, Inter will catch them",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798025948.732383,
+      "expires_at": 1798112348.732383
     }
   ]
 }
