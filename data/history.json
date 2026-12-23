@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0fbcd7b2f5348a052a26aeaf80aab548a2b4fec0044cde3a4179505a38c6ac87",
-      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797955392.2704127,
-      "expires_at": 1798041792.2704127
-    },
-    {
       "key": "dca8714a0644ce267131c2b6951001eb5a105dd52109fcf1578145fac367d0c8",
       "title": "Historic ex-Premier League stadium confirmed as host for cup final",
       "summary": "",
@@ -1783,6 +1774,15 @@
       "status": "posted",
       "recorded_at": 1798041725.674334,
       "expires_at": 1798128125.674334
+    },
+    {
+      "key": "7f9d1a3ecb569c933a8dd74ec86d930937350db6f994933f2c74c3f847f82492",
+      "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
+      "summary": "Celtic manager Martin O'Neill says there is no reason to suggest captain Callum McGregor will not be fit for the Old Firm derby against Rangers on 3 January. McGregor missed Sunday's win at Aberdeen with a knee problem and is doubtful for Saturday's visit of Motherwell. O'Neill also said he wants defender Auston Trusty to stay amid MLS interest. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798042033.5945888,
+      "expires_at": 1798128433.5945888
     }
   ]
 }
