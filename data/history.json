@@ -1982,6 +1982,15 @@
       "status": "posted",
       "recorded_at": 1798011339.7876172,
       "expires_at": 1798097739.7876172
+    },
+    {
+      "key": "9dcc0d9b5892547188290d4066303d32e036b65cb485b404a4c94c26d1cd709b",
+      "title": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798012266.3178642,
+      "expires_at": 1798098666.3178642
     }
   ]
 }
