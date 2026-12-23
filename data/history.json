@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "96104a11d6c6aaae3db15a81d1aaba6d4692fe6b9b8738d02aef9d3eface6894",
-      "title": "Tottenham eye move for “top-class” ex-Premier League star as De Zerbi targets major upgrade",
-      "summary": "Tottenham are reportedly interested in signing Al-Hilal striker Ollie Watkins, with the club prepared to move in January or wait until the summer. Former Spurs scout Mick Brown said Tottenham have tracked Watkins for some time and view him as an upgrade on their current attacking options. Watkins, who joined Al-Hilal from Aston Villa last summer, has recently played down talk of a Premier League return. ⚽",
-      "poll": {
-        "question": "Should Tottenham sign Ollie Watkins?",
-        "options": [
-          "Yes, in January",
-          "Yes, in the summer",
-          "No, look elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797959108.4294558,
-      "expires_at": 1798045508.4294558
-    },
-    {
       "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
       "title": "Liverpool latest: Bayern target Ngumoha provides update on his future",
       "summary": "",
@@ -1802,6 +1786,21 @@
       "status": "posted",
       "recorded_at": 1798045464.4268622,
       "expires_at": 1798131864.4268622
+    },
+    {
+      "key": "bebb9d3b7de53d56982c28401bde733662bd0d06048f8acbef70d5e4de1cbcf2",
+      "title": "Premier League clubs want Thuram, but Inter discussing new contract",
+      "summary": "Several Premier League clubs have reportedly made tentative approaches to Inter about Marcus Thuram's availability in January. Inter are in talks over a new contract for the France striker, whose current deal runs to June 2028, and a January sale is seen as unlikely. Thuram has 10 goals and five assists in 14 Serie A games this season. ⚽",
+      "poll": {
+        "question": "Should Inter sell Marcus Thuram if a big Premier League offer arrives?",
+        "options": [
+          "Yes, cash in now",
+          "No, extend his contract"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798045775.6203313,
+      "expires_at": 1798132175.6203313
     }
   ]
 }
