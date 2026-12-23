@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "5d7fb24a7233b332b85c0ccd75edf7ba8d6985e5baf8235d897471bdf2b137d7",
-      "title": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797953827.4968987,
-      "expires_at": 1798040227.4968987
-    },
-    {
-      "key": "ccc461da14f656447059d9b52e579035e0948eac6b67d64e2b0493d4ecfa7e4d",
-      "title": "Blackburn post loss of £15.8m despite player sales",
-      "summary": "Blackburn Rovers have posted a loss of £15.8m for the financial year ending 31 March, despite a £9.1m profit from player sales. Turnover fell from £24.3m to £22.7m while wages rose to £28.9m, pushing the wages-to-revenue ratio to 127%. Rovers finished 20th in the Championship last season, five points above the relegation zone. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797953830.0756168,
-      "expires_at": 1798040230.0756168
-    },
-    {
-      "key": "3298b8d62929ec9a36f0ccd959b9377454bb06317b240fcc4f742f1f5016b8d8",
-      "title": "Arsenal bottom of the class? WSL mid-season grades",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797953850.132665,
-      "expires_at": 1798040250.132665
-    },
-    {
-      "key": "3314f46ab6b99b129f6c95d6674a43e0714df7716a00afb65e4b2d42be5d6aa2",
-      "title": "VOTE! Neville and Carra reveal their PL TotS so far - but who wins?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797953852.0340312,
-      "expires_at": 1798040252.0340312
-    },
-    {
       "key": "1334a8a8a8b6d04086163ff4092321c0dcd0abaf0a1689f4656fa66f72319127",
       "title": "Rangers hit with immediate ticket sanctions after pyro use",
       "summary": "",
@@ -1804,6 +1768,15 @@
       "status": "posted",
       "recorded_at": 1798040182.2381427,
       "expires_at": 1798126582.2381427
+    },
+    {
+      "key": "c3cb795d9188de40dcf7021b2e3ea2aed866246c17b72dfa93b6dddb5d91c37e",
+      "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
+      "summary": "Mikel Arteta says Arsenal have no intention of letting Cristhian Mosquera leave in January, telling reporters: \"I have no intention to let him go because we're going to need him.\" The 22-year-old defender has been linked with Inter Milan, Fenerbahçe and Besiktas after limited minutes this season, having made five appearances in all competitions. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798040489.871361,
+      "expires_at": 1798126889.871361
     }
   ]
 }
