@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9cd1db9f1b7044124d1f2ecd2aeb57ac41f8e311abdfb914559d8682318e3930",
-      "title": "Every Premier League club's January transfer plans revealed",
-      "summary": "Sky Sports has outlined every Premier League club's January transfer plans. Arsenal are prioritising a forward, with RB Leipzig's Antonio Nusa a target, while Aston Villa need to sell before buying and Bournemouth want to keep their key players. Brentford expect a quiet window and Brighton are eyeing investment signings. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797947891.8442538,
-      "expires_at": 1798034291.8442538
-    },
-    {
       "key": "3d86481b17a91f9954839df1d7992b78fe2c2c793188b6fa9100f5ebf081bee0",
       "title": "Parma lodge enquiry for Leicester City defender Okoli",
       "summary": "Parma have reportedly enquired with Leicester City about centre-back Caleb Okoli. The 24-year-old Italy international has made 18 appearances this season, including 14 in League One, and is under contract until 2029. His agent has said Okoli wants to play in a more competitive league and that Leicester are open to a loan or permanent sale. ⚽",
@@ -1851,6 +1842,15 @@
       "status": "posted",
       "recorded_at": 1798034005.0097907,
       "expires_at": 1798120405.0097907
+    },
+    {
+      "key": "fccadc06a95dc53da2fb66d460d4e0d24c78b07b80e3c7c06f12838f108efa9e",
+      "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798034312.2736287,
+      "expires_at": 1798120712.2736287
     }
   ]
 }
