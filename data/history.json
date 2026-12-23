@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "005d3cf80bb5a0b4da0d5977af43b88cd7045d2a6c3255bf02db3af062ba5a36",
-      "title": "Inside a Premier League’s players Christmas Day ‘on the water’ with ‘bucketloads of broccoli’",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797933579.6288376,
-      "expires_at": 1798019979.6288376
-    },
-    {
-      "key": "b7783332fb9f841dfbc33927f77eee1af76b6c17bcfe6a8583d85c08761aa148",
-      "title": "Which Premier League players are close to yellow-card suspensions?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797933580.5632856,
-      "expires_at": 1798019980.5632856
-    },
-    {
-      "key": "d5e8356aa442c2cbdde7afd445f4845666f1fe7648dbfd363505ffa8602fec64",
-      "title": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
-      "summary": "Wayne Rooney has backed Roy Keane's criticism of Manchester United's players, saying they must take responsibility for the club's poor season rather than blame pundits. United sit bottom of the Premier League at Christmas with two wins, and Rooney said the players need to show pride and care for the club. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797933584.2823129,
-      "expires_at": 1798019984.2823129
-    },
-    {
       "key": "4e68f8b0cdcc6e08daf24b564d650790005e35b539d216c1836e5606df4c3be1",
       "title": "Patrice Evra urges Bruno Fernandes to QUIT Man Utd in January in brutal rant",
       "summary": "Patrice Evra has urged Bruno Fernandes to leave Manchester United in January, saying the captain's attitude is a problem and that he is not a leader. Evra questioned Fernandes' body language and suggested United would benefit from other players taking more responsibility. Fernandes scored both goals in United's 3-2 defeat at Arsenal, which left them bottom of the Premier League at Christmas. ⚽",
@@ -1825,6 +1798,15 @@
       "status": "non_news",
       "recorded_at": 1798019411.3873992,
       "expires_at": 1798105811.3873992
+    },
+    {
+      "key": "e178e46b1c9a411380624f5a460b682f3160c08db3397074968f147adb3239eb",
+      "title": "Palace latest: Everton centre-back targeted",
+      "summary": "Crystal Palace manager Thomas Frank has criticised the Premier League over a congested fixture list, saying his side face 14 matches in 45 days between Christmas and mid-February with almost no rest days. Frank said the schedule affects players and staff alike and called for more help for English clubs competing in Europe. The Premier League declined to comment. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798020035.6465607,
+      "expires_at": 1798106435.6465607
     }
   ]
 }
