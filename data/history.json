@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "375e3c186edc6f1b76b822cd8d6099ca7da8f7dd3e1301e0c1b6be6a7bf219c5",
-      "title": "Juventus: Zhegrova seeks January exit, two more players face uncertain futures",
-      "summary": "Juventus are reportedly open to offers for Edon Zhegrova in January, with the winger ready to leave after limited playing time this season. Lloyd Kelly and Daniele Rugani could also depart, while the club prioritises signing a left-back. ⚽",
-      "poll": {
-        "question": "Should Juventus sell Edon Zhegrova in January?",
-        "options": [
-          "Yes, let him go",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797937646.2146904,
-      "expires_at": 1798024046.2146904
-    },
-    {
       "key": "8612e4e3c780bd8ab9bb5167e068b19adbe156c075ec32a51ec9ad3685abb02a",
       "title": "Unai Emery says sorry to Aston Villa star for furious touchline outburst",
       "summary": "Unai Emery has apologised to Joao Gomes after losing his temper when the midfielder was sent off in Aston Villa's 2-0 win at Chelsea. Gomes received a controversial second yellow for a foul on Moises Caicedo, his second dismissal of the season. Emery said the decision was harsh and told Gomes he was sorry in the dressing room. ⚽",
@@ -1800,6 +1785,15 @@
       "status": "posted",
       "recorded_at": 1798023768.8207817,
       "expires_at": 1798110168.8207817
+    },
+    {
+      "key": "5c081109eb6e896a718de56c897b3f9426e9da460607f1c5b709076a8cc6eb1f",
+      "title": "From Spain: Man City identify exciting defensive talent for summer signing",
+      "summary": "Manchester City are reportedly planning to sign Girona defender Holmes Junior next summer, with the club said to be ready to activate the 17-year-old's €10m release clause once he turns 18 in August 2027. The proposed arrangement would see the teenager stay at Girona on loan for another season. Holmes Junior, who captained Spain at the recent Under-17 World Cup, has broken into Girona's senior side this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798024079.5240324,
+      "expires_at": 1798110479.5240324
     }
   ]
 }
