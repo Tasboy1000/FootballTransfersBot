@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "a780e4b07c18960b1d7ca5e625fa509a9895b9fd65ce8ae29ac16ceb991ceed2",
-      "title": "Arsenal willing to look past failed transfer that left Antonio Nusa devastated",
-      "summary": "Arsenal are reportedly prepared to sign RB Leipzig winger Antonio Nusa in January, with the 21-year-old identified as their top target for a left-sided attacker. Nusa previously failed a medical with Brentford in 2024 over knee and back concerns before joining Leipzig, where he has 10 goals and 10 assists in 23 appearances this season. He is valued at around £84m. ⚽",
-      "poll": {
-        "question": "Is Antonio Nusa worth £84m for Arsenal?",
-        "options": [
-          "Yes, sign him",
-          "No, too expensive"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797962206.124431,
-      "expires_at": 1798048606.124431
-    },
-    {
       "key": "237bbcc40cafac1a7f1859515ac54dd9dfe65bafaf20544bfee671ae68bd33ee",
       "title": "Why is Crystal Palace v Arsenal at unusual time",
       "summary": "",
@@ -1770,6 +1755,15 @@
       "status": "posted",
       "recorded_at": 1798048565.660158,
       "expires_at": 1798134965.660158
+    },
+    {
+      "key": "7b4baee1755213c05f07d4281499ad0139f8727ea490a9075b7115351d599089",
+      "title": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798048874.636394,
+      "expires_at": 1798135274.636394
     }
   ]
 }
