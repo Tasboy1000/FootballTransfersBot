@@ -1549,6 +1549,15 @@
       "status": "posted",
       "recorded_at": 1798060339.4001188,
       "expires_at": 1798146739.4001188
+    },
+    {
+      "key": "b51617d6a3edb0618f4cef83c6dbd7e3dea72fa11f3fb6066dc14b0e73d49190",
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798060646.7488492,
+      "expires_at": 1798147046.7488492
     }
   ]
 }
