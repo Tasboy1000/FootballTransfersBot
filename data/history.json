@@ -1769,6 +1769,39 @@
       "status": "posted",
       "recorded_at": 1798045151.6013455,
       "expires_at": 1798131551.6013455
+    },
+    {
+      "key": "437d0716ae76544b8bf90669fef0b11cf6bfb7313f2568d7ff27f9289211849f",
+      "title": "Chelsea urged to sign 26-year-old former star who will make them “so much better”",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798045459.2955103,
+      "expires_at": 1798131859.2955103
+    },
+    {
+      "key": "fe6c5f1e1e37bcade01ec72aa2439845f700f290c74a09ee45a60c332ef9fa6e",
+      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798045459.3030932,
+      "expires_at": 1798131859.3030932
+    },
+    {
+      "key": "9a0c181ebf27f7ba7439f20005893ac44c381bb5c0ebe8a8e8ece00e36a78015",
+      "title": "Premier League urged not to ever consider deeply controversial schedule change",
+      "summary": "The Premier League has been urged not to follow American sports by scheduling matches on Christmas Day, with Boxing Day remaining the traditional festive fixture. Simon Jordan and Danny Murphy both argued there is no need for a Christmas Day game, citing travel issues and giving players a day with their families. English football last staged a Christmas Day fixture in 1958. ⚽",
+      "poll": {
+        "question": "Should the Premier League ever schedule matches on Christmas Day?",
+        "options": [
+          "Yes, it would be a festive treat",
+          "No, keep Boxing Day tradition"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798045464.4268622,
+      "expires_at": 1798131864.4268622
     }
   ]
 }
