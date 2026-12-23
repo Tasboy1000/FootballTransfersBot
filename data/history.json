@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "d1345bcbb605de0736c9c3a40cef6096ff94e5a521538e23745818a5ca3e2509",
-      "title": "23-year-old wide player waiting for Liverpool move with La Liga future increasingly uncertain",
-      "summary": "Liverpool have reportedly emerged as the preferred destination for Barcelona defender Alejandro Balde, who is said to be open to a January move if the clubs can agree a deal. The 23-year-old Spain international has struggled for regular minutes under Hansi Flick, with Gerard Martin, Joao Cancelo and Xavi Espart preferred at left-back. AC Milan, Juventus and Roma have also been linked, but his salary could make a Premier League switch more realistic. ⚽",
-      "poll": {
-        "question": "Would Alejandro Balde be a good January signing for Liverpool?",
-        "options": [
-          "Yes, he'd strengthen the squad",
-          "No, they don't need him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797951018.9522755,
-      "expires_at": 1798037418.9522755
-    },
-    {
       "key": "a9c0ce32fa67a69feb373f5e8e65e5341680602f5263a6bf98650fb885770745",
       "title": "Jeff Stelling thinks Ollie Watkins could make Premier League transfer U-turn",
       "summary": "",
@@ -1801,6 +1786,15 @@
       "status": "posted",
       "recorded_at": 1798036779.9180863,
       "expires_at": 1798123179.9180863
+    },
+    {
+      "key": "dfe9aca58f5d7a3b117f907929d47ae826dc97c02862aa6a442d43a9786c7067",
+      "title": "Leoni finally set for Premier League opportunity with Liverpool, Iraola confirms",
+      "summary": "Liverpool manager Andoni Iraola has confirmed Giovanni Leoni could make his first Premier League appearance over the Christmas period after 15 months out with a serious knee injury. The 20-year-old defender has completed three U21 friendlies, including a full 90 minutes, and Iraola said the club will choose the right moment for his return. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798037704.1911576,
+      "expires_at": 1798124104.1911576
     }
   ]
 }
