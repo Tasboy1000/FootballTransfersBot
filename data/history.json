@@ -1,51 +1,6 @@
 {
   "entries": [
     {
-      "key": "4f928402b4e95c055d849a937a7b8c96a24dea8fd4962576f385d5e7b1e6d56c",
-      "title": "Four Manchester United games moved including Arsenal clash as Reds handed fresh schedule",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797957869.056672,
-      "expires_at": 1798044269.056672
-    },
-    {
-      "key": "063cec79ede6dcd8aa51170b48ef39dd1ddd68bfa664336569e1ff5704ac72d6",
-      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797957870.3093636,
-      "expires_at": 1798044270.3093636
-    },
-    {
-      "key": "ffdafde5d05217dfcc8332e8c3c22390c0fe5b74d90b4ca902084ee25f86203b",
-      "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797957871.7711828,
-      "expires_at": 1798044271.7711828
-    },
-    {
-      "key": "9177575ef7508ec23b00ab50bc43412216e8cb1d054124969ca390b1c4733ceb",
-      "title": "Six members of Diego Maradona's medical team jailed after football legend's death",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797957873.2552373,
-      "expires_at": 1798044273.2552373
-    },
-    {
-      "key": "8732a79ea319d9c7b85dfdd68ac51afdd7150719054505dd2f6eea2a82afdff4",
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797957874.7708032,
-      "expires_at": 1798044274.7708032
-    },
-    {
       "key": "31965b787c8c7cef150a0db37e6bc11776453c17e521633ac8428d929d3a0248",
       "title": "Ryan Giggs calls for Mauricio Pochettino to make one change to his Man Utd line-up",
       "summary": "",
@@ -1771,6 +1726,15 @@
       "status": "posted",
       "recorded_at": 1798044197.5807753,
       "expires_at": 1798130597.5807753
+    },
+    {
+      "key": "1862ec2df4df91c74df24b062cebc096d9e93c6ba7a7f9e6b72d4097f05be180",
+      "title": "Arsenal injury update as Mikel Arteta admits he needs Bukayo Saka to overcome 'last step'",
+      "summary": "Mikel Arteta says Bukayo Saka is ahead of schedule in his recovery from a groin injury and could feature over the festive period. The Arsenal winger has been out for two months, and Arteta said the club must time his return carefully. Arteta also said Arsenal are ready to agree a new contract with Kai Havertz, who has 18 months left on his deal. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798044505.874056,
+      "expires_at": 1798130905.874056
     }
   ]
 }
