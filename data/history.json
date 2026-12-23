@@ -1777,6 +1777,21 @@
       "status": "posted",
       "recorded_at": 1798040489.871361,
       "expires_at": 1798126889.871361
+    },
+    {
+      "key": "61a47008c8148e15c7190c3cd4f60dc5e48727a7e8ce168c1b091b582b5c6bb7",
+      "title": "Liverpool emerge as favourites to sign La Liga star in potential €30m January deal",
+      "summary": "Liverpool are reportedly emerging as favourites to sign Barcelona left-back Alejandro Balde in January, with the Spanish club said to be prepared to accept around €30m after initially valuing him at €40m. Balde has made just six appearances this season under Hansi Flick, and his agent is reportedly favouring a move to Anfield. No formal offer has been made. ⚽",
+      "poll": {
+        "question": "Would Alejandro Balde be a good January signing for Liverpool?",
+        "options": [
+          "Yes, he'd strengthen the left-back spot",
+          "No, Liverpool should look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798040798.2146657,
+      "expires_at": 1798127198.2146657
     }
   ]
 }
