@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "9260c490d38bf1fd34b0773d19bcafa2a3dfcbd13cbce0639901015840a279d5",
-      "title": "Rooney to star in new BBC football quiz show",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797926748.8356462,
-      "expires_at": 1798013148.8356462
-    },
-    {
-      "key": "76ca8d5a7c401d119d91d6baab07f42967c10b0b9ba8427f2e904ebf468755cf",
-      "title": "Man United transfer news LIVE: Pochettino eyes move for City legend, £62m striker desperate to join",
-      "summary": "Patrice Evra has claimed that Victor Osimhen dreams of playing for Manchester United, but said the club told him the striker was not a target. Osimhen, valued at around £62m, has scored nine goals in eight games for Galatasaray this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797926752.1400306,
-      "expires_at": 1798013152.1400306
-    },
-    {
       "key": "00cae112e2845408c05960c0c814f9a4a56d5bf29b3a087193b7ccdf7d09ebb2",
       "title": "Rangers rule out Raskin sale in January - gossip",
       "summary": "Rangers are confident Nico Raskin remains committed to their title push and have no plans to sell the 25-year-old Belgian in January. Finnish left-back Matias Rale has agreed to join Dundee United on an 18-month deal when the window opens on 5 January. ⚽",
@@ -1975,6 +1957,15 @@
       "status": "duplicate",
       "recorded_at": 1798012266.3178642,
       "expires_at": 1798098666.3178642
+    },
+    {
+      "key": "76ca8d5a7c401d119d91d6baab07f42967c10b0b9ba8427f2e904ebf468755cf",
+      "title": "Man United transfer news: Mauricio Pochettino issues demand as five stars up for sale",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798013196.9154015,
+      "expires_at": 1798099596.9154015
     }
   ]
 }
