@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "aac3d7256c6f9451be34c56ffe4bea9483a9d65c700f322b8b6edbaf299416cd",
-      "title": "Gary Neville sets out his January plan to pull Man United away from trouble",
-      "summary": "Gary Neville says Manchester United must sign two centre-backs and a full-back in January to climb away from relegation trouble. Speaking after the 3-2 defeat at Arsenal left United in the bottom three at Christmas, he questioned the reliability of the current defenders and called for dependable signings rather than big names. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797932027.2595577,
-      "expires_at": 1798018427.2595577
-    },
-    {
       "key": "c8e62f944fecd2707b86a2c340ff25af0603d9792f85c4626c0c82a95d9e7b10",
       "title": "Approach made: Man United step up chase of 25-goal attacker to solve goal scoring issues",
       "summary": "",
@@ -1852,6 +1843,15 @@
       "status": "non_news",
       "recorded_at": 1798017856.2052104,
       "expires_at": 1798104256.2052104
+    },
+    {
+      "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
+      "title": "Hull latest: Coyle ruled out of Liverpool game",
+      "summary": "Hull City manager Sergej Jakirovic says he wants to strengthen in January in midfield and full-back areas where injuries have left his squad short. He also apologised to Brentford boss Keith Andrews for discussing Fabio Carvalho, a current Brentford player, and said he would apologise in person when the sides meet in the FA Cup. Jakirovic played down links to Atletico Mineiro winger Tomas Cuello. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798018480.6468644,
+      "expires_at": 1798104880.6468644
     }
   ]
 }
