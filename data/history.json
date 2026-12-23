@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e0c5186cb1bfd968f24050b0b331cd53b00827cf628482e771bf0f62dfe6540d",
-      "title": "Anthony Barry poised to join Ipswich in blow to Thomas Tuchel and England before Euro 2028",
-      "summary": "England assistant coach Anthony Barry is in advanced talks to become Ipswich Town's new manager, with the FA braced for a formal approach. Barry, who has never held a senior managerial post, was Ipswich's top choice to replace Gary O'Neil, who was sacked after a 4-0 defeat at Brighton left the club in the relegation zone. Losing Thomas Tuchel's No.2 would be a blow to England ahead of the home Euros. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797967835.7403078,
-      "expires_at": 1798054235.7403078
-    },
-    {
       "key": "586cf715e753369abc3af2e26c984de24f94fcd2dff2ab9500a22d197dcf03d0",
       "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
       "summary": "Arsenal are reportedly monitoring Benfica winger Gianluca Prestianni, with Aston Villa and Newcastle United also interested. The 20-year-old Argentine has 15 goals and eight assists in 27 appearances this season and has a €100m release clause. No formal offer has been reported. ⚽",
@@ -1699,6 +1690,15 @@
       "status": "non_news",
       "recorded_at": 1798054148.9977734,
       "expires_at": 1798140548.9977734
+    },
+    {
+      "key": "7e7ab954fbd19cbffd3f01ea2d27ca5cf827bac059fbbb5c710d78b3f8bc14ae",
+      "title": "Sir Alex Ferguson and David Beckham on the same page as they admit to Man Utd frustration",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798054459.2214732,
+      "expires_at": 1798140859.2214732
     }
   ]
 }
