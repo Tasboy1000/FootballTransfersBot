@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "89e0763b145c5285c385213b44e32a384c06076553e77aedb6a8f46b424b8962",
-      "title": "Lifeline from La Liga: Struggling Man United look for a new forward in January window",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797927682.5822248,
-      "expires_at": 1798014082.5822248
-    },
-    {
       "key": "8636c58c5e1ffab9f8f5ddcf8db5fd598110ba3e65e8b610647ee8f6b908f6b0",
       "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
       "summary": "",
@@ -1939,6 +1930,15 @@
       "status": "duplicate",
       "recorded_at": 1798013196.9154015,
       "expires_at": 1798099596.9154015
+    },
+    {
+      "key": "5c37c18de44547298de10b182a7659a8132a65ebd33299056032c0a607ab4bbd",
+      "title": "Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved",
+      "summary": "Atlético Madrid beat Celta Vigo 2-0 at Balaídos to end a four-game winless run and finish 2026 third in LaLiga. Marcos Llorente scored in first-half stoppage time and Dávid Hancko sealed the win late. Diego Simeone's contract renewal remains unresolved ahead of his 15th anniversary in charge. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798014130.3990366,
+      "expires_at": 1798100530.3990366
     }
   ]
 }
