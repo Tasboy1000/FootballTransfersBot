@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "51daa5c21753d998b18d41bdd0ba8220ab5d3a746bc72f718a516f864b25efdd",
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797967214.239398,
-      "expires_at": 1798053614.239398
-    },
-    {
-      "key": "5478cafef86b3474c800bd0f70376b269525b8129cfc7682730d59bc5c1a92bf",
-      "title": "Brazil legend reveals pride as son plays for England U16s",
-      "summary": "Thiago Silva has expressed his pride after watching his son Iago play for England Under-16s in a 1-1 draw with the Netherlands. Iago, born in Milan, is eligible for England having moved there before turning ten, and is currently in Chelsea's academy. Silva won 113 caps for Brazil. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797967217.6199217,
-      "expires_at": 1798053617.6199217
-    },
-    {
       "key": "f2884e09c043cfd8063a2e3e3c61da2a6f6f056152782585f67bb1acf2fa11d4",
       "title": "Gattuso: ‘Lazio will make Inter run back and suffer too’ in Supercoppa Italiana",
       "summary": "Gennaro Gattuso says Lazio will not sit back against Inter in Tuesday's Supercoppa Italiana final at San Siro, insisting his side will \"make them run backwards and suffer a bit too.\" The one-off final replaces the four-team format, with a winner decided after 90 minutes, extra time or penalties. Lazio lead Serie A by five points and have not beaten Inter since August 2022. ⚽",
@@ -1714,6 +1696,15 @@
       "status": "posted",
       "recorded_at": 1798053222.859436,
       "expires_at": 1798139622.859436
+    },
+    {
+      "key": "9b138530ca573c9a8e828bf1c036ed6877a90751111f11d876b5d9931e254680",
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798053838.9720507,
+      "expires_at": 1798140238.9720507
     }
   ]
 }
