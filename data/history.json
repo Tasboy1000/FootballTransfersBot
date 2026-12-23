@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "98dbc8974e610e39a4787dc6d51c41ab3efaa68d999aeace97b7d1b994a9b12c",
-      "title": "Jude Bellingham reduced to tears as England superstar given freedom of Dudley",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797952267.6309566,
-      "expires_at": 1798038667.6309566
-    },
-    {
-      "key": "c397ae1e0e6786ad451954084ad28fd5bee46e480785a6021cc5bbf38e392c2d",
-      "title": "Scot Prem: Rangers hit by largest SPFL ticket sanction over pyro displays",
-      "summary": "Rangers have been hit with the largest SPFL ticket sanction over pyro displays, according to the report. The club has also raised concerns with the Scottish FA over VAR, saying it is \"deeply concerned\" by the process that led to no penalty being awarded for a foul on Tuur Rommens in their 3-1 League Cup final win over Hibernian. Rangers said officials spent only a few seconds on the incident and did not undertake a VAR review. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797952271.648287,
-      "expires_at": 1798038671.648287
-    },
-    {
       "key": "307561ee0f0c064d8629de76967f5f06da0f19a4e613a8a1433f39a0296e2f45",
       "title": "Manchester United legend surprised by Shea Lacey decision",
       "summary": "Ryan Giggs says he is surprised Shea Lacey has not started a Premier League match for Manchester United this season. The 19-year-old has featured mainly from the bench, with 84 league minutes so far, and Mauricio Pochettino has said he must be protected from too much pressure. United sit bottom of the table ahead of their home game against Nottingham Forest. ⚽",
@@ -1786,6 +1768,42 @@
       "status": "posted",
       "recorded_at": 1798038632.859926,
       "expires_at": 1798125032.859926
+    },
+    {
+      "key": "f0a985bf687f5246a55054cd3152295c0b79e705ff8970366db5dd3a0ea04aad",
+      "title": "Lazio fans welcome team back home after Supercoppa triumph",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798038940.0962687,
+      "expires_at": 1798125340.0962687
+    },
+    {
+      "key": "83c716dc35e1e6de99d1e504c600bd098f3d041e261709fb118e1a99df4470c7",
+      "title": "Team of the season: Arsenal and Brighton the only clubs with two players",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798038941.6891282,
+      "expires_at": 1798125341.6891282
+    },
+    {
+      "key": "c0cb195df4c1cc5361493f0d27cb1112b1b198b62679b1a3afe64cfdd7827ba8",
+      "title": "Man Utd strugglers hit with two new Mauricio Pochettino rule changes as he cracks the whip",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798038943.4973161,
+      "expires_at": 1798125343.4973161
+    },
+    {
+      "key": "97b69b59a5c4f922e86ded62aac21ef69a2bd4d31db2fa86ef0516ab4ed66eeb",
+      "title": "Paul Scholes urges Man Utd to sign Robert Lewandowski in desperate bid to avoid relegation",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798038944.6504693,
+      "expires_at": 1798125344.6504693
     }
   ]
 }
