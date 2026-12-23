@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
-      "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797979265.2223754,
-      "expires_at": 1798065665.2223754
-    },
-    {
       "key": "0bfc64585dde05331ac6f3ea775b10bf20f5c468d8b61b13aaae6f0f8487d9ce",
       "title": "Cole Palmer’s mansion raided by thieves during Chelsea match while girlfriend was in house",
       "summary": "Cole Palmer's Surrey home was burgled during Chelsea's 2-0 defeat to Aston Villa on Monday night while his girlfriend was inside. She was unhurt and valuables were taken; police have launched an investigation. Palmer, who began the match as a substitute, is reported to be increasing security at the property. ⚽",
@@ -1468,6 +1459,22 @@
       "status": "duplicate",
       "recorded_at": 1798064982.8127677,
       "expires_at": 1798151382.8127677
+    },
+    {
+      "key": "b4d4d72a8034f9d4e8aea26708a11a5df028de36486e7a9dac1fccc5a7fbe921",
+      "title": "Andoni Iraola makes Rio Ngumoha feelings clear but 'can't get involved' in Liverpool future",
+      "summary": "Liverpool manager Andoni Iraola says he wants Rio Ngumoha to stay at the club but will not get involved in the teenager's contract negotiations. Ngumoha's new deal has been delayed since he turned 18 in August, with the winger attracting interest from Bayern Munich. Iraola said the 18-year-old is happy and playing regularly, having started four times and made ten substitute appearances this season. ⚽",
+      "poll": {
+        "question": "Should Liverpool prioritise tying down Rio Ngumoha to a new long-term deal?",
+        "options": [
+          "Yes, secure him now",
+          "No, wait and see",
+          "Sell if Bayern bid big"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798065904.1567097,
+      "expires_at": 1798152304.1567097
     }
   ]
 }
