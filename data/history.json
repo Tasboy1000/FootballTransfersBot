@@ -1794,6 +1794,23 @@
       "status": "posted",
       "recorded_at": 1798024697.1993728,
       "expires_at": 1798111097.1993728
+    },
+    {
+      "key": "a169dbec2471d30ce4c2b21d8873468cc79762cc2bd42b2cfa33ff31f78c2d01",
+      "title": "25-year-old Man United ace rules out move to Premier League rivals ahead of January",
+      "summary": "Joshua Zirkzee has reportedly ruled out a January move to Everton and would prefer a return to Serie A. Manchester United are said to be willing to accept around £30m plus a sell-on clause for the 25-year-old, with Como, Napoli and Juventus among the interested clubs. ⚽",
+      "poll": {
+        "question": "Where should Joshua Zirkzee go next?",
+        "options": [
+          "Como",
+          "Napoli",
+          "Juventus",
+          "Stay at Man United"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798025009.4048815,
+      "expires_at": 1798111409.4048815
     }
   ]
 }
