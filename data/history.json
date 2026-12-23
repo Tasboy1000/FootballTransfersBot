@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a1ce541bd529a7ed76bc0fd61e50565beecc5c531e986ac92b20fad8208c51cb",
-      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797974339.6694796,
-      "expires_at": 1798060739.6694796
-    },
-    {
       "key": "bb5eeaa39385a6d6532e396a0252dd829d79c6b15afff80b0ca02feee25b730a",
       "title": "Inter sweat on Dimarco after half-time Supercoppa withdrawal",
       "summary": "Inter have a fresh injury concern after Federico Dimarco was withdrawn at half-time of the Supercoppa Italiana final against Lazio. Reports say the substitution was precautionary, with Dimarco having received treatment on his thigh during the first half. Andy Diouf replaced him as Inter trailed to Gustav Isaksen's goal. ⚽",
@@ -1558,6 +1549,15 @@
       "status": "duplicate",
       "recorded_at": 1798060646.7488492,
       "expires_at": 1798147046.7488492
+    },
+    {
+      "key": "b576868426bd65fb874ee99ee0b7fc800ac6a040d9c2f808290a115667d79ca5",
+      "title": "Nico O’Reilly’s new Man City deal branded meaningless amid impending verdict",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798060957.4660187,
+      "expires_at": 1798147357.4660187
     }
   ]
 }
