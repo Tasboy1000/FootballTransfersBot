@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "59ea3deb7d83ea0f006271d096f9df0ee500ce9febc5e4c19e590830bddda78f",
-      "title": "Ipswich eye England assistant Anthony Barry for first-ever senior head coach job",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797936708.3696854,
-      "expires_at": 1798023108.3696854
-    },
-    {
-      "key": "54efd0257e5e7383330ec8cf3396ec1bc4acebf3dad030eb03bb564ce3b2bb3a",
-      "title": "Transfer news LIVE: Watkins on Man Utd radar amid relegation nightmare, Arsenal eye £84m move",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797936710.4314992,
-      "expires_at": 1798023110.4314992
-    },
-    {
       "key": "375e3c186edc6f1b76b822cd8d6099ca7da8f7dd3e1301e0c1b6be6a7bf219c5",
       "title": "Juventus: Zhegrova seeks January exit, two more players face uncertain futures",
       "summary": "Juventus are reportedly open to offers for Edon Zhegrova in January, with the winger ready to leave after limited playing time this season. Lloyd Kelly and Daniele Rugani could also depart, while the club prioritises signing a left-back. ⚽",
@@ -1791,6 +1773,15 @@
       "status": "posted",
       "recorded_at": 1798022215.548225,
       "expires_at": 1798108615.548225
+    },
+    {
+      "key": "a754163a0907a6706773776ba88a67fb20c914c16dcf369c1cbee4614e8c9023",
+      "title": "Man City to suggest their own punishment in any potential sanctions hearing",
+      "summary": "Manchester City will be able to propose what they consider an appropriate punishment at any sanctions hearing if their appeal against the Premier League's guilty verdict fails. City were found guilty in September of 114 breaches of financial rules between 2009 and 2018, and a panel now has 30 days to rule on their appeal. If the appeal is rejected, a further hearing will determine sanctions, which could range from fines to points deductions or expulsion. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798023147.1647594,
+      "expires_at": 1798109547.1647594
     }
   ]
 }
