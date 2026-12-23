@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "3fadd708c113bf5a2e4daf9158c7c1781e0819e2865942778e674ddf8eb148b0",
-      "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
-      "summary": "Roma are continuing talks over a January move for Chelsea winger Jamie Gittens, reportedly hoping to sign him on loan with an option to buy. Chelsea have not given the go-ahead and no agreement or fee has been reported. Gittens joined Chelsea from Borussia Dortmund in 2025 on a contract through 2032. ⚽",
-      "poll": {
-        "question": "Should Chelsea send Jamie Gittens out on loan in January?",
-        "options": [
-          "Yes, loan with option to buy",
-          "Yes, loan without option",
-          "No, keep him at Chelsea"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797923968.1146233,
-      "expires_at": 1798010368.1146233
-    },
-    {
       "key": "a93744512273c512d41bb46083145377650a41fee0feacd02de65210a44723f4",
       "title": "PSG cool interest in promising young attacker giving Arsenal major boost to sign him",
       "summary": "Paris Saint-Germain are reportedly no longer considering a move for Bournemouth forward Eli Junior Kroupi, according to SPORT. Arsenal and Barcelona remain interested, but no bid is reported and Bournemouth are determined to keep their key players in January. ⚽",
@@ -2001,6 +1985,33 @@
       "status": "posted",
       "recorded_at": 1798010094.5480158,
       "expires_at": 1798096494.5480158
+    },
+    {
+      "key": "abadcc7d09e28f47db36dad32a011a89b638d476a530aa05607d5cf62c9f8d42",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798010402.539623,
+      "expires_at": 1798096802.539623
+    },
+    {
+      "key": "fc29bced27e1ae29089a626da56a8fca28ca80601b2eb76294a188da64e2aec2",
+      "title": "talkSPORT tips – Best football bets and expert advice for Wednesday 23 December",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798010402.5601249,
+      "expires_at": 1798096802.5601249
+    },
+    {
+      "key": "4fb8093f0d361f92da06491b122ae4e805aec8e739ec1c155a152ab72f5c7656",
+      "title": "Arsenal’s stunning starting XI after January window with £335m approved",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798010404.069114,
+      "expires_at": 1798096804.069114
     }
   ]
 }
