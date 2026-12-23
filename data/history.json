@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "dec1fbe3a1e25f4f6729eb39204584626ff29115a210ae1889519b6ea22e5fc7",
-      "title": "Neymar extends contract with Santos",
-      "summary": "Neymar has signed a one-year contract extension with Santos, keeping him at his boyhood club until December 2027. The 34-year-old rejoined Santos in January 2025 after leaving Al-Hilal and has scored 162 goals in 291 matches across two spells. Santos finished seventh in the Brazilian top flight, securing a place in the Copa Libertadores qualifying stage. ⚽",
-      "poll": {
-        "question": "How far can Neymar take Santos in the Copa Libertadores?",
-        "options": [
-          "Win the title",
-          "Reach the final",
-          "Quarter-finals or better",
-          "Group stage exit"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797928613.2717376,
-      "expires_at": 1798015013.2717376
-    },
-    {
       "key": "9ca096db4df29fc440d44beb729bb7020700c0732d80ef01f950ca25d09baa17",
       "title": "Top for Christmas but will 2027 deliver for Boro?",
       "summary": "Middlesbrough are top of the Championship at Christmas with 45 points from 22 games after Tommy Conway's winner against Portsmouth. Manager Kim Hellberg's side lead Wolves, West Brom and Stoke by three points as they chase a return to the Premier League. Striker Will Lankshear has scored 16 league goals, and former Boro midfielder Neil Maddison says adding attacking cover in January should be the priority. ⚽",
@@ -1930,6 +1913,15 @@
       "status": "duplicate",
       "recorded_at": 1798014747.3303015,
       "expires_at": 1798101147.3303015
+    },
+    {
+      "key": "473c0c350cdb532ad6d67b76c32b67dbd77b7f597ecb8337678df6ccfe25a5db",
+      "title": "Ex-Premier League manager claims he could save Man United from relegation",
+      "summary": "Former England manager Sam Allardyce says he could keep Manchester United in the Premier League, citing the quality of their squad. He urged Mauricio Pochettino to prioritise defensive organisation and getting defenders such as Harry Maguire, Lisandro Martinez, Luke Shaw and Diogo Dalot fit. United are bottom of the table after a 3-2 defeat at Arsenal and have not kept a clean sheet in 16 league games this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798015061.2904203,
+      "expires_at": 1798101461.2904203
     }
   ]
 }
