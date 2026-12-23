@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1226fdf7668b8b0e2d44d3c42b7e7461a06f0f2709414e371a90b90b397c5187",
-      "title": "How much victory in the Supercoppa Italiana is worth for Inter and Lazio",
-      "summary": "Inter and Lazio meet in the Supercoppa Italiana final at San Siro on Tuesday, with a total prize pot of around €7m from television rights and stadium revenue. The winner is set to receive roughly €4.5m, with the loser taking about €2.5m. This year's edition is a one-off final rather than the four-team format held in Saudi Arabia last season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797940124.4066405,
-      "expires_at": 1798026524.4066405
-    },
-    {
       "key": "173e3e3a2839f871cbe964aecd4b4f4a3cd1e3887cb516a5b03a9703b12b3f8b",
       "title": "Legia Warsaw fans get suspended jail over Villa clashes",
       "summary": "Eight Legia Warsaw fans have been given suspended prison sentences for violent disorder before Aston Villa's Europa Conference League match in November 2023. Four police officers were injured in clashes outside Villa Park, and all eight men received football banning orders.",
@@ -1839,6 +1830,15 @@
       "status": "posted",
       "recorded_at": 1798026260.710782,
       "expires_at": 1798112660.710782
+    },
+    {
+      "key": "247ef8cdf5df50f05834eccb676f9af4eae6b0f01c14607542c00e71b572831d",
+      "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+      "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract since the club were found guilty of breaching Premier League financial rules, with Enzo Maresca confirming a verbal agreement to extend his deal until 2031. City's appeal hearing against the verdict concluded on Monday, with a decision expected by around 20 January. City deny wrongdoing and face a possible sanctions hearing if the appeal fails. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798026574.576461,
+      "expires_at": 1798112974.576461
     }
   ]
 }
