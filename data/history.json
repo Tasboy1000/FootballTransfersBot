@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "06e1c7e0e5efc0ae8f079a39a13a5dc9b95b835369a59ce525c855e5aa2f388f",
-      "title": "Man City learn 114-charge fate deadline as appeal wraps up with points deduction looming",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797972163.2114544,
-      "expires_at": 1798058563.2114544
-    },
-    {
       "key": "0c9b6276f78a590fbf25d07d783afa60de6415ff94cbf0ff351836e9fd6d3fab",
       "title": "Supercoppa tifos explained as Inter and Lazio fans celebrate twinning",
       "summary": "",
@@ -1564,6 +1555,15 @@
       "status": "posted",
       "recorded_at": 1798058484.2145348,
       "expires_at": 1798144884.2145348
+    },
+    {
+      "key": "078f2a5099cccab3f6c0b966332caac5ff0904b2b8f2b986e4b1adc8d52e8710",
+      "title": "Former West Brom and Derby goalkeeper Russell Hoult dies aged 54",
+      "summary": "Former West Brom and Derby goalkeeper Russell Hoult has died at the age of 54. Hoult helped West Brom win promotion to the Premier League in 2002 and also played in the top flight with Derby, making 138 appearances for the Rams between 1994 and 1999. He had been diagnosed with primary sclerosing cholangitis in 2023 and stage four bile duct cancer the following year. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798058793.5225775,
+      "expires_at": 1798145193.5225775
     }
   ]
 }
