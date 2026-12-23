@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "d1103cbb5d596e588dc9c61e04175cc6d04f0e3aa876e02ef754f27639add3ba",
-      "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797980498.6393044,
-      "expires_at": 1798066898.6393044
-    },
-    {
-      "key": "bd06ade9afc78bf0d204a3456f6e865b50b5f69412708db474a7d8088ee90a9e",
-      "title": "Cole Palmer's £4.5m Surrey mansion burgled during Chelsea match while his girlfriend was home",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797980499.778034,
-      "expires_at": 1798066899.778034
-    },
-    {
       "key": "1ad564b8ff9746cd27cbfe777e7a36fdbdcf279fed598c0fec1472569c022116",
       "title": "Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’",
       "summary": "",
@@ -1466,6 +1448,15 @@
       "status": "posted",
       "recorded_at": 1798065904.1567097,
       "expires_at": 1798152304.1567097
+    },
+    {
+      "key": "5ad6131cc38436f3e9f566c9972f039c0b1fafdc41442220652a491858ca19a7",
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "summary": "Chelsea and England forward Morgan Rogers has been awarded the Freedom of the Borough of Dudley, the highest civic honour the council can bestow. The Halesowen-born player received the award at a ceremony at Himley Hall, a day after boyhood friend Jude Bellingham was similarly honoured. Rogers said he would never forget where he came from and hoped his journey could inspire young people in the area. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798067130.5040028,
+      "expires_at": 1798153530.5040028
     }
   ]
 }
