@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e913936ee9a6d69cb1994499771ec295385f37d0ae9250c561db13af0cdcb46b",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "A court in Argentina has found six members of Diego Maradona's medical team criminally responsible for his death in 2020, with sentences ranging from three to 10 years. Three defendants were convicted of homicide with indirect intent and three of involuntary manslaughter. Maradona died aged 60 after suffering heart failure while recovering from brain surgery at home. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797956631.1269274,
-      "expires_at": 1798043031.1269274
-    },
-    {
       "key": "db9ff91aac78b8912a9dff7144bc5d6ed0258f6e96d7604db7daf5645ac77174",
       "title": "Tottenham beat Man United to major off-field signing days before January transfer window opens",
       "summary": "Tottenham are reportedly close to appointing Piero Ausilio as their new sporting director, with talks said to be in their final stages. Ausilio recently left Inter Milan after a 28-year spell and is expected to arrive before the January transfer window. Manchester United were also reported to have made contact over the Italian. ⚽",
@@ -1774,6 +1765,21 @@
       "status": "posted",
       "recorded_at": 1798042960.551424,
       "expires_at": 1798129360.551424
+    },
+    {
+      "key": "8e75534f1aeb23ec7827ef1fa8bfc47288efdfad456bc7c71970d38f8c378829",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "summary": "Mikel Arteta says Arsenal will not rush Bukayo Saka back from the quadricep injury that has kept him out since October. The winger is expected to join first-team training in the coming days ahead of Sunday's match against Crystal Palace. Arteta said the club wants to \"minimise every risk\" and ensure Saka is in a bright condition when he returns. ⚽",
+      "poll": {
+        "question": "Should Arsenal start Bukayo Saka against Crystal Palace if he is fit?",
+        "options": [
+          "Yes, start him",
+          "No, ease him in from the bench"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798043269.6876948,
+      "expires_at": 1798129669.6876948
     }
   ]
 }
