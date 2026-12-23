@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "48a6f770b742dbc1db4b88c14b3d4ebb23afea0fcec996dee02339e5e2511455",
-      "title": "Will we soon see more players from Luxembourg in Serie A?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797946031.139055,
-      "expires_at": 1798032431.139055
-    },
-    {
       "key": "c9e3e6270ccf22f5036202f1b81e83ca0691dad430bb25808a691df5f0436459",
       "title": "Richarlison agrees to join Trabzonspor from Tottenham",
       "summary": "",
@@ -1827,6 +1818,21 @@
       "status": "non_news",
       "recorded_at": 1798031840.479788,
       "expires_at": 1798118240.479788
+    },
+    {
+      "key": "75ce06eedf48654c33f26ae0e14cb8200898af03da9e0c29d29301066b5ff3b3",
+      "title": "Report Roma want Gittens and Dorgu with Kone the key",
+      "summary": "Roma are reportedly targeting a left-sided winger in January, with Chelsea's Jamie Bynoe-Gittens and Manchester United's Patrick Dorgu on their list. Corriere dello Sport says Chelsea previously offered €60m plus Gittens on loan, with Manu Kone potentially key to any deal. Dorgu has struggled for minutes at United and could be allowed to leave on loan. ⚽",
+      "poll": {
+        "question": "Who would be the better January signing for Roma?",
+        "options": [
+          "Jamie Bynoe-Gittens",
+          "Patrick Dorgu"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798032458.386184,
+      "expires_at": 1798118858.386184
     }
   ]
 }
