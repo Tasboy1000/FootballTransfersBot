@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d80763203dca709c9d5eea544e3ab7cbad7ff8f6d87d7ff6eb58b46869c0f8c3",
-      "title": "Arteta sends scouts to monitor €30m defender as Man United and Tottenham join race",
-      "summary": "Arsenal have reportedly sent scouts to watch Villarreal defender Alex Freeman, with Manchester City, Manchester United and Tottenham also monitoring the 22-year-old United States international. Villarreal are expected to demand around €30m for Freeman, who joined from Orlando City in January 2026 and is under contract until 2032. No formal offers have been reported. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797966289.4473712,
-      "expires_at": 1798052689.4473712
-    },
-    {
       "key": "85b56a82cf5f744f307e0ed833e629917dca736d3abea9cb2e9e43623a023da5",
       "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
       "summary": "Manchester United are preparing for a pivotal January window with Mauricio Pochettino set to play a hands-on role after gaining more power following the departure of sporting director Jason Wilcox. A centre-back is the priority, with talks reported over a loan for Al-Nassr's Mohamed Simakan that could become a £45m permanent deal, while Jean-Philippe Mateta, Ivan Toney and Roberto Fernandez are among the striker options. Joshua Zirkzee, Lisandro Martinez, Harry Amass, Ayden Heaven, Chido Obi and Amad Diallo could all leave. ⚽",
@@ -1722,6 +1713,15 @@
       "status": "duplicate",
       "recorded_at": 1798052599.1734083,
       "expires_at": 1798138999.1734083
+    },
+    {
+      "key": "f29bd12a2d3447950385d08485c37d92aca70bf1a824e6df812098780f1299f1",
+      "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
+      "summary": "Reports in Italy say Franco Mastantuono has struggled to convince at Fiorentina, with the 19-year-old dropped for recent Coppa Italia and Serie A matches. Real Madrid are reportedly set to meet Fiorentina to discuss a plan for the rest of his season-long loan, though there is no suggestion the loan will be cut short. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798052912.096968,
+      "expires_at": 1798139312.096968
     }
   ]
 }
