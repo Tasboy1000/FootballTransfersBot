@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "db9ff91aac78b8912a9dff7144bc5d6ed0258f6e96d7604db7daf5645ac77174",
-      "title": "Tottenham beat Man United to major off-field signing days before January transfer window opens",
-      "summary": "Tottenham are reportedly close to appointing Piero Ausilio as their new sporting director, with talks said to be in their final stages. Ausilio recently left Inter Milan after a 28-year spell and is expected to arrive before the January transfer window. Manchester United were also reported to have made contact over the Italian. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797956939.5572267,
-      "expires_at": 1798043339.5572267
-    },
-    {
       "key": "e5ddd48a70a751f0da7880bd73d82246b42c1bfe8a5ae66df5fef17ac0fc5679",
       "title": "Kerr to rejoin Chelsea - just six months after leaving",
       "summary": "",
@@ -1780,6 +1771,22 @@
       "status": "posted",
       "recorded_at": 1798043269.6876948,
       "expires_at": 1798129669.6876948
+    },
+    {
+      "key": "6d2a6ab66826cda299d552560b8489ae4deee636d284a7dcc99990b7e90e27ee",
+      "title": "Man Utd rival Everton for £40m-rated forward as Premier League return beckons",
+      "summary": "Everton are reportedly considering a renewed January move for Monaco striker Folarin Balogun after failing to complete a £40m deal on summer deadline day. Manchester United are also said to be interested in the 25-year-old United States international. Everton are seeking attacking reinforcements, with Thierno Barry their only recognised senior striker.",
+      "poll": {
+        "question": "Would Folarin Balogun be a good January signing for Everton?",
+        "options": [
+          "Yes, they need a striker",
+          "No, too expensive",
+          "He should join Man United instead"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798043578.8045692,
+      "expires_at": 1798129978.8045692
     }
   ]
 }
