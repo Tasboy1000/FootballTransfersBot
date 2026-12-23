@@ -1824,6 +1824,15 @@
       "status": "posted",
       "recorded_at": 1798032458.386184,
       "expires_at": 1798118858.386184
+    },
+    {
+      "key": "124c37bd3ff9dd191476368a08a90eae3e55b26896d96e8c121d9eed6c7de6e0",
+      "title": "Bolton Wanderers player Richard Taylor charged with rape after police investigation",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798033074.953599,
+      "expires_at": 1798119474.953599
     }
   ]
 }
