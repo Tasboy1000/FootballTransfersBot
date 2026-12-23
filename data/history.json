@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c5e9ad3b00d304c53bf02cec4c76bf81520eaea145e87b62a3619da35e8609c4",
-      "title": "Juventus and Napoli consider defender swap deal in January",
-      "summary": "Tuttosport reports Juventus and Napoli could discuss a January swap deal involving Federico Gatti and Mathias Olivera. Juventus have long admired Olivera, while Napoli are said to be targeting Gatti, who would reunite with former Juventus coach Massimiliano Allegri. The report suggests a loan deal with an option to buy could be explored.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797931408.1445706,
-      "expires_at": 1798017808.1445706
-    },
-    {
       "key": "9df79a6bfadd9f1f58c0f82a999c9576181a8160969c9da13fed22a0016667d1",
       "title": "Premier League Boxing Day and New Year fixtures 2026/27 – full schedule with kick-off times, radio and television picks",
       "summary": "",
@@ -1870,6 +1861,15 @@
       "status": "posted",
       "recorded_at": 1798017238.3016627,
       "expires_at": 1798103638.3016627
+    },
+    {
+      "key": "d6cb10444851b0a30eab091db120c3153de17dbc9d90ac42b1f125cc3803d894",
+      "title": "Podcast: A manager isn't just for Christmas",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798017856.2052104,
+      "expires_at": 1798104256.2052104
     }
   ]
 }
