@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "c8e62f944fecd2707b86a2c340ff25af0603d9792f85c4626c0c82a95d9e7b10",
-      "title": "Approach made: Man United step up chase of 25-goal attacker to solve goal scoring issues",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797932335.5846982,
-      "expires_at": 1798018735.5846982
-    },
-    {
-      "key": "a4d26cbf458d64489f85d2063b39b74198be13c4657f615bc7f7c37b654098c3",
-      "title": "Distraught Jason Cundy arrives late and immediately dishes out furious Chelsea rant",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797932337.374411,
-      "expires_at": 1798018737.374411
-    },
-    {
       "key": "e10f46b3367924487da2eaa3366bb58ff881bdc87e49d8ec6e08769a7e7c8aac",
       "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
       "summary": "Endrick was seen removing his Real Madrid shirt and heading straight down the tunnel after being introduced in the 87th minute of the 3-0 win at Deportivo. The reaction has fuelled speculation over his future, with the striker having said he wants to leave in January. Jose Mourinho has insisted he will not sell Endrick mid-season. ⚽",
@@ -1852,6 +1834,15 @@
       "status": "posted",
       "recorded_at": 1798018480.6468644,
       "expires_at": 1798104880.6468644
+    },
+    {
+      "key": "c7e1149157aa741f0fda6c098f4d23582521bcc3acbf22d5bb9fecdbb7191e08",
+      "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798018790.575584,
+      "expires_at": 1798105190.575584
     }
   ]
 }
