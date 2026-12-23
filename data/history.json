@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
-      "title": "Spurs latest: Richarlison agrees to join Trabzonspor",
-      "summary": "Tottenham manager Roberto De Zerbi has backed Dominic Solanke to rediscover his goalscoring form despite the striker missing chances in the 2-1 defeat at Liverpool. De Zerbi said he speaks with Solanke almost daily about his confidence and believes his overall performances have been strong. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797943864.7537804,
-      "expires_at": 1798030264.7537804
-    },
-    {
       "key": "95f3d487ca46cbb22c8be5300a69b1abe6a0fd48b3b30eb6932396252fa4b924",
       "title": "Dzeko taunts Locatelli over Italy’s World Cup heartbreak against Bosnia",
       "summary": "Edin Dzeko has responded to Manuel Locatelli's claim that Italy would beat Bosnia and Herzegovina in all ten rematches, writing that one game was enough. Bosnia beat Italy on penalties in the World Cup play-off final in March, and the sides have been drawn together in Euro 2028 qualifying. ⚽",
@@ -1827,6 +1818,15 @@
       "status": "posted",
       "recorded_at": 1798029992.1103413,
       "expires_at": 1798116392.1103413
+    },
+    {
+      "key": "2e20edc6462e288b350a2943ddeebc7086c1e05d300765f5dfa46339371595af",
+      "title": "Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub",
+      "summary": "Lecce are continuing their search for a new head coach after Fabio Cannavaro indicated he will stay with Uzbekistan. Reports in Italy suggest Andrea Pirlo, Dejan Stankovic and former Lecce defender Samuel Umtiti are among the names under consideration. No contact has reportedly been made with the candidates yet. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798030301.2509851,
+      "expires_at": 1798116701.2509851
     }
   ]
 }
