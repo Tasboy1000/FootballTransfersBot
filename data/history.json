@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "9ca096db4df29fc440d44beb729bb7020700c0732d80ef01f950ca25d09baa17",
-      "title": "Top for Christmas but will 2027 deliver for Boro?",
-      "summary": "Middlesbrough are top of the Championship at Christmas with 45 points from 22 games after Tommy Conway's winner against Portsmouth. Manager Kim Hellberg's side lead Wolves, West Brom and Stoke by three points as they chase a return to the Premier League. Striker Will Lankshear has scored 16 league goals, and former Boro midfielder Neil Maddison says adding attacking cover in January should be the priority. ⚽",
-      "poll": {
-        "question": "Will Middlesbrough win promotion to the Premier League this season?",
-        "options": [
-          "Yes, automatic promotion",
-          "Yes, via the play-offs",
-          "No, they will miss out"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797928922.5418317,
-      "expires_at": 1798015322.5418317
-    },
-    {
       "key": "5811470f3a92affdeb778aae2b88e241d53233f680d2876e16b3859bc7cfd108",
       "title": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
       "summary": "Gazzetta dello Sport reports Juventus and Napoli are discussing a potential January swap deal involving left-back Andrea Cambiaso and centre-back Alessandro Buongiorno. The paper also says Juventus are pursuing a loan move for Manchester City's Rayan Ait-Nouri, while Napoli remain interested in Gustavo Varela for June. ⚽",
@@ -1922,6 +1906,15 @@
       "status": "posted",
       "recorded_at": 1798015061.2904203,
       "expires_at": 1798101461.2904203
+    },
+    {
+      "key": "44f1ab1bcfbce550a6ffb67d043793de9846034f6dd3fad1c51a3e390538436d",
+      "title": "After review: a clear and obvious history of football’s first decade with VAR",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798015370.3490622,
+      "expires_at": 1798101770.3490622
     }
   ]
 }
