@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "6baa72ee083cb4a3db28a1b1f9038471cd8729d63c14990688e7566edd79b365",
-      "title": "Simon Jordan defends Man City in fight against Premier League’s ‘unjust rules’",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797965645.301172,
-      "expires_at": 1798052045.301172
-    },
-    {
-      "key": "b7a60634273e4fdf806b05ec96cdb1b39392ba08ff8bca77c11b7d1d4a7abe92",
-      "title": "Arsenal and Chelsea battle for £93m-rated South American midfield sensation",
-      "summary": "Chelsea and Arsenal are reportedly monitoring River Plate midfielder Santiago Espindola, with Arsenal said to have sent a scout to watch the 18-year-old. No formal offer has been made, and Espindola is under contract until December 2030 with a reported €93.3m release clause. River Plate are keen to keep the Argentina Under-19 international. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797965647.7896035,
-      "expires_at": 1798052047.7896035
-    },
-    {
       "key": "6725c9dd538e396959ed7dfe999fe1781f4d548b64f16e20762f90328cf2370d",
       "title": "Supercoppa Italiana: Inter vs. Lazio official line-ups",
       "summary": "",
@@ -1742,6 +1724,22 @@
       "status": "posted",
       "recorded_at": 1798051663.9801242,
       "expires_at": 1798138063.9801242
+    },
+    {
+      "key": "fa8b68f1613e6230ed18126cd4eb474c0174b43f622b48e67aae5d1281cf62cf",
+      "title": "Cristiano Ronaldo moves a step closer to 1,000 goals and wins trophy he’s never won before",
+      "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 in Kuwait City to win the Saudi Super Cup, avenging last year's final defeat on penalties. Rakan Al-Ghamdi opened the scoring, Ivan Toney equalised from the spot, and Sadio Mane sealed the win late. The goal was the 992nd of Ronaldo's career, and the trophy is the first Saudi Super Cup of his career and the 38th of his club career. ⚽",
+      "poll": {
+        "question": "Will Cristiano Ronaldo reach 1,000 career goals?",
+        "options": [
+          "Yes, this season",
+          "Yes, eventually",
+          "No"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798052283.5824537,
+      "expires_at": 1798138683.5824537
     }
   ]
 }
