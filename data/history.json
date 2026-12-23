@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "84f69656d153e05adcbd49f3c28cebf10e05b3bc76637887a00ca2c8c579f955",
-      "title": "Top flight side dealt new stadium blow as traffic bosses want veto on plans",
-      "summary": "Dundee's plans for a new 12,500-capacity stadium near Camperdown Park have hit a setback after Transport Scotland opposed the application over traffic concerns. Managing director John Nelms said the club remains committed to the £100m-plus project and has written to Transport Scotland to clarify what it called misleading elements of the response. Dundee have played at Dens Park since 1899 and sit ninth in the Scottish Premiership at Christmas. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797952896.1415868,
-      "expires_at": 1798039296.1415868
-    },
-    {
       "key": "b388067adbadef2fcc90bae061a8cdacf9c65b6309ff60c50aa5f928bfdd6fe4",
       "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
       "summary": "Juventus are reportedly set to make Guglielmo Vicario's loan from Tottenham permanent for around €8m plus up to €2m in bonuses. Tuttosport adds that Juventus could also move for Frosinone goalkeeper Lorenzo Palmisani in the summer, with the 22-year-old seen as a long-term successor to Vicario. ⚽",
@@ -1804,6 +1795,15 @@
       "status": "non_news",
       "recorded_at": 1798039253.6631124,
       "expires_at": 1798125653.6631124
+    },
+    {
+      "key": "093f7cf31a4c3614164a5350bbe5f8702c67813745bffe151a4d95d23d1863f7",
+      "title": "David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798039563.0223653,
+      "expires_at": 1798125963.0223653
     }
   ]
 }
