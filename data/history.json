@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "e916a9328be3a270c1e9617ad65ae01647495a7b34e1b3c32e24ee2bc3629a29",
-      "title": "Southampton hit with fresh Spygate punishment for 'inflaming' Middlesbrough tension",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1797956012.8202763,
-      "expires_at": 1798042412.8202763
-    },
-    {
-      "key": "778a9f056e54442386510eb0b4c9801c9f00a7bae87785427276b56e08ba2d1c",
-      "title": "“Arsenal are watching him”: Romano delivers update on one of Europe’s most exciting young forwards",
-      "summary": "Fabrizio Romano says Arsenal are monitoring Bournemouth forward Eli Junior Kroupi, with PSG and Barcelona also interested. Romano expects the 20-year-old to leave Bournemouth next summer rather than in January, with the club valuing him at around £100m. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797956015.8352273,
-      "expires_at": 1798042415.8352273
-    },
-    {
       "key": "e913936ee9a6d69cb1994499771ec295385f37d0ae9250c561db13af0cdcb46b",
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "summary": "A court in Argentina has found six members of Diego Maradona's medical team criminally responsible for his death in 2020, with sentences ranging from three to 10 years. Three defendants were convicted of homicide with indirect intent and three of involuntary manslaughter. Maradona died aged 60 after suffering heart failure while recovering from brain surgery at home. ⚽",
@@ -1774,6 +1756,15 @@
       "status": "posted",
       "recorded_at": 1798042342.5433857,
       "expires_at": 1798128742.5433857
+    },
+    {
+      "key": "ef95d95f1080a73b4d815d91e34352cf554a9ac302f3b5d1d66946d108e65674",
+      "title": "Report Mandas targeted by Real Madrid and Atletico Madrid after heroic Lazio displays",
+      "summary": "Lazio goalkeeper Christos Mandas is reportedly attracting interest from Real Madrid and Atletico Madrid after his decisive saves in the 2-1 Supercoppa Italiana win over Inter. Spanish outlet Marca reports the 25-year-old could be valued at €40-50m, with Lazio potentially offering him an improved contract. Mandas is under contract until June 2029. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798042651.0856168,
+      "expires_at": 1798129051.0856168
     }
   ]
 }
