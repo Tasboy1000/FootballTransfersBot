@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "f2884e09c043cfd8063a2e3e3c61da2a6f6f056152782585f67bb1acf2fa11d4",
-      "title": "Gattuso: ‘Lazio will make Inter run back and suffer too’ in Supercoppa Italiana",
-      "summary": "Gennaro Gattuso says Lazio will not sit back against Inter in Tuesday's Supercoppa Italiana final at San Siro, insisting his side will \"make them run backwards and suffer a bit too.\" The one-off final replaces the four-team format, with a winner decided after 90 minutes, extra time or penalties. Lazio lead Serie A by five points and have not beaten Inter since August 2022. ⚽",
-      "poll": {
-        "question": "Who will win the Supercoppa Italiana final?",
-        "options": [
-          "Inter",
-          "Lazio"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797967527.5908587,
-      "expires_at": 1798053927.5908587
-    },
-    {
       "key": "e0c5186cb1bfd968f24050b0b331cd53b00827cf628482e771bf0f62dfe6540d",
       "title": "Anthony Barry poised to join Ipswich in blow to Thomas Tuchel and England before Euro 2028",
       "summary": "England assistant coach Anthony Barry is in advanced talks to become Ipswich Town's new manager, with the FA braced for a formal approach. Barry, who has never held a senior managerial post, was Ipswich's top choice to replace Gary O'Neil, who was sacked after a 4-0 defeat at Brighton left the club in the relegation zone. Losing Thomas Tuchel's No.2 would be a blow to England ahead of the home Euros. ⚽",
@@ -1705,6 +1690,15 @@
       "status": "duplicate",
       "recorded_at": 1798053838.9720507,
       "expires_at": 1798140238.9720507
+    },
+    {
+      "key": "eb71a34a93ee175f552afc101221ea2f92b99e244b3b9d41a4ba9e48801eacf0",
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798054148.9977734,
+      "expires_at": 1798140548.9977734
     }
   ]
 }
