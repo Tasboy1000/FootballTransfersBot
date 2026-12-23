@@ -1816,6 +1816,15 @@
       "status": "non_news",
       "recorded_at": 1798021902.104389,
       "expires_at": 1798108302.104389
+    },
+    {
+      "key": "632506b8339f37b7fd58b67d816ea0234f3af0ee6b7fdd1677b23d5563e3176c",
+      "title": "Five clubs monitoring Man United defender as Pochettino considers January shake-up",
+      "summary": "Noussair Mazraoui is attracting interest from Fenerbahçe, Galatasaray, AC Milan, Juventus and Everton ahead of the January window. Fenerbahçe have reportedly held talks with the defender's representatives and United, and have proposed a swap involving Archie Brown. United could consider offers of €15-20m for Mazraoui but would need cover before letting him go. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798022215.548225,
+      "expires_at": 1798108615.548225
     }
   ]
 }
