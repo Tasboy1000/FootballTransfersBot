@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "176770c1540692ce68fa9a0252b82b19311a180fdfa752c7c766881c45225ccb",
-      "title": "talkSPORT tips – Best football bets and expert advice for Tuesday 22 December",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797923040.9949477,
-      "expires_at": 1798009440.9949477
-    },
-    {
       "key": "3fadd708c113bf5a2e4daf9158c7c1781e0819e2865942778e674ddf8eb148b0",
       "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
       "summary": "Roma are continuing talks over a January move for Chelsea winger Jamie Gittens, reportedly hoping to sign him on loan with an option to buy. Chelsea have not given the go-ahead and no agreement or fee has been reported. Gittens joined Chelsea from Borussia Dortmund in 2025 on a contract through 2032. ⚽",
@@ -1992,6 +1983,15 @@
       "status": "duplicate",
       "recorded_at": 1798008846.976658,
       "expires_at": 1798095246.976658
+    },
+    {
+      "key": "0508be83bde2682c50df553b6e45a581d4eb1242feba19f8dbbe4e064e34fe2f",
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "summary": "Former Manchester United midfielder Sammy McIlroy has warned the current side that relegation is a real possibility, recalling United's 1974 drop to the Second Division. McIlroy said Bruno Fernandes' claim that United will not go down must be backed up by performances, noting 30 of the 34 teams bottom at Christmas have previously been relegated. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798009476.0645895,
+      "expires_at": 1798095876.0645895
     }
   ]
 }
