@@ -1,57 +1,6 @@
 {
   "entries": [
     {
-      "key": "9bd758d3e8085a0d36aa8b96b61906d2bf98f8754721a136b3ad9ad1e98b6585",
-      "title": "Everything you need to know about the Supercoppa Italiana: Form, team news, past winners",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797961889.7396426,
-      "expires_at": 1798048289.7396426
-    },
-    {
-      "key": "312f7e8c9362c600609fad23170d93bca00a456c8e82dc9d8e8dba1bd942f9d6",
-      "title": "8 moments that defined Man Utd's 2026 as brief highs turn to the ultimate low",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797961891.044727,
-      "expires_at": 1798048291.044727
-    },
-    {
-      "key": "bdc2b0623c68e40ddd89d7cb1698b37a73bf98ec448d65c434bf0de61739fa96",
-      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797961892.0707011,
-      "expires_at": 1798048292.0707011
-    },
-    {
-      "key": "6c0f00c719d2228f2ae2fd85e3db7a25d0e0eeb07fae7fe20035d73f13c3b0b8",
-      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1797961893.5647657,
-      "expires_at": 1798048293.5647657
-    },
-    {
-      "key": "00d1596627de406ffccc77ae707cdbb9ce07eaf7985ba87978ade6195e53035d",
-      "title": "Liverpool accelerate plans to sign player “they really like” as Iraola identifies £59m target",
-      "summary": "Liverpool are reportedly stepping up their pursuit of Monaco midfielder Lamine Camara, with FSG prepared to sanction player sales to help fund a potential £59m January deal. The 22-year-old Senegal international is said to be a major target for Andoni Iraola, and Liverpool are reported to have made contact and agreed personal terms in principle. No official bid has been submitted and Monaco would prefer to keep him until the summer. ⚽",
-      "poll": {
-        "question": "Should Liverpool sign Lamine Camara in January?",
-        "options": [
-          "Yes, move now",
-          "Wait until summer"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1797961897.3739188,
-      "expires_at": 1798048297.3739188
-    },
-    {
       "key": "a780e4b07c18960b1d7ca5e625fa509a9895b9fd65ce8ae29ac16ceb991ceed2",
       "title": "Arsenal willing to look past failed transfer that left Antonio Nusa devastated",
       "summary": "Arsenal are reportedly prepared to sign RB Leipzig winger Antonio Nusa in January, with the 21-year-old identified as their top target for a left-sided attacker. Nusa previously failed a medical with Brentford in 2024 over knee and back concerns before joining Leipzig, where he has 10 goals and 10 assists in 23 appearances this season. He is valued at around £84m. ⚽",
@@ -1812,6 +1761,15 @@
       "status": "duplicate",
       "recorded_at": 1798048254.3604538,
       "expires_at": 1798134654.3604538
+    },
+    {
+      "key": "0565f2b17489696764e49b21c4c15533a4dc0f92037845dd15e5363d8af3bded",
+      "title": "24 goals in 23 games: Prolific striker now open to Manchester United switch",
+      "summary": "Ivan Toney is reportedly open to a return to English football and would consider a January move to Manchester United. The Al-Ahli striker has scored 24 goals in 23 appearances this season, though his wages remain a potential obstacle. Tottenham and Newcastle are also said to be monitoring the 30-year-old. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798048565.660158,
+      "expires_at": 1798134965.660158
     }
   ]
 }
