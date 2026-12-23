@@ -1786,6 +1786,15 @@
       "status": "posted",
       "recorded_at": 1798046704.554755,
       "expires_at": 1798133104.554755
+    },
+    {
+      "key": "757ed76cadb402712c58a130d55a11b43bceb497f43ce9805fe92b109923df17",
+      "title": "Premier League news: Arteta wary of rushing back Saka; Iraola admits ‘not easy’ without Van Dijk",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798047012.8241868,
+      "expires_at": 1798133412.8241868
     }
   ]
 }
