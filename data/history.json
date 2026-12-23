@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7d29d1ba1c7740ad54faaf78db6f6a3583f193dee15e5a63936146905800c408",
-      "title": "Lecce steer away from Cannavaro and look elsewhere after Di Francesco resignation",
-      "summary": "Lecce are set to look elsewhere in their search for a new head coach after reports that Fabio Cannavaro will not take the job. Gianluca Di Marzio reports Lecce have not even contacted Cannavaro, who is expected to remain in charge of the Uzbekistan national team. Lecce are seeking a replacement for Eusebio Di Francesco, who resigned over the weekend. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1797949754.621705,
-      "expires_at": 1798036154.621705
-    },
-    {
       "key": "3599f0f282cfdc427625f486a48553a2885153ca14fbe0340928ccd9682d6c9d",
       "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
       "summary": "Southampton have been fined £80,000 after an FA commission described their behaviour in November's Championship win over Middlesbrough as \"inflammatory\". The commission cited a post-goal fracas involving Finn Azaz's celebration in front of Boro fans and \"provocative\" pre-match video and programme content referencing the Spygate scandal. Middlesbrough were fined £5,000 for failing to ensure their players behaved properly. ⚽",
@@ -1816,6 +1807,24 @@
       "status": "posted",
       "recorded_at": 1798035855.1436758,
       "expires_at": 1798122255.1436758
+    },
+    {
+      "key": "3bc5bbfbdb7433a25e33ff1aec65ad74a6b457ef40b895a84d7f3cf0ea2e1944",
+      "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798036161.721209,
+      "expires_at": 1798122561.721209
+    },
+    {
+      "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
+      "title": "Chelsea latest: James and Hato expected  to return 'after festive period'",
+      "summary": "Chelsea defender Levi Colwill says the club's home form is not good enough after a 2-0 defeat to Aston Villa at Stamford Bridge, their third home loss of the season. Alysson scored twice for Villa, who held on comfortably despite Joao Gomes' second-half red card. Colwill said Chelsea must bounce back over the busy Christmas period. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798036164.777387,
+      "expires_at": 1798122564.777387
     }
   ]
 }
