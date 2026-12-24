@@ -1645,6 +1645,21 @@
       "status": "posted",
       "recorded_at": 1798107446.809553,
       "expires_at": 1798193846.809553
+    },
+    {
+      "key": "f600cd6fbd3062b0527fa39a5df44ec805f6b2adbeb3bceadd0ad8d4ea35c079",
+      "title": "Arsenal may reignite Vinicius Jr interest in January",
+      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, with Real said to be open to an offer that could include an initial loan. RB Leipzig's Antonio Nusa remains Arsenal's priority target, though a mid-season deal would require a club-record fee. Vinicius Jr has scored three goals in 14 LaLiga appearances this season. ⚽",
+      "poll": {
+        "question": "Should Arsenal prioritise Vinicius Jr or Antonio Nusa in January?",
+        "options": [
+          "Vinicius Jr",
+          "Antonio Nusa"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798107758.4771998,
+      "expires_at": 1798194158.4771998
     }
   ]
 }
