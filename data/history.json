@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "54efd0257e5e7383330ec8cf3396ec1bc4acebf3dad030eb03bb564ce3b2bb3a",
-      "title": "Transfer news LIVE: Toney linked with shock Man Utd move, Arsenal scout defender, Liverpool latest",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798023455.566035,
-      "expires_at": 1798109855.566035
-    },
-    {
       "key": "8e6e764bdceccf4cae1de8ba54a4840269897223f50a6c04ea9c8459555b62ca",
       "title": "Report: Fresh fitness concerns could force Liverpool boss into backline reshuffle",
       "summary": "Liverpool face a defensive reshuffle for Saturday's Premier League trip to Hull City amid uncertainty over Virgil van Dijk's fitness. The captain has missed four straight matches and continued his rehabilitation in the gym on Tuesday, while Ronald Araujo is suspended after his fifth league booking. Joe Gomez could partner Jeremy Jacquet at centre-back if Van Dijk is not passed fit. ⚽",
@@ -1720,6 +1711,15 @@
       "status": "posted",
       "recorded_at": 1798109629.9743793,
       "expires_at": 1798196029.9743793
+    },
+    {
+      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
+      "title": "Transfer Centre LIVE! Liverpool lead Chelsea in race to sign Camara",
+      "summary": "Liverpool are reportedly leading Chelsea in the race to sign Monaco midfielder Lamine Camara. The transfer update comes as Manchester United mark three years since INEOS and Sir Jim Ratcliffe agreed a 25 per cent stake and took over football operations, with the club bottom of the Premier League at Christmas. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798109940.8472488,
+      "expires_at": 1798196340.8472488
     }
   ]
 }
