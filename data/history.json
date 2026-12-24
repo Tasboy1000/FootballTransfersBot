@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a754163a0907a6706773776ba88a67fb20c914c16dcf369c1cbee4614e8c9023",
-      "title": "Man City to suggest their own punishment in any potential sanctions hearing",
-      "summary": "Manchester City will be able to propose what they consider an appropriate punishment at any sanctions hearing if their appeal against the Premier League's guilty verdict fails. City were found guilty in September of 114 breaches of financial rules between 2009 and 2018, and a panel now has 30 days to rule on their appeal. If the appeal is rejected, a further hearing will determine sanctions, which could range from fines to points deductions or expulsion. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798023147.1647594,
-      "expires_at": 1798109547.1647594
-    },
-    {
       "key": "54efd0257e5e7383330ec8cf3396ec1bc4acebf3dad030eb03bb564ce3b2bb3a",
       "title": "Transfer news LIVE: Toney linked with shock Man Utd move, Arsenal scout defender, Liverpool latest",
       "summary": "",
@@ -1720,6 +1711,15 @@
       "status": "posted",
       "recorded_at": 1798109318.337876,
       "expires_at": 1798195718.337876
+    },
+    {
+      "key": "a563be2806b926fd88db5ead96df947d9e79caa11379f12299ac7dd4e942610e",
+      "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
+      "summary": "Roma are set to meet Jamie Gittens' agents after Christmas to discuss a potential January move for the Chelsea winger, according to reports in Italy. The meeting is expected to focus on the 22-year-old's fitness after a recent ankle injury, with informal talks between the clubs already under way over a loan with an option to buy. Roma have also been linked with Manchester United defender Patrick Dorgu. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798109629.9743793,
+      "expires_at": 1798196029.9743793
     }
   ]
 }
