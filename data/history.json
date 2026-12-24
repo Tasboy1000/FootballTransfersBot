@@ -1551,6 +1551,21 @@
       "status": "non_news",
       "recorded_at": 1798099964.9354372,
       "expires_at": 1798186364.9354372
+    },
+    {
+      "key": "042e235f61b4e321028bd2a735770711c9aab91b4474f9ebad2c028add29757a",
+      "title": "Premier League set to lose its best stadium in £1.3billion move as top five listed",
+      "summary": "Newcastle United have been urged to reconsider plans to leave St James' Park for a new 66,000-capacity stadium. The proposed £1.3bn project would see the club move from their home of 134 years to a new ground in St James' Quarter, which would become England's second-biggest club stadium behind Old Trafford. ⚽",
+      "poll": {
+        "question": "Should Newcastle leave St James' Park for a new stadium?",
+        "options": [
+          "Yes, build the new stadium",
+          "No, stay at St James' Park"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798100900.5963597,
+      "expires_at": 1798187300.5963597
     }
   ]
 }
