@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d7cb66fef7a4b3deee440d74feb676420a003b253fcde394ebe68e8318a8c5ed",
-      "title": "What time is Newcastle vs Man City and where to watch Boxing Day clash as fans angered by schedule",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798028753.6816573,
-      "expires_at": 1798115153.6816573
-    },
-    {
       "key": "df4ba75c7e1be62f912603995132f25480cdb20c0d5cc16ac42c05f195943a84",
       "title": "Man Utd see ANOTHER transfer target ruled out after Mauricio Pochettino admission",
       "summary": "Manchester United have reportedly been rebuffed by Real Madrid over defender Eder Militao as their January centre-back search continues to stall. Real are unwilling to sell after losing Raul Asensio to injury, with Militao behind Dean Huijsen, Ibrahima Konate and Antonio Rudiger. United have opened talks with Al-Nassr over a loan for Mohamed Simakan that could become a £45m permanent deal. ⚽",
@@ -1694,6 +1685,15 @@
       "status": "duplicate",
       "recorded_at": 1798114296.8455255,
       "expires_at": 1798200696.8455255
+    },
+    {
+      "key": "80b36d1c34fb565526cf7e95f47a9eea9bf18e647d2fd78fbb8957da5f89d6fc",
+      "title": "EFL club get final green light to build £150m new stadium despite protest",
+      "summary": "Oxford United have moved closer to building a new 16,000-seat stadium after a local opposition group's legal appeal was refused, exhausting the judicial review process. The League One club has played at the Kassam Stadium since 2001 and has planning permission for the site in Kidlington, with the project reportedly costing up to £150m. Oxford's current stadium licence runs until 2028.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798115227.623646,
+      "expires_at": 1798201627.623646
     }
   ]
 }
