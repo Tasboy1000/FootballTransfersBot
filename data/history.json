@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cb3aff0567bc5e7ac6ffd938251d0b590f9a6da7a3ba4fa7369f34d7675de601",
-      "title": "Maresca happy with Donnarumma despite mistakes",
-      "summary": "Manchester City manager Enzo Maresca has backed goalkeeper Gianluigi Donnarumma after his error in the 2-1 win over Hull, saying it was his first mistake playing out from the back in almost five months. Donnarumma has been deemed to have made five errors leading to goals this season, more than any Premier League player. Maresca also insisted back-up Geronimo Rulli is good enough to compete for the starting role. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798031533.8718133,
-      "expires_at": 1798117933.8718133
-    },
-    {
       "key": "4534940ca6d189d70a52fc1e4b0be6584e2d463846d1746cf09b3743d923bb40",
       "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
       "summary": "",
@@ -1734,6 +1725,42 @@
       "status": "posted",
       "recorded_at": 1798117721.7926896,
       "expires_at": 1798204121.7926896
+    },
+    {
+      "key": "e94079fb72e77f259248205a66bbc69886c04b9900968e244b49f98e28713c44",
+      "title": "Man Utd's doomsday relegation scenario including fire sale, more debt and Glazer reality",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798118030.1598907,
+      "expires_at": 1798204430.1598907
+    },
+    {
+      "key": "fb62bad708a4c98b8d74b06b2c25dc433abc1cca71352dc08fdc45cb097396d2",
+      "title": "Ipswich make Anthony Barry U-turn in boost for Thomas Tuchel and England",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798118031.6683633,
+      "expires_at": 1798204431.6683633
+    },
+    {
+      "key": "ec3f3b78b661bf261e3ce3188f976b773ea0e4f7a6c0fe20bd7bd039e87ab412",
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798118031.690612,
+      "expires_at": 1798204431.690612
+    },
+    {
+      "key": "cf185367e6fbc22fd5af6b372ba3cf0931f55d8994a819eb1c568eec7cc9bdfa",
+      "title": "Quiz: Can you guess our EFL festive footballers XI?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798118031.7058246,
+      "expires_at": 1798204431.7058246
     }
   ]
 }
