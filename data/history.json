@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "62a656d17622158f8af169db6f1eab7766f9941c75308dff9abb018888f8a232",
-      "title": "Manchester United target shock January move for 27-year-old former rival player",
-      "summary": "Manchester United are reportedly targeting a January move for former Liverpool striker Darwin Nunez, with Mauricio Pochettino said to be pushing for the deal. Nunez, 27, is on loan at Al Diriyah from Al Hilal and has scored seven goals in 14 Saudi Pro League appearances this season. United are also considering Ivan Toney, Ollie Watkins and Jean-Philippe Mateta, and any move would depend on reaching an agreement with the clubs involved. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798041725.674334,
-      "expires_at": 1798128125.674334
-    },
-    {
       "key": "7f9d1a3ecb569c933a8dd74ec86d930937350db6f994933f2c74c3f847f82492",
       "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
       "summary": "Celtic manager Martin O'Neill says there is no reason to suggest captain Callum McGregor will not be fit for the Old Firm derby against Rangers on 3 January. McGregor missed Sunday's win at Aberdeen with a knee problem and is doubtful for Saturday's visit of Motherwell. O'Neill also said he wants defender Auston Trusty to stay amid MLS interest. ⚽",
@@ -1717,6 +1708,15 @@
       "status": "duplicate",
       "recorded_at": 1798127989.599308,
       "expires_at": 1798214389.599308
+    },
+    {
+      "key": "ad1e830e0ec23ff0c98c8faba8537567b388e9ab2c81afef461563fe4b13c15e",
+      "title": "Atalanta set asking price for Juventus target Bernasconi",
+      "summary": "Juventus have prioritised signing a left-back in January and are interested in Atalanta's Lorenzo Bernasconi. La Gazzetta dello Sport reports Atalanta want around €20m-25m, with informal talks under way, though Juventus would prefer a loan with an obligation to buy. Manchester City's Rayan Aït-Nouri and RB Leipzig's David Raum are also reportedly on Juventus' list. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798128302.14568,
+      "expires_at": 1798214702.14568
     }
   ]
 }
