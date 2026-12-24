@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1862ec2df4df91c74df24b062cebc096d9e93c6ba7a7f9e6b72d4097f05be180",
-      "title": "Arsenal injury update as Mikel Arteta admits he needs Bukayo Saka to overcome 'last step'",
-      "summary": "Mikel Arteta says Bukayo Saka is ahead of schedule in his recovery from a groin injury and could feature over the festive period. The Arsenal winger has been out for two months, and Arteta said the club must time his return carefully. Arteta also said Arsenal are ready to agree a new contract with Kai Havertz, who has 18 months left on his deal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798044505.874056,
-      "expires_at": 1798130905.874056
-    },
-    {
       "key": "bd4981ac84bce2f4a6fa081c3da55e92c25883df5a9d56b967b126e72ec566d9",
       "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
       "summary": "Manchester United have reportedly approached Juventus to ask about defender Gleison Bremer, with the Serie A club said to want at least €50m. The contact is described as early-stage information gathering rather than a genuine negotiation. Bremer, 29, is under contract in Turin until June 2029. ⚽",
@@ -1614,6 +1605,22 @@
       "status": "posted",
       "recorded_at": 1798128302.14568,
       "expires_at": 1798214702.14568
+    },
+    {
+      "key": "f64195f8867b5e2a423844f468b4bff17c38c0188145a80169f886eeb88ddccd",
+      "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+      "summary": "Hibernian and Hearts meet in the Edinburgh derby at Tynecastle on Sunday, with Hibs having beaten Hearts 2-1 in November's League Cup semi-final before losing the final to Rangers. Hearts boss Wouter Vrancken said form and league position do not matter in a derby, while Hibs manager Marink Reedijk acknowledged his side's inconsistency. Hibs have taken 13 of their 18 points away from home this season. ⚽",
+      "poll": {
+        "question": "Who will win Sunday's Edinburgh derby at Tynecastle?",
+        "options": [
+          "Hearts",
+          "Hibs",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798131104.602123,
+      "expires_at": 1798217504.602123
     }
   ]
 }
