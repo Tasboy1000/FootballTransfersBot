@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6f4c4c0d903b507582edd4b902b10b9d4c25a1bd6f6bf7a5d214a7311fe11eb4",
-      "title": "Saunders all set for Sweden adventure: It was a no-brainer",
-      "summary": "Sam Saunders has left his role as Brentford B team head coach to take his first senior managerial job with Djurgarden in Sweden. The 43-year-old, who made over 200 appearances for Brentford and spent seven years coaching at the club, will lead the side in UEFA Conference League qualifying next summer. Saunders said the move was a \"no-brainer\" after being impressed by the club's support and players. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798020349.6980357,
-      "expires_at": 1798106749.6980357
-    },
-    {
       "key": "0cfcf42e70a4af7952c384780148069018761dc9383669227325782cfca8a1bc",
       "title": "Chivu not at immediate risk despite Supercoppa disappointment against Lazio",
       "summary": "Cristian Chivu is not under immediate threat of being sacked despite Inter's 2-1 Supercoppa Italiana defeat to Lazio, according to reports. Inter have won just one of their last five matches in all competitions, but the club expects an improvement in the new year and is hoping to sign a ready-made centre-back in January. ⚽",
@@ -1636,6 +1627,15 @@
       "status": "posted",
       "recorded_at": 1798106512.540734,
       "expires_at": 1798192912.540734
+    },
+    {
+      "key": "4dac28a04947ed5026af4e25ac407e3a48a4b7a9bb99452e96ddbfd0d779a432",
+      "title": "'Right place for me' - winger Gassama extends Rangers stay",
+      "summary": "Djeidi Gassama has signed a new Rangers contract running until summer 2030, with the club holding an option for a further year. The 23-year-old winger has scored 12 goals in 81 appearances since joining from Sheffield Wednesday in July 2025, including the opener in this month's Premier Sports Cup final win. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798106823.267336,
+      "expires_at": 1798193223.267336
     }
   ]
 }
