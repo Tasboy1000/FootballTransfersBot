@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "df4ba75c7e1be62f912603995132f25480cdb20c0d5cc16ac42c05f195943a84",
-      "title": "Man Utd see ANOTHER transfer target ruled out after Mauricio Pochettino admission",
-      "summary": "Manchester United have reportedly been rebuffed by Real Madrid over defender Eder Militao as their January centre-back search continues to stall. Real are unwilling to sell after losing Raul Asensio to injury, with Militao behind Dean Huijsen, Ibrahima Konate and Antonio Rudiger. United have opened talks with Al-Nassr over a loan for Mohamed Simakan that could become a £45m permanent deal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798029064.2470884,
-      "expires_at": 1798115464.2470884
-    },
-    {
       "key": "c2e1df45ca83f655a8d50c556f31ba6d07663c59e5074013597991a3a2daa434",
       "title": "Enzo Maresca makes defiant 114 charges claim as Man City star agrees new deal despite appeal",
       "summary": "",
@@ -1694,6 +1685,22 @@
       "status": "posted",
       "recorded_at": 1798115227.623646,
       "expires_at": 1798201627.623646
+    },
+    {
+      "key": "2611a5f05c61f9437d5273dab7b08eb7c4a0ab47e5231781da073d9919fc3f25",
+      "title": "Arsenal set to recall struggling loan star as Mikel Arteta lines up next move",
+      "summary": "Arsenal are set to recall Ethan Nwaneri from his loan at Borussia Dortmund, with the 19-year-old having made 10 of his 17 appearances as a substitute and recording no goals or assists. Mikel Arteta said Arsenal are open to bringing him back, either to rejoin the squad or to loan him out again. Nwaneri would be limited to two clubs this season under FIFA rules if he plays for Arsenal. ⚽",
+      "poll": {
+        "question": "What should Arsenal do with Ethan Nwaneri for the second half of the season?",
+        "options": [
+          "Keep him in the squad",
+          "Loan him to another club",
+          "Sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798115539.8319852,
+      "expires_at": 1798201939.8319852
     }
   ]
 }
