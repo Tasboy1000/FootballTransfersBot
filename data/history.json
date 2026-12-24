@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
-      "title": "Arsenal latest: Hincapie signs new six-year contract",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798027519.81457,
-      "expires_at": 1798113919.81457
-    },
-    {
-      "key": "5cfb6ec8299b5704df8ef0e8578bf964fad435d1a6717b4bd1462ac127babcab",
-      "title": "Five Manchester United players could agree transfer moves next week",
-      "summary": "Five Manchester United players are entering the final six months of their contracts, allowing them to negotiate pre-contract agreements with foreign clubs from 1 January. Harry Maguire and Lisandro Martinez have one-year options United have yet to trigger, while Luke Shaw has no such option and must agree new terms or leave. Harry Amass is expected to attract January interest, with United holding a one-year option to protect his value. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798027522.5877361,
-      "expires_at": 1798113922.5877361
-    },
-    {
       "key": "7dd42a61e746c308aa3348e24c907ba481eabbe6de049f53f39387b889be6ca0",
       "title": "Brighton latest: Dunk out until new year but Mitoma set to return to full training",
       "summary": "Brighton drew 1-1 at Panathinaikos to reach the Conference League last 16, with Charalampos Kostoulas scoring and Facundo Pellistri equalising. Fabian Hurzeler said his side \"finished the job\" in a tough environment. Lewis Dunk is out until the new year, while Kaoru Mitoma is set to return to full training. ⚽",
@@ -1700,6 +1682,42 @@
       "status": "posted",
       "recorded_at": 1798113669.846629,
       "expires_at": 1798200069.846629
+    },
+    {
+      "key": "215c8fb4ebbb856402a52985f75296f519befb1ae3cee9fdc3b473e4b9d3e517",
+      "title": "January transfer window: What every Premier League club needs",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798113978.9335396,
+      "expires_at": 1798200378.9335396
+    },
+    {
+      "key": "6183f037c24903095ea8b0700a958991c20126eba850cf25c2531af194567637",
+      "title": "Fajardo set to become Liverpool technical director",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798113980.71299,
+      "expires_at": 1798200380.71299
+    },
+    {
+      "key": "5bc1172921da1ebc59fda851c44e295e63bec32758a48238beac9d14c06d0238",
+      "title": "Littler, McIlroy, Putellas, Kane? Who was 2026's biggest sporting superstar?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798113981.7594924,
+      "expires_at": 1798200381.7594924
+    },
+    {
+      "key": "f4c45089668e1b03a655bda92b354b22bff92de2ad0ac6c8cb1ffaf1ea004e63",
+      "title": "Anthony Barry to Ipswich off: England assistant misses out on Premier League job",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798113985.3384387,
+      "expires_at": 1798200385.3384387
     }
   ]
 }
