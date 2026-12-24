@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "0020241708d59cc51fdbf0166847c02c34920dfa26366fbf15e9b4098fb8d1db",
-      "title": "Palmer's mansion burgled as Chelsea played Villa",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798020968.7053633,
-      "expires_at": 1798107368.7053633
-    },
-    {
-      "key": "43f0a22a1f5b51d31e0a5fb335e0610357d58c7e5d721cf344009f2f86aa5be3",
-      "title": "Ivan Toney on Man Utd's January radar but astronomical wages could prove stumbling block",
-      "summary": "Manchester United are considering a January move for Al-Ahli striker Ivan Toney, but his reported £1.2m-a-week wages could prove a major obstacle. United have not yet contacted Toney or Al-Ahli, and the 30-year-old is said to be settled in Saudi Arabia on a contract to 2028. Ollie Watkins and Jean-Philippe Mateta are among other forward targets as United sit bottom of the Premier League. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798020972.409436,
-      "expires_at": 1798107372.409436
-    },
-    {
       "key": "5c4452efa5bc6205dcf18ef603e5c3aad65e9b4b9cb56fd13aa66b51b0a2647b",
       "title": "Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter",
       "summary": "Lazio's starting XI market value has risen by €125m since the start of the season, according to Transfermarkt, after a 16-match unbeaten start in Serie A and Tuesday's 2-1 Supercoppa Italiana win over Inter. Gustav Isaksen's value doubled from €20m to €40m, with Kenneth Taylor and Oliver Provstgaard also up €15m each. ⚽",
@@ -1654,6 +1636,15 @@
       "status": "posted",
       "recorded_at": 1798107136.8886397,
       "expires_at": 1798193536.8886397
+    },
+    {
+      "key": "9687d84a081b278c52cfdcf0615a213658413611bdd7f3127adc39099e5a621e",
+      "title": "How Quique's renaissance has Alaves flying in LaLiga",
+      "summary": "Alaves are unbeaten in their last nine games in all competitions under Quique Sanchez Flores, including a win away to Real Madrid. The club has climbed to ninth in LaLiga, on course for its highest finish in a decade. Sanchez Flores, who took over in March, has emphasised building a long-term identity at the club. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798107446.809553,
+      "expires_at": 1798193846.809553
     }
   ]
 }
