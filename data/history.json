@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "76ca8d5a7c401d119d91d6baab07f42967c10b0b9ba8427f2e904ebf468755cf",
-      "title": "Man United transfer news: Mauricio Pochettino issues demand as five stars up for sale",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798013196.9154015,
-      "expires_at": 1798099596.9154015
-    },
-    {
       "key": "5c37c18de44547298de10b182a7659a8132a65ebd33299056032c0a607ab4bbd",
       "title": "Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved",
       "summary": "Atlético Madrid beat Celta Vigo 2-0 at Balaídos to end a four-game winless run and finish 2026 third in LaLiga. Marcos Llorente scored in first-half stoppage time and Dávid Hancko sealed the win late. Diego Simeone's contract renewal remains unresolved ahead of his 15th anniversary in charge. ⚽",
@@ -1506,6 +1497,24 @@
       "status": "posted",
       "recorded_at": 1798099312.5685766,
       "expires_at": 1798185712.5685766
+    },
+    {
+      "key": "9dcc0d9b5892547188290d4066303d32e036b65cb485b404a4c94c26d1cd709b",
+      "title": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798099619.5025578,
+      "expires_at": 1798186019.5025578
+    },
+    {
+      "key": "b8e08b82bdd0fdd9d19661bdbc9f2b7225bd5edbca7a8baf352f37ca007dde9d",
+      "title": "Triumph, heartache & towels - Welsh football's year",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798099621.1824281,
+      "expires_at": 1798186021.1824281
     }
   ]
 }
