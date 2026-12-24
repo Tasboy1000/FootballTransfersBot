@@ -1515,6 +1515,24 @@
       "status": "non_news",
       "recorded_at": 1798099621.1824281,
       "expires_at": 1798186021.1824281
+    },
+    {
+      "key": "0d459e52882e61fc3252baf7ad26cbd35aee73794ca7f3f6747d641b849953c8",
+      "title": "Man United transfer news LIVE: Ivan Toney latest as David Beckham and Sir Alex in agreement",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798099649.6328719,
+      "expires_at": 1798186049.6328719
+    },
+    {
+      "key": "2217b003f3bafdc5f03480f0a391fd1e2ea45372a8de9c0da4e51f8d1ad4b9b3",
+      "title": "Thomas Tuchel told to appoint 107-cap England legend as new assistant",
+      "summary": "Thomas Tuchel may need a new England assistant with Anthony Barry on the verge of becoming Ipswich Town boss. Pundit Henry Winter has urged Tuchel to appoint Ashley Cole, who left his role with England's U21s in the summer and has been out of work since a short spell at Cesena. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798099654.9484904,
+      "expires_at": 1798186054.9484904
     }
   ]
 }
