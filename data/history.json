@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9d0a3c3d0b6049bf152d539f9202eb88cc04bb73dd42374cf290ed634aab5ab9",
-      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
-      "summary": "Manchester United are among several European clubs reportedly monitoring Boca Juniors youngster Facundo Herrera, nicknamed 'Jagger' for his resemblance to Mick Jagger. Arsenal are set to recall Ethan Nwaneri from his loan at Borussia Dortmund, while Bayern Munich have ruled out a move for United forward Joshua Zirkzee. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798064368.4475381,
-      "expires_at": 1798150768.4475381
-    },
-    {
       "key": "90e81a6639ab09e7c70b4421121656d02192283ebef1b7ea4100d85a32f8b676",
       "title": "EFL club sign Edu’s son two months after shock appointment",
       "summary": "",
@@ -1253,6 +1244,21 @@
       "status": "duplicate",
       "recorded_at": 1798148410.3356566,
       "expires_at": 1798234810.3356566
+    },
+    {
+      "key": "959d658be7fabeac1c3ce750f9e0d0a7575f02de743404cc17ba2c09603b17ec",
+      "title": "‘Seriously considering it’: Matteo Moretto reveals Liverpool are weighing up €55m transfer",
+      "summary": "Liverpool are reportedly seriously considering triggering the €55m purchase option to make Ronald Araujo's loan from Barcelona permanent. The Uruguay defender has impressed since arriving in August, and a final decision is expected towards the end of the season. Barcelona are said to be holding firm on the full fee. ⚽",
+      "poll": {
+        "question": "Should Liverpool sign Ronald Araujo permanently for €55m?",
+        "options": [
+          "Yes, trigger the clause",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798150877.8174343,
+      "expires_at": 1798237277.8174343
     }
   ]
 }
