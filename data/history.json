@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "632506b8339f37b7fd58b67d816ea0234f3af0ee6b7fdd1677b23d5563e3176c",
-      "title": "Five clubs monitoring Man United defender as Pochettino considers January shake-up",
-      "summary": "Noussair Mazraoui is attracting interest from Fenerbahçe, Galatasaray, AC Milan, Juventus and Everton ahead of the January window. Fenerbahçe have reportedly held talks with the defender's representatives and United, and have proposed a swap involving Archie Brown. United could consider offers of €15-20m for Mazraoui but would need cover before letting him go. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798022215.548225,
-      "expires_at": 1798108615.548225
-    },
-    {
       "key": "a754163a0907a6706773776ba88a67fb20c914c16dcf369c1cbee4614e8c9023",
       "title": "Man City to suggest their own punishment in any potential sanctions hearing",
       "summary": "Manchester City will be able to propose what they consider an appropriate punishment at any sanctions hearing if their appeal against the Premier League's guilty verdict fails. City were found guilty in September of 114 breaches of financial rules between 2009 and 2018, and a panel now has 30 days to rule on their appeal. If the appeal is rejected, a further hearing will determine sanctions, which could range from fines to points deductions or expulsion. ⚽",
@@ -1657,6 +1648,42 @@
       "status": "posted",
       "recorded_at": 1798108381.418291,
       "expires_at": 1798194781.418291
+    },
+    {
+      "key": "cf576a178da95e77d1171dbe1087d7a2e16bd4705550537670fa839c3b43ef18",
+      "title": "Norwich to appoint Tomasson as interim head coach",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798108690.5149872,
+      "expires_at": 1798195090.5149872
+    },
+    {
+      "key": "8e23ae77ead6537f07bcb327159f0229022d880d626d4e9b69527326ddd60891",
+      "title": "Gary Neville reignites three-year Bruno Fernandes 'disgrace' row - 'I've got footage'",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798108691.4353225,
+      "expires_at": 1798195091.4353225
+    },
+    {
+      "key": "5eab6507a0adda41f4cc64283e83cab9170e49f83a8a2ea33ef2092807df5491",
+      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798108692.9006765,
+      "expires_at": 1798195092.9006765
+    },
+    {
+      "key": "e8cd3b03061f8e8f9390d8992c715a5b2b2c77ac33680666c0fd74cb72aa2766",
+      "title": "Barcelona extend Marc Bernal’s contract to 2031 during Flick’s longest winning run",
+      "summary": "Barcelona have agreed to extend Marc Bernal's contract until 30 June 2031, two years beyond his previous deal. The 19-year-old La Masia midfielder has returned from a serious knee injury and has made 54 first-team appearances. The new deal will be signed at a ceremony on a date yet to be set. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798108695.8820605,
+      "expires_at": 1798195095.8820605
     }
   ]
 }
