@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "a169dbec2471d30ce4c2b21d8873468cc79762cc2bd42b2cfa33ff31f78c2d01",
-      "title": "25-year-old Man United ace rules out move to Premier League rivals ahead of January",
-      "summary": "Joshua Zirkzee has reportedly ruled out a January move to Everton and would prefer a return to Serie A. Manchester United are said to be willing to accept around £30m plus a sell-on clause for the 25-year-old, with Como, Napoli and Juventus among the interested clubs. ⚽",
-      "poll": {
-        "question": "Where should Joshua Zirkzee go next?",
-        "options": [
-          "Como",
-          "Napoli",
-          "Juventus",
-          "Stay at Man United"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798025009.4048815,
-      "expires_at": 1798111409.4048815
-    },
-    {
       "key": "ee96540e6cdadb2c1ebe50c646297c3556cf79ef67b1102fccf889a461046ada",
       "title": "Lionel Messi’s MLS Cup absence exposes harsh US football reality despite epic World Cup summer",
       "summary": "Vancouver Whitecaps won their first MLS Cup, beating New England Revolution 1-0 through Mathías Laborda's goal, with Lionel Messi's Inter Miami absent after a first-round exit. The final drew an estimated 1.3 million average viewers across Fox, Fox Deportes, TSN and RDS, up five percent on last year, though Fox's US numbers fell 17 percent without Messi. ⚽",
@@ -1726,6 +1709,24 @@
       "status": "posted",
       "recorded_at": 1798110872.6082506,
       "expires_at": 1798197272.6082506
+    },
+    {
+      "key": "590c9217910b452ba538eae4318bb9785e53182dbd50f11e2def0a7b5d5b85e1",
+      "title": "Manchester United will win the 2027/28 Premier League if bottom at Christmas history repeats itself",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798111490.1586618,
+      "expires_at": 1798197890.1586618
+    },
+    {
+      "key": "8944d35e1925b048b3c8ba743bb69f6a1ee350a11a6b03de3b1b4bdbb38ce36a",
+      "title": "Sam Allardyce to Man United? Red Devils warned Mauricio Pochettino could walk",
+      "summary": "TalkSport pundits have suggested Manchester United could turn to Sam Allardyce if their relegation threat deepens, with Alan Brazil warning Mauricio Pochettino could walk away if he is not backed in the January transfer window. United sit bottom of the Premier League at Christmas with two wins from 16 and face Nottingham Forest and Sunderland over the festive period. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798111494.9223382,
+      "expires_at": 1798197894.9223382
     }
   ]
 }
