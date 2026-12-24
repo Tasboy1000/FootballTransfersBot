@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fccadc06a95dc53da2fb66d460d4e0d24c78b07b80e3c7c06f12838f108efa9e",
-      "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798034312.2736287,
-      "expires_at": 1798120712.2736287
-    },
-    {
       "key": "daebd967dcfaea9f6289547189f78acfc9632dd2b47965f05fb85b0c0c1fa5b7",
       "title": "Simon Jordan fires warning to Ipswich over decision which could cost £200million",
       "summary": "Simon Jordan has warned Ipswich that appointing Anthony Barry as manager is a huge risk, suggesting relegation could cost the club £200m. Ipswich are closing in on the England assistant, who has never held a senior managerial role, after sacking Gary O'Neil. Danny Murphy also said Ipswich should favour a more experienced head.",
@@ -1743,6 +1734,15 @@
       "status": "posted",
       "recorded_at": 1798120550.4390173,
       "expires_at": 1798206950.4390173
+    },
+    {
+      "key": "ca81ac1dda44d61697a3e2b27fbfa7e86ce628a6b4a6c66273898b25fab2984f",
+      "title": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
+      "summary": "Inter are reportedly targeting defensive reinforcements in January after conceding 25 goals in their first 16 Serie A games. Al-Nassr's Mohamed Simakan is said to be their main target, though the Saudi club are not currently open to a sale. Atletico Madrid are reportedly open to offers for Robin Le Normand, who is seeking more playing time. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798120861.282179,
+      "expires_at": 1798207261.282179
     }
   ]
 }
