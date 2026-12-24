@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "a03cf3d1edb9536a7ce66c34f04d7618e6d416d8991e102d3305840e2641a596",
-      "title": "Everton defender Michael Keane eyed up for Premier League switch next month",
-      "summary": "Crystal Palace are targeting Everton defender Michael Keane in January, with a fee of around £3m possible. Everton are reluctant to sell without signing a replacement first and could let the 33-year-old's contract expire in the summer. Palace, 18th in the Premier League after conceding 38 goals in 16 games, are also considering a return for Fulham's Joachim Andersen. ⚽",
-      "poll": {
-        "question": "Would Michael Keane be a good January signing for Crystal Palace?",
-        "options": [
-          "Yes, solid short-term fix",
-          "No, too old and slow"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798038324.8745358,
-      "expires_at": 1798124724.8745358
-    },
-    {
       "key": "f63efc153bd33ff85f39bc9d0c4b9948c37ab4bfe2daf6b0d9d0649a9cc7119f",
       "title": "Chelsea face competition from European giants for highly-rated Argentine midfielder",
       "summary": "Chelsea and Brighton are reportedly monitoring Talleres attacking midfielder Giovanni Baroni ahead of the January window. The 17-year-old, who turns 18 in January, has a €25m release clause and could be available for around €15m. Barcelona are also watching him, while Club Brugge have reportedly made an offer. ⚽",
@@ -1778,6 +1763,15 @@
       "status": "posted",
       "recorded_at": 1798124579.1915464,
       "expires_at": 1798210979.1915464
+    },
+    {
+      "key": "2aee063fbe357737593037843a34e1ac2de235ffc15935b8b3202fe32d918846",
+      "title": "How major transfer rule changes will impact Premier League clubs from January 1",
+      "summary": "FIFA's amended transfer regulations take effect on 1 January, introducing new compensation rules for contract breaches and a mandatory five per cent share of the fixed fee for players earning under €150,000 a year at their selling club. Protected periods will be scaled by age, with escalating sanctions replacing the automatic two-window transfer ban, while clubs can offer under-18 players contracts of up to five years. The reforms also classify practices such as freezing players out of training or withholding passports as abusive conduct. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798124888.8773527,
+      "expires_at": 1798211288.8773527
     }
   ]
 }
