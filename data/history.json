@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
-      "title": "Hull latest: Coyle ruled out of Liverpool game",
-      "summary": "Hull City manager Sergej Jakirovic says he wants to strengthen in January in midfield and full-back areas where injuries have left his squad short. He also apologised to Brentford boss Keith Andrews for discussing Fabio Carvalho, a current Brentford player, and said he would apologise in person when the sides meet in the FA Cup. Jakirovic played down links to Atletico Mineiro winger Tomas Cuello. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798018480.6468644,
-      "expires_at": 1798104880.6468644
-    },
-    {
       "key": "c7e1149157aa741f0fda6c098f4d23582521bcc3acbf22d5bb9fecdbb7191e08",
       "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
       "summary": "",
@@ -1645,6 +1636,15 @@
       "status": "posted",
       "recorded_at": 1798104647.8423004,
       "expires_at": 1798191047.8423004
+    },
+    {
+      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
+      "title": "EFL latest: Dahl Tomasson to take charge at Norwich",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798104956.1174147,
+      "expires_at": 1798191356.1174147
     }
   ]
 }
