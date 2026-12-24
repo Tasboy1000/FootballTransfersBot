@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "891574da1c9a2a33777d7d7686fbe842f36ece4aa4b265cd0f29f1dce7b0ecd0",
-      "title": "Wrexham announce major $8.2m boost after beating Real Madrid and Liverpool to global award",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798045123.7300942,
-      "expires_at": 1798131523.7300942
-    },
-    {
-      "key": "723f23f425650ebfcd9f52026957d81b8230432e99caaed789a91645657fb2b2",
-      "title": "Jeff Stelling fumes at horror National League schedule over Christmas",
-      "summary": "Jeff Stelling has criticised the National League's festive fixture schedule, with 18 clubs set to play twice in three days. Stelling highlighted Hartlepool's trip to Boston on Boxing Day followed by an away game at Carlisle on 28 December, calling it a ridiculous demand on professional players. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798045126.8091629,
-      "expires_at": 1798131526.8091629
-    },
-    {
-      "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
-      "title": "Forest latest: Glasner prepared for switch in Man Utd formation",
-      "summary": "Nottingham Forest boss Oliver Glasner says he is prepared for any formation Manchester United use when the sides meet at Old Trafford, noting Mauricio Pochettino switched to a back three at half-time in the 3-2 defeat at Arsenal. Glasner said United could and should have scored more in recent games but also concede goals. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798045151.6013455,
-      "expires_at": 1798131551.6013455
-    },
-    {
       "key": "437d0716ae76544b8bf90669fef0b11cf6bfb7313f2568d7ff27f9289211849f",
       "title": "Chelsea urged to sign 26-year-old former star who will make them “so much better”",
       "summary": "",
@@ -1605,6 +1578,23 @@
       "status": "posted",
       "recorded_at": 1798131104.602123,
       "expires_at": 1798217504.602123
+    },
+    {
+      "key": "cf32bccbb1b0c273b43cfbe460ca07d8f00ed1ef47d59e30be13dd70411ae23d",
+      "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
+      "summary": "Napoli and Inter are reportedly the frontrunners to sign Monza striker Gustavo Varela, with Inter said to be ready to agree a January deal and loan him back to Monza for the rest of the season. Monza would want around €30m for a summer sale or over €35m for a January move. Tottenham, Juventus, Milan, Como, Brighton and others are also interested. ⚽",
+      "poll": {
+        "question": "Where should Gustavo Varela move next?",
+        "options": [
+          "Inter",
+          "Napoli",
+          "Tottenham",
+          "Stay at Monza"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798131725.9106977,
+      "expires_at": 1798218125.9106977
     }
   ]
 }
