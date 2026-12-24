@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7b4baee1755213c05f07d4281499ad0139f8727ea490a9075b7115351d599089",
-      "title": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798048874.636394,
-      "expires_at": 1798135274.636394
-    },
-    {
       "key": "bf58960e9d2c93fc04199c5b345906b7d7b50a967e5a3b6df6b0eae250c130ec",
       "title": "Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'",
       "summary": "Former Leeds striker Billy Sharp says Dominic Calvert-Lewin can fire Leeds United towards European qualification, calling him the club's talisman. Calvert-Lewin has scored 10 goals in 15 matches this season, including a double in the win over Fulham and a goal in the 4-1 victory at Chelsea. Leeds sit fifth in the Premier League ahead of their Boxing Day trip to Aston Villa. ⚽",
@@ -1467,6 +1458,24 @@
       "status": "posted",
       "recorded_at": 1798131725.9106977,
       "expires_at": 1798218125.9106977
+    },
+    {
+      "key": "b4218e79566928217372457453dde787c1f292befc8bf9b8b40194f762cb4b1f",
+      "title": "Merry Christmas from Football Italia!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798135429.4878561,
+      "expires_at": 1798221829.4878561
+    },
+    {
+      "key": "0ca3f81ba2319278f9718a736bfbf30f745d0e9f062f1dc0b0bfe940540f933e",
+      "title": "Transfer ban for EFL club issued just days before January window after late payment made",
+      "summary": "Fleetwood Town have been placed under an EFL transfer fee restriction after a late payment for a pre-match meal during pre-season. The League Two club, who reported the administrative error themselves, cannot pay transfer or loan fees until after the January window but can still sign free agents or take players on loan without a fee. Fleetwood were also fined £2,000 after their appeal was rejected. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798135432.6938863,
+      "expires_at": 1798221832.6938863
     }
   ]
 }
