@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0508be83bde2682c50df553b6e45a581d4eb1242feba19f8dbbe4e064e34fe2f",
-      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
-      "summary": "Former Manchester United midfielder Sammy McIlroy has warned the current side that relegation is a real possibility, recalling United's 1974 drop to the Second Division. McIlroy said Bruno Fernandes' claim that United will not go down must be backed up by performances, noting 30 of the 34 teams bottom at Christmas have previously been relegated. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798009476.0645895,
-      "expires_at": 1798095876.0645895
-    },
-    {
       "key": "5777ee055a326f2e610c7fbe90bf051009fdfa57342cc2253738bf641ecce9ca",
       "title": "“We don’t have too much time”: Pochettino sends urgent message to Man United",
       "summary": "Mauricio Pochettino has urged Manchester United to act quickly in the January transfer window, saying the club must be \"active from the beginning\" because \"we don't have too much time.\" United will spend Christmas bottom of the Premier League after their 3-2 defeat at Arsenal, and Pochettino wants early arrivals rather than deals left until the final days of the window. ⚽",
@@ -1509,6 +1500,33 @@
       "status": "posted",
       "recorded_at": 1798095316.3465183,
       "expires_at": 1798181716.3465183
+    },
+    {
+      "key": "60b8fad29b495712c31785a059eabd869bac87b24683e20a76dfcbed90a43c83",
+      "title": "Iraola confirms timely injury boost for Liverpool ahead of busy festive period",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798095929.7697465,
+      "expires_at": 1798182329.7697465
+    },
+    {
+      "key": "6dd91b7f83de3bb6aa1f5cccd592f8e680077b0d5c6bdabc4bef80329e39fc98",
+      "title": "Take the Sky Sports football Christmas quiz!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798095929.7826235,
+      "expires_at": 1798182329.7826235
+    },
+    {
+      "key": "b01e0dc588696211112eafd95780210144547a3a93ff0b304ebbc091af293ed7",
+      "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798095929.797097,
+      "expires_at": 1798182329.797097
     }
   ]
 }
