@@ -1557,6 +1557,15 @@
       "status": "non_news",
       "recorded_at": 1798101833.9241173,
       "expires_at": 1798188233.9241173
+    },
+    {
+      "key": "0dd2c51c9b39bac74e3a03629f550c31ae7769684ecc7646eedfb77fd8d91f91",
+      "title": "Pochettino eyes defensive boost as Man United enquire about €50m-rated defender",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798102146.5540097,
+      "expires_at": 1798188546.5540097
     }
   ]
 }
