@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "4534940ca6d189d70a52fc1e4b0be6584e2d463846d1746cf09b3743d923bb40",
-      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798031840.479788,
-      "expires_at": 1798118240.479788
-    },
-    {
       "key": "75ce06eedf48654c33f26ae0e14cb8200898af03da9e0c29d29301066b5ff3b3",
       "title": "Report Roma want Gittens and Dorgu with Kone the key",
       "summary": "Roma are reportedly targeting a left-sided winger in January, with Chelsea's Jamie Bynoe-Gittens and Manchester United's Patrick Dorgu on their list. Corriere dello Sport says Chelsea previously offered €60m plus Gittens on loan, with Manu Kone potentially key to any deal. Dorgu has struggled for minutes at United and could be allowed to leave on loan. ⚽",
@@ -1761,6 +1752,21 @@
       "status": "non_news",
       "recorded_at": 1798118031.7058246,
       "expires_at": 1798204431.7058246
+    },
+    {
+      "key": "b1224a5dba62c3ba5ef6b464d69f8a1aa73d6b1ccbdc3fe740c13eab9e6530c5",
+      "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
+      "summary": "Richarlison will join Trabzonspor from Tottenham on 1 January in a deal worth up to £10m, with the Turkish club paying €10m (£8.4m) plus €2m (£1.6m) in add-ons and a 20% sell-on fee. The 29-year-old Brazil striker has not featured in the Premier League since August and was left out of Spurs' squad. He was Tottenham's top league scorer last season with 11 goals.",
+      "poll": {
+        "question": "Will Richarlison be a success at Trabzonspor?",
+        "options": [
+          "Yes, he'll score regularly",
+          "No, he'll struggle"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798118371.1132252,
+      "expires_at": 1798204771.1132252
     }
   ]
 }
