@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8cb460c29d6733ea05776f1fb591de90ab0b224d3780b3d46e5376ee33d0cc0a",
-      "title": "Celtic's Trusty attracting MLS interest - gossip",
-      "summary": "Celtic defender Auston Trusty is attracting interest from Major League Soccer, with reports suggesting the 28-year-old could leave in January. Rangers captain Lawrence Shankland must force his way back into the starting line-up after injury, while former Ibrox striker Mark Hateley has urged Rangers to formalise a permanent move for on-loan Stuttgart winger Badredine Bouanani. Dundee do not expect to appoint a new manager before their Boxing Day meeting with St Mirren. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798017238.3016627,
-      "expires_at": 1798103638.3016627
-    },
-    {
       "key": "d6cb10444851b0a30eab091db120c3153de17dbc9d90ac42b1f125cc3803d894",
       "title": "Podcast: A manager isn't just for Christmas",
       "summary": "",
@@ -1593,6 +1584,22 @@
       "status": "posted",
       "recorded_at": 1798103396.2199092,
       "expires_at": 1798189796.2199092
+    },
+    {
+      "key": "f0e50a0a094903c1354b85c3795778e63be174963383abd40446942693d9a570",
+      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+      "summary": "Gianluigi Donnarumma is under scrutiny after another error in Manchester City's 2-1 win over Hull, taking his tally to five errors leading to goals this season, the joint-most in the Premier League. Analysis suggests his shot-stopping and positioning have declined, while back-up Geronimo Rulli is pushing to challenge for the No 1 spot. Enzo Maresca has publicly backed Donnarumma but admitted the mistake left him shaking. ⚽",
+      "poll": {
+        "question": "Should Geronimo Rulli replace Donnarumma as Man City's No 1?",
+        "options": [
+          "Yes, give Rulli a run",
+          "No, back Donnarumma",
+          "Rotate between them"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798103707.7328534,
+      "expires_at": 1798190107.7328534
     }
   ]
 }
