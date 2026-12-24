@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f63efc153bd33ff85f39bc9d0c4b9948c37ab4bfe2daf6b0d9d0649a9cc7119f",
-      "title": "Chelsea face competition from European giants for highly-rated Argentine midfielder",
-      "summary": "Chelsea and Brighton are reportedly monitoring Talleres attacking midfielder Giovanni Baroni ahead of the January window. The 17-year-old, who turns 18 in January, has a €25m release clause and could be available for around €15m. Barcelona are also watching him, while Club Brugge have reportedly made an offer. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798038632.859926,
-      "expires_at": 1798125032.859926
-    },
-    {
       "key": "f0a985bf687f5246a55054cd3152295c0b79e705ff8970366db5dd3a0ea04aad",
       "title": "Lazio fans welcome team back home after Supercoppa triumph",
       "summary": "",
@@ -1772,6 +1763,15 @@
       "status": "posted",
       "recorded_at": 1798124888.8773527,
       "expires_at": 1798211288.8773527
+    },
+    {
+      "key": "58a18c3238cddd7883be8fed84c3325c4f780347348c52fc0626245d60a878b2",
+      "title": "WATCH: 25 moments from 2026 you need to see again",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798125197.9899178,
+      "expires_at": 1798211597.9899178
     }
   ]
 }
