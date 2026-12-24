@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8fc5bec07ecbc042c46411ef0ea7cd27c68ae4e600aa0c23e16d53e6fc3bec22",
-      "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
-      "summary": "Patrice Evra has revealed that Manchester United turned down the chance to sign Victor Osimhen, saying the striker's dream was to move to Old Trafford. Evra said he contacted a club official to try to facilitate a deal, but was told Osimhen was not what United were looking for. Rio Ferdinand backed up the claim, with United currently bottom of the Premier League. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798059410.649649,
-      "expires_at": 1798145810.649649
-    },
-    {
       "key": "7a74c71660cd0c6c98f52f997ebb73cd06a0a0b3353ab559e8dc620866e472db",
       "title": "Report Rrahmani keeps Besiktas waiting, hope for Milan and Inter offers",
       "summary": "Napoli defender Amir Rrahmani is pushing to leave in January and is reportedly stalling on a move to Besiktas while waiting for offers from Milan or Inter. The 32-year-old, out of contract in the summer, was left out of Napoli's final games of the calendar year after submitting a transfer request. He is available for around €8m, with Milan seeking cover for the injured Mario Gila. ⚽",
@@ -1298,6 +1289,15 @@
       "status": "non_news",
       "recorded_at": 1798143474.1915681,
       "expires_at": 1798229874.1915681
+    },
+    {
+      "key": "9567cac3736201b26a18875432b8fcac2508b4a89f7bfccd9cfd558de9803834",
+      "title": "Jurgen Klopp loses three stone and looks very different to when he was Liverpool boss",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798145941.4839995,
+      "expires_at": 1798232341.4839995
     }
   ]
 }
