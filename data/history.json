@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "c2e1df45ca83f655a8d50c556f31ba6d07663c59e5074013597991a3a2daa434",
-      "title": "Enzo Maresca makes defiant 114 charges claim as Man City star agrees new deal despite appeal",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798029371.6083095,
-      "expires_at": 1798115771.6083095
-    },
-    {
-      "key": "49de79c4a6329049f165d39b98882945f6ef20fe7b9dfdbd3017e832c05bf661",
-      "title": "Man United should've had penalty vs Crystal Palace as Premier League panel admit mistake",
-      "summary": "The Premier League's Key Match Incident Panel has found Manchester United should have been awarded a penalty for a foul on Patrick Dorgu in their 2-1 defeat to Crystal Palace. The panel voted 3-2 that a spot-kick should have been given on-field, but 4-1 that VAR was right not to intervene as the offence was not a clear and obvious error. United remain bottom of the Premier League at Christmas. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798029374.735345,
-      "expires_at": 1798115774.735345
-    },
-    {
       "key": "28a37dba4267057523601624e949e4aa2951d068ffa78360b2c42066d646b567",
       "title": "Championship player charged with rape and placed under immediate suspension",
       "summary": "Bolton Wanderers defender Richard Taylor has been charged with rape, Greater Manchester Police confirmed. The 26-year-old has been bailed to appear at Manchester and Salford Magistrates' Court on 13 January. Bolton said Taylor has returned from his loan at Bromley and been placed on precautionary suspension, which the club stressed is not a disciplinary sanction or a determination of guilt.",
@@ -1701,6 +1683,15 @@
       "status": "posted",
       "recorded_at": 1798115539.8319852,
       "expires_at": 1798201939.8319852
+    },
+    {
+      "key": "dd5be34d6df24f711e517e667b882fcb9abdce0710fdf8b731c263cd6dcc9041",
+      "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+      "summary": "La Gazzetta dello Sport reports Inter have made Gianluigi Donnarumma their main goalkeeper target for the summer of 2027, when the Italy international is expected to leave Manchester City. Inter are said to be planning a major investment in a new goalkeeper next summer, with Josep Martinez and Ivan Provedel having shared the role this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798115851.5190887,
+      "expires_at": 1798202251.5190887
     }
   ]
 }
