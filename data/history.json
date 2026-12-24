@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "93e51cbcbc07cf028658a8c9c12bb935fdb0cc881193f9592e7f391b2b9a7869",
-      "title": "Man Utd player ratings: Four players handed 2/10 with just one 7/10 after dreadful 2026/27",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798025631.1906786,
-      "expires_at": 1798112031.1906786
-    },
-    {
-      "key": "f48b6289bfb704d03bae217b3e32dd89d069a79a45aeda38600612baac48691a",
-      "title": "EFL lifts transfer embargo in huge survival boost for struggling club",
-      "summary": "Burnley have had their EFL transfer embargo lifted in time for the January window after the club's 2025 accounts were filed with Companies House. The embargo was imposed on 3 November because majority shareholder Velocity Capital (UK) Holdings had not submitted its annual accounts on time. Burnley are second from bottom in the Championship. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798025636.0634604,
-      "expires_at": 1798112036.0634604
-    },
-    {
       "key": "0ab08613553d59d67ae9f6f664f4a39f9f412e519c3825fe52b5ca0179567ae7",
       "title": "What time is Hull City vs Liverpool and where to watch Boxing Day clash as Tigers top scorer ruled out",
       "summary": "",
@@ -1727,6 +1709,15 @@
       "status": "duplicate",
       "recorded_at": 1798111804.5314593,
       "expires_at": 1798198204.5314593
+    },
+    {
+      "key": "505dbf758001e3faa7872cb6314fe80b55ec67f3e57f307d7316386f0d654a5b",
+      "title": "Vieri highlights Inter’s two biggest problems",
+      "summary": "Former Inter striker Christian Vieri says Inter's main problems are tempo and mentality after their 2-1 Supercoppa Italiana defeat to Lazio. He still believes Inter have the strongest squad in Serie A but expects Lazio, Roma and Milan to challenge for the title. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798112117.3399432,
+      "expires_at": 1798198517.3399432
     }
   ]
 }
