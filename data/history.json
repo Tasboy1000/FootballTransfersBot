@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "28a37dba4267057523601624e949e4aa2951d068ffa78360b2c42066d646b567",
-      "title": "Championship player charged with rape and placed under immediate suspension",
-      "summary": "Bolton Wanderers defender Richard Taylor has been charged with rape, Greater Manchester Police confirmed. The 26-year-old has been bailed to appear at Manchester and Salford Magistrates' Court on 13 January. Bolton said Taylor has returned from his loan at Bromley and been placed on precautionary suspension, which the club stressed is not a disciplinary sanction or a determination of guilt.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798029992.1103413,
-      "expires_at": 1798116392.1103413
-    },
-    {
       "key": "2e20edc6462e288b350a2943ddeebc7086c1e05d300765f5dfa46339371595af",
       "title": "Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub",
       "summary": "Lecce are continuing their search for a new head coach after Fabio Cannavaro indicated he will stay with Uzbekistan. Reports in Italy suggest Andrea Pirlo, Dejan Stankovic and former Lecce defender Samuel Umtiti are among the names under consideration. No contact has reportedly been made with the candidates yet. ⚽",
@@ -1701,6 +1692,22 @@
       "status": "posted",
       "recorded_at": 1798116164.1106396,
       "expires_at": 1798202564.1106396
+    },
+    {
+      "key": "3fc02139d06a71251abb91636a5118225798899f354119eee55922f56a33a1d2",
+      "title": "Wrexham boss warned about Ryan Reynolds and Rob Mac expectation amid topsy-turvy season",
+      "summary": "Wrexham sit 12th in the Championship after eight wins, eight draws and six defeats, with the club yet to win back-to-back matches this season. Former Arsenal midfielder Adrian Clarke says the Hollywood owners may have expected a closer challenge for automatic promotion, though Wrexham are two points behind eighth-placed West Ham and 10 points off second. Wrexham face Stoke City on Boxing Day. ⚽",
+      "poll": {
+        "question": "Will Wrexham finish in the Championship play-off places this season?",
+        "options": [
+          "Yes, top eight",
+          "No, mid-table",
+          "No, relegation battle"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798116477.7188444,
+      "expires_at": 1798202877.7188444
     }
   ]
 }
