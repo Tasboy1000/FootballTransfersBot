@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
-      "title": "Man City latest: Maresca to preview Newcastle clash",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798021902.0878932,
-      "expires_at": 1798108302.0878932
-    },
-    {
-      "key": "2ddc79af42cf7dd8ec30433f777bd4da9d9a2ebc034ec11afcf2c9c8b974d7d5",
-      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798021902.104389,
-      "expires_at": 1798108302.104389
-    },
-    {
       "key": "632506b8339f37b7fd58b67d816ea0234f3af0ee6b7fdd1677b23d5563e3176c",
       "title": "Five clubs monitoring Man United defender as Pochettino considers January shake-up",
       "summary": "Noussair Mazraoui is attracting interest from Fenerbahçe, Galatasaray, AC Milan, Juventus and Everton ahead of the January window. Fenerbahçe have reportedly held talks with the defender's representatives and United, and have proposed a swap involving Archie Brown. United could consider offers of €15-20m for Mazraoui but would need cover before letting him go. ⚽",
@@ -1660,6 +1642,21 @@
       "status": "posted",
       "recorded_at": 1798108068.7366166,
       "expires_at": 1798194468.7366166
+    },
+    {
+      "key": "379f9bda12ff5ee9c27da5faee39b6a7460469118ad06c86e7604ff7dd417de3",
+      "title": "De Bruyne already begins new chapter away from Napoli",
+      "summary": "Kevin De Bruyne is reportedly close to joining PSV Eindhoven, with the Dutch club having raised their offer to €5m while Napoli seek around €7m. The Belgian has missed Napoli's last two games and is not expected to play for the club again. He is spending Christmas in Limburg, near Eindhoven, as negotiations continue. ⚽",
+      "poll": {
+        "question": "Would Kevin De Bruyne be a good signing for PSV?",
+        "options": [
+          "Yes, a statement signing",
+          "No, too costly for the Eredivisie"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798108381.418291,
+      "expires_at": 1798194781.418291
     }
   ]
 }
