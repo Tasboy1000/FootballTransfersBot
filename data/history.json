@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bf58960e9d2c93fc04199c5b345906b7d7b50a967e5a3b6df6b0eae250c130ec",
-      "title": "Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'",
-      "summary": "Former Leeds striker Billy Sharp says Dominic Calvert-Lewin can fire Leeds United towards European qualification, calling him the club's talisman. Calvert-Lewin has scored 10 goals in 15 matches this season, including a double in the win over Fulham and a goal in the 4-1 victory at Chelsea. Leeds sit fifth in the Premier League ahead of their Boxing Day trip to Aston Villa. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798049492.8560336,
-      "expires_at": 1798135892.8560336
-    },
-    {
       "key": "42b8b64d81613a35963a50539487b3d68e5cde4dc4ba85f5a709246ff5114785",
       "title": "Lotito lashes out at Lazio fans, Sarri and media after Supercoppa success",
       "summary": "Lazio president Claudio Lotito has hit out at the club's fans over their boycott, as well as former coach Maurizio Sarri and ex-players, after the 2-1 Supercoppa Italiana win over Inter. Lotito said the results speak for themselves and that he cannot force supporters to attend matches. He also dismissed reports that Lazio face a January transfer embargo, saying the claim has no validity. ⚽",
@@ -1476,6 +1467,15 @@
       "status": "posted",
       "recorded_at": 1798135432.6938863,
       "expires_at": 1798221832.6938863
+    },
+    {
+      "key": "83e0b482e60a80a9cbf3e494572c9024beee4574dda74b482632ff5c2975a7c5",
+      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798136047.1598673,
+      "expires_at": 1798222447.1598673
     }
   ]
 }
