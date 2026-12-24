@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "27f7ee9c35823ae2267bf93923b339e948e255bc32f94a953f5bb89e1efa6167",
-      "title": "“That’d be crazy”: Pundit questions Liverpool star’s potential transfer",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798016921.5382123,
-      "expires_at": 1798103321.5382123
-    },
-    {
-      "key": "05d009ef1e194aedf1e89590e78f8602968510ff14c9f826b1407f72ca1632cb",
-      "title": "Today’s Papers: Super Lazio, Inter disappoint, Gattuso masterpiece",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798016924.3146107,
-      "expires_at": 1798103324.3146107
-    },
-    {
       "key": "8cb460c29d6733ea05776f1fb591de90ab0b224d3780b3d46e5376ee33d0cc0a",
       "title": "Celtic's Trusty attracting MLS interest - gossip",
       "summary": "Celtic defender Auston Trusty is attracting interest from Major League Soccer, with reports suggesting the 28-year-old could leave in January. Rangers captain Lawrence Shankland must force his way back into the starting line-up after injury, while former Ibrox striker Mark Hateley has urged Rangers to formalise a permanent move for on-loan Stuttgart winger Badredine Bouanani. Dundee do not expect to appoint a new manager before their Boxing Day meeting with St Mirren. ⚽",
@@ -1602,6 +1584,15 @@
       "status": "posted",
       "recorded_at": 1798103084.0674806,
       "expires_at": 1798189484.0674806
+    },
+    {
+      "key": "e75ad9614fcb3284b4646c191819d281783543789639a3d07569bb36f0377c11",
+      "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
+      "summary": "Napoli president Aurelio De Laurentiis publicly backed coach Massimiliano Allegri after the 2-2 draw at Atalanta, despite the club sitting 10th in Serie A with 21 points from 16 games. Reports suggest De Laurentiis' criticism of Noa Lang could open the door to a January sale, with Napoli seeking €25m-30m. Lorenzo Lucca, Kevin De Bruyne and Amir Rrahmani are also expected to leave, while Allegri wants to keep Rafa Marin. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798103396.2199092,
+      "expires_at": 1798189796.2199092
     }
   ]
 }
