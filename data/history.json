@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "828cc6a3ef9720e133c446ac0d0a46c7b892d8639eee9ae6213754ec90abe128",
-      "title": "Northampton sign son of former Arsenal midfielder Edu",
-      "summary": "Northampton Town have signed midfielder Luigi Gaspar, son of former Arsenal player and technical director Edu, on a contract until the end of the season. The 23-year-old London-born player came through Corinthians' academy, spent three years in Arsenal's youth setup and most recently played for Portimonense. Gaspar has yet to make a senior appearance and had been training with Northampton for four weeks. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798040182.2381427,
-      "expires_at": 1798126582.2381427
-    },
-    {
       "key": "c3cb795d9188de40dcf7021b2e3ea2aed866246c17b72dfa93b6dddb5d91c37e",
       "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
       "summary": "Mikel Arteta says Arsenal have no intention of letting Cristhian Mosquera leave in January, telling reporters: \"I have no intention to let him go because we're going to need him.\" The 22-year-old defender has been linked with Inter Milan, Fenerbahçe and Besiktas after limited minutes this season, having made five appearances in all competitions. ⚽",
@@ -1718,6 +1709,21 @@
       "status": "duplicate",
       "recorded_at": 1798125509.8445988,
       "expires_at": 1798211909.8445988
+    },
+    {
+      "key": "015cb023339630f1a8cbffeeabb0a3c90df6ee82b4923cebe4cd0be1a25da509",
+      "title": "Mancini’s Italy assistant Bonucci offered Lecce job",
+      "summary": "Lecce have offered their head coach job to Leonardo Bonucci following Eusebio Di Francesco's resignation after the 5-1 home defeat to Inter. Bonucci, an assistant to Italy boss Roberto Mancini, is tempted but has not yet decided because of his national team role. Lecce sit 16th in Serie A, one point above the relegation zone. ⚽",
+      "poll": {
+        "question": "Should Leonardo Bonucci take the Lecce job?",
+        "options": [
+          "Yes, take the step up",
+          "No, stay with Italy"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798126752.8056881,
+      "expires_at": 1798213152.8056881
     }
   ]
 }
