@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8d505b1ebfd61591012344fc466f80894fdd731418e803c28bde37d8314e2d0a",
-      "title": "Man Utd make contact to sign 28-year-old Champions League winner to fix key weakness",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798052599.1734083,
-      "expires_at": 1798138999.1734083
-    },
-    {
       "key": "f29bd12a2d3447950385d08485c37d92aca70bf1a824e6df812098780f1299f1",
       "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
       "summary": "Reports in Italy say Franco Mastantuono has struggled to convince at Fiorentina, with the 19-year-old dropped for recent Coppa Italia and Serie A matches. Real Madrid are reportedly set to meet Fiorentina to discuss a plan for the rest of his season-long loan, though there is no suggestion the loan will be cut short. ⚽",
@@ -1397,6 +1388,15 @@
       "status": "non_news",
       "recorded_at": 1798136047.1598673,
       "expires_at": 1798222447.1598673
+    },
+    {
+      "key": "fcf5fe9bf3e1d75eef4b2428f27a14780a62649ad4057dc6fb6a1cdfa05d0c59",
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "summary": "Arsenal could revive a January move for Real Madrid forward Vinicius Jr, with the Spanish club reportedly open to offers after the Gunners missed out in the summer. Roma are targeting Chelsea winger Jamie Gittens, while Manchester United are said to be ready to move for Leicester City midfielder Louis Page. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798139160.4417014,
+      "expires_at": 1798225560.4417014
     }
   ]
 }
