@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0952bf71074eec29072e1df963eb6825463c7b7b97e12dffb8fa31b3c80d48d6",
-      "title": "Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence",
-      "summary": "Milan are reportedly assessing defensive targets including Lecce's Tiago Gabriel, Roma's Daniele Ghilardi and Galatasaray's Wilfried Singo. The Rossoneri need cover after Mario Gila's season-ending injury, with Matteo Gabbia also struggling for fitness. Tiago Gabriel is said to be the first choice, while Singo's €30m price tag could complicate a deal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798041416.0587041,
-      "expires_at": 1798127816.0587041
-    },
-    {
       "key": "62a656d17622158f8af169db6f1eab7766f9941c75308dff9abb018888f8a232",
       "title": "Manchester United target shock January move for 27-year-old former rival player",
       "summary": "Manchester United are reportedly targeting a January move for former Liverpool striker Darwin Nunez, with Mauricio Pochettino said to be pushing for the deal. Nunez, 27, is on loan at Al Diriyah from Al Hilal and has scored seven goals in 14 Saudi Pro League appearances this season. United are also considering Ivan Toney, Ollie Watkins and Jean-Philippe Mateta, and any move would depend on reaching an agreement with the clubs involved. ⚽",
@@ -1717,6 +1708,15 @@
       "status": "posted",
       "recorded_at": 1798127681.4890425,
       "expires_at": 1798214081.4890425
+    },
+    {
+      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
+      "title": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798127989.599308,
+      "expires_at": 1798214389.599308
     }
   ]
 }
