@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d6cb10444851b0a30eab091db120c3153de17dbc9d90ac42b1f125cc3803d894",
-      "title": "Podcast: A manager isn't just for Christmas",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798017856.2052104,
-      "expires_at": 1798104256.2052104
-    },
-    {
       "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
       "title": "Hull latest: Coyle ruled out of Liverpool game",
       "summary": "Hull City manager Sergej Jakirovic says he wants to strengthen in January in midfield and full-back areas where injuries have left his squad short. He also apologised to Brentford boss Keith Andrews for discussing Fabio Carvalho, a current Brentford player, and said he would apologise in person when the sides meet in the FA Cup. Jakirovic played down links to Atletico Mineiro winger Tomas Cuello. ⚽",
@@ -1636,6 +1627,15 @@
       "status": "non_news",
       "recorded_at": 1798104022.1934268,
       "expires_at": 1798190422.1934268
+    },
+    {
+      "key": "9c4c2defc0a0f0cdaf161187a3eafa88500dd0087a7ca2f8caa4d87f4eeb5795",
+      "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
+      "summary": "Alan Shearer says Manchester United will be relegated unless Mauricio Pochettino fixes their defensive problems, warning they must stop conceding and \"fix their crazy defending.\" United sit bottom of the Premier League at Christmas after a ninth league defeat of the season, at Arsenal, and have conceded 35 goals in 16 games without keeping a clean sheet. Shearer did note an improved second-half display after Pochettino's half-time change at the Emirates. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798104335.8739407,
+      "expires_at": 1798190735.8739407
     }
   ]
 }
