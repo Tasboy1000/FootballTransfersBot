@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "191569ff92a5322a085948b8dfd62183a63dab7936cf8fc9d3d94c6a67668545",
-      "title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798008846.976658,
-      "expires_at": 1798095246.976658
-    },
-    {
       "key": "0508be83bde2682c50df553b6e45a581d4eb1242feba19f8dbbe4e064e34fe2f",
       "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
       "summary": "Former Manchester United midfielder Sammy McIlroy has warned the current side that relegation is a real possibility, recalling United's 1974 drop to the Second Division. McIlroy said Bruno Fernandes' claim that United will not go down must be backed up by performances, noting 30 of the 34 teams bottom at Christmas have previously been relegated. ⚽",
@@ -1509,6 +1500,15 @@
       "status": "posted",
       "recorded_at": 1798095007.9235666,
       "expires_at": 1798181407.9235666
+    },
+    {
+      "key": "d5f74b3b13daf6c01be94aa99ac060cb22c9e05857651494a839f7877e3d0675",
+      "title": "Report: Man United target 23-year-old defender to address defensive crisis",
+      "summary": "Manchester United are reportedly considering a move for Lille centre-back Nathan Ngoy as Mauricio Pochettino looks to strengthen his defence in January. The 23-year-old Belgium international is said to be among the defenders under consideration alongside Antonio Rüdiger and Mohamed Simakan. Lille are under no pressure to sell, with Ngoy contracted until 2029 and previously linked with a price of around €40m. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798095316.3465183,
+      "expires_at": 1798181716.3465183
     }
   ]
 }
