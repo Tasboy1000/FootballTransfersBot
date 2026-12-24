@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8e6e764bdceccf4cae1de8ba54a4840269897223f50a6c04ea9c8459555b62ca",
-      "title": "Report: Fresh fitness concerns could force Liverpool boss into backline reshuffle",
-      "summary": "Liverpool face a defensive reshuffle for Saturday's Premier League trip to Hull City amid uncertainty over Virgil van Dijk's fitness. The captain has missed four straight matches and continued his rehabilitation in the gym on Tuesday, while Ronald Araujo is suspended after his fifth league booking. Joe Gomez could partner Jeremy Jacquet at centre-back if Van Dijk is not passed fit. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798023768.8207817,
-      "expires_at": 1798110168.8207817
-    },
-    {
       "key": "5c081109eb6e896a718de56c897b3f9426e9da460607f1c5b709076a8cc6eb1f",
       "title": "From Spain: Man City identify exciting defensive talent for summer signing",
       "summary": "Manchester City are reportedly planning to sign Girona defender Holmes Junior next summer, with the club said to be ready to activate the 17-year-old's €10m release clause once he turns 18 in August 2027. The proposed arrangement would see the teenager stay at Girona on loan for another season. Holmes Junior, who captained Spain at the recent Under-17 World Cup, has broken into Girona's senior side this season. ⚽",
@@ -1720,6 +1711,30 @@
       "status": "posted",
       "recorded_at": 1798109940.8472488,
       "expires_at": 1798196340.8472488
+    },
+    {
+      "key": "95216f99d64ca183ed9268daabf8b20587c29203ed394e696aa7c5d9442d67ee",
+      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798110248.008959,
+      "expires_at": 1798196648.008959
+    },
+    {
+      "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
+      "title": "Everton latest: Moyes looking for transfer boost",
+      "summary": "Everton manager David Moyes says he is not surprised by the club's six-match winless run, citing an understrength squad with 17 fit outfield players and the loss of Iliman Ndiaye. Moyes hopes the January window can provide a boost, saying Everton have limited funds but may be able to make offers. He also said he would ideally not want anyone to leave amid Crystal Palace interest in Michael Keane. ⚽",
+      "poll": {
+        "question": "Should Everton sell Michael Keane in January?",
+        "options": [
+          "Yes, if a replacement arrives",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798110251.6515162,
+      "expires_at": 1798196651.6515162
     }
   ]
 }
