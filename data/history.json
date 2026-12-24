@@ -1666,6 +1666,40 @@
       "status": "posted",
       "recorded_at": 1798112117.3399432,
       "expires_at": 1798198517.3399432
+    },
+    {
+      "key": "cb48a8b1e36272abd3174714dde380d1e8565cd3925e24c3a8ad817cdc42fd2b",
+      "title": "Mastantuono’s agents to meet Fiorentina as Real Madrid transfer stance revealed",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798113663.578227,
+      "expires_at": 1798200063.578227
+    },
+    {
+      "key": "f207f29ddb1a22386daedf13c5e29b51fbaf6b88148026ce7972233600f28d9c",
+      "title": "The top five football documentaries to watch this Christmas from Maradona to Sunderland",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798113666.1743171,
+      "expires_at": 1798200066.1743171
+    },
+    {
+      "key": "64e4186232a80e4b3ead60132026139555d2c86dba301b870ca8a18afdf633b6",
+      "title": "Ipswich fail to reach agreement with England assistant Barry",
+      "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become their new head coach and are now turning their attention to other candidates. Barry had been in advanced talks despite never holding a senior managerial role, and was the only candidate the club spoke to. Former Nottingham Forest boss Vitor Pereira and ex-West Brom coach Carlos Corberan were initially considered. ⚽",
+      "poll": {
+        "question": "Who should Ipswich appoint as their next head coach?",
+        "options": [
+          "Vitor Pereira",
+          "Carlos Corberan",
+          "Another candidate"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798113669.846629,
+      "expires_at": 1798200069.846629
     }
   ]
 }
