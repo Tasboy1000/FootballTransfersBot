@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
-      "title": "Sunderland latest: Brobbey suffers 'significant' injury, says Le Bris",
-      "summary": "Sunderland manager Regis Le Bris says captain Granit Xhaka has suffered a setback in his recovery from injury and will continue rehabilitation in Germany. Chemsdine Talbi is set for two to four weeks out with a hamstring issue, while Wilson Isidor's problem is described as minor. Dan Ballard was due back in first-team training, and Enzo Le Fee will return at the end of the week after the birth of his child. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798033695.0019472,
-      "expires_at": 1798120095.0019472
-    },
-    {
       "key": "5c23e6021a619e039fceb4a76835b32870a34c12b96ed91e0986c82cc9f47e30",
       "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
       "summary": "",
@@ -1743,6 +1734,15 @@
       "status": "non_news",
       "recorded_at": 1798119307.4902298,
       "expires_at": 1798205707.4902298
+    },
+    {
+      "key": "247709064654cc20bc366a787b2521139c430deed2c0b918be4352a73654a9d3",
+      "title": "Arsenal ready to target Vinicius Jr again with Real Madrid open to January transfer",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798120236.307848,
+      "expires_at": 1798206636.307848
     }
   ]
 }
