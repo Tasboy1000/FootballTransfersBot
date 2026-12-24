@@ -1490,6 +1490,22 @@
       "status": "posted",
       "recorded_at": 1798099004.1688757,
       "expires_at": 1798185404.1688757
+    },
+    {
+      "key": "d771dade55d12486a01f1a4daaf024de9c133085c40222425f69a0f0888b3aa1",
+      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "summary": "Raphinha has scored 24 La Liga goals in 17 appearances for Barcelona this season, putting him on pace to challenge Lionel Messi's record of 50 goals in a single league campaign. The Brazilian has been reinvented as a number nine by Hansi Flick after Robert Lewandowski's departure, and Barcelona lead Real Madrid by eight points at the top of La Liga. ⚽",
+      "poll": {
+        "question": "Can Raphinha break Messi's 50-goal La Liga record?",
+        "options": [
+          "Yes, he'll surpass it",
+          "No, but he'll get close",
+          "No, he'll fall well short"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798099312.5685766,
+      "expires_at": 1798185712.5685766
     }
   ]
 }
