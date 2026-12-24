@@ -1262,6 +1262,15 @@
       "status": "non_news",
       "recorded_at": 1798145941.4839995,
       "expires_at": 1798232341.4839995
+    },
+    {
+      "key": "abdba42b6cb3c085691660c49c9cc9b6faf187e9da38a53e2bbbae46e6e8b649",
+      "title": "Attacker holds talks with Liverpool about January move, does not even want to return to current club after winter break",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798148410.3356566,
+      "expires_at": 1798234810.3356566
     }
   ]
 }
