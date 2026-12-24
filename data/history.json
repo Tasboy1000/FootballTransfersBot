@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "3bc5bbfbdb7433a25e33ff1aec65ad74a6b457ef40b895a84d7f3cf0ea2e1944",
-      "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798036161.721209,
-      "expires_at": 1798122561.721209
-    },
-    {
-      "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
-      "title": "Chelsea latest: James and Hato expected  to return 'after festive period'",
-      "summary": "Chelsea defender Levi Colwill says the club's home form is not good enough after a 2-0 defeat to Aston Villa at Stamford Bridge, their third home loss of the season. Alysson scored twice for Villa, who held on comfortably despite Joao Gomes' second-half red card. Colwill said Chelsea must bounce back over the busy Christmas period. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798036164.777387,
-      "expires_at": 1798122564.777387
-    },
-    {
       "key": "db1e1e5eff3e6a4036b6ae3e2a30a9be33c06962cccaa7889c2fa25c7754f8ba",
       "title": "Man Utd enquire about £25m-rated Brazilian ahead of January transfer window",
       "summary": "Manchester United have reportedly enquired about Cruzeiro striker Kaio Jorge ahead of the January window, with no official offer made yet. Cruzeiro are said to be open to negotiations around €30m (£25.1m), and West Ham, Tottenham and Fulham have also been linked with the 24-year-old. Jorge has scored 26 goals in each of his last two seasons in Brazil. ⚽",
@@ -1761,6 +1743,24 @@
       "status": "posted",
       "recorded_at": 1798122098.8039153,
       "expires_at": 1798208498.8039153
+    },
+    {
+      "key": "c257b8b5fc648d0b5b3b6b67d2baae3b555ce0837f17519ab65b8af18a5d2fe7",
+      "title": "Liverpool close in on major arrival in transfer boost days before January window",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798122717.6144946,
+      "expires_at": 1798209117.6144946
+    },
+    {
+      "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
+      "title": "Ipswich latest: Why did Tractor Boys' Barry pursuit fall down?",
+      "summary": "Ipswich Town are being led by first-team coach Sone Aluko for their Boxing Day match against Brentford after talks with Anthony Barry over the head coach job broke down. Aluko, working alongside Stuart Lewis, Rene Gilmartin and James Brayne, said he feels the weight of responsibility and that no stone will be left unturned to get a result. Ipswich sit 19th in the Premier League at Christmas and face Brentford, Chelsea and Arsenal next. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798122720.5500984,
+      "expires_at": 1798209120.5500984
     }
   ]
 }
