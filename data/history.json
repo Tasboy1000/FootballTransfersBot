@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7dd42a61e746c308aa3348e24c907ba481eabbe6de049f53f39387b889be6ca0",
-      "title": "Brighton latest: Dunk out until new year but Mitoma set to return to full training",
-      "summary": "Brighton drew 1-1 at Panathinaikos to reach the Conference League last 16, with Charalampos Kostoulas scoring and Facundo Pellistri equalising. Fabian Hurzeler said his side \"finished the job\" in a tough environment. Lewis Dunk is out until the new year, while Kaoru Mitoma is set to return to full training. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798027831.5749454,
-      "expires_at": 1798114231.5749454
-    },
-    {
       "key": "23018b1eb43f5292acefa87684e3cfc93a8834a58663b1de75b26b6bfba840e8",
       "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
       "summary": "Roma are reportedly preparing to offer Donyell Malen an improved contract to fend off interest from Manchester United and other European clubs. The proposal would make the Netherlands forward Roma's highest-paid player, with net wages rising from €3.7m to €4.5m per season. Malen has scored 19 goals in 21 appearances across all competitions this season. ⚽",
@@ -1718,6 +1709,15 @@
       "status": "duplicate",
       "recorded_at": 1798113985.3384387,
       "expires_at": 1798200385.3384387
+    },
+    {
+      "key": "5a4ade08996e795cf96f8438cff3f26a98eb8c407ccb4c6fea06900fb62677b3",
+      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798114296.8455255,
+      "expires_at": 1798200696.8455255
     }
   ]
 }
