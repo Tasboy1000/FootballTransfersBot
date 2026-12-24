@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8c56271e6797e96b746acee99102637861ba0f52d49acd42f3d8a7fbc23791a2",
-      "title": "Liverpool and Chelsea handed transfer setback as midfielder’s father speaks out",
-      "summary": "Liverpool and Chelsea have reportedly made initial enquiries about River Plate midfielder Tobías Andrada, with Inter, Juventus and Atlético Madrid also monitoring the 19-year-old. River are determined to keep him, and the club's president said Andrada's father asked them not to sell his son. He is under contract until December 2030 with a reported €100m release clause. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798008513.285371,
-      "expires_at": 1798094913.285371
-    },
-    {
       "key": "191569ff92a5322a085948b8dfd62183a63dab7936cf8fc9d3d94c6a67668545",
       "title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
       "summary": "",
@@ -1502,6 +1493,22 @@
       "status": "non_news",
       "recorded_at": 1798093778.6008542,
       "expires_at": 1798180178.6008542
+    },
+    {
+      "key": "a6cd11d633a56241adc14d6d83ce4d323a9eb72a84f86f9c0914b35ecefe2c92",
+      "title": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
+      "summary": "Fabrizio Romano says Real Madrid forward Endrick is prioritising a move to AC Milan over Liverpool ahead of the January window. The 20-year-old has struggled for minutes under Jose Mourinho this season, and any departure depends on Madrid sanctioning a deal. Liverpool had reportedly made an initial loan offer for Endrick. ⚽",
+      "poll": {
+        "question": "Where should Endrick go in January?",
+        "options": [
+          "AC Milan",
+          "Liverpool",
+          "Stay at Real Madrid"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798095007.9235666,
+      "expires_at": 1798181407.9235666
     }
   ]
 }
