@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ee96540e6cdadb2c1ebe50c646297c3556cf79ef67b1102fccf889a461046ada",
-      "title": "Lionel Messi’s MLS Cup absence exposes harsh US football reality despite epic World Cup summer",
-      "summary": "Vancouver Whitecaps won their first MLS Cup, beating New England Revolution 1-0 through Mathías Laborda's goal, with Lionel Messi's Inter Miami absent after a first-round exit. The final drew an estimated 1.3 million average viewers across Fox, Fox Deportes, TSN and RDS, up five percent on last year, though Fox's US numbers fell 17 percent without Messi. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798025321.4335363,
-      "expires_at": 1798111721.4335363
-    },
-    {
       "key": "93e51cbcbc07cf028658a8c9c12bb935fdb0cc881193f9592e7f391b2b9a7869",
       "title": "Man Utd player ratings: Four players handed 2/10 with just one 7/10 after dreadful 2026/27",
       "summary": "",
@@ -1727,6 +1718,15 @@
       "status": "posted",
       "recorded_at": 1798111494.9223382,
       "expires_at": 1798197894.9223382
+    },
+    {
+      "key": "81bba07e1b56a7e6a4823a1b4e99e6c658763a2b02adf05f4cf9c0b455716bc2",
+      "title": "Norwich to appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798111804.5314593,
+      "expires_at": 1798198204.5314593
     }
   ]
 }
