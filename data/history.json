@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "5c23e6021a619e039fceb4a76835b32870a34c12b96ed91e0986c82cc9f47e30",
-      "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798034002.3280084,
-      "expires_at": 1798120402.3280084
-    },
-    {
-      "key": "3aaeb819381e3a4bd372eb0fa47398c8fbc92543fa7bd1c2861178fb24443356",
-      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-      "summary": "Celtic say they will \"robustly\" defend manager Martin O'Neill against what they call a \"misjudged\" SFA charge over his comments following the 3-1 defeat at Hearts. O'Neill criticised referee Nick Walsh for not awarding a penalty and will contest the charge at a hearing on 21 January. Celtic added they remain in contact with the SFA over \"a number of recent unusual decisions\" and VAR processes. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798034005.0097907,
-      "expires_at": 1798120405.0097907
-    },
-    {
       "key": "fccadc06a95dc53da2fb66d460d4e0d24c78b07b80e3c7c06f12838f108efa9e",
       "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
       "summary": "",
@@ -1743,6 +1725,24 @@
       "status": "duplicate",
       "recorded_at": 1798120236.307848,
       "expires_at": 1798206636.307848
+    },
+    {
+      "key": "f28bc79920368525936ab62e89c1f3f72f99390c0e8dcb3befa1f5782dd1d172",
+      "title": "Bruno Fernandes 'wanted to come off' in Man United loss as Gary Neville claims he has evidence",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798120547.5072792,
+      "expires_at": 1798206947.5072792
+    },
+    {
+      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
+      "title": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves",
+      "summary": "Tottenham head coach Roberto De Zerbi says he does not need to sign a striker in January, insisting Dominic Solanke needs confidence after scoring just two Premier League goals this season. De Zerbi said no recruitment decisions have been made yet. Richarlison has agreed to join Trabzonspor in a deal worth up to £10m and is set to travel to Turkey for a medical. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798120550.4390173,
+      "expires_at": 1798206950.4390173
     }
   ]
 }
