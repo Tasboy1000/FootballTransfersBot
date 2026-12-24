@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "dfe9aca58f5d7a3b117f907929d47ae826dc97c02862aa6a442d43a9786c7067",
-      "title": "Leoni finally set for Premier League opportunity with Liverpool, Iraola confirms",
-      "summary": "Liverpool manager Andoni Iraola has confirmed Giovanni Leoni could make his first Premier League appearance over the Christmas period after 15 months out with a serious knee injury. The 20-year-old defender has completed three U21 friendlies, including a full 90 minutes, and Iraola said the club will choose the right moment for his return. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798037704.1911576,
-      "expires_at": 1798124104.1911576
-    },
-    {
       "key": "9e34b54608ede945366205186af0c4248c19fb90452efd1ad54dfba5ad8af24d",
       "title": "Mauricio Pochettino's two new Man United rule changes as star admits 'it was a shock'",
       "summary": "Manchester United goalkeeper Senne Lammens says Mauricio Pochettino has introduced double training sessions and more collective gym work since taking charge. Lammens described the changes as a \"big shock\" initially but said the squad has adapted, with Pochettino and his staff emphasising team chemistry and the relationship between goalkeeper and defenders. United sit bottom of the Premier League with one win since Pochettino replaced Michael Carrick. ⚽",
@@ -1770,6 +1761,23 @@
       "status": "duplicate",
       "recorded_at": 1798123647.8395767,
       "expires_at": 1798210047.8395767
+    },
+    {
+      "key": "a9bf5f25f2890635f19bd04ceef79f478d65e199b486d57f377eebce74b86feb",
+      "title": "Mauricio Pochettino confirms the players he wants Man Utd to sign in January",
+      "summary": "Mauricio Pochettino has called on Manchester United's recruitment team to sign \"warriors\" in January as the club fights relegation, saying he needs players with the character to handle the pressure at Old Trafford. Pochettino, who has won one of eight matches since replacing Michael Carrick, said United must prioritise players who can perform immediately rather than medium or long-term targets. He added that he expects to be involved in recruitment decisions alongside Director of Recruitment Christopher Vivell. ⚽",
+      "poll": {
+        "question": "What should Manchester United prioritise in January?",
+        "options": [
+          "Experienced Premier League players",
+          "Young talent for the future",
+          "Defensive reinforcements",
+          "Attacking reinforcements"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798124268.1921034,
+      "expires_at": 1798210668.1921034
     }
   ]
 }
