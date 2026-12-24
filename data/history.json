@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "f0a985bf687f5246a55054cd3152295c0b79e705ff8970366db5dd3a0ea04aad",
-      "title": "Lazio fans welcome team back home after Supercoppa triumph",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798038940.0962687,
-      "expires_at": 1798125340.0962687
-    },
-    {
-      "key": "83c716dc35e1e6de99d1e504c600bd098f3d041e261709fb118e1a99df4470c7",
-      "title": "Team of the season: Arsenal and Brighton the only clubs with two players",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798038941.6891282,
-      "expires_at": 1798125341.6891282
-    },
-    {
-      "key": "c0cb195df4c1cc5361493f0d27cb1112b1b198b62679b1a3afe64cfdd7827ba8",
-      "title": "Man Utd strugglers hit with two new Mauricio Pochettino rule changes as he cracks the whip",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798038943.4973161,
-      "expires_at": 1798125343.4973161
-    },
-    {
-      "key": "97b69b59a5c4f922e86ded62aac21ef69a2bd4d31db2fa86ef0516ab4ed66eeb",
-      "title": "Paul Scholes urges Man Utd to sign Robert Lewandowski in desperate bid to avoid relegation",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798038944.6504693,
-      "expires_at": 1798125344.6504693
-    },
-    {
       "key": "b72c1103021f16573530d978c74eecb34e83bf969659c0530a712fef934c2569",
       "title": "Huge mystery donation lands for Merry Guffmas after David Beckham pledge",
       "summary": "",
@@ -1772,6 +1736,15 @@
       "status": "non_news",
       "recorded_at": 1798125197.9899178,
       "expires_at": 1798211597.9899178
+    },
+    {
+      "key": "91ff03fbbb2b35b75d764cd46108321d06fa67a936d1c9a9131a3dc9034a0ccd",
+      "title": "European giants eye January move for Man United star in deal that could pave way for £10m signing",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798125509.8445988,
+      "expires_at": 1798211909.8445988
     }
   ]
 }
