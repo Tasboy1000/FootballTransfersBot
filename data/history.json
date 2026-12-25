@@ -641,6 +641,15 @@
       "status": "non_news",
       "recorded_at": 1798219253.9508958,
       "expires_at": 1798305653.9508958
+    },
+    {
+      "key": "29d581fd0984d543940b4fc5bebb30d4710a1cd2f5bd11c0db5ec08cab31d5f1",
+      "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798221717.2414596,
+      "expires_at": 1798308117.2414596
     }
   ]
 }
