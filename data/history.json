@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ad1e830e0ec23ff0c98c8faba8537567b388e9ab2c81afef461563fe4b13c15e",
-      "title": "Atalanta set asking price for Juventus target Bernasconi",
-      "summary": "Juventus have prioritised signing a left-back in January and are interested in Atalanta's Lorenzo Bernasconi. La Gazzetta dello Sport reports Atalanta want around €20m-25m, with informal talks under way, though Juventus would prefer a loan with an obligation to buy. Manchester City's Rayan Aït-Nouri and RB Leipzig's David Raum are also reportedly on Juventus' list. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798128302.14568,
-      "expires_at": 1798214702.14568
-    },
-    {
       "key": "f64195f8867b5e2a423844f468b4bff17c38c0188145a80169f886eeb88ddccd",
       "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
       "summary": "Hibernian and Hearts meet in the Edinburgh derby at Tynecastle on Sunday, with Hibs having beaten Hearts 2-1 in November's League Cup semi-final before losing the final to Rangers. Hearts boss Wouter Vrancken said form and league position do not matter in a derby, while Hibs manager Marink Reedijk acknowledged his side's inconsistency. Hibs have taken 13 of their 18 points away from home this season. ⚽",
@@ -614,6 +605,33 @@
       "status": "non_news",
       "recorded_at": 1798214624.1429377,
       "expires_at": 1798301024.1429377
+    },
+    {
+      "key": "119fcad9817261f5edb9c37b533d216688399963bb9c8cb25706a619477fa567",
+      "title": "Kai Rooney's dream 2027 with first team debut breakthrough and dad's ban overturned",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798214934.2977555,
+      "expires_at": 1798301334.2977555
+    },
+    {
+      "key": "473f5cb7ebf29cb4b77200a49a8f13ba7d3d27cb97afc4dc0a654145cf7e7d6c",
+      "title": "The day the City vs United power balance shifted and Manchester football changed forever",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798214935.914592,
+      "expires_at": 1798301335.914592
+    },
+    {
+      "key": "0d24f4bd814fa111400f1316c6ce3631da1d08907e27e5534ba178b7b53ff3be",
+      "title": "Man Utd target Roberto Fernandez aware of interest and open to Red Devils transfer",
+      "summary": "Espanyol striker Roberto Fernandez says he is aware of Manchester United's reported interest and would be open to a move to the Premier League in January. The 24-year-old, who has 10 goals in 18 appearances this season, is said to have a £25m release clause. Espanyol sporting director Monchi has insisted the player is not for sale in January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798214938.6105292,
+      "expires_at": 1798301338.6105292
     }
   ]
 }
