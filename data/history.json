@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "95216f99d64ca183ed9268daabf8b20587c29203ed394e696aa7c5d9442d67ee",
-      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798110248.008959,
-      "expires_at": 1798196648.008959
-    },
-    {
-      "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
-      "title": "Everton latest: Moyes looking for transfer boost",
-      "summary": "Everton manager David Moyes says he is not surprised by the club's six-match winless run, citing an understrength squad with 17 fit outfield players and the loss of Iliman Ndiaye. Moyes hopes the January window can provide a boost, saying Everton have limited funds but may be able to make offers. He also said he would ideally not want anyone to leave amid Crystal Palace interest in Michael Keane. ⚽",
-      "poll": {
-        "question": "Should Everton sell Michael Keane in January?",
-        "options": [
-          "Yes, if a replacement arrives",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798110251.6515162,
-      "expires_at": 1798196651.6515162
-    },
-    {
       "key": "a7f5d54da68beef5035962b24ec385629a3fb3c171dbee31adbe142b93f5fd03",
       "title": "Just in: Liverpool step up recruitment overhaul with move for highly rated Spaniard",
       "summary": "Liverpool have identified Real Betis sporting director Manu Fajardo as their leading candidate for a new technical director role, according to The Athletic. The 41-year-old is expected to stay at Betis through the January window, with Liverpool aiming to complete the appointment under sporting director Julian Ward. Fajardo has been Betis sporting director since February 2024 and extended his contract until 2030 in July. ⚽",
@@ -889,6 +865,22 @@
       "status": "posted",
       "recorded_at": 1798195770.6783624,
       "expires_at": 1798282170.6783624
+    },
+    {
+      "key": "298285a8de15290aaca602cdf37016987b5d273b71089b56d6ce7993aa844cb6",
+      "title": "Liverpool make contact over cut-price deal for 27-year-old Premier League midfielder",
+      "summary": "Liverpool have reportedly made contact with the representatives of Newcastle midfielder Joe Willock over a possible January move. The 27-year-old is in the final months of his contract and could be available for around £8.5m, with Newcastle yet to decide whether to offer him a new deal or sell. ⚽",
+      "poll": {
+        "question": "Would Joe Willock be a good signing for Liverpool?",
+        "options": [
+          "Yes, useful squad depth",
+          "No, not good enough",
+          "Only at that price"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798196696.9014606,
+      "expires_at": 1798283096.9014606
     }
   ]
 }
