@@ -1,40 +1,6 @@
 {
   "entries": [
     {
-      "key": "cb48a8b1e36272abd3174714dde380d1e8565cd3925e24c3a8ad817cdc42fd2b",
-      "title": "Mastantuono’s agents to meet Fiorentina as Real Madrid transfer stance revealed",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798113663.578227,
-      "expires_at": 1798200063.578227
-    },
-    {
-      "key": "f207f29ddb1a22386daedf13c5e29b51fbaf6b88148026ce7972233600f28d9c",
-      "title": "The top five football documentaries to watch this Christmas from Maradona to Sunderland",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798113666.1743171,
-      "expires_at": 1798200066.1743171
-    },
-    {
-      "key": "64e4186232a80e4b3ead60132026139555d2c86dba301b870ca8a18afdf633b6",
-      "title": "Ipswich fail to reach agreement with England assistant Barry",
-      "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become their new head coach and are now turning their attention to other candidates. Barry had been in advanced talks despite never holding a senior managerial role, and was the only candidate the club spoke to. Former Nottingham Forest boss Vitor Pereira and ex-West Brom coach Carlos Corberan were initially considered. ⚽",
-      "poll": {
-        "question": "Who should Ipswich appoint as their next head coach?",
-        "options": [
-          "Vitor Pereira",
-          "Carlos Corberan",
-          "Another candidate"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798113669.846629,
-      "expires_at": 1798200069.846629
-    },
-    {
       "key": "215c8fb4ebbb856402a52985f75296f519befb1ae3cee9fdc3b473e4b9d3e517",
       "title": "January transfer window: What every Premier League club needs",
       "summary": "",
@@ -897,6 +863,21 @@
       "status": "non_news",
       "recorded_at": 1798198547.9553943,
       "expires_at": 1798284947.9553943
+    },
+    {
+      "key": "737c8d5e6172b5b5d6b2ae6551b8c86e1430b62044b6b3e33730e996f060e6f4",
+      "title": "Liverpool could revive pursuit of £70m Premier League star after failed summer move",
+      "summary": "Liverpool are reportedly keeping Brighton winger Yankuba Minteh on their transfer shortlist after failing to sign him in the summer. The Reds had bids of £50m and £60m rejected, with Brighton valuing the 22-year-old at around £70m. ⚽",
+      "poll": {
+        "question": "Should Liverpool pay £70m for Yankuba Minteh?",
+        "options": [
+          "Yes, sign him",
+          "No, too expensive"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798200087.1432195,
+      "expires_at": 1798286487.1432195
     }
   ]
 }
