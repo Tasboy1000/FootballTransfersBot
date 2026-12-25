@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "9dcc0d9b5892547188290d4066303d32e036b65cb485b404a4c94c26d1cd709b",
-      "title": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798099619.5025578,
-      "expires_at": 1798186019.5025578
-    },
-    {
-      "key": "b8e08b82bdd0fdd9d19661bdbc9f2b7225bd5edbca7a8baf352f37ca007dde9d",
-      "title": "Triumph, heartache & towels - Welsh football's year",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798099621.1824281,
-      "expires_at": 1798186021.1824281
-    },
-    {
-      "key": "0d459e52882e61fc3252baf7ad26cbd35aee73794ca7f3f6747d641b849953c8",
-      "title": "Man United transfer news LIVE: Ivan Toney latest as David Beckham and Sir Alex in agreement",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798099649.6328719,
-      "expires_at": 1798186049.6328719
-    },
-    {
-      "key": "2217b003f3bafdc5f03480f0a391fd1e2ea45372a8de9c0da4e51f8d1ad4b9b3",
-      "title": "Thomas Tuchel told to appoint 107-cap England legend as new assistant",
-      "summary": "Thomas Tuchel may need a new England assistant with Anthony Barry on the verge of becoming Ipswich Town boss. Pundit Henry Winter has urged Tuchel to appoint Ashley Cole, who left his role with England's U21s in the summer and has been out of work since a short spell at Cesena. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798099654.9484904,
-      "expires_at": 1798186054.9484904
-    },
-    {
       "key": "921199bc01768bb8c68ed01ad7fb437f6609d01bc5a05bd7581adbe3554afb7d",
       "title": "The 100 best male footballers in the world 2026",
       "summary": "",
@@ -1161,6 +1125,24 @@
       "status": "non_news",
       "recorded_at": 1798185887.5499792,
       "expires_at": 1798272287.5499792
+    },
+    {
+      "key": "69c348011374cf34b92f7f4d03315b420fdea466694daeaa5d231a6ce6015f04",
+      "title": "Ex-Man United star looks completely unrecognisable in new life as a priest",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798186195.8662465,
+      "expires_at": 1798272595.8662465
+    },
+    {
+      "key": "0d459e52882e61fc3252baf7ad26cbd35aee73794ca7f3f6747d641b849953c8",
+      "title": "Man United transfer news: Ivan Toney latest as David Beckham and Sir Alex in agreement",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798186197.3297822,
+      "expires_at": 1798272597.3297822
     }
   ]
 }
