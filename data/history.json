@@ -1173,6 +1173,15 @@
       "status": "non_news",
       "recorded_at": 1798178825.4653962,
       "expires_at": 1798265225.4653962
+    },
+    {
+      "key": "bcadc47411e720003e4001b3202ef0ec04659f06ddaaca88323dbf84932795e9",
+      "title": "Dream Liverpool transfer window as Alex Scott decision made and £33m signing arrives",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798182818.9550178,
+      "expires_at": 1798269218.9550178
     }
   ]
 }
