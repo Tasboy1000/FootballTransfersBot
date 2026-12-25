@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0d01db5cd67f8076bb79b2d54aa61c0ea25ea05e0947f81ee87b235e459786a5",
-      "title": "Tassotti warns Milan’s next signing about competition with Tomori",
-      "summary": "Former Milan defender Mauro Tassotti says replacing the injured Mario Gila in January will be difficult, with Gila set to miss at least ten months after knee surgery. Tassotti believes any new signing will have to compete with Fikayo Tomori for a starting place, and described Lecce's Tiago Gabriel as a good player but a big step up. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798124579.1915464,
-      "expires_at": 1798210979.1915464
-    },
-    {
       "key": "2aee063fbe357737593037843a34e1ac2de235ffc15935b8b3202fe32d918846",
       "title": "How major transfer rule changes will impact Premier League clubs from January 1",
       "summary": "FIFA's amended transfer regulations take effect on 1 January, introducing new compensation rules for contract breaches and a mandatory five per cent share of the fixed fee for players earning under €150,000 a year at their selling club. Protected periods will be scaled by age, with escalating sanctions replacing the automatic two-window transfer ban, while clubs can offer under-18 players contracts of up to five years. The reforms also classify practices such as freezing players out of training or withholding passports as abusive conduct. ⚽",
@@ -673,6 +664,15 @@
       "status": "posted",
       "recorded_at": 1798208740.8115144,
       "expires_at": 1798295140.8115144
+    },
+    {
+      "key": "769cc9697518042d85dbaa594bd72095015064a8bc3b1eef12c092c84b3327f8",
+      "title": "Barcelona wanted me and I played for Man City - but Manchester United was always the dream",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798211228.706065,
+      "expires_at": 1798297628.706065
     }
   ]
 }
