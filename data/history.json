@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "054da4562897b28053dcc5c250221ee36a6715d9bcb6e23afa1dc9a3e177a77e",
-      "title": "Do Arsenal have a midfield dilemma?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798104016.2556853,
-      "expires_at": 1798190416.2556853
-    },
-    {
-      "key": "6c36a78d209d36a11396c4e27d63c5b6a88ae31832ba568b9500e1f8507eaa14",
-      "title": "Fabrizio Romano reveals Man United have discussed move for prolific striker",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798104019.628187,
-      "expires_at": 1798190419.628187
-    },
-    {
-      "key": "8c81e97011adb1b0237a5d5a3ca1ac52a2d74bc2dfb28efad9a11c2ec59da7f7",
-      "title": "Transfer news LIVE: Man Utd want Toney, Liverpool target Camara, Nusa to Arsenal latest",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798104021.0890825,
-      "expires_at": 1798190421.0890825
-    },
-    {
-      "key": "b73b573f695414b83b4cde83faa57a95b8165305d0e40726fe914c4facf86a71",
-      "title": "Podcast: Previewing the festive fixtures",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798104022.1934268,
-      "expires_at": 1798190422.1934268
-    },
-    {
       "key": "9c4c2defc0a0f0cdaf161187a3eafa88500dd0087a7ca2f8caa4d87f4eeb5795",
       "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
       "summary": "Alan Shearer says Manchester United will be relegated unless Mauricio Pochettino fixes their defensive problems, warning they must stop conceding and \"fix their crazy defending.\" United sit bottom of the Premier League at Christmas after a ninth league defeat of the season, at Arsenal, and have conceded 35 goals in 16 games without keeping a clean sheet. Shearer did note an improved second-half display after Pochettino's half-time change at the Emirates. ⚽",
@@ -1040,6 +1004,15 @@
       "status": "non_news",
       "recorded_at": 1798189885.9021912,
       "expires_at": 1798276285.9021912
+    },
+    {
+      "key": "8c81e97011adb1b0237a5d5a3ca1ac52a2d74bc2dfb28efad9a11c2ec59da7f7",
+      "title": "Transfer news LIVE: Arsenal reignite Vinicius move, Toney to Man Utd, Liverpool plot Camara bid",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798190501.1235628,
+      "expires_at": 1798276901.1235628
     }
   ]
 }
