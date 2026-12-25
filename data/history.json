@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
-      "title": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798127989.599308,
-      "expires_at": 1798214389.599308
-    },
-    {
       "key": "ad1e830e0ec23ff0c98c8faba8537567b388e9ab2c81afef461563fe4b13c15e",
       "title": "Atalanta set asking price for Juventus target Bernasconi",
       "summary": "Juventus have prioritised signing a left-back in January and are interested in Atalanta's Lorenzo Bernasconi. La Gazzetta dello Sport reports Atalanta want around €20m-25m, with informal talks under way, though Juventus would prefer a loan with an obligation to buy. Manchester City's Rayan Aït-Nouri and RB Leipzig's David Raum are also reportedly on Juventus' list. ⚽",
@@ -614,6 +605,15 @@
       "status": "non_news",
       "recorded_at": 1798213078.942411,
       "expires_at": 1798299478.942411
+    },
+    {
+      "key": "6157502333093d52eec36e4f570ece6949ae93bf039d808ccc842b2e609ebf63",
+      "title": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798214624.1429377,
+      "expires_at": 1798301024.1429377
     }
   ]
 }
