@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bac8e9162360b3b4647570b2ded5554f9dd44c8d816cb942a1789c51b475fe63",
-      "title": "Vieri: Not easy to hire Gattuso after Italy disappointment, we haven’t spoken in 10 years",
-      "summary": "Christian Vieri has praised Gennaro Gattuso for Lazio's strong start to the season, saying the coach has given the team an extraordinary mentality. Vieri highlighted Lazio's aggressive pressing and organisation in their Supercoppa Italiana win over Inter. He also credited president Claudio Lotito for hiring Gattuso despite his Italy disappointment, adding the two have not spoken in ten years. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798117410.7810173,
-      "expires_at": 1798203810.7810173
-    },
-    {
       "key": "e646477d1cfd786a9ff15e23dccade68d1a49f1367264e858d3b0fbf9a287fd4",
       "title": "Barry to remain with England as Ipswich move off",
       "summary": "Anthony Barry will remain as England assistant manager after talks over the Ipswich Town head coach job ended. Ipswich sacked Gary O'Neil on Sunday with the club 19th in the Premier League after a 10-game winless run. Vitor Pereira and Carlos Corberan were also on the shortlist. ⚽",
@@ -784,6 +775,22 @@
       "status": "posted",
       "recorded_at": 1798202240.8381531,
       "expires_at": 1798288640.8381531
+    },
+    {
+      "key": "3fe58f6e594fc7e17fdc6b2e1edea31fbd5cf1eb5cb218e2ae969062759eaf3e",
+      "title": "Chelsea consider ambitious move for 23-year-old Bundesliga ace after impressive development",
+      "summary": "Chelsea are reportedly exploring a move for Bayer Leverkusen defender Jarell Quansah as they look to strengthen their centre-back options in January. Leverkusen are said to be reluctant to sell the 23-year-old mid-season, with a summer move seen as more likely. Chelsea are also said to be facing uncertainty over Malo Gusto's future after his limited playing time. ⚽",
+      "poll": {
+        "question": "Should Chelsea move for Jarell Quansah in January?",
+        "options": [
+          "Yes, sign him now",
+          "Wait until summer",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798204090.2420204,
+      "expires_at": 1798290490.2420204
     }
   ]
 }
