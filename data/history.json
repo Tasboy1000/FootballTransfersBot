@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5a4ade08996e795cf96f8438cff3f26a98eb8c407ccb4c6fea06900fb62677b3",
-      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798114296.8455255,
-      "expires_at": 1798200696.8455255
-    },
-    {
       "key": "80b36d1c34fb565526cf7e95f47a9eea9bf18e647d2fd78fbb8957da5f89d6fc",
       "title": "EFL club get final green light to build £150m new stadium despite protest",
       "summary": "Oxford United have moved closer to building a new 16,000-seat stadium after a local opposition group's legal appeal was refused, exhausting the judicial review process. The League One club has played at the Kassam Stadium since 2001 and has planning permission for the site in Kidlington, with the project reportedly costing up to £150m. Oxford's current stadium licence runs until 2028.",
@@ -851,6 +842,24 @@
       "status": "non_news",
       "recorded_at": 1798200700.6818388,
       "expires_at": 1798287100.6818388
+    },
+    {
+      "key": "f998f70a8ed71bb8624c698d30e2f60f6969a4e3247202c2ae695bc30babaf2f",
+      "title": "Keane and Scholes told Man United to sign me - so they did but I left without playing a game",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798201009.3556578,
+      "expires_at": 1798287409.3556578
+    },
+    {
+      "key": "f187bfcc8c8d539e30d2883ca0870743de7ce3c1a8cbb20e759365ec92f2b4f9",
+      "title": "The season that got away - Inside Man City's last top-flight relegation",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798201010.3791196,
+      "expires_at": 1798287410.3791196
     }
   ]
 }
