@@ -646,6 +646,15 @@
       "status": "non_news",
       "recorded_at": 1798211228.706065,
       "expires_at": 1798297628.706065
+    },
+    {
+      "key": "621bd64c10ae01645bda9071ad00bf1843e0a69c51cc81cf8bbb3b965f0b7b65",
+      "title": "Real Madrid members ask for 9,622 tickets for 4,000 places at 31 December open session",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798213078.942411,
+      "expires_at": 1798299478.942411
     }
   ]
 }
