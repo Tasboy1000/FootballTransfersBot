@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "2611a5f05c61f9437d5273dab7b08eb7c4a0ab47e5231781da073d9919fc3f25",
-      "title": "Arsenal set to recall struggling loan star as Mikel Arteta lines up next move",
-      "summary": "Arsenal are set to recall Ethan Nwaneri from his loan at Borussia Dortmund, with the 19-year-old having made 10 of his 17 appearances as a substitute and recording no goals or assists. Mikel Arteta said Arsenal are open to bringing him back, either to rejoin the squad or to loan him out again. Nwaneri would be limited to two clubs this season under FIFA rules if he plays for Arsenal. ⚽",
-      "poll": {
-        "question": "What should Arsenal do with Ethan Nwaneri for the second half of the season?",
-        "options": [
-          "Keep him in the squad",
-          "Loan him to another club",
-          "Sell him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798115539.8319852,
-      "expires_at": 1798201939.8319852
-    },
-    {
       "key": "dd5be34d6df24f711e517e667b882fcb9abdce0710fdf8b731c263cd6dcc9041",
       "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
       "summary": "La Gazzetta dello Sport reports Inter have made Gianluigi Donnarumma their main goalkeeper target for the summer of 2027, when the Italy international is expected to leave Manchester City. Inter are said to be planning a major investment in a new goalkeeper next summer, with Josep Martinez and Ivan Provedel having shared the role this season. ⚽",
@@ -851,6 +835,15 @@
       "status": "non_news",
       "recorded_at": 1798201010.3791196,
       "expires_at": 1798287410.3791196
+    },
+    {
+      "key": "0c61c8103e0955fb42660a65167a550f88b350144e19e857d11c8f99d23fae8e",
+      "title": "Manchester United determined to sign 19-goal Serie A sensation ahead of January window",
+      "summary": "Manchester United are reportedly determined to sign Roma forward Donyell Malen in January, with Mauricio Pochettino keen to add attacking firepower. Roma are reluctant to sell and would reportedly consider offers above €70m, while also preparing a contract renewal for the Dutch international. Malen has scored 19 goals and provided six assists this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798202240.8381531,
+      "expires_at": 1798288640.8381531
     }
   ]
 }
