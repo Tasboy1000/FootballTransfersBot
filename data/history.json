@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a7f5d54da68beef5035962b24ec385629a3fb3c171dbee31adbe142b93f5fd03",
-      "title": "Just in: Liverpool step up recruitment overhaul with move for highly rated Spaniard",
-      "summary": "Liverpool have identified Real Betis sporting director Manu Fajardo as their leading candidate for a new technical director role, according to The Athletic. The 41-year-old is expected to stay at Betis through the January window, with Liverpool aiming to complete the appointment under sporting director Julian Ward. Fajardo has been Betis sporting director since February 2024 and extended his contract until 2030 in July. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798110872.6082506,
-      "expires_at": 1798197272.6082506
-    },
-    {
       "key": "590c9217910b452ba538eae4318bb9785e53182dbd50f11e2def0a7b5d5b85e1",
       "title": "Manchester United will win the 2027/28 Premier League if bottom at Christmas history repeats itself",
       "summary": "",
@@ -899,6 +890,31 @@
       "status": "posted",
       "recorded_at": 1798197005.7694645,
       "expires_at": 1798283405.7694645
+    },
+    {
+      "key": "5060bd71aa46714334d5f7cd34f81c55e54998928d99560ee4993be4117fb6c3",
+      "title": "England legend died skint selling clothes from one-bedroom flat",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798197312.0147917,
+      "expires_at": 1798283712.0147917
+    },
+    {
+      "key": "e9b774202385934034d66f3948216a344b282a8feb6324a44d4ab0bd02bde581",
+      "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
+      "summary": "Lazio sit top of Serie A at Christmas with 42 points from 16 matches, five clear of Inter, having won 13 and drawn three under Gennaro Gattuso. Over the past 10 seasons, the side top at Christmas has gone on to win the Scudetto on six occasions. ⚽",
+      "poll": {
+        "question": "Will Lazio win the Serie A title this season?",
+        "options": [
+          "Yes, they'll hold on",
+          "No, Inter will catch them",
+          "Another club will win it"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798197317.0333776,
+      "expires_at": 1798283717.0333776
     }
   ]
 }
