@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "26db99ca8d62407e9e9a2415ff04399013bb4e63c989aa44fa192810a149ea3a",
-      "title": "Milan ready to send first offer for Tiago Gabriel",
-      "summary": "Milan are reportedly preparing an opening €20m offer for Lecce defender Tiago Gabriel, who has emerged as their main defensive target after Mario Gila's serious knee injury. Lecce are reluctant to sell the 21-year-old mid-season, though Milan hope agent Jorge Mendes can help convince the club. Lecce are also searching for a new head coach after Eusebio Di Francesco resigned following the 5-1 loss to Inter. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798106512.540734,
-      "expires_at": 1798192912.540734
-    },
-    {
       "key": "4dac28a04947ed5026af4e25ac407e3a48a4b7a9bb99452e96ddbfd0d779a432",
       "title": "'Right place for me' - winger Gassama extends Rangers stay",
       "summary": "Djeidi Gassama has signed a new Rangers contract running until summer 2030, with the club holding an option for a further year. The 23-year-old winger has scored 12 goals in 81 appearances since joining from Sheffield Wednesday in July 2025, including the opener in this month's Premier Sports Cup final win. ⚽",
@@ -995,6 +986,15 @@
       "status": "posted",
       "recorded_at": 1798192683.4306004,
       "expires_at": 1798279083.4306004
+    },
+    {
+      "key": "28dc58eb8b525fd4b7df5003c25a48a07a4e8c57ab157e46b7a042fdea251d62",
+      "title": "The Christmas transfer gifts needed in Serie A’s title and European races",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798192990.799906,
+      "expires_at": 1798279390.799906
     }
   ]
 }
