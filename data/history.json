@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "47f021c338d938077d8d62c21650e55528f898c767f32cce399015d4fc2ecc77",
-      "title": "Xavi Simons takes big step towards Tottenham comeback after 243 days out with injury",
-      "summary": "Xavi Simons has returned to grass training at Tottenham as he steps up his recovery from the ACL rupture he suffered at Wolves in April 2025. The 23-year-old has been out for 243 days, and Roberto De Zerbi recently suggested a return could still be one to two months away. Spurs are also without Wilson Odobert, Savio, Tosin Adarabioyo and Mykhailo Mudryk over the festive period. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798109318.337876,
-      "expires_at": 1798195718.337876
-    },
-    {
       "key": "a563be2806b926fd88db5ead96df947d9e79caa11379f12299ac7dd4e942610e",
       "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
       "summary": "Roma are set to meet Jamie Gittens' agents after Christmas to discuss a potential January move for the Chelsea winger, according to reports in Italy. The meeting is expected to focus on the 22-year-old's fitness after a recent ankle injury, with informal talks between the clubs already under way over a loan with an option to buy. Roma have also been linked with Manchester United defender Patrick Dorgu. ⚽",
@@ -900,6 +891,22 @@
       "status": "posted",
       "recorded_at": 1798195150.9938638,
       "expires_at": 1798281550.9938638
+    },
+    {
+      "key": "764cf9d7d755cedcbd3dd6916f9691b24c255348e663bdd74841762a5fc615b3",
+      "title": "Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window",
+      "summary": "Manchester United are reportedly interested in signing Monaco striker Folarin Balogun in January, according to L'Equipe. The 25-year-old USA international, who played under Mauricio Pochettino at national team level, has scored nine goals in 15 games this season. Juventus and AC Milan are also said to be keen on Balogun, who nearly joined Everton on deadline day in September. ⚽",
+      "poll": {
+        "question": "Should Manchester United sign Folarin Balogun in January?",
+        "options": [
+          "Yes, he fits Pochettino's style",
+          "No, target someone else",
+          "Only on loan"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798195770.6783624,
+      "expires_at": 1798282170.6783624
     }
   ]
 }
