@@ -632,6 +632,22 @@
       "status": "posted",
       "recorded_at": 1798214938.6105292,
       "expires_at": 1798301338.6105292
+    },
+    {
+      "key": "47ab08272441836c546146c67d8a7cde8113f0c7f8fbbc46de716e5bbca51b90",
+      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "summary": "Manchester United have reportedly held talks with Crystal Palace striker Jean-Philippe Mateta's camp, with the forward said to be \"very open\" to a January move to Old Trafford. United have also reportedly approached Brazilian striker Kaio Jorge as they widen their search for attacking reinforcements. Richarlison is set to leave Tottenham for Trabzonspor, where he will earn at least £5m a year alongside Mo Salah. ⚽",
+      "poll": {
+        "question": "Which striker should Manchester United prioritise in January?",
+        "options": [
+          "Jean-Philippe Mateta",
+          "Kaio Jorge",
+          "Folarin Balogun"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798217402.8140283,
+      "expires_at": 1798303802.8140283
     }
   ]
 }
