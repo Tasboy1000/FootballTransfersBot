@@ -632,6 +632,23 @@
       "status": "posted",
       "recorded_at": 1798217402.8140283,
       "expires_at": 1798303802.8140283
+    },
+    {
+      "key": "d0609cfb9f8aaded5a6ca97ae45c0217c3558a5f06db6853daac85e39483cd5b",
+      "title": "Enjoy your Panettone: The Serie A coaches still under pressure",
+      "summary": "Several Serie A coaches are under pressure heading into the new year despite surviving the festive period. Napoli's Massimiliano Allegri has received public backing from Aurelio De Laurentiis, while Luciano Spalletti's Juventus future remains uncertain after inconsistent results. Fiorentina's Paolo Vanoli and Parma's Alberto Gilardino are also facing scrutiny, with Udinese's Paolo Zanetti, Sassuolo's Roberto D'Aversa and Venezia's Davide Nicola under milder pressure. ⚽",
+      "poll": {
+        "question": "Which Serie A coach is most likely to be sacked next?",
+        "options": [
+          "Luciano Spalletti",
+          "Paolo Vanoli",
+          "Alberto Gilardino",
+          "Massimiliano Allegri"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798218023.1588397,
+      "expires_at": 1798304423.1588397
     }
   ]
 }
