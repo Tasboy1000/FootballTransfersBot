@@ -977,6 +977,24 @@
       "status": "duplicate",
       "recorded_at": 1798190501.1235628,
       "expires_at": 1798276901.1235628
+    },
+    {
+      "key": "f9da39dc67573b1f7eaf901fd5ebba0c0ac4382a5628b7cd8df673e41af53d66",
+      "title": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798192680.066587,
+      "expires_at": 1798279080.066587
+    },
+    {
+      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
+      "title": "Sunderland latest: Le Bris talks up Hume's influence",
+      "summary": "Sunderland striker Brian Brobbey has suffered a significant injury setback and will miss upcoming fixtures, including the trip to Old Trafford. Granit Xhaka has also suffered a setback with his own injury. Wilson Isidor and Dan Ballard are back in training ahead of the Boxing Day trip to Everton. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798192683.4306004,
+      "expires_at": 1798279083.4306004
     }
   ]
 }
