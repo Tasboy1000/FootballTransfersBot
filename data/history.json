@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "d771dade55d12486a01f1a4daaf024de9c133085c40222425f69a0f0888b3aa1",
-      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "summary": "Raphinha has scored 24 La Liga goals in 17 appearances for Barcelona this season, putting him on pace to challenge Lionel Messi's record of 50 goals in a single league campaign. The Brazilian has been reinvented as a number nine by Hansi Flick after Robert Lewandowski's departure, and Barcelona lead Real Madrid by eight points at the top of La Liga. ⚽",
-      "poll": {
-        "question": "Can Raphinha break Messi's 50-goal La Liga record?",
-        "options": [
-          "Yes, he'll surpass it",
-          "No, but he'll get close",
-          "No, he'll fall well short"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798099312.5685766,
-      "expires_at": 1798185712.5685766
-    },
-    {
       "key": "9dcc0d9b5892547188290d4066303d32e036b65cb485b404a4c94c26d1cd709b",
       "title": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
       "summary": "",
@@ -1168,6 +1152,15 @@
       "status": "non_news",
       "recorded_at": 1798184964.3092709,
       "expires_at": 1798271364.3092709
+    },
+    {
+      "key": "5e68ca36882fe3aeb5001c14ced44951e62f8cea573e1f49497dfbd745c01d64",
+      "title": "The stories that defined sport in 2026",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798185887.5499792,
+      "expires_at": 1798272287.5499792
     }
   ]
 }
