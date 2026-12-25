@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e75ad9614fcb3284b4646c191819d281783543789639a3d07569bb36f0377c11",
-      "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
-      "summary": "Napoli president Aurelio De Laurentiis publicly backed coach Massimiliano Allegri after the 2-2 draw at Atalanta, despite the club sitting 10th in Serie A with 21 points from 16 games. Reports suggest De Laurentiis' criticism of Noa Lang could open the door to a January sale, with Napoli seeking €25m-30m. Lorenzo Lucca, Kevin De Bruyne and Amir Rrahmani are also expected to leave, while Allegri wants to keep Rafa Marin. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798103396.2199092,
-      "expires_at": 1798189796.2199092
-    },
-    {
       "key": "f0e50a0a094903c1354b85c3795778e63be174963383abd40446942693d9a570",
       "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
       "summary": "Gianluigi Donnarumma is under scrutiny after another error in Manchester City's 2-1 win over Hull, taking his tally to five errors leading to goals this season, the joint-most in the Premier League. Analysis suggests his shot-stopping and positioning have declined, while back-up Geronimo Rulli is pushing to challenge for the No 1 spot. Enzo Maresca has publicly backed Donnarumma but admitted the mistake left him shaking. ⚽",
@@ -1056,6 +1047,15 @@
       "status": "posted",
       "recorded_at": 1798188044.0158124,
       "expires_at": 1798274444.0158124
+    },
+    {
+      "key": "f6a07b484e340e63e4d52b068aca62201c84008f4de8a5e299acf463b77dfc3e",
+      "title": "Man United cult hero is now a billionaire worth more than Rooney and Ronaldo combined",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798189885.9021912,
+      "expires_at": 1798276285.9021912
     }
   ]
 }
