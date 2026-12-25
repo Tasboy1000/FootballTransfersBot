@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "379f9bda12ff5ee9c27da5faee39b6a7460469118ad06c86e7604ff7dd417de3",
-      "title": "De Bruyne already begins new chapter away from Napoli",
-      "summary": "Kevin De Bruyne is reportedly close to joining PSV Eindhoven, with the Dutch club having raised their offer to €5m while Napoli seek around €7m. The Belgian has missed Napoli's last two games and is not expected to play for the club again. He is spending Christmas in Limburg, near Eindhoven, as negotiations continue. ⚽",
-      "poll": {
-        "question": "Would Kevin De Bruyne be a good signing for PSV?",
-        "options": [
-          "Yes, a statement signing",
-          "No, too costly for the Eredivisie"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798108381.418291,
-      "expires_at": 1798194781.418291
-    },
-    {
       "key": "cf576a178da95e77d1171dbe1087d7a2e16bd4705550537670fa839c3b43ef18",
       "title": "Norwich to appoint Tomasson as interim head coach",
       "summary": "",
@@ -953,6 +938,22 @@
       "status": "non_news",
       "recorded_at": 1798193915.882299,
       "expires_at": 1798280315.882299
+    },
+    {
+      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
+      "title": "Aston Villa latest: Buendia pens new Villa deal",
+      "summary": "Aston Villa beat Chelsea 2-0 at Stamford Bridge with two first-half goals from Alysson, Johan Manzambi providing both assists. Villa played much of the second half with 10 men after Joao Gomes was sent off for two bookings. Goalkeeper Zion Suzuki praised the team's defensive focus after the win, which extended Villa's unbeaten league run to 12 matches and lifted them to seventh. ⚽",
+      "poll": {
+        "question": "Can Aston Villa finish in the top four this season?",
+        "options": [
+          "Yes, top four",
+          "Europa League only",
+          "No, mid-table"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798194841.407003,
+      "expires_at": 1798281241.407003
     }
   ]
 }
