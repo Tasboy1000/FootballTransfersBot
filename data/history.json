@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "505dbf758001e3faa7872cb6314fe80b55ec67f3e57f307d7316386f0d654a5b",
-      "title": "Vieri highlights Inter’s two biggest problems",
-      "summary": "Former Inter striker Christian Vieri says Inter's main problems are tempo and mentality after their 2-1 Supercoppa Italiana defeat to Lazio. He still believes Inter have the strongest squad in Serie A but expects Lazio, Roma and Milan to challenge for the title. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798112117.3399432,
-      "expires_at": 1798198517.3399432
-    },
-    {
       "key": "cb48a8b1e36272abd3174714dde380d1e8565cd3925e24c3a8ad817cdc42fd2b",
       "title": "Mastantuono’s agents to meet Fiorentina as Real Madrid transfer stance revealed",
       "summary": "",
@@ -888,6 +879,24 @@
       "status": "posted",
       "recorded_at": 1798197317.0333776,
       "expires_at": 1798283717.0333776
+    },
+    {
+      "key": "ab8029d1f779b972de4615802ffa244118871e36a4a335106d49e0b7f4256d41",
+      "title": "Arsenal weigh up fresh approach for 26-year-old Champions League-winning attacker",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798198547.1258876,
+      "expires_at": 1798284947.1258876
+    },
+    {
+      "key": "9a0c74c6c7104926ec55cc7287aa41d1168db0002734827fb11b15ee5d3dca0b",
+      "title": "Adam Johnson's new life after prison with £1.75m mansion gone and wife's business bust",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798198547.9553943,
+      "expires_at": 1798284947.9553943
     }
   ]
 }
