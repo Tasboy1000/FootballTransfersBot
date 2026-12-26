@@ -915,6 +915,24 @@
       "status": "posted",
       "recorded_at": 1798303094.3878045,
       "expires_at": 1798389494.3878045
+    },
+    {
+      "key": "f9adcba5218661ea29177a51bb7ff05af09daf26270323bc97fddb80cb959f9e",
+      "title": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798303705.3940268,
+      "expires_at": 1798390105.3940268
+    },
+    {
+      "key": "52365568f122777efab3518615da788d69959b1a5e2bcedd2dc370a6889cc1ce",
+      "title": "Alejandro Garnacho transfer latest as Unai Emery gives blunt seven-word update",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798303706.4653685,
+      "expires_at": 1798390106.4653685
     }
   ]
 }
