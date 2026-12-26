@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "f9da39dc67573b1f7eaf901fd5ebba0c0ac4382a5628b7cd8df673e41af53d66",
-      "title": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798192680.066587,
-      "expires_at": 1798279080.066587
-    },
-    {
-      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
-      "title": "Sunderland latest: Le Bris talks up Hume's influence",
-      "summary": "Sunderland striker Brian Brobbey has suffered a significant injury setback and will miss upcoming fixtures, including the trip to Old Trafford. Granit Xhaka has also suffered a setback with his own injury. Wilson Isidor and Dan Ballard are back in training ahead of the Boxing Day trip to Everton. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798192683.4306004,
-      "expires_at": 1798279083.4306004
-    },
-    {
       "key": "28dc58eb8b525fd4b7df5003c25a48a07a4e8c57ab157e46b7a042fdea251d62",
       "title": "The Christmas transfer gifts needed in Serie A’s title and European races",
       "summary": "",
@@ -664,6 +646,15 @@
       "status": "posted",
       "recorded_at": 1798279045.5882258,
       "expires_at": 1798365445.5882258
+    },
+    {
+      "key": "ab3808d256d35fd008df551c28b26baf6cdce5a41fb562eb10edc40eaedc125e",
+      "title": "Why doesn’t Serie A play on Boxing Day?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798279351.6207716,
+      "expires_at": 1798365751.6207716
     }
   ]
 }
