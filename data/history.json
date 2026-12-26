@@ -1173,6 +1173,33 @@
       "status": "posted",
       "recorded_at": 1798313877.813749,
       "expires_at": 1798400277.813749
+    },
+    {
+      "key": "75ae66cb69473e0183c4e6d2d3ab03bcb4bc2c4c62d4f7c6e421fbb97ea85295",
+      "title": "Liverpool left fuming at controversial Hull goal as Andoni Iraola makes feelings clear",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798314183.7965038,
+      "expires_at": 1798400583.7965038
+    },
+    {
+      "key": "cb6793c4c7582bada8738004037f330ff4f9bf5bcec9cc8cf1e937785af7e550",
+      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798314184.9169102,
+      "expires_at": 1798400584.9169102
+    },
+    {
+      "key": "7d050bc6c2702fedcd85bf722e83323b5d748eae948210494e061d7b7be8fb54",
+      "title": "Gomez off pitch as Egan hits home Hull equaliser vs Liverpool",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798314186.0396495,
+      "expires_at": 1798400586.0396495
     }
   ]
 }
