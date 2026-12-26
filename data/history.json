@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "47ab08272441836c546146c67d8a7cde8113f0c7f8fbbc46de716e5bbca51b90",
-      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "summary": "Manchester United have reportedly held talks with Crystal Palace striker Jean-Philippe Mateta's camp, with the forward said to be \"very open\" to a January move to Old Trafford. United have also reportedly approached Brazilian striker Kaio Jorge as they widen their search for attacking reinforcements. Richarlison is set to leave Tottenham for Trabzonspor, where he will earn at least £5m a year alongside Mo Salah. ⚽",
-      "poll": {
-        "question": "Which striker should Manchester United prioritise in January?",
-        "options": [
-          "Jean-Philippe Mateta",
-          "Kaio Jorge",
-          "Folarin Balogun"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798217402.8140283,
-      "expires_at": 1798303802.8140283
-    },
-    {
       "key": "d0609cfb9f8aaded5a6ca97ae45c0217c3558a5f06db6853daac85e39483cd5b",
       "title": "Enjoy your Panettone: The Serie A coaches still under pressure",
       "summary": "Several Serie A coaches are under pressure heading into the new year despite surviving the festive period. Napoli's Massimiliano Allegri has received public backing from Aurelio De Laurentiis, while Luciano Spalletti's Juventus future remains uncertain after inconsistent results. Fiorentina's Paolo Vanoli and Parma's Alberto Gilardino are also facing scrutiny, with Udinese's Paolo Zanetti, Sassuolo's Roberto D'Aversa and Venezia's Davide Nicola under milder pressure. ⚽",
@@ -933,6 +917,15 @@
       "status": "duplicate",
       "recorded_at": 1798303706.4653685,
       "expires_at": 1798390106.4653685
+    },
+    {
+      "key": "769dee7fd5800a556e75e48c77378fe1011454b50cae95241029280be987b9e4",
+      "title": "Garnacho wants to leave Villa in January - Emery",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798304014.675879,
+      "expires_at": 1798390414.675879
     }
   ]
 }
