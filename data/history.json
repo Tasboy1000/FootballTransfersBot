@@ -1245,6 +1245,15 @@
       "status": "posted",
       "recorded_at": 1798315115.1805947,
       "expires_at": 1798401515.1805947
+    },
+    {
+      "key": "42976752c06e71e5c32ed89e18b7c59ad30e86025cfcf9141723ffff56ea1b92",
+      "title": "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798315421.8560197,
+      "expires_at": 1798401821.8560197
     }
   ]
 }
