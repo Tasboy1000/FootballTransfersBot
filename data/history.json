@@ -614,6 +614,15 @@
       "status": "non_news",
       "recorded_at": 1798275032.5648983,
       "expires_at": 1798361432.5648983
+    },
+    {
+      "key": "5dc5d860dd7ec310955ce2220f3f19b5dc4e726233cba9b7d74c2cd8e79932c5",
+      "title": "Serie A standings for the 2026 calendar year: Juventus and Milan out of top 4",
+      "summary": "Inter topped the Serie A standings for the 2026 calendar year with 88 points from 38 matches, winning 26 and losing just twice, both to Milan. Como were second on 77 points, ahead of Roma on 73 and Lazio on 72, while Milan, Juventus and Napoli finished outside the top four. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798275653.020355,
+      "expires_at": 1798362053.020355
     }
   ]
 }
