@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8c81e97011adb1b0237a5d5a3ca1ac52a2d74bc2dfb28efad9a11c2ec59da7f7",
-      "title": "Transfer news LIVE: Arsenal reignite Vinicius move, Toney to Man Utd, Liverpool plot Camara bid",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798190501.1235628,
-      "expires_at": 1798276901.1235628
-    },
-    {
       "key": "f9da39dc67573b1f7eaf901fd5ebba0c0ac4382a5628b7cd8df673e41af53d66",
       "title": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
       "summary": "",
@@ -646,6 +637,15 @@
       "status": "posted",
       "recorded_at": 1798276888.7561345,
       "expires_at": 1798363288.7561345
+    },
+    {
+      "key": "8acb713d12b1b05c937ada2a5b540dd341c0d42f35fbdbea1f172a45ab3e7a83",
+      "title": "Premier League LIVE: Boxing Day football coming up, Aston Villa vs Leeds live on talkSPORT, Spurs, Liverpool and Man City in action",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798277194.9777372,
+      "expires_at": 1798363594.9777372
     }
   ]
 }
