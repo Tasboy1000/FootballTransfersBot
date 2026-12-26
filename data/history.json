@@ -1254,6 +1254,15 @@
       "status": "duplicate",
       "recorded_at": 1798315421.8560197,
       "expires_at": 1798401821.8560197
+    },
+    {
+      "key": "567d87a95d3c45b4da160c44e486144137e684f8dffc6a670fb1db448ecfbd61",
+      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798315730.3727112,
+      "expires_at": 1798402130.3727112
     }
   ]
 }
