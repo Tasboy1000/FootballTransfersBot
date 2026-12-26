@@ -1062,6 +1062,23 @@
       "status": "non_news",
       "recorded_at": 1798307413.5352018,
       "expires_at": 1798393813.5352018
+    },
+    {
+      "key": "3ab845a4c7deac8e09586ce86b8c5187bca878d1ae693d65964e26f35be4fd4a",
+      "title": "Serie A’s top assist providers of 2026: Inter star out in front",
+      "summary": "Federico Dimarco has been Serie A's leading assist provider in the 2026 calendar year, setting up 16 league goals for Inter. Nicola Zalewski is second on 10, with Paulo Dybala and Juan Miranda tied on nine. Inter will hope the thigh problem that forced Dimarco off at half-time of the Supercoppa Italiana final against Lazio is not serious. ⚽",
+      "poll": {
+        "question": "Who is Serie A's best creator right now?",
+        "options": [
+          "Federico Dimarco",
+          "Nicola Zalewski",
+          "Paulo Dybala",
+          "Someone else"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798308031.4956944,
+      "expires_at": 1798394431.4956944
     }
   ]
 }
