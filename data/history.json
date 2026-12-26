@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7aad03b2eb9e8ad8b385521c2fcd7be0b8ed8535bf0fe701df5f3af738cb8b78",
-      "title": "Man United and Tottenham track 21-goal South American after outstanding goalscoring campaign",
-      "summary": "Manchester United and Tottenham are reportedly monitoring Celtic striker Camilo Duran, with Leeds, Aston Villa, Brentford, Porto and Benfica also said to be tracking the 24-year-old Colombian. Duran has scored 21 goals and provided six assists since joining Celtic from Qarabag in the summer. Celtic manager Martin O'Neill has indicated the forward will stay at the club during the January window. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798188044.0158124,
-      "expires_at": 1798274444.0158124
-    },
-    {
       "key": "f6a07b484e340e63e4d52b068aca62201c84008f4de8a5e299acf463b77dfc3e",
       "title": "Man United cult hero is now a billionaire worth more than Rooney and Ronaldo combined",
       "summary": "",
@@ -605,6 +596,15 @@
       "status": "non_news",
       "recorded_at": 1798273799.9767542,
       "expires_at": 1798360199.9767542
+    },
+    {
+      "key": "970f3609255d65021ab93b9aca116bd0c479dee61046605b93d129b03689cc92",
+      "title": "Celtic keen on Gannon-Doak loan return - gossip",
+      "summary": "Bournemouth could allow Scotland winger Ben Gannon-Doak to leave on loan in January, with Celtic interested in a return for the 21-year-old. Celtic are also pushing to sign Le Havre midfielder Simon Ebonog and are expected to bid around £5m. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798274725.3296473,
+      "expires_at": 1798361125.3296473
     }
   ]
 }
