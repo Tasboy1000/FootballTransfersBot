@@ -642,6 +642,15 @@
       "status": "posted",
       "recorded_at": 1798289518.6166651,
       "expires_at": 1798375918.6166651
+    },
+    {
+      "key": "3f8be5291cbc3020dbb155860507a9fff65abf19591dfc17c8c3d268e21324b6",
+      "title": "Ipswich vs Brentford team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798289825.5425928,
+      "expires_at": 1798376225.5425928
     }
   ]
 }
