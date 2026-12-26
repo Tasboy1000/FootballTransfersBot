@@ -1333,6 +1333,24 @@
       "status": "non_news",
       "recorded_at": 1798318193.9055357,
       "expires_at": 1798404593.9055357
+    },
+    {
+      "key": "bd9179facc6ec3b0d5e92947788ff0952919e7206877d6490ed4a48dcae9ac31",
+      "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798318217.6383595,
+      "expires_at": 1798404617.6383595
+    },
+    {
+      "key": "a755fc345d3f2cad0489ca98e3e7cd04e3d271e3cd9e7d4f763d4a18f47148c2",
+      "title": "Gomez on 'frustrating' injury incident: It's ultimately cost us",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798318218.9731417,
+      "expires_at": 1798404618.9731417
     }
   ]
 }
