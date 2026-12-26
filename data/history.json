@@ -599,6 +599,15 @@
       "status": "non_news",
       "recorded_at": 1798226036.0942416,
       "expires_at": 1798312436.0942416
+    },
+    {
+      "key": "40e263153f4511aece6ba642ee2e260e061cc6b04bbc72d0e0c90c8a19ab86d2",
+      "title": "Man City injury news and return dates before Newcastle amid Erling Haaland admission",
+      "summary": "Manchester City are close to a fully fit squad for their trip to Newcastle, with Mateo Kovacic the only absentee as he continues to build fitness and is not yet back in full training. Enzo Maresca said Erling Haaland cannot play every game and confirmed Antoine Semenyo is back as another attacking option. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798258341.7105057,
+      "expires_at": 1798344741.7105057
     }
   ]
 }
