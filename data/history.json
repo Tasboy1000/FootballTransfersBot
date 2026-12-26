@@ -627,6 +627,21 @@
       "status": "posted",
       "recorded_at": 1798288904.968457,
       "expires_at": 1798375304.968457
+    },
+    {
+      "key": "4b741fe47599173901f946ed7362ee831d3b85ca7fbceb6116842e14c339a73e",
+      "title": "Thomas Tuchel backed to hand in-form Premier League star an England call-up",
+      "summary": "Newcastle manager Matthias Jaissle has backed Harvey Barnes for another England call-up, saying Thomas Tuchel will be watching the winger closely. Barnes has contributed to 11 goals in 16 Premier League games this season, scoring six in his last six outings. The 28-year-old earned his first England call-up in six years in March but missed the World Cup squad. ⚽",
+      "poll": {
+        "question": "Should Harvey Barnes be recalled to the England squad?",
+        "options": [
+          "Yes, he deserves it",
+          "No, others are ahead"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798289518.6166651,
+      "expires_at": 1798375918.6166651
     }
   ]
 }
