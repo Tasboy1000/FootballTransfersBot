@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "69c348011374cf34b92f7f4d03315b420fdea466694daeaa5d231a6ce6015f04",
-      "title": "Ex-Man United star looks completely unrecognisable in new life as a priest",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798186195.8662465,
-      "expires_at": 1798272595.8662465
-    },
-    {
-      "key": "0d459e52882e61fc3252baf7ad26cbd35aee73794ca7f3f6747d641b849953c8",
-      "title": "Man United transfer news: Ivan Toney latest as David Beckham and Sir Alex in agreement",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798186197.3297822,
-      "expires_at": 1798272597.3297822
-    },
-    {
       "key": "2b9ae958668c2a7179b75f5af67bb056e1071f03c485ac1e68974b2b0c09e02a",
       "title": "Man Utd sign off on £46M defender and Mateta transfer in dream January window",
       "summary": "",
@@ -589,6 +571,22 @@
       "status": "posted",
       "recorded_at": 1798272258.039786,
       "expires_at": 1798358658.039786
+    },
+    {
+      "key": "49ef31f43927fe2b82c4305ec3c55c0eac77589f08926097dc95610a30e3627f",
+      "title": "Boost for Arsenal as top transfer target’s asking price cut to just £84m",
+      "summary": "Arsenal have reportedly been handed a boost in their pursuit of RB Leipzig winger Antonio Nusa, with the German club said to have lowered their asking price to around £84m. Previous reports suggested a club-record £108m might be required for the 21-year-old Norway international, who has ten goals and eight assists this season. ⚽",
+      "poll": {
+        "question": "Should Arsenal pay £84m for Antonio Nusa?",
+        "options": [
+          "Yes, sign him now",
+          "No, too expensive",
+          "Wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798272874.813906,
+      "expires_at": 1798359274.813906
     }
   ]
 }
