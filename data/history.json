@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1f7108cd8c9664fec41dd406a27092fc5643b95c41e49872dcb8ce3621550872",
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798200700.6818388,
-      "expires_at": 1798287100.6818388
-    },
-    {
       "key": "f998f70a8ed71bb8624c698d30e2f60f6969a4e3247202c2ae695bc30babaf2f",
       "title": "Keane and Scholes told Man United to sign me - so they did but I left without playing a game",
       "summary": "",
@@ -612,6 +603,15 @@
       "status": "posted",
       "recorded_at": 1798286755.1944911,
       "expires_at": 1798373155.1944911
+    },
+    {
+      "key": "076a7597bb84c72b6106a69259185c650147f1973f261331ff98de3b994991cd",
+      "title": "Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798287367.6987967,
+      "expires_at": 1798373767.6987967
     }
   ]
 }
