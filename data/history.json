@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "d0609cfb9f8aaded5a6ca97ae45c0217c3558a5f06db6853daac85e39483cd5b",
-      "title": "Enjoy your Panettone: The Serie A coaches still under pressure",
-      "summary": "Several Serie A coaches are under pressure heading into the new year despite surviving the festive period. Napoli's Massimiliano Allegri has received public backing from Aurelio De Laurentiis, while Luciano Spalletti's Juventus future remains uncertain after inconsistent results. Fiorentina's Paolo Vanoli and Parma's Alberto Gilardino are also facing scrutiny, with Udinese's Paolo Zanetti, Sassuolo's Roberto D'Aversa and Venezia's Davide Nicola under milder pressure. ⚽",
-      "poll": {
-        "question": "Which Serie A coach is most likely to be sacked next?",
-        "options": [
-          "Luciano Spalletti",
-          "Paolo Vanoli",
-          "Alberto Gilardino",
-          "Massimiliano Allegri"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798218023.1588397,
-      "expires_at": 1798304423.1588397
-    },
-    {
       "key": "450fb4608d643b05f8517e0326e78a3abdc8c41afa93c34d36c453e3ab50c347",
       "title": "Best moment, biggest scandal, best transfer: John Cross's 2026 Mirror Football awards",
       "summary": "",
@@ -935,6 +918,30 @@
       "status": "posted",
       "recorded_at": 1798304324.6039038,
       "expires_at": 1798390724.6039038
+    },
+    {
+      "key": "978bfbf257db6e15665c7a6e94cc3ab2bc0088910abac2f8e555872a28287f30",
+      "title": "Serie A’s five best comebacks of 2026",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798304632.1388664,
+      "expires_at": 1798391032.1388664
+    },
+    {
+      "key": "4c7a2dcf014d17cb57031e876d3c494e2422abd47d04ef1b270e0777e8086043",
+      "title": "Maddison lifts Spurs above Bournemouth",
+      "summary": "James Maddison scored the only goal as Tottenham beat Bournemouth 1-0 to end a four-game winless run and move up to 11th in the Premier League. Spurs were denied a second-half penalty when Dominic Solanke's flick struck James Hill's hand, while Solanke hit the post late on. Bournemouth are now without a win in seven matches across all competitions. ⚽",
+      "poll": {
+        "question": "Was the handball decision against Bournemouth correct?",
+        "options": [
+          "Yes, no penalty",
+          "No, it was a penalty"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798304635.0919616,
+      "expires_at": 1798391035.0919616
     }
   ]
 }
