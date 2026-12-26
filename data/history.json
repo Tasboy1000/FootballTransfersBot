@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
-      "title": "Aston Villa latest: Buendia pens new Villa deal",
-      "summary": "Aston Villa beat Chelsea 2-0 at Stamford Bridge with two first-half goals from Alysson, Johan Manzambi providing both assists. Villa played much of the second half with 10 men after Joao Gomes was sent off for two bookings. Goalkeeper Zion Suzuki praised the team's defensive focus after the win, which extended Villa's unbeaten league run to 12 matches and lifted them to seventh. ⚽",
-      "poll": {
-        "question": "Can Aston Villa finish in the top four this season?",
-        "options": [
-          "Yes, top four",
-          "Europa League only",
-          "No, mid-table"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798194841.407003,
-      "expires_at": 1798281241.407003
-    },
-    {
       "key": "da047c5cd1f658621232914ab59260877215f8c68a2bab0401b6a977838bf2a0",
       "title": "Everton lead Premier League race for €20m-rated attacking sensation",
       "summary": "Everton are reportedly leading the Premier League chase for Frosinone winger Fares Ghedjemis, though Monaco are said to be favourites for the 24-year-old. Frosinone want at least €20m and are reluctant to sell in January, with a summer move seen as more likely. ⚽",
@@ -628,6 +612,15 @@
       "status": "posted",
       "recorded_at": 1798280280.0730062,
       "expires_at": 1798366680.0730062
+    },
+    {
+      "key": "329b16ee0cd571926befb524a5dcb393d0dac517e8d64df4957285020ad77759",
+      "title": "One Arsenal star won’t be loaned out but two others could move this January",
+      "summary": "Arsenal have reportedly decided not to loan out 16-year-old Max Dowman in January, seeing him as able to compete for a first-team place under Mikel Arteta. Tommy Setford and Marli Salmon could instead leave on loan, with Setford attracting interest after his spell at Stevenage. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798281511.9189987,
+      "expires_at": 1798367911.9189987
     }
   ]
 }
