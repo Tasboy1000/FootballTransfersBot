@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6157502333093d52eec36e4f570ece6949ae93bf039d808ccc842b2e609ebf63",
-      "title": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798214624.1429377,
-      "expires_at": 1798301024.1429377
-    },
-    {
       "key": "119fcad9817261f5edb9c37b533d216688399963bb9c8cb25706a619477fa567",
       "title": "Kai Rooney's dream 2027 with first team debut breakthrough and dad's ban overturned",
       "summary": "",
@@ -891,6 +882,22 @@
       "status": "non_news",
       "recorded_at": 1798300938.6384733,
       "expires_at": 1798387338.6384733
+    },
+    {
+      "key": "88bedae9d9109481823989f44dd6a8853daedcff022b4f64959ee89059825996",
+      "title": "Tottenham summer signing told his physical condition is not good enough in brutal put-down",
+      "summary": "Tottenham forward Omar Marmoush was left out of the squad to face Bournemouth on Boxing Day, with head coach Roberto De Zerbi saying the on-loan Manchester City player needs to improve his physical condition. De Zerbi said Marmoush will work with the fitness staff and could return against Brighton. Marmoush has one goal and one assist in 16 appearances this season. ⚽",
+      "poll": {
+        "question": "Will Omar Marmoush come good at Tottenham this season?",
+        "options": [
+          "Yes, he'll hit form",
+          "No, he'll struggle",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798301250.2563086,
+      "expires_at": 1798387650.2563086
     }
   ]
 }
