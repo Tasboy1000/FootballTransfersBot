@@ -1106,6 +1106,22 @@
       "status": "posted",
       "recorded_at": 1798309883.158389,
       "expires_at": 1798396283.158389
+    },
+    {
+      "key": "e1ad1e0d683bdd8b7baa855fd7de101139bacd030ad14c83dea4cf07de124da4",
+      "title": "Marcus Rashford could make shock January transfer from Man United to European giants",
+      "summary": "Bayern Munich are interested in signing Marcus Rashford on loan in January, according to talkSPORT, though no formal approach has been made to Manchester United. Rashford has yet to score for United this season after returning from a loan spell at Barcelona. United would reportedly prefer a permanent sale and are unlikely to sanction an exit without a replacement lined up. ⚽",
+      "poll": {
+        "question": "Should Manchester United let Rashford join Bayern?",
+        "options": [
+          "Yes, on loan",
+          "Yes, permanent sale",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798310803.5535336,
+      "expires_at": 1798397203.5535336
     }
   ]
 }
