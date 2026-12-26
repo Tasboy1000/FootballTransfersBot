@@ -848,6 +848,22 @@
       "status": "posted",
       "recorded_at": 1798300316.6511133,
       "expires_at": 1798386716.6511133
+    },
+    {
+      "key": "c2d89d61ad744cead182e0e7e8df0bd754a4a48b94116f9aa5e1d242be08a7f6",
+      "title": "Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains",
+      "summary": "Unai Emery has confirmed that Alejandro Garnacho wants to leave Aston Villa just five months into his loan from Chelsea. The winger has not featured since being an unused substitute against Barcelona on 3 November, and his loan includes a conditional obligation to buy worth around £42m but reportedly no break clause. Chelsea manager Xabi Alonso said no decision has been made on an early return, suggesting any change would come in the summer. ⚽",
+      "poll": {
+        "question": "What should happen with Garnacho's loan?",
+        "options": [
+          "Return to Chelsea in January",
+          "Stay at Villa until summer",
+          "Loan elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798300627.7287974,
+      "expires_at": 1798387027.7287974
     }
   ]
 }
