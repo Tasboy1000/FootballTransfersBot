@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "689917bb946daa1cfa48eed2e4cf0d188da27d4deb9906142fbcc1621cdc631e",
-      "title": "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru set for key January role",
-      "summary": "Christopher Vivell has signed a new contract to remain Manchester United's director of recruitment beyond this season. With Jason Wilcox gone as director of football, Vivell and Matt Hargreaves are set to lead United's January transfer business. Vivell, previously at Chelsea and the Red Bull clubs, was influential in the £73m signing of Benjamin Sesko. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798193609.3225036,
-      "expires_at": 1798280009.3225036
-    },
-    {
       "key": "8a671a165ed4d0b1f160a7880d41d8eb05a8987aac7203d152cf4ed42e392b97",
       "title": "World's richest footballer who played for Chelsea is worth 15x more than Cristiano Ronaldo",
       "summary": "",
@@ -637,6 +628,15 @@
       "status": "non_news",
       "recorded_at": 1798279351.6207716,
       "expires_at": 1798365751.6207716
+    },
+    {
+      "key": "c13a6b96c691aaf9d5c4bef994b464db4e764855957d2b154f8b0894bbcba4f5",
+      "title": "Arsenal monitoring star with €35m release clause, Man United may have left the race",
+      "summary": "Arsenal are reportedly monitoring Espanyol striker Roberto Fernandez, who has scored nine goals in 17 La Liga matches this season and has a €35m release clause. Manchester United have also looked at the 24-year-old but are said to have cooled their interest. Tottenham have previously been linked with Fernandez. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798280280.0730062,
+      "expires_at": 1798366680.0730062
     }
   ]
 }
