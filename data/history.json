@@ -1430,6 +1430,15 @@
       "status": "posted",
       "recorded_at": 1798322836.4288175,
       "expires_at": 1798409236.4288175
+    },
+    {
+      "key": "7e9fbd024cc304b355219b6163dfd7e434861d19ea7a3798418ab59a2fff0f66",
+      "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798324368.850467,
+      "expires_at": 1798410768.850467
     }
   ]
 }
