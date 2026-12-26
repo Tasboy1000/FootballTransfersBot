@@ -1017,6 +1017,33 @@
       "status": "posted",
       "recorded_at": 1798306180.8881428,
       "expires_at": 1798392580.8881428
+    },
+    {
+      "key": "14fcdd75abecb010cce2dd61ac67222a70a626a4b9c754fba7bc6716630bd528",
+      "title": "Everton need to find way out of run we're in - Moyes",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798306794.4741852,
+      "expires_at": 1798393194.4741852
+    },
+    {
+      "key": "cabd5acf3af62d4eb6c78d562d4d64d829e8b52857f96d23aeccc6a80ce8531a",
+      "title": "Managerless Ipswich frustrate Brentford with long-awaited clean sheet",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798306795.6335478,
+      "expires_at": 1798393195.6335478
+    },
+    {
+      "key": "69a27400402100db17b471820eb1d796470fecc69851410f43c63e9609acea30",
+      "title": "Scottish roundup: Donovan digs out Celtic to deny Motherwell historic win",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798306796.822447,
+      "expires_at": 1798393196.822447
     }
   ]
 }
