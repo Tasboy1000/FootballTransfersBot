@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e1b7976fa7adc70f150b5cf7b0eec3fbec0556033444c64800530a81f91a3d50",
-      "title": "David Beckham's jaw-dropping net worth he could kickstart Man United takeover with",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798178825.4653962,
-      "expires_at": 1798265225.4653962
-    },
-    {
       "key": "bcadc47411e720003e4001b3202ef0ec04659f06ddaaca88323dbf84932795e9",
       "title": "Dream Liverpool transfer window as Alex Scott decision made and £33m signing arrives",
       "summary": "",
@@ -563,6 +554,24 @@
       "status": "non_news",
       "recorded_at": 1798262342.3137562,
       "expires_at": 1798348742.3137562
+    },
+    {
+      "key": "ca71f8e71c98f5689bd9988dde8dc525e684eb120bc2d136375d7ec54bd92569",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798265440.6464205,
+      "expires_at": 1798351840.6464205
+    },
+    {
+      "key": "bf8d48fe537912ac2ccc4f3375d98fbc327b50b71c84a91dc3ea8c51f63f27d7",
+      "title": "The 9 players set to miss Man United vs Nottingham Forest as Pochettino sweats on two stars",
+      "summary": "Manchester United will be without Leny Yoro, Carlos Baleba, Benjamin Sesko, James McAtee, Nicolas Dominguez and Chris Wood for Sunday's visit of Nottingham Forest. Lisandro Martinez and Matthijs de Ligt will be assessed after recent fitness issues, while Manuel Ugarte continues his recovery from a long-term knee injury. Forest are boosted by the return of Murillo from suspension. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798265443.1860218,
+      "expires_at": 1798351843.1860218
     }
   ]
 }
