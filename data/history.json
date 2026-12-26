@@ -631,6 +631,21 @@
       "status": "posted",
       "recorded_at": 1798275962.436973,
       "expires_at": 1798362362.436973
+    },
+    {
+      "key": "51d2c9ad209fb6d559de22eb5814640fe4fe4db9012d1c027b9eba78cf261c3d",
+      "title": "Surprise loan signing would be “perfect for Arsenal”, says pundit",
+      "summary": "Arsenal have been linked again with a move for Real Madrid forward Vinicius Junior ahead of the January window, with the Brazil international struggling for regular starts under Jose Mourinho. ESPN pundit Steve Nicol said a loan deal would be \"perfect\" for Arsenal, though he questioned whether Vinicius would fit Mikel Arteta's style. ⚽",
+      "poll": {
+        "question": "Would a loan move for Vinicius Junior be a good deal for Arsenal?",
+        "options": [
+          "Yes, low-risk and adds star quality",
+          "No, he doesn't fit Arteta's style"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798276888.7561345,
+      "expires_at": 1798363288.7561345
     }
   ]
 }
