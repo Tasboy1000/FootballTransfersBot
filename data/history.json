@@ -1369,6 +1369,24 @@
       "status": "posted",
       "recorded_at": 1798319758.3341124,
       "expires_at": 1798406158.3341124
+    },
+    {
+      "key": "d2a4bc06df6a890c91b242c965d8f23bb5739c90784abc925cf14cd121abfdce",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798320066.291896,
+      "expires_at": 1798406466.291896
+    },
+    {
+      "key": "c5aaf42ae5019c7559e42f5360e0b894cf22decacd018c875e39fce95e24bffa",
+      "title": "Redknapp analyses Hull's controversial equaliser after Gomez told to leave pitch",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798320067.896154,
+      "expires_at": 1798406467.896154
     }
   ]
 }
