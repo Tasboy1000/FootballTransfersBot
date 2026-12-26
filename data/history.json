@@ -821,6 +821,24 @@
       "status": "posted",
       "recorded_at": 1798299990.355187,
       "expires_at": 1798386390.355187
+    },
+    {
+      "key": "74a99afa89f52558db0b71831cca05c5540996f2cf47cf20c25e1e6456b2daa7",
+      "title": "Man City charges verdict 'could be delayed' after appeal hearing extension",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798300007.1569085,
+      "expires_at": 1798386407.1569085
+    },
+    {
+      "key": "af4b3aedc1242b9192fecb52d5bf25d97442a54eb45b595bbe316367f7da28cb",
+      "title": "Sports star offers heartbreaking update after announcing divorce on Christmas Day",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798300008.33431,
+      "expires_at": 1798386408.33431
     }
   ]
 }
