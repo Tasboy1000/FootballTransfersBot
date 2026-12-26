@@ -1227,6 +1227,24 @@
       "status": "duplicate",
       "recorded_at": 1798314804.365508,
       "expires_at": 1798401204.365508
+    },
+    {
+      "key": "7c3f1e522716d1e3ac20ab188e1ddd4c6d17b62c58067360985dc4a0977aa815",
+      "title": "Contentious Hull equaliser sees Liverpool draw",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798315112.303001,
+      "expires_at": 1798401512.303001
+    },
+    {
+      "key": "22d8a1639e85e59f4a621b428e32278f70ea14674f04bdc12a86c3deb1ddcbab",
+      "title": "Ruthless Rangers move four clear in Scottish Premiership title race",
+      "summary": "Rangers beat Kilmarnock 4-1 at Rugby Park to move four points clear at the top of the Scottish Premiership, extending their unbeaten league run to 20 games. Manny Fernandez, Ryan Naderi, an own goal from Cathal McCarthy and Minsu Kim put Rangers in control, with Greg Kiltie scoring a late consolation for Kilmarnock. Rangers host Dundee on Wednesday before Celtic visit Ibrox on 3 January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798315115.1805947,
+      "expires_at": 1798401515.1805947
     }
   ]
 }
