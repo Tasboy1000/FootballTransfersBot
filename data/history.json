@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "764cf9d7d755cedcbd3dd6916f9691b24c255348e663bdd74841762a5fc615b3",
-      "title": "Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window",
-      "summary": "Manchester United are reportedly interested in signing Monaco striker Folarin Balogun in January, according to L'Equipe. The 25-year-old USA international, who played under Mauricio Pochettino at national team level, has scored nine goals in 15 games this season. Juventus and AC Milan are also said to be keen on Balogun, who nearly joined Everton on deadline day in September. ⚽",
-      "poll": {
-        "question": "Should Manchester United sign Folarin Balogun in January?",
-        "options": [
-          "Yes, he fits Pochettino's style",
-          "No, target someone else",
-          "Only on loan"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798195770.6783624,
-      "expires_at": 1798282170.6783624
-    },
-    {
       "key": "298285a8de15290aaca602cdf37016987b5d273b71089b56d6ce7993aa844cb6",
       "title": "Liverpool make contact over cut-price deal for 27-year-old Premier League midfielder",
       "summary": "Liverpool have reportedly made contact with the representatives of Newcastle midfielder Joe Willock over a possible January move. The 27-year-old is in the final months of his contract and could be available for around £8.5m, with Newcastle yet to decide whether to offer him a new deal or sell. ⚽",
@@ -630,6 +614,15 @@
       "status": "posted",
       "recorded_at": 1798281822.965675,
       "expires_at": 1798368222.965675
+    },
+    {
+      "key": "1b1ec8a1af2dfbe45b72b51af323414031a2dd64900ff7d97e3adf94e9ecfade",
+      "title": "Four Manchester United flops could be sold in major January transfer window clear-out",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798282453.3571444,
+      "expires_at": 1798368853.3571444
     }
   ]
 }
