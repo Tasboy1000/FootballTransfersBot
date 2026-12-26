@@ -880,6 +880,23 @@
       "status": "non_news",
       "recorded_at": 1798301556.4599142,
       "expires_at": 1798387956.4599142
+    },
+    {
+      "key": "71b7c9fabc8333ac0a9e83de04bf13be0349b94b96b37dd11e9450149ecf3bb5",
+      "title": "Chelsea considering loan exit for star just six months after joining club",
+      "summary": "Chelsea are reportedly willing to consider January loan exits for Geovany Quenda and Kendry Paez. Quenda, signed from Sporting CP for around £40m last summer, has made just eight Premier League appearances and has not featured in the league since November. Paez has yet to be called up to the first team and has been playing for Chelsea's U21 side, with Championship clubs said to be interested.",
+      "poll": {
+        "question": "Should Chelsea send Quenda and Paez out on loan in January?",
+        "options": [
+          "Yes, both need minutes",
+          "Only Quenda",
+          "Only Paez",
+          "No, keep them at Chelsea"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798301867.4648438,
+      "expires_at": 1798388267.4648438
     }
   ]
 }
