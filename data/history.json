@@ -706,6 +706,15 @@
       "status": "posted",
       "recorded_at": 1798294756.70405,
       "expires_at": 1798381156.70405
+    },
+    {
+      "key": "4019719f7a334e5ee66cf794f6bf6dcefd5657370f1d1a2635710e26a922287d",
+      "title": "Manchester United suffer double injury blow as update issued on five players",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798295062.977233,
+      "expires_at": 1798381462.977233
     }
   ]
 }
