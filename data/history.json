@@ -646,6 +646,15 @@
       "status": "non_news",
       "recorded_at": 1798277194.9777372,
       "expires_at": 1798363594.9777372
+    },
+    {
+      "key": "d597a183bf73887ca5d4e9e33b1da046871c78395a662cffc855f3985f60b5e5",
+      "title": "Premier League team of the season so far as Brighton dominate but Arsenal and Man City represented",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798278734.5429003,
+      "expires_at": 1798365134.5429003
     }
   ]
 }
