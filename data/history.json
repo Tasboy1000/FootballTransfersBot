@@ -603,6 +603,23 @@
       "status": "posted",
       "recorded_at": 1798288289.3353584,
       "expires_at": 1798374689.3353584
+    },
+    {
+      "key": "06521a5a03965a6fb4efd329c0c48ca6adc3a161a90fa9165b36c46b851780c4",
+      "title": "Elite club continuing to work on signing Manchester City star for 2027",
+      "summary": "Barcelona are reportedly doing background work on a deal to sign Erling Haaland, with the move seen as a possible long-term replacement for Robert Lewandowski. The report suggests Manchester City could face difficulty keeping star players if their appeal against Premier League financial charges leads to a heavy sanction. ⚽",
+      "poll": {
+        "question": "Where will Erling Haaland be playing in 2027?",
+        "options": [
+          "Manchester City",
+          "Barcelona",
+          "Real Madrid",
+          "Another club"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798288596.8184924,
+      "expires_at": 1798374996.8184924
     }
   ]
 }
