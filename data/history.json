@@ -839,6 +839,15 @@
       "status": "non_news",
       "recorded_at": 1798300008.33431,
       "expires_at": 1798386408.33431
+    },
+    {
+      "key": "dc417fa797e1bc4125605810f1e4b39dd83b830a0984df5a76c47879fa5bb531",
+      "title": "Manchester United suffer double injury blow as Mauricio Pochettino rules two stars out of Nottingham Forest clash",
+      "summary": "Mauricio Pochettino has confirmed that Lisandro Martinez and Matthijs de Ligt will miss Manchester United's Premier League clash with Nottingham Forest on Sunday. Martinez has been out for United's last four matches, while De Ligt has missed the previous two league games. With Leny Yoro also injured, United's defensive options are severely stretched as they look to climb out of the relegation zone. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798300316.6511133,
+      "expires_at": 1798386716.6511133
     }
   ]
 }
