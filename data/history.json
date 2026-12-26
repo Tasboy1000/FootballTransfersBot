@@ -1396,6 +1396,22 @@
       "status": "non_news",
       "recorded_at": 1798320376.67694,
       "expires_at": 1798406776.67694
+    },
+    {
+      "key": "fb245f4e62faf20593c95d9a6585d4d4a76532dd75bf63aa1a4e4607aaf08fe5",
+      "title": "Man United consider shock January transfer move for ex-Premier League defender",
+      "summary": "Manchester United are reportedly considering a January move for Juventus defender Lloyd Kelly as they prioritise signing a centre-back and a striker. The 28-year-old former Bournemouth and Newcastle player has made just three Serie A starts this season and is said to be available for around £25m. United have also been linked with Al Nassr's Mohamed Simakan and Fulham's Calvin Bassey. ⚽",
+      "poll": {
+        "question": "Which centre-back should Manchester United prioritise in January?",
+        "options": [
+          "Lloyd Kelly",
+          "Mohamed Simakan",
+          "Calvin Bassey"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798321913.8123908,
+      "expires_at": 1798408313.8123908
     }
   ]
 }
