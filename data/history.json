@@ -796,6 +796,15 @@
       "status": "non_news",
       "recorded_at": 1798299060.3388188,
       "expires_at": 1798385460.3388188
+    },
+    {
+      "key": "b79c61973ab7290545c2e7d5e00372e2f34f98a724cce1b0e5c4ee84fd1a7503",
+      "title": "Mauricio Pochettino confirms double Man Utd injury blow with six stars ruled out",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798299369.421664,
+      "expires_at": 1798385769.421664
     }
   ]
 }
