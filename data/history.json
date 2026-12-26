@@ -1387,6 +1387,15 @@
       "status": "non_news",
       "recorded_at": 1798320067.896154,
       "expires_at": 1798406467.896154
+    },
+    {
+      "key": "dbe52670241788754f6e1d0f4ac749e1582fcdc74b6f77078a712f1574e421a4",
+      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798320376.67694,
+      "expires_at": 1798406776.67694
     }
   ]
 }
