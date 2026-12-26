@@ -999,6 +999,24 @@
       "status": "posted",
       "recorded_at": 1798305870.6679173,
       "expires_at": 1798392270.6679173
+    },
+    {
+      "key": "1dd29dea6f7ab7a8919109541887bb5c3eeb192b58340b85bc4e7c6c5e66c942",
+      "title": "91% pass accuracy, 13 defensive contributions: Tottenham star produces masterclass against Bournemouth",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798306177.468365,
+      "expires_at": 1798392577.468365
+    },
+    {
+      "key": "4d4d64ce23bbbd9b87a16292815838215df412f7a37ea011bab9294d3c444cd2",
+      "title": "Football club slammed for playing 'insensitive' Christmas music during medical emergency",
+      "summary": "Rotherham United have been criticised after Christmas music was played over the stadium speakers while medics attended to a supporter who fell ill during their League Two match against Rochdale on Boxing Day. The game was suspended and the fan was taken to hospital. Rotherham said they thanked everyone at the stadium for their patience and support. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798306180.8881428,
+      "expires_at": 1798392580.8881428
     }
   ]
 }
