@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0c61c8103e0955fb42660a65167a550f88b350144e19e857d11c8f99d23fae8e",
-      "title": "Manchester United determined to sign 19-goal Serie A sensation ahead of January window",
-      "summary": "Manchester United are reportedly determined to sign Roma forward Donyell Malen in January, with Mauricio Pochettino keen to add attacking firepower. Roma are reluctant to sell and would reportedly consider offers above €70m, while also preparing a contract renewal for the Dutch international. Malen has scored 19 goals and provided six assists this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798202240.8381531,
-      "expires_at": 1798288640.8381531
-    },
-    {
       "key": "3fe58f6e594fc7e17fdc6b2e1edea31fbd5cf1eb5cb218e2ae969062759eaf3e",
       "title": "Chelsea consider ambitious move for 23-year-old Bundesliga ace after impressive development",
       "summary": "Chelsea are reportedly exploring a move for Bayer Leverkusen defender Jarell Quansah as they look to strengthen their centre-back options in January. Leverkusen are said to be reluctant to sell the 23-year-old mid-season, with a summer move seen as more likely. Chelsea are also said to be facing uncertainty over Malo Gusto's future after his limited playing time. ⚽",
@@ -620,6 +611,22 @@
       "status": "posted",
       "recorded_at": 1798288596.8184924,
       "expires_at": 1798374996.8184924
+    },
+    {
+      "key": "13d42d9184c675a8dbeca57c6f7559dfaa92e5a25f076ec3a50964b54a136e03",
+      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+      "summary": "Trent Alexander-Arnold is reportedly a target for Bayern Munich after making only seven starts for Real Madrid this season. Tottenham have joined the race to sign Inter striker Marcus Thuram in January, with Arsenal, Manchester United and Chelsea also monitoring the 29-year-old. Everton are said to be considering a loan move for Nottingham Forest striker Chris Wood. ⚽",
+      "poll": {
+        "question": "Should Alexander-Arnold leave Real Madrid for Bayern?",
+        "options": [
+          "Yes, move to Bayern",
+          "No, stay and fight",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798288904.968457,
+      "expires_at": 1798375304.968457
     }
   ]
 }
