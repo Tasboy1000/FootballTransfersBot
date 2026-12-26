@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "450fb4608d643b05f8517e0326e78a3abdc8c41afa93c34d36c453e3ab50c347",
-      "title": "Best moment, biggest scandal, best transfer: John Cross's 2026 Mirror Football awards",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798219253.9508958,
-      "expires_at": 1798305653.9508958
-    },
-    {
       "key": "29d581fd0984d543940b4fc5bebb30d4710a1cd2f5bd11c0db5ec08cab31d5f1",
       "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
       "summary": "",
@@ -999,6 +990,15 @@
       "status": "posted",
       "recorded_at": 1798305562.4485269,
       "expires_at": 1798391962.4485269
+    },
+    {
+      "key": "4828b124755d1a7580956ebf57998242a6e4f245834d7722c1da9cec8f609b49",
+      "title": "EFL star held back by teammates as red card sparks major head loss",
+      "summary": "West Brom midfielder Rabby Nzingoula was sent off for a second yellow card in the 88th minute of their 0-0 draw at Lincoln City on Boxing Day. The 21-year-old reacted furiously to the decision and had to be restrained by teammates, including Jayson Molumby and Matt Phillips. He now faces a one-match ban, with a longer suspension possible given his reaction. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798305870.6679173,
+      "expires_at": 1798392270.6679173
     }
   ]
 }
