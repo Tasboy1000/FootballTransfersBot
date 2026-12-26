@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "d90079558d5e1261ed54a9df94e0b421652b2bc77855c144df6497352da3c076",
-      "title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
-      "summary": "Liverpool and Manchester United are reportedly among the clubs monitoring Arsenal defender Ben White, with Bayern Munich and Barcelona also said to be watching his situation. White has 18 months left on his contract, though Arsenal hold an option to extend by a year. Arsenal are unlikely to sell in January, but a summer departure could become possible. ⚽",
-      "poll": {
-        "question": "Should Arsenal keep or sell Ben White?",
-        "options": [
-          "Keep him",
-          "Sell him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798205632.822833,
-      "expires_at": 1798292032.822833
-    },
-    {
       "key": "d11f2c04000a5c4ae8852eeb8b719e3428a65407886b319aa8b363b47a1edff4",
       "title": "Serie A clean sheets: Who leads the race at the Winter break?",
       "summary": "Guglielmo Vicario leads the Serie A clean sheet race with eight in 16 league appearances for Juventus, three clear of a group of four goalkeepers on five. Como's Jean Butez has the strongest overall record among the leaders, keeping five clean sheets in 13 games and conceding just 10 goals. Christos Mandas, Mike Maignan and Elia Caprile are also on five clean sheets. ⚽",
@@ -669,6 +654,33 @@
       "status": "posted",
       "recorded_at": 1798291978.8130848,
       "expires_at": 1798378378.8130848
+    },
+    {
+      "key": "e716b73ddb3969f4e1ba52d0a9fcd28fe5f2ca8e918f5dd052a850c22c7233d9",
+      "title": "Everton vs Sunderland team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798292284.666796,
+      "expires_at": 1798378684.666796
+    },
+    {
+      "key": "69a1339981eb65d7d243976a5307c66650fde9746ddb58c0386194411ddb1b2f",
+      "title": "Spurs vs Bournemouth team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798292285.5268488,
+      "expires_at": 1798378685.5268488
+    },
+    {
+      "key": "2252dc88ce6b44b021bd288630df341b9b054dd00691b99d70c39cef9789a30e",
+      "title": "Fulham vs Brighton LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798292286.3205967,
+      "expires_at": 1798378686.3205967
     }
   ]
 }
