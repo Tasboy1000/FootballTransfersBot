@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "32d54a610655ccefb3ea1efec2b7f4ac9f702175b59b79b7310de51898ae9f3d",
-      "title": "Ex-Arsenal star Aaron Ramsey holds talks over Championship job in huge move",
-      "summary": "Bristol City have held talks with Aaron Ramsey over their vacant manager's job and have made the former Arsenal midfielder their top target to replace Michael Skubala. Skubala was sacked after a run of one win in 12 matches left the Robins in the Championship relegation zone. Ramsey, currently in charge of Oxford, is also said to have been joined on City's shortlist by Ashley Williams, while Louis Carey takes charge against QPR on Boxing Day. ⚽",
-      "poll": {
-        "question": "Is Aaron Ramsey the right appointment for Bristol City?",
-        "options": [
-          "Yes, he can turn it around",
-          "No, too inexperienced",
-          "Not sure"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798208740.8115144,
-      "expires_at": 1798295140.8115144
-    },
-    {
       "key": "769cc9697518042d85dbaa594bd72095015064a8bc3b1eef12c092c84b3327f8",
       "title": "Barcelona wanted me and I played for Man City - but Manchester United was always the dream",
       "summary": "",
@@ -715,6 +699,22 @@
       "status": "duplicate",
       "recorded_at": 1798295062.977233,
       "expires_at": 1798381462.977233
+    },
+    {
+      "key": "67e1cccafff223e959db6393a5093dd4951ee73341a8b05f3ce6003410f1344c",
+      "title": "Meeting in next few days: Liverpool transfer target available as Premier League “preference” revealed",
+      "summary": "Liverpool are reportedly among the clubs interested in Barcelona left-back Alejandro Balde, with meetings expected in the coming days to discuss his future. The Spain international has fallen down the pecking order at Barcelona, and reports suggest his preference would be a move to the Premier League, with Italian clubs also keen. ⚽",
+      "poll": {
+        "question": "Would Alejandro Balde be a good signing for Liverpool?",
+        "options": [
+          "Yes, he'd improve the squad",
+          "No, not good enough",
+          "Only on loan"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798295372.8468332,
+      "expires_at": 1798381772.8468332
     }
   ]
 }
