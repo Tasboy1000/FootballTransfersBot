@@ -563,6 +563,15 @@
       "status": "posted",
       "recorded_at": 1798258341.7105057,
       "expires_at": 1798344741.7105057
+    },
+    {
+      "key": "66e8c253bc01f04b913623f2b51d3fa55cbdafa2ed58827124d6d82c0dd6b477",
+      "title": "Man City line-up vs Newcastle predicted after Erling Haaland warning",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798262342.3137562,
+      "expires_at": 1798348742.3137562
     }
   ]
 }
