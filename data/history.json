@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "621bd64c10ae01645bda9071ad00bf1843e0a69c51cc81cf8bbb3b965f0b7b65",
-      "title": "Real Madrid members ask for 9,622 tickets for 4,000 places at 31 December open session",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798213078.942411,
-      "expires_at": 1798299478.942411
-    },
-    {
       "key": "6157502333093d52eec36e4f570ece6949ae93bf039d808ccc842b2e609ebf63",
       "title": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
       "summary": "",
@@ -805,6 +796,22 @@
       "status": "duplicate",
       "recorded_at": 1798299369.421664,
       "expires_at": 1798385769.421664
+    },
+    {
+      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
+      "title": "Aston Villa latest: Emery confirms Garnacho wants to leave",
+      "summary": "Aston Villa beat Chelsea 2-0 at Stamford Bridge, with Alysson scoring twice in the first half. Villa played the final half-hour with 10 men after Joao Gomes was sent off for two bookings, but kept a clean sheet to extend their unbeaten league run to 12 matches. ⚽",
+      "poll": {
+        "question": "Can Aston Villa finish in the top four this season?",
+        "options": [
+          "Yes, comfortably",
+          "Yes, just about",
+          "No, they will fall short"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798299679.9153852,
+      "expires_at": 1798386079.9153852
     }
   ]
 }
