@@ -581,6 +581,23 @@
       "status": "non_news",
       "recorded_at": 1798266672.720058,
       "expires_at": 1798353072.720058
+    },
+    {
+      "key": "5e3bfcb970bb0ca76da764f0ccdff21b9802f7f555761fe0f261ca388daa6b3c",
+      "title": "“There’s an expectation…” – Journalist reveals when Man City will be handed devastating punishment",
+      "summary": "Manchester City are expected to learn the outcome of their appeal against the Premier League charges by mid-February, according to ESPN's Mark Ogden. He reports that sources within the Premier League expect a serious sanction, with a heavy points deduction seen as more likely than expulsion, which would require 15 clubs to vote in favour. ⚽",
+      "poll": {
+        "question": "What would be a fair outcome for Manchester City's case?",
+        "options": [
+          "Points deduction",
+          "Relegation",
+          "Expulsion from the league",
+          "Fine only"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798270714.8862174,
+      "expires_at": 1798357114.8862174
     }
   ]
 }
