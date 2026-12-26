@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "da047c5cd1f658621232914ab59260877215f8c68a2bab0401b6a977838bf2a0",
-      "title": "Everton lead Premier League race for €20m-rated attacking sensation",
-      "summary": "Everton are reportedly leading the Premier League chase for Frosinone winger Fares Ghedjemis, though Monaco are said to be favourites for the 24-year-old. Frosinone want at least €20m and are reluctant to sell in January, with a summer move seen as more likely. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798195150.9938638,
-      "expires_at": 1798281550.9938638
-    },
-    {
       "key": "764cf9d7d755cedcbd3dd6916f9691b24c255348e663bdd74841762a5fc615b3",
       "title": "Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window",
       "summary": "Manchester United are reportedly interested in signing Monaco striker Folarin Balogun in January, according to L'Equipe. The 25-year-old USA international, who played under Mauricio Pochettino at national team level, has scored nine goals in 15 games this season. Juventus and AC Milan are also said to be keen on Balogun, who nearly joined Everton on deadline day in September. ⚽",
@@ -621,6 +612,24 @@
       "status": "posted",
       "recorded_at": 1798281511.9189987,
       "expires_at": 1798367911.9189987
+    },
+    {
+      "key": "bb47fb9559c91d51f6a1df16f58a33dccbb1447589faa5e3c695fdc50a4b0662",
+      "title": "Dejan Lovren leaps to Mohamed Salah's defence after backlash to Christmas photo",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798281819.547015,
+      "expires_at": 1798368219.547015
+    },
+    {
+      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
+      "title": "EFL latest: Bristol City approach Ramsey over managerial vacancy",
+      "summary": "Oxford United have been handed a one-window fee restriction by the EFL, meaning they cannot pay transfer, compensation or loan fees to register players in January. The club was also fined £3,500 after two late payments were reported, and an appeal was unsuccessful. Head coach Aaron Ramsey will have limited scope to strengthen his squad next month. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798281822.965675,
+      "expires_at": 1798368222.965675
     }
   ]
 }
