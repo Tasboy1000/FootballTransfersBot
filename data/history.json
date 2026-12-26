@@ -942,6 +942,21 @@
       "status": "posted",
       "recorded_at": 1798304635.0919616,
       "expires_at": 1798391035.0919616
+    },
+    {
+      "key": "732bb41d6b333d3a7ce9cfd5f4e6ea7e0fc428e77e333f30c2180b6250e80932",
+      "title": "Everton continue to slide after worrying Sunderland defeat",
+      "summary": "Everton were booed off after a 2-0 home defeat to Sunderland, extending their winless Premier League run to seven games. Nilson Angulo opened the scoring before Noah Sadiki sealed the win in the 70th minute, with fans chanting for David Moyes to be sacked. Everton have taken just two points since the November international break and are sliding towards the relegation fight. ⚽",
+      "poll": {
+        "question": "Should Everton stick with David Moyes?",
+        "options": [
+          "Yes, back him",
+          "No, make a change"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798304944.459892,
+      "expires_at": 1798391344.459892
     }
   ]
 }
