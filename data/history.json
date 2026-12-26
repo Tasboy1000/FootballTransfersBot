@@ -690,6 +690,22 @@
       "status": "non_news",
       "recorded_at": 1798293221.2794259,
       "expires_at": 1798379621.2794259
+    },
+    {
+      "key": "82c759cbddd5ec5b5e83f88e7dc5241c9fe603fab1fab29ad4c7ed5e8cff69d4",
+      "title": "Man Utd protests: Police confirm extra measures for Nottingham Forest clash",
+      "summary": "Greater Manchester Police have confirmed additional resources will be in place for Manchester United's home clash with Nottingham Forest on Sunday. Police are not currently expecting large-scale disruption but are reviewing information after fans blocked the team bus before the Coventry game. Manager Mauricio Pochettino has called for unity amid ongoing protests against the club's ownership.",
+      "poll": {
+        "question": "Will Manchester United beat Nottingham Forest on Sunday?",
+        "options": [
+          "Yes",
+          "No",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798294756.70405,
+      "expires_at": 1798381156.70405
     }
   ]
 }
