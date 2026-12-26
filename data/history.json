@@ -1140,6 +1140,30 @@
       "status": "posted",
       "recorded_at": 1798311417.9716973,
       "expires_at": 1798397817.9716973
+    },
+    {
+      "key": "6ff3eebc2cadf269ef7a7c656a42f43d5e5c9cc5dc20ebbb4b6aa0cc3c3a6b11",
+      "title": "Newcastle United v Manchester City: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798311725.5335283,
+      "expires_at": 1798398125.5335283
+    },
+    {
+      "key": "eabda06b647e92a771dffef5801c78e32f86dfe7c1341e88b64e70a0ffdb94a9",
+      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+      "summary": "Fulham were beaten 4-0 at home by Brighton on Boxing Day, with fans calling for head coach Alvaro Arbeloa to be sacked. Arbeloa said he had not seen his team or his players in the performance and took responsibility, while insisting he retains the board's support. Fulham have now gone 10 games without a win and could end the weekend second-bottom of the Premier League. ⚽",
+      "poll": {
+        "question": "Should Fulham stick with Alvaro Arbeloa?",
+        "options": [
+          "Yes, give him time",
+          "No, sack him now"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798311728.1481209,
+      "expires_at": 1798398128.1481209
     }
   ]
 }
