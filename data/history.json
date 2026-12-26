@@ -635,6 +635,24 @@
       "status": "non_news",
       "recorded_at": 1798290134.4323127,
       "expires_at": 1798376534.4323127
+    },
+    {
+      "key": "6442565d82760d5b71792827da234ac3e5321a876e9e257d35f774223a84d54f",
+      "title": "Man Utd can exploit Liverpool transfer clause loophole to land huge January transfer",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798291360.8092544,
+      "expires_at": 1798377760.8092544
+    },
+    {
+      "key": "d98e785d63d4b013680e1bb6992d86ecde3eb843e9cf03dfc19e3c0aa4080e16",
+      "title": "Bristol City hold talks with Oxford boss Ramsey",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798291361.9123693,
+      "expires_at": 1798377761.9123693
     }
   ]
 }
