@@ -966,6 +966,39 @@
       "status": "posted",
       "recorded_at": 1798305252.5733175,
       "expires_at": 1798391652.5733175
+    },
+    {
+      "key": "d3c8a2fca8e7a3a1e8ede426e593ba53a980aee4f8857bdbb5886d35e60b2a19",
+      "title": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798305558.0740845,
+      "expires_at": 1798391958.0740845
+    },
+    {
+      "key": "0605b32471390e39f4fa2894d60e24a935ab2eae2a39248ae4eb575ed2be69a0",
+      "title": "Maddison strike earns Spurs win over Bournemouth",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798305559.358808,
+      "expires_at": 1798391959.358808
+    },
+    {
+      "key": "a7746ed1e8e8dd70db0d3c9aaf6b8d620da18f658ba1b39933272296f7622e02",
+      "title": "Celtic need late Donovan strike to deny Motherwell",
+      "summary": "Colby Donovan came off the bench to score deep into stoppage time and rescue a 1-1 draw for Celtic against Motherwell in the Scottish Premiership. Dylan Levitt had put Motherwell ahead with five minutes left after two Celtic goals were ruled out by VAR. The draw leaves Celtic a point behind leaders Rangers ahead of their game at Kilmarnock. ⚽",
+      "poll": {
+        "question": "Will Celtic retain the Scottish Premiership title?",
+        "options": [
+          "Yes, Celtic will win it",
+          "No, Rangers will win it"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798305562.4485269,
+      "expires_at": 1798391962.4485269
     }
   ]
 }
