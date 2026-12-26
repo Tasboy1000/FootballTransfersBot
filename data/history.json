@@ -623,6 +623,23 @@
       "status": "posted",
       "recorded_at": 1798275653.020355,
       "expires_at": 1798362053.020355
+    },
+    {
+      "key": "ab048e8e43ba663d2d9bc0a6bd6f8ab1b8d58c07b114b32a5a3a2ed1b19fb5fe",
+      "title": "Report: Tottenham in the mix for potential €30m attacker transfer",
+      "summary": "Tottenham are reportedly among the clubs interested in signing Monza striker Gustavo Varela, according to Gazzetta dello Sport. The 21-year-old has scored 13 goals in 15 Serie A games this season, but a move to Napoli, Inter or Juventus is currently seen as more likely. ⚽",
+      "poll": {
+        "question": "Where should Gustavo Varela move next?",
+        "options": [
+          "Tottenham",
+          "Napoli",
+          "Inter",
+          "Juventus"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798275962.436973,
+      "expires_at": 1798362362.436973
     }
   ]
 }
