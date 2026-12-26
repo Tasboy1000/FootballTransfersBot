@@ -1263,6 +1263,15 @@
       "status": "non_news",
       "recorded_at": 1798315730.3727112,
       "expires_at": 1798402130.3727112
+    },
+    {
+      "key": "32cd9c0d9e8af2e4fe5e1396274d6a1619bcfcbedc8633239f2ead78a9a61407",
+      "title": "Mauricio Pochettino explains drastic Man Utd rule changes after star expresses 'shock'",
+      "summary": "Mauricio Pochettino has explained his changes to Manchester United's training, introducing double sessions and collective gym work to build fitness, tactical understanding and team chemistry. Goalkeeper Senne Lammens said the approach was a shock at first but that the squad has adapted. United sit bottom of the Premier League with Pochettino having won one of his eight matches in charge.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798316039.4667747,
+      "expires_at": 1798402439.4667747
     }
   ]
 }
