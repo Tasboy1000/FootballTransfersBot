@@ -760,6 +760,15 @@
       "status": "non_news",
       "recorded_at": 1798296601.041677,
       "expires_at": 1798383001.041677
+    },
+    {
+      "key": "3ae4e7c88e1bdb9d65cca4660c510c5005db99cb4141a653b3929f815a8c0f04",
+      "title": "Why the 2027 Serie A winter transfer window opens earlier than usual",
+      "summary": "The Serie A winter transfer window will open early on 28 December after the FIGC brought the date forward from 2 January at Lega Serie A's request, with FIFA approval. Clubs can register signings until 20:00 CET on 1 February. The early start allows deals completed by 31 December to be recorded in 2026 accounts and gives Italian clubs a head start on most European rivals. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798297217.072949,
+      "expires_at": 1798383617.072949
     }
   ]
 }
