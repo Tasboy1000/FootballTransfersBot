@@ -681,6 +681,15 @@
       "status": "non_news",
       "recorded_at": 1798292286.3205967,
       "expires_at": 1798378686.3205967
+    },
+    {
+      "key": "2da385271eb91c3aab603074e6b120c16307fac545fd88c3126d9a67243c8980",
+      "title": "Man United get new transfer green light as Jean-Philippe Mateta defies manager",
+      "summary": "Jean-Philippe Mateta is reportedly keen on a January move to Manchester United, according to The Athletic, despite Crystal Palace boss Thomas Frank insisting the striker is not available. The 29-year-old sustained a hamstring injury against Sunderland last weekend and could face several weeks out. United, who need attacking cover after Benjamin Sesko's long-term injury, are expected to be active in the January window. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798292608.5790184,
+      "expires_at": 1798379008.5790184
     }
   ]
 }
