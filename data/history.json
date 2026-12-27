@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1df3b17132603444b6c3e9d020561b88dd6e064c787676770ed5a24844f837c3",
-      "title": "Ipswich show signs of life in draw with Brentford",
-      "summary": "Ipswich drew 0-0 with Brentford under interim boss Sone Aluko, showing an improved, organised performance after Gary O'Neil's sacking. Issa Diop hit the crossbar late for Ipswich, whose winless Premier League run now stands at 11 games. Brentford goalkeeper Ellery Balcombe kept a clean sheet on his Premier League debut. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798305252.5733175,
-      "expires_at": 1798391652.5733175
-    },
-    {
       "key": "d3c8a2fca8e7a3a1e8ede426e593ba53a980aee4f8857bdbb5886d35e60b2a19",
       "title": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win",
       "summary": "",
@@ -1623,6 +1614,15 @@
       "status": "non_news",
       "recorded_at": 1798391434.9671605,
       "expires_at": 1798477834.9671605
+    },
+    {
+      "key": "f6223c70f76162f8950a4c4285dbf42e436524c23c7a9c569e0aa2ad6ebaf8aa",
+      "title": "Tare takes swipe at Milan: ‘I want a project where you can really work’",
+      "summary": "Former Milan sporting director Igli Tare says his next role must be at a club with a genuine project where he can build something with others. Tare, who left Milan in May after the club's end-of-season overhaul, said he is using his time away for family and friends but is eager to return to work. He also praised new FIGC president Adriano Galliani as an icon of Italian football. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798391747.5690994,
+      "expires_at": 1798478147.5690994
     }
   ]
 }
