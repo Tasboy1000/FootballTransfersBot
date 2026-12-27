@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "076a7597bb84c72b6106a69259185c650147f1973f261331ff98de3b994991cd",
-      "title": "Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798287367.6987967,
-      "expires_at": 1798373767.6987967
-    },
-    {
       "key": "8c81e97011adb1b0237a5d5a3ca1ac52a2d74bc2dfb28efad9a11c2ec59da7f7",
       "title": "Transfer news LIVE: Mateta wants Man Utd move, Liverpool ready for signing, Vinicius to Arsenal",
       "summary": "Fleetwood Town have been placed under an EFL transfer fee restriction after failing to pay for a pre-match meal on time during pre-season. The League Two club, who knocked Arsenal out of the Carabao Cup, cannot pay transfer or loan fees until after the January window but can still sign free agents or take players on loan without a fee. Fleetwood also received a £2,000 fine after the punishment was upheld by the Club Financial Review Panel.",
@@ -1680,6 +1671,15 @@
       "status": "posted",
       "recorded_at": 1798373457.8191476,
       "expires_at": 1798459857.8191476
+    },
+    {
+      "key": "ebb3d2382bffa213f0006f97b68b357b593dfd92d1fb3982c960d17fd642991d",
+      "title": "Coventry City v Chelsea: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798374071.2892466,
+      "expires_at": 1798460471.2892466
     }
   ]
 }
