@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "89b74c8eb6f010209ade4ae62e549bee1f0f5895c027eab5fa34f337a84a2155",
-      "title": "Newcastle v Man City LIVE team news confirmed as Haaland starts with Cherki and Nunes on bench",
-      "summary": "Manchester City travel to Newcastle United for their Boxing Day Premier League fixture, with Erling Haaland starting and Rayan Cherki and Matheus Nunes on the bench. Enzo Maresca's side are without only Mateo Kovacic as they look to keep pace with leaders Arsenal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798311417.9716973,
-      "expires_at": 1798397817.9716973
-    },
-    {
       "key": "6ff3eebc2cadf269ef7a7c656a42f43d5e5c9cc5dc20ebbb4b6aa0cc3c3a6b11",
       "title": "Newcastle United v Manchester City: Premier League – live",
       "summary": "",
@@ -1675,6 +1666,15 @@
       "status": "duplicate",
       "recorded_at": 1798397625.3902683,
       "expires_at": 1798484025.3902683
+    },
+    {
+      "key": "b514f98c6f1f41e108ede4ed1373c36f9afe9ffcd1521707819cae291e61ee16",
+      "title": "Bruno Fernandes and Marcus Rashford create Man United history to lift club out of relegation zone",
+      "summary": "Manchester United beat Nottingham Forest 2-0 at Old Trafford to climb out of the Premier League relegation zone, with Youri Tielemans and Marcus Rashford scoring. Bruno Fernandes set up Rashford for his 15th Premier League assist for the forward, a record for a United player assisting a single team-mate. United also kept their first league clean sheet of the season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798397942.96806,
+      "expires_at": 1798484342.96806
     }
   ]
 }
