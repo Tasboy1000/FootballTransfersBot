@@ -1572,6 +1572,24 @@
       "status": "posted",
       "recorded_at": 1798328994.117074,
       "expires_at": 1798415394.117074
+    },
+    {
+      "key": "c438fb7f169b2184e7b3e5371c671f6c0d1261062fdc047506474a1c6fb2b6f5",
+      "title": "Is the injury time out law flawed?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798330528.3604844,
+      "expires_at": 1798416928.3604844
+    },
+    {
+      "key": "91821882a3cd7def3ffc233b29138291e6c1d1bb57fc6b86dc3d551955dec0fa",
+      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798330529.5659072,
+      "expires_at": 1798416929.5659072
     }
   ]
 }
