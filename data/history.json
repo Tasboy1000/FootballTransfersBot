@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5dc5d860dd7ec310955ce2220f3f19b5dc4e726233cba9b7d74c2cd8e79932c5",
-      "title": "Serie A standings for the 2026 calendar year: Juventus and Milan out of top 4",
-      "summary": "Inter topped the Serie A standings for the 2026 calendar year with 88 points from 38 matches, winning 26 and losing just twice, both to Milan. Como were second on 77 points, ahead of Roma on 73 and Lazio on 72, while Milan, Juventus and Napoli finished outside the top four. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798275653.020355,
-      "expires_at": 1798362053.020355
-    },
-    {
       "key": "ab048e8e43ba663d2d9bc0a6bd6f8ab1b8d58c07b114b32a5a3a2ed1b19fb5fe",
       "title": "Report: Tottenham in the mix for potential €30m attacker transfer",
       "summary": "Tottenham are reportedly among the clubs interested in signing Monza striker Gustavo Varela, according to Gazzetta dello Sport. The 21-year-old has scored 13 goals in 15 Serie A games this season, but a move to Napoli, Inter or Juventus is currently seen as more likely. ⚽",
@@ -1643,6 +1634,24 @@
       "status": "posted",
       "recorded_at": 1798361988.7218795,
       "expires_at": 1798448388.7218795
+    },
+    {
+      "key": "b28fcd64042135f1d94f6315b8a73b4f3a2cba6a11d7021900d24373716f8106",
+      "title": "PSG ready to send opening offer for Yildiz as Juventus set asking price",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798362296.6196883,
+      "expires_at": 1798448696.6196883
+    },
+    {
+      "key": "a9815d32c6a5aa8eb991630ba92ed122f9e319080e5cec73ee2e4b399c10df8c",
+      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+      "summary": "Frank Lampard has backed Chelsea manager Xabi Alonso ahead of Coventry's Premier League meeting with his former club on Sunday. Lampard said Chelsea's inconsistency is not unique in the league and that Alonso is a smart coach who can turn things around. He added that a great club like Chelsea will always find a way back to the top. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798362300.613767,
+      "expires_at": 1798448700.613767
     }
   ]
 }
