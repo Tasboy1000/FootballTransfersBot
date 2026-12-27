@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7e9fbd024cc304b355219b6163dfd7e434861d19ea7a3798418ab59a2fff0f66",
-      "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798324368.850467,
-      "expires_at": 1798410768.850467
-    },
-    {
       "key": "921788d88fd165bef5ce8d3ce7d4544c576da09466c6c85a532f73ea738f9ab7",
       "title": "Doku brilliance saves Donnarumma's blushes as Man City beat Newcastle",
       "summary": "",
@@ -1807,6 +1798,60 @@
       "status": "posted",
       "recorded_at": 1798410644.011909,
       "expires_at": 1798497044.011909
+    },
+    {
+      "key": "7e9fbd024cc304b355219b6163dfd7e434861d19ea7a3798418ab59a2fff0f66",
+      "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798410951.6171653,
+      "expires_at": 1798497351.6171653
+    },
+    {
+      "key": "452c3e60639d1cadfad627fda331849e98acbb1de0838402692a24d53b6a03f7",
+      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798410951.631504,
+      "expires_at": 1798497351.631504
+    },
+    {
+      "key": "c648b0cc606d9a9eef3ed51383d9423fe35956af4dd7cfbd38d0702e4b9ba5c2",
+      "title": "David Moyes responds to Everton sack taunts as fans turn after Sunderland defeat",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798410953.6423376,
+      "expires_at": 1798497353.6423376
+    },
+    {
+      "key": "d2a4bc06df6a890c91b242c965d8f23bb5739c90784abc925cf14cd121abfdce",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798410955.1078668,
+      "expires_at": 1798497355.1078668
+    },
+    {
+      "key": "57d8a2d3bef9aed9183fa4d5db78ff133662d4a55327a7735ca8e642581d1264",
+      "title": "Gary Neville fumes with Ruben Dias gesture moments after Gianluigi Donnarumma Manchester City howler",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798410956.553198,
+      "expires_at": 1798497356.553198
+    },
+    {
+      "key": "9af46713eded74b1c22f337d50a3d99348a3c5fa54a80d14251c9ff20c2d0363",
+      "title": "EFL manager sent home hours before match amid squad fitness fears",
+      "summary": "Cardiff City head coach Brian Barry-Murphy missed the 1-0 Championship defeat to Millwall on Boxing Day after the club doctor sent him home with flu. Assistant head coach Lee Riley took charge and said Barry-Murphy is hoping to return for Tuesday's trip to Birmingham City. Cardiff are already without injured players including Dylan Lawlor and Calum Chambers. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798410960.4034297,
+      "expires_at": 1798497360.4034297
     }
   ]
 }
