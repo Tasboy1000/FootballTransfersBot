@@ -1612,6 +1612,22 @@
       "status": "posted",
       "recorded_at": 1798384899.44193,
       "expires_at": 1798471299.44193
+    },
+    {
+      "key": "9a0dd591795c0491db3d9bcc5a622f41ef9ff7ab8660ffa1d5f3e5d7f4b1006a",
+      "title": "PSV close in on Napoli’s De Bruyne with improved offer",
+      "summary": "PSV Eindhoven have made an improved offer for Kevin De Bruyne, with a fixed fee of around €5m plus add-ons taking them close to Napoli's asking price of about €7m. De Bruyne has reportedly agreed personal terms on a deal until 2028 and has said goodbye to his Napoli teammates. PSV hope to complete the move in the coming days so he can join their winter training camp in Marbella. ⚽",
+      "poll": {
+        "question": "Will De Bruyne be a success at PSV?",
+        "options": [
+          "Yes, he'll star",
+          "No, too old",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798385209.9294112,
+      "expires_at": 1798471609.9294112
     }
   ]
 }
