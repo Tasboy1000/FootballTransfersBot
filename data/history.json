@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
-      "title": "Man City latest: Donnarumma deserves more respect, says Redknapp",
-      "summary": "Manchester City will approach the January transfer window as normal while awaiting the outcome of their appeal against Premier League financial charges, with a decision expected within 30 days. Enzo Maresca said City have no fixed January plan but will meet the club next week, and that several players could leave. City's summer priorities included a back-up striker and a young right-back, with Rayan Ait-Nouri among those attracting interest. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798327151.6684465,
-      "expires_at": 1798413551.6684465
-    },
-    {
       "key": "f9da39dc67573b1f7eaf901fd5ebba0c0ac4382a5628b7cd8df673e41af53d66",
       "title": "Newcastle latest: Magpies equal unwanted record in Man City defeat",
       "summary": "Newcastle captain Dan Burn faces a race against time to be fit for the Boxing Day visit of Manchester City after rolling his ankle at Brentford, while Tino Livramento is ruled out and Amar Dedic returns. Boss Matthias Jaissle said Newcastle will keep their options open in the January window rather than make hasty decisions on signing a striker. ⚽",
@@ -1962,6 +1953,15 @@
       "status": "posted",
       "recorded_at": 1798413462.952037,
       "expires_at": 1798499862.952037
+    },
+    {
+      "key": "761aa07cf5869543b9489eebe8105d543c4f3760591627039be312ccd5101b35",
+      "title": "How Rashford gave Man Utd something different in number nine role",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798413769.1083806,
+      "expires_at": 1798500169.1083806
     }
   ]
 }
