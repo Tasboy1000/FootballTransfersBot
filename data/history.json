@@ -1660,6 +1660,15 @@
       "status": "posted",
       "recorded_at": 1798368471.3494856,
       "expires_at": 1798454871.3494856
+    },
+    {
+      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
+      "title": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798368778.5776703,
+      "expires_at": 1798455178.5776703
     }
   ]
 }
