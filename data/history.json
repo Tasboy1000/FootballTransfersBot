@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
-      "title": "Aston Villa latest: Emery confirms Garnacho wants to leave",
-      "summary": "Aston Villa beat Chelsea 2-0 at Stamford Bridge, with Alysson scoring twice in the first half. Villa played the final half-hour with 10 men after Joao Gomes was sent off for two bookings, but kept a clean sheet to extend their unbeaten league run to 12 matches. ⚽",
-      "poll": {
-        "question": "Can Aston Villa finish in the top four this season?",
-        "options": [
-          "Yes, comfortably",
-          "Yes, just about",
-          "No, they will fall short"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798299679.9153852,
-      "expires_at": 1798386079.9153852
-    },
-    {
       "key": "b4d51b8a769e001a1da7acbad0bdd18ca680ca920bef50d58fa179d25ea5a3f3",
       "title": "EFL game suspended and players taken off the field as fan taken to hospital",
       "summary": "Rotherham United's League Two home match against Rochdale was suspended about 20 minutes in after a supporter suffered a medical emergency and was taken to hospital. Both sets of players were taken off the field, and the teams were due to return for a 15-minute warm-up before play resumed. ⚽",
@@ -1628,6 +1612,15 @@
       "status": "posted",
       "recorded_at": 1798385829.4478123,
       "expires_at": 1798472229.4478123
+    },
+    {
+      "key": "1bf1d839b35bd07285925eb3c4a981adf6a42124c005a8714346f3d482cb76ce",
+      "title": "Joao Pedro and Palmer combine for Chelsea's second",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798386136.9778423,
+      "expires_at": 1798472536.9778423
     }
   ]
 }
