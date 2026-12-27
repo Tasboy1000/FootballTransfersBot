@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3ae4e7c88e1bdb9d65cca4660c510c5005db99cb4141a653b3929f815a8c0f04",
-      "title": "Why the 2027 Serie A winter transfer window opens earlier than usual",
-      "summary": "The Serie A winter transfer window will open early on 28 December after the FIGC brought the date forward from 2 January at Lega Serie A's request, with FIFA approval. Clubs can register signings until 20:00 CET on 1 February. The early start allows deals completed by 31 December to be recorded in 2026 accounts and gives Italian clubs a head start on most European rivals. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798297217.072949,
-      "expires_at": 1798383617.072949
-    },
-    {
       "key": "f486bdafd2e018af618bdd8cf933bfaec648a8b09d23641434b8b4a4f0b76718",
       "title": "Tottenham could use key connection to beat Man United to exciting attacker transfer",
       "summary": "",
@@ -1606,6 +1597,21 @@
       "status": "posted",
       "recorded_at": 1798383348.6667602,
       "expires_at": 1798469748.6667602
+    },
+    {
+      "key": "ac98c23f62d565144b00e8a94ec29b19a44b6fc0b2f54cbc881ec8c52c6fc369",
+      "title": "Inter open door to Stones exit as Everton talks continue",
+      "summary": "Inter are prepared to let John Stones leave in January, with Everton in talks over a return for the defender. Stones joined Inter on a free transfer in the summer but has made just eight appearances, totalling 445 minutes, partly due to a muscle injury. A departure would likely push Inter to sign another centre-back this month. ⚽",
+      "poll": {
+        "question": "Should Everton re-sign John Stones?",
+        "options": [
+          "Yes, he'd strengthen the defence",
+          "No, he's past his best"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798383659.596086,
+      "expires_at": 1798470059.596086
     }
   ]
 }
