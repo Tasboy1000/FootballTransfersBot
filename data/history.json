@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8a69dea0da83af6a9fc8517bf7acebe525c473db75dda17176275c3b4b35b7b1",
-      "title": "Hull City v Liverpool: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798301556.4599142,
-      "expires_at": 1798387956.4599142
-    },
-    {
       "key": "71b7c9fabc8333ac0a9e83de04bf13be0349b94b96b37dd11e9450149ecf3bb5",
       "title": "Chelsea considering loan exit for star just six months after joining club",
       "summary": "Chelsea are reportedly willing to consider January loan exits for Geovany Quenda and Kendry Paez. Quenda, signed from Sporting CP for around £40m last summer, has made just eight Premier League appearances and has not featured in the league since November. Paez has yet to be called up to the first team and has been playing for Chelsea's U21 side, with Championship clubs said to be interested.",
@@ -1570,6 +1561,21 @@
       "status": "posted",
       "recorded_at": 1798387684.6966846,
       "expires_at": 1798474084.6966846
+    },
+    {
+      "key": "d42239e05a67a1b3420a3f5df6efa0f546f7a7c4e006c1b830de52a2786ebbff",
+      "title": "Chelsea get approval to sign Bruno Fernandes if Man Utd relegated",
+      "summary": "Former Chelsea defender Frank Sinclair has suggested Chelsea would move for Bruno Fernandes if Manchester United are relegated this season. United sit bottom of the Premier League at Christmas for the first time since 1936, with Sinclair arguing Fernandes would not want to play in the Championship. He also warned that losing key players would make an immediate return difficult. ⚽",
+      "poll": {
+        "question": "Would Bruno Fernandes leave Man Utd if they are relegated?",
+        "options": [
+          "Yes, he'd move on",
+          "No, he'd stay and fight"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798387994.0367548,
+      "expires_at": 1798474394.0367548
     }
   ]
 }
