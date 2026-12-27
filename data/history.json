@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "98809a367f98935168fdd8e0730c2ba7f43806cca844a40e6909f5bf97506ebc",
-      "title": "Bournemouth latest: Rose ready to move on from Evanilson incident",
-      "summary": "Bournemouth boss Rose says his side must rediscover their ruthlessness after six games without a win, following a 12-match unbeaten run in which they scored 27 and conceded four. He pointed to a swing to 14 goals conceded and six scored in the last six outings, and wants standards maintained for the full 90 minutes. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798307106.3009152,
-      "expires_at": 1798393506.3009152
-    },
-    {
       "key": "6a42c9d6579d78a019888a57a83b7b0bf58bdda0072cded8dee1754070259af6",
       "title": "SHOCKER! Isak misses huge opportunity to score Liverpool opener",
       "summary": "",
@@ -1590,6 +1581,22 @@
       "status": "duplicate",
       "recorded_at": 1798393289.3643186,
       "expires_at": 1798479689.3643186
+    },
+    {
+      "key": "326e394e278df373ad9151d214ac10d663700d66b7c247b4d28e68050a176f2c",
+      "title": "Man United exit could be on the cards as two European heavyweights show interest",
+      "summary": "Paris Saint-Germain and Bayern Munich are reportedly exploring a January move for Manchester United forward Marcus Rashford, with intermediaries said to have approached both clubs. PSG are seeking attacking cover after injuries to Khvicha Kvaratskhelia and Desire Doue, while Bayern have lost Jamal Musiala and Harry Kane to injury. United are not actively looking to sell Rashford but could reconsider if a suitable offer arrives. ⚽",
+      "poll": {
+        "question": "Where would Rashford be the better fit?",
+        "options": [
+          "Bayern Munich",
+          "Paris Saint-Germain",
+          "Stay at Man United"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798393600.6125567,
+      "expires_at": 1798480000.6125567
     }
   ]
 }
