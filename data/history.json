@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "1119f15d3fb7f2cc3f6c30ac0d430e022e4cadcdd4eeecd8ef7f86c486481bf4",
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798273798.8531773,
-      "expires_at": 1798360198.8531773
-    },
-    {
-      "key": "05aa95b60bbcda9a5715f127e9b6284e954cc7cf25e4e4e5e1e958d95a0ce933",
-      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798273799.9767542,
-      "expires_at": 1798360199.9767542
-    },
-    {
       "key": "970f3609255d65021ab93b9aca116bd0c479dee61046605b93d129b03689cc92",
       "title": "Celtic keen on Gannon-Doak loan return - gossip",
       "summary": "Bournemouth could allow Scotland winger Ben Gannon-Doak to leave on loan in January, with Celtic interested in a return for the 21-year-old. Celtic are also pushing to sign Le Havre midfielder Simon Ebonog and are expected to bid around £5m. ⚽",
@@ -1592,6 +1574,21 @@
       "status": "posted",
       "recorded_at": 1798360122.5800428,
       "expires_at": 1798446522.5800428
+    },
+    {
+      "key": "70deec8b1eeaaa3c9784dbc6aedeaa1d944e42ec3663c15f70da2092983d5c1b",
+      "title": "Today’s Papers – PSG pounce on Yildiz as Roma and Juve battle for Man Utd defender",
+      "summary": "PSG are reportedly preparing an €80m offer for Juventus forward Kenan Yildiz, with Juventus said to value him at €100m. Roma and Juventus are also both interested in Manchester United defender Patrick Dorgu, with United seeking an obligation to buy. ⚽",
+      "poll": {
+        "question": "Should Juventus sell Kenan Yildiz for €80m?",
+        "options": [
+          "Yes, take the money",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798360434.1205182,
+      "expires_at": 1798446834.1205182
     }
   ]
 }
