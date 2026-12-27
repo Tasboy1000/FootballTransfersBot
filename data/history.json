@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "06521a5a03965a6fb4efd329c0c48ca6adc3a161a90fa9165b36c46b851780c4",
-      "title": "Elite club continuing to work on signing Manchester City star for 2027",
-      "summary": "Barcelona are reportedly doing background work on a deal to sign Erling Haaland, with the move seen as a possible long-term replacement for Robert Lewandowski. The report suggests Manchester City could face difficulty keeping star players if their appeal against Premier League financial charges leads to a heavy sanction. ⚽",
-      "poll": {
-        "question": "Where will Erling Haaland be playing in 2027?",
-        "options": [
-          "Manchester City",
-          "Barcelona",
-          "Real Madrid",
-          "Another club"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798288596.8184924,
-      "expires_at": 1798374996.8184924
-    },
-    {
       "key": "13d42d9184c675a8dbeca57c6f7559dfaa92e5a25f076ec3a50964b54a136e03",
       "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
       "summary": "Trent Alexander-Arnold is reportedly a target for Bayern Munich after making only seven starts for Real Madrid this season. Tottenham have joined the race to sign Inter striker Marcus Thuram in January, with Arsenal, Manchester United and Chelsea also monitoring the 29-year-old. Everton are said to be considering a loan move for Nottingham Forest striker Chris Wood. ⚽",
@@ -1689,6 +1672,21 @@
       "status": "non_news",
       "recorded_at": 1798374997.4855864,
       "expires_at": 1798461397.4855864
+    },
+    {
+      "key": "cb46e10a33aa496c49cb0c7d42819b952a17b4e2ccd737f61f4466df9b40a786",
+      "title": "Marotta refuses to rule out January signing: ‘Inter can’t keep conceding so many goals’",
+      "summary": "Inter president Giuseppe Marotta has refused to rule out a January signing, admitting the club cannot keep conceding so many goals. He said any move would depend on the opportunities the market offers and that the squad is already competitive. Marotta also backed coach Cristian Chivu, calling him one of the best coaches around. ⚽",
+      "poll": {
+        "question": "Should Inter sign a centre-back in January?",
+        "options": [
+          "Yes, they need one",
+          "No, the squad is fine"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798375309.981604,
+      "expires_at": 1798461709.981604
     }
   ]
 }
