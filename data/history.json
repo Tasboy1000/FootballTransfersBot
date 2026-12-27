@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "4019719f7a334e5ee66cf794f6bf6dcefd5657370f1d1a2635710e26a922287d",
-      "title": "Manchester United suffer double injury blow as update issued on five players",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798295062.977233,
-      "expires_at": 1798381462.977233
-    },
-    {
       "key": "67e1cccafff223e959db6393a5093dd4951ee73341a8b05f3ce6003410f1344c",
       "title": "Meeting in next few days: Liverpool transfer target available as Premier League “preference” revealed",
       "summary": "Liverpool are reportedly among the clubs interested in Barcelona left-back Alejandro Balde, with meetings expected in the coming days to discuss his future. The Spain international has fallen down the pecking order at Barcelona, and reports suggest his preference would be a move to the Premier League, with Italian clubs also keen. ⚽",
@@ -1615,6 +1606,15 @@
       "status": "posted",
       "recorded_at": 1798381179.5546067,
       "expires_at": 1798467579.5546067
+    },
+    {
+      "key": "b0ba86f6546ea27f765a6fc293c6800d1b34d2cc19218448ba0c6b0479a6ab4c",
+      "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
+      "summary": "Joao Pedro opened the scoring for Chelsea after they carved through the Coventry defence in Sunday's Premier League meeting. Chelsea were looking to build on their recent form as they faced Coventry.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798381488.832262,
+      "expires_at": 1798467888.832262
     }
   ]
 }
