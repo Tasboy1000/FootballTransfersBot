@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
-      "title": "Liverpool latest: Carra slams law that aided Hull equaliser",
-      "summary": "Liverpool head coach Andoni Iraola has called for greater consistency as his side prepare to face Hull City, with illness in the camp disrupting training and Ronald Araujo suspended. Iraola said Virgil van Dijk's knee injury is being assessed after a four-match absence, with Joe Gomez and Jeremie Frimpong among the defensive options. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798313569.8769264,
-      "expires_at": 1798399969.8769264
-    },
-    {
       "key": "483d75e4de9176123f44a5474593452ef4a0ecba12b9032015f74717600a8156",
       "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
       "summary": "Hull City held Liverpool to a draw in the Premier League after John Egan cancelled out Alexis Mac Allister's first-half header. Liverpool teenager Rio Ngumoha impressed on his start, while Alexander Isak missed a clear chance and has now gone seven league games without a goal or assist. ⚽",
@@ -1711,6 +1702,23 @@
       "status": "posted",
       "recorded_at": 1798399812.8334167,
       "expires_at": 1798486212.8334167
+    },
+    {
+      "key": "b24088fd7e091f73f78758e018587848e006b89fa7c09c901a9cb4a7cc873da5",
+      "title": "Report: Roma renew interest in Chelsea winger Garnacho",
+      "summary": "Roma have renewed their interest in Chelsea winger Alejandro Garnacho, who is expected to cut short his loan spell at Aston Villa in January. Garnacho has struggled for minutes under Unai Emery, and Chelsea would prefer a permanent sale rather than a return. Talks with Chelsea have not yet begun, and any Roma deal would need to fit their financial fair play restrictions. ⚽",
+      "poll": {
+        "question": "Where should Garnacho go next?",
+        "options": [
+          "Roma",
+          "Getafe",
+          "Stay at Villa",
+          "Another club"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798400127.0952604,
+      "expires_at": 1798486527.0952604
     }
   ]
 }
