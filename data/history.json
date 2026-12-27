@@ -1727,6 +1727,21 @@
       "status": "duplicate",
       "recorded_at": 1798407223.837963,
       "expires_at": 1798493623.837963
+    },
+    {
+      "key": "fc7fea585a972b300237bd7edd9a461a4b6d2120759af60ea083a6442f65eb10",
+      "title": "Liverpool receive green light for January move after 23-year-old gives transfer approval",
+      "summary": "Liverpool are reportedly preparing a loan offer for Barcelona defender Alejandro Balde with an option to buy, and the 23-year-old is said to have agreed to the move. Barcelona would prefer a permanent sale and want any purchase option made compulsory, with no formal negotiations yet under way. ⚽",
+      "poll": {
+        "question": "Should Liverpool sign Alejandro Balde permanently or on loan?",
+        "options": [
+          "Permanent deal",
+          "Loan with option to buy"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798407534.4256535,
+      "expires_at": 1798493934.4256535
     }
   ]
 }
