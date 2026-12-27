@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "14fcdd75abecb010cce2dd61ac67222a70a626a4b9c754fba7bc6716630bd528",
-      "title": "Everton need to find way out of run we're in - Moyes",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798306794.4741852,
-      "expires_at": 1798393194.4741852
-    },
-    {
-      "key": "cabd5acf3af62d4eb6c78d562d4d64d829e8b52857f96d23aeccc6a80ce8531a",
-      "title": "Managerless Ipswich frustrate Brentford with long-awaited clean sheet",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798306795.6335478,
-      "expires_at": 1798393195.6335478
-    },
-    {
-      "key": "69a27400402100db17b471820eb1d796470fecc69851410f43c63e9609acea30",
-      "title": "Scottish roundup: Donovan digs out Celtic to deny Motherwell historic win",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798306796.822447,
-      "expires_at": 1798393196.822447
-    },
-    {
       "key": "98809a367f98935168fdd8e0730c2ba7f43806cca844a40e6909f5bf97506ebc",
       "title": "Bournemouth latest: Rose ready to move on from Evanilson incident",
       "summary": "Bournemouth boss Rose says his side must rediscover their ruthlessness after six games without a win, following a 12-match unbeaten run in which they scored 27 and conceded four. He pointed to a swing to 14 goals conceded and six scored in the last six outings, and wants standards maintained for the full 90 minutes. ⚽",
@@ -1590,6 +1563,33 @@
       "status": "posted",
       "recorded_at": 1798392979.986904,
       "expires_at": 1798479379.986904
+    },
+    {
+      "key": "ce37687e8ac398f5011e502d7bcd7ac19436f3b21a1a9191d33a897392e2cbd0",
+      "title": "Unseen footage shows Dominik Szoboszlai scold Liverpool teammate for touching his hair",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798393287.0764327,
+      "expires_at": 1798479687.0764327
+    },
+    {
+      "key": "b875fc48b8a23a153c6a26f738ae1efe812f1a36ee8a91747de2d3ab73ce4bb4",
+      "title": "Crystal Palace v Arsenal: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798393288.0030503,
+      "expires_at": 1798479688.0030503
+    },
+    {
+      "key": "69a27400402100db17b471820eb1d796470fecc69851410f43c63e9609acea30",
+      "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798393289.3643186,
+      "expires_at": 1798479689.3643186
     }
   ]
 }
