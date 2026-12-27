@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8acb713d12b1b05c937ada2a5b540dd341c0d42f35fbdbea1f172a45ab3e7a83",
-      "title": "Premier League LIVE: Boxing Day football coming up, Aston Villa vs Leeds live on talkSPORT, Spurs, Liverpool and Man City in action",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798277194.9777372,
-      "expires_at": 1798363594.9777372
-    },
-    {
       "key": "d597a183bf73887ca5d4e9e33b1da046871c78395a662cffc855f3985f60b5e5",
       "title": "Premier League team of the season so far as Brighton dominate but Arsenal and Man City represented",
       "summary": "",
@@ -1646,6 +1637,15 @@
       "status": "non_news",
       "recorded_at": 1798362919.0685868,
       "expires_at": 1798449319.0685868
+    },
+    {
+      "key": "c1dc23f0d666e2c3691b478a029d2119d264f0ea0acc633f659d4f31d1aaef31",
+      "title": "Man Utd plot move for Lloyd Kelly with Juventus willing to sell in January window",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798363841.758027,
+      "expires_at": 1798450241.758027
     }
   ]
 }
