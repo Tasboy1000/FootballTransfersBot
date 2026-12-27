@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "6442565d82760d5b71792827da234ac3e5321a876e9e257d35f774223a84d54f",
-      "title": "Man Utd can exploit Liverpool transfer clause loophole to land huge January transfer",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798291360.8092544,
-      "expires_at": 1798377760.8092544
-    },
-    {
-      "key": "d98e785d63d4b013680e1bb6992d86ecde3eb843e9cf03dfc19e3c0aa4080e16",
-      "title": "Bristol City hold talks with Oxford boss Ramsey",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798291361.9123693,
-      "expires_at": 1798377761.9123693
-    },
-    {
       "key": "6edaad8aeca4ebdffc9ce7cc82709302e984d45b2ea4af71296c6359bd9b3576",
       "title": "“Fans won’t be happy…” – Former Arsenal captain makes worrying transfer claim for 2027",
       "summary": "Former Arsenal captain William Gallas has suggested William Saliba could leave the club if Arsenal win the Premier League or Champions League this season. Gallas said a title-winning campaign would be the \"perfect time\" for the defender to seek a new challenge, adding that fans may not like the claim. Saliba has been a key figure in Arsenal's recent success. ⚽",
@@ -1656,6 +1638,15 @@
       "status": "duplicate",
       "recorded_at": 1798376855.456836,
       "expires_at": 1798463255.456836
+    },
+    {
+      "key": "10d2da17dd22134437d763298f8f462ddb23d94242f71848eddcb291a239236a",
+      "title": "Penalty drama! VAR intervenes but Hearts fail to capitalise!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798377778.8190231,
+      "expires_at": 1798464178.8190231
     }
   ]
 }
