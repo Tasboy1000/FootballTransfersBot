@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "67e1cccafff223e959db6393a5093dd4951ee73341a8b05f3ce6003410f1344c",
-      "title": "Meeting in next few days: Liverpool transfer target available as Premier League “preference” revealed",
-      "summary": "Liverpool are reportedly among the clubs interested in Barcelona left-back Alejandro Balde, with meetings expected in the coming days to discuss his future. The Spain international has fallen down the pecking order at Barcelona, and reports suggest his preference would be a move to the Premier League, with Italian clubs also keen. ⚽",
-      "poll": {
-        "question": "Would Alejandro Balde be a good signing for Liverpool?",
-        "options": [
-          "Yes, he'd improve the squad",
-          "No, not good enough",
-          "Only on loan"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798295372.8468332,
-      "expires_at": 1798381772.8468332
-    },
-    {
       "key": "d17ae116a232cfb99cf43d4ebc842fc89b94d9bd6b6f6dea95479d556259ec7a",
       "title": "What Mauricio Pochettino told Manchester United players during January transfer meeting",
       "summary": "Mauricio Pochettino has told his Manchester United squad to ignore transfer rumours and come to him directly with any concerns about their futures. United are working on January signings, with a centre-back and striker the priority, while Pochettino said no exit talks are currently taking place. He added that he is focused on immediate results given the club's league position. ⚽",
@@ -1615,6 +1599,15 @@
       "status": "posted",
       "recorded_at": 1798381488.832262,
       "expires_at": 1798467888.832262
+    },
+    {
+      "key": "62ab241ac08ab94bd43a4f2b466b6661dd91f19c6a8cc2433157bf04e298612e",
+      "title": "Forgotten EFL man signed for £17.5m makes first appearance for club in 979 days",
+      "summary": "Maxwel Cornet made his first West Ham appearance in 979 days as a second-half substitute in the 1-1 Championship draw with Norwich City at the London Stadium on Boxing Day. The winger, signed from Burnley for £17.5m in 2022, has been sidelined by injury and loan spells at Southampton and Genoa. Cornet said he is now fully fit and wants to help West Ham push for promotion. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798381797.7897935,
+      "expires_at": 1798468197.7897935
     }
   ]
 }
