@@ -1608,6 +1608,22 @@
       "status": "posted",
       "recorded_at": 1798381797.7897935,
       "expires_at": 1798468197.7897935
+    },
+    {
+      "key": "0494b4d7f84374eb48c85545e60c9afe66f77723dcb8b9058da8db6227e6a006",
+      "title": "Liverpool outcast Chiesa eyes Serie A return as Roma circle",
+      "summary": "Federico Chiesa could return to Serie A in January after making only his second Premier League appearance of the season for Liverpool on Boxing Day. Sky Sport Italia reports the winger is ready to leave Anfield, with Roma leading Italian interest after an earlier approach failed to reach an agreement. ⚽",
+      "poll": {
+        "question": "Where should Federico Chiesa go in January?",
+        "options": [
+          "Roma",
+          "Another Serie A club",
+          "Stay at Liverpool"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798382109.316092,
+      "expires_at": 1798468509.316092
     }
   ]
 }
