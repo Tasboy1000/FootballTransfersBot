@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
-      "title": "Man Utd latest: Martinez could be back to face Sunderland, says Pochettino",
-      "summary": "Mauricio Pochettino says Lisandro Martinez could return for Manchester United's trip to Sunderland after recent fitness issues. The United boss also called for calm amid criticism, insisting the coaching staff must carry the pressure as the club fights to avoid relegation. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798297833.6049387,
-      "expires_at": 1798384233.6049387
-    },
-    {
       "key": "c13de8da89608ce2586ebd11941f89aff57493c6ffa0bbd29a424f9c9839bbf4",
       "title": "Richarlison is a pessimist and can’t inspire his teammates, Spurs were right to sell him",
       "summary": "",
@@ -1603,6 +1594,15 @@
       "status": "non_news",
       "recorded_at": 1798383968.467337,
       "expires_at": 1798470368.467337
+    },
+    {
+      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
+      "title": "Man Utd latest: Poch's biggest worry won't be solved in January, says Keane",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798384278.8709347,
+      "expires_at": 1798470678.8709347
     }
   ]
 }
