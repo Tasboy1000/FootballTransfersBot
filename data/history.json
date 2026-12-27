@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8c81e97011adb1b0237a5d5a3ca1ac52a2d74bc2dfb28efad9a11c2ec59da7f7",
-      "title": "Transfer news LIVE: Mateta wants Man Utd move, Liverpool ready for signing, Vinicius to Arsenal",
-      "summary": "Fleetwood Town have been placed under an EFL transfer fee restriction after failing to pay for a pre-match meal on time during pre-season. The League Two club, who knocked Arsenal out of the Carabao Cup, cannot pay transfer or loan fees until after the January window but can still sign free agents or take players on loan without a fee. Fleetwood also received a £2,000 fine after the punishment was upheld by the Club Financial Review Panel.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798288289.3353584,
-      "expires_at": 1798374689.3353584
-    },
-    {
       "key": "06521a5a03965a6fb4efd329c0c48ca6adc3a161a90fa9165b36c46b851780c4",
       "title": "Elite club continuing to work on signing Manchester City star for 2027",
       "summary": "Barcelona are reportedly doing background work on a deal to sign Erling Haaland, with the move seen as a possible long-term replacement for Robert Lewandowski. The report suggests Manchester City could face difficulty keeping star players if their appeal against Premier League financial charges leads to a heavy sanction. ⚽",
@@ -1689,6 +1680,15 @@
       "status": "posted",
       "recorded_at": 1798374383.1673424,
       "expires_at": 1798460783.1673424
+    },
+    {
+      "key": "d7ed184acf3fc36340e32049a25b41f1f34e7aa3de17ebf92312a5f33b55f3d8",
+      "title": "Coventry vs Chelsea LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798374997.4855864,
+      "expires_at": 1798461397.4855864
     }
   ]
 }
