@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "b62df800ee2740dfbe3e158ebe1a08cf3183247041023c220e14854ac092077d",
-      "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798318193.9055357,
-      "expires_at": 1798404593.9055357
-    },
-    {
-      "key": "bd9179facc6ec3b0d5e92947788ff0952919e7206877d6490ed4a48dcae9ac31",
-      "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798318217.6383595,
-      "expires_at": 1798404617.6383595
-    },
-    {
-      "key": "a755fc345d3f2cad0489ca98e3e7cd04e3d271e3cd9e7d4f763d4a18f47148c2",
-      "title": "Gomez on 'frustrating' injury incident: It's ultimately cost us",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798318218.9731417,
-      "expires_at": 1798404618.9731417
-    },
-    {
       "key": "9af46713eded74b1c22f337d50a3d99348a3c5fa54a80d14251c9ff20c2d0363",
       "title": "EFL manager sent home hours before match amid squad fitness fears",
       "summary": "Cardiff City head coach Brian Barry-Murphy missed the Boxing Day match against Millwall after being sent home by the club doctor with flu. Assistant head coach Lee Riley took charge as Cardiff lost 1-0 at home in the Championship. Riley said Barry-Murphy hopes to return for the trip to Birmingham City on 29 December, though medical staff will monitor him. ⚽",
@@ -1653,6 +1626,30 @@
       "status": "posted",
       "recorded_at": 1798402908.1345553,
       "expires_at": 1798489308.1345553
+    },
+    {
+      "key": "9ce7fee61967d9248cce89a621cdeb87a82ef940b5b0a0b7eb2e74606e4036e0",
+      "title": "Inter weigh up Donnarumma move  - Monday's gossip",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798404751.2549558,
+      "expires_at": 1798491151.2549558
+    },
+    {
+      "key": "a755fc345d3f2cad0489ca98e3e7cd04e3d271e3cd9e7d4f763d4a18f47148c2",
+      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+      "summary": "Liverpool manager Andoni Iraola criticised referee Darren England after Joe Gomez was ordered off the pitch for 60 seconds during the 1-1 draw at Hull. Hull scored through John Egan 47 seconds after Gomez left, with Iraola saying the referee made a series of mistakes in the incident. Gomez said the decision cost his side, though Liverpool will not take the matter further. ⚽",
+      "poll": {
+        "question": "Should referees send players off for a minute when they are fouled but not treated?",
+        "options": [
+          "Yes, it stops time-wasting",
+          "No, it punishes the fouled team"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798404754.8445923,
+      "expires_at": 1798491154.8445923
     }
   ]
 }
