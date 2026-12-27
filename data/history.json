@@ -1667,6 +1667,21 @@
       "status": "posted",
       "recorded_at": 1798371567.3885913,
       "expires_at": 1798457967.3885913
+    },
+    {
+      "key": "ae63cd49846b4805009b39fe63fbd7dc521aef6477ba18d7838e201a4ee53c8b",
+      "title": "Report: Donnarumma seriously considering Serie A return amid Inter links",
+      "summary": "Fabrizio Romano reports that Gianluigi Donnarumma is increasingly considering a return to Serie A in the summer, with Inter a potential destination as they seek a new goalkeeper for 2027-28. The Italy captain is not expected to leave Manchester City in January, with any move more likely at the end of the season. Donnarumma's standing has been questioned after a fourth error leading to a goal this season in the win at Newcastle. ⚽",
+      "poll": {
+        "question": "Should Donnarumma leave Man City for Inter this summer?",
+        "options": [
+          "Yes, move to Inter",
+          "No, stay at City"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798372193.2531242,
+      "expires_at": 1798458593.2531242
     }
   ]
 }
