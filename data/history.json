@@ -1613,6 +1613,15 @@
       "status": "duplicate",
       "recorded_at": 1798379632.4350305,
       "expires_at": 1798466032.4350305
+    },
+    {
+      "key": "c397ae1e0e6786ad451954084ad28fd5bee46e480785a6021cc5bbf38e392c2d",
+      "title": "RefCam to make Scottish football debut in Old Firm on Sky Sports!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798380867.1824305,
+      "expires_at": 1798467267.1824305
     }
   ]
 }
