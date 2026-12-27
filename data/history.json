@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "ab048e8e43ba663d2d9bc0a6bd6f8ab1b8d58c07b114b32a5a3a2ed1b19fb5fe",
-      "title": "Report: Tottenham in the mix for potential €30m attacker transfer",
-      "summary": "Tottenham are reportedly among the clubs interested in signing Monza striker Gustavo Varela, according to Gazzetta dello Sport. The 21-year-old has scored 13 goals in 15 Serie A games this season, but a move to Napoli, Inter or Juventus is currently seen as more likely. ⚽",
-      "poll": {
-        "question": "Where should Gustavo Varela move next?",
-        "options": [
-          "Tottenham",
-          "Napoli",
-          "Inter",
-          "Juventus"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798275962.436973,
-      "expires_at": 1798362362.436973
-    },
-    {
       "key": "51d2c9ad209fb6d559de22eb5814640fe4fe4db9012d1c027b9eba78cf261c3d",
       "title": "Surprise loan signing would be “perfect for Arsenal”, says pundit",
       "summary": "Arsenal have been linked again with a move for Real Madrid forward Vinicius Junior ahead of the January window, with the Brazil international struggling for regular starts under Jose Mourinho. ESPN pundit Steve Nicol said a loan deal would be \"perfect\" for Arsenal, though he questioned whether Vinicius would fit Mikel Arteta's style. ⚽",
@@ -1652,6 +1635,23 @@
       "status": "posted",
       "recorded_at": 1798362300.613767,
       "expires_at": 1798448700.613767
+    },
+    {
+      "key": "054da4562897b28053dcc5c250221ee36a6715d9bcb6e23afa1dc9a3e177a77e",
+      "title": "Do Arsenal have a midfield dilemma?",
+      "summary": "Arsenal's midfield balance is under scrutiny after their 3-2 win over Manchester United, with Gary Neville questioning the Declan Rice, Martin Odegaard and Bruno Guimaraes combination. Arsenal are reportedly interested in Bournemouth's Alex Scott as they look to add competition in that area. ⚽",
+      "poll": {
+        "question": "Who should start alongside Rice and Odegaard in Arsenal's midfield?",
+        "options": [
+          "Bruno Guimaraes",
+          "Martin Zubimendi",
+          "Mikel Merino",
+          "Myles Lewis-Skelly"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798362612.494281,
+      "expires_at": 1798449012.494281
     }
   ]
 }
