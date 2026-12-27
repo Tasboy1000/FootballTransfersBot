@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "e1ad1e0d683bdd8b7baa855fd7de101139bacd030ad14c83dea4cf07de124da4",
-      "title": "Marcus Rashford could make shock January transfer from Man United to European giants",
-      "summary": "Bayern Munich are interested in signing Marcus Rashford on loan in January, according to talkSPORT, though no formal approach has been made to Manchester United. Rashford has yet to score for United this season after returning from a loan spell at Barcelona. United would reportedly prefer a permanent sale and are unlikely to sanction an exit without a replacement lined up. ⚽",
-      "poll": {
-        "question": "Should Manchester United let Rashford join Bayern?",
-        "options": [
-          "Yes, on loan",
-          "Yes, permanent sale",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798310803.5535336,
-      "expires_at": 1798397203.5535336
-    },
-    {
       "key": "a63f6a2cfa1a912c99a4dc0301ef1831a9bb02e012c2ff31d924a39c6bb59b6c",
       "title": "Bayern Munich 'make contact' with Man Utd over Marcus Rashford after Harry Kane injury",
       "summary": "Bayern Munich have reportedly contacted Manchester United about signing Marcus Rashford on loan in January as attacking cover for the injured Harry Kane. Talks are said to be at a preliminary stage, with United reluctant to let Rashford leave while they sit bottom of the Premier League and need to sign a replacement. Rashford has two assists in 10 appearances this season. ⚽",
@@ -1664,6 +1648,15 @@
       "status": "non_news",
       "recorded_at": 1798397005.3400793,
       "expires_at": 1798483405.3400793
+    },
+    {
+      "key": "fce836ef9d2bd2385fec6bcb49fd27f5a073e611b25ffcf88b807c78843d871b",
+      "title": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
+      "summary": "Giorgio Chiellini has backed Milan chairman Paolo Scaroni's call for Italian football to stop looking to the past and work together on its future. Scaroni revealed he voted for Chiellini in the Lega Serie A's federal council elections, breaking an agreement with Inter president Beppe Marotta, who lost his seat. Chiellini missed out to Claudio Lotito on seniority after finishing level on votes.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798397316.6026332,
+      "expires_at": 1798483716.6026332
     }
   ]
 }
