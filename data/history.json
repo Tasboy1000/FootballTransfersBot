@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "769dee7fd5800a556e75e48c77378fe1011454b50cae95241029280be987b9e4",
-      "title": "Garnacho wants to leave Villa in January - Emery",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798304014.675879,
-      "expires_at": 1798390414.675879
-    },
-    {
       "key": "6dcdcb1c564a7e9b9f6e5a2d93b45ac4f2e14f4ba729975fda97c3f2f9c4c8bc",
       "title": "Journalist reveals the reason why Florian Wirtz is not starting against Hull City",
       "summary": "Florian Wirtz was named on the bench for Liverpool's Boxing Day trip to Hull City after being affected by illness in recent days. Cody Gakpo and Bradley Barcola were absent from the matchday squad with minor injury issues, so Andoni Iraola handed starts to youngsters Rio Ngumoha and Victor Munoz. ⚽",
@@ -1619,6 +1610,24 @@
       "status": "posted",
       "recorded_at": 1798390167.6832097,
       "expires_at": 1798476567.6832097
+    },
+    {
+      "key": "bed14520fbcea2cd479828c34c0d8f7f98d7d6a48b01b133ba50ea9bddffd915",
+      "title": "Premier League manager faces being sacked days after Christmas as player revolt begins",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798390475.9010992,
+      "expires_at": 1798476875.9010992
+    },
+    {
+      "key": "d1db1c5d700dc7f090ad3163b9d5fc56a1c94807bcb787a441387860d317541b",
+      "title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798390477.307076,
+      "expires_at": 1798476877.307076
     }
   ]
 }
