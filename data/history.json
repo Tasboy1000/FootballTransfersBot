@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6a42c9d6579d78a019888a57a83b7b0bf58bdda0072cded8dee1754070259af6",
-      "title": "SHOCKER! Isak misses huge opportunity to score Liverpool opener",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798307413.5352018,
-      "expires_at": 1798393813.5352018
-    },
-    {
       "key": "3ab845a4c7deac8e09586ce86b8c5187bca878d1ae693d65964e26f35be4fd4a",
       "title": "Serie A’s top assist providers of 2026: Inter star out in front",
       "summary": "Federico Dimarco has been Serie A's leading assist provider in the 2026 calendar year, setting up 16 league goals for Inter. Nicola Zalewski is second on 10, with Paulo Dybala and Juan Miranda tied on nine. Inter will hope the thigh problem that forced Dimarco off at half-time of the Supercoppa Italiana final against Lazio is not serious. ⚽",
@@ -1597,6 +1588,21 @@
       "status": "posted",
       "recorded_at": 1798393600.6125567,
       "expires_at": 1798480000.6125567
+    },
+    {
+      "key": "142d37748feff43541ce0b60971afa171818b387bfa106c27d77d791cced1896",
+      "title": "Tottenham eye bargain move for in-form 24-year-old before release clause rises",
+      "summary": "Tottenham are reportedly prepared to trigger Roberto Fernandez's €35m release clause in January, with the Espanyol striker emerging as a target for Roberto De Zerbi. Everton are also interested in the 24-year-old, who has scored 10 goals in 18 appearances this season. The clause rises to €40m on 15 January. ⚽",
+      "poll": {
+        "question": "Who should Roberto Fernandez join in January?",
+        "options": [
+          "Tottenham",
+          "Everton"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798393910.0110147,
+      "expires_at": 1798480310.0110147
     }
   ]
 }
