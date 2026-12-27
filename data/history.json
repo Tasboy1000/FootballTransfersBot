@@ -1650,6 +1650,23 @@
       "status": "posted",
       "recorded_at": 1798404754.8445923,
       "expires_at": 1798491154.8445923
+    },
+    {
+      "key": "4913cd3ee456c4b89dd20265de41365f0c40252dcecfb6f3a196f9c2c40f646f",
+      "title": "Arsenal, Man United, Tottenham and Chelsea eye €60m move for Frenchman",
+      "summary": "Arsenal, Manchester United, Chelsea and Tottenham are reportedly monitoring Inter Milan striker Marcus Thuram ahead of next summer's transfer window. Inter are working to extend the 29-year-old's contract, which runs to 2028, and would reportedly want more than €60m to consider a sale. ⚽",
+      "poll": {
+        "question": "Which Premier League club would be the best fit for Marcus Thuram?",
+        "options": [
+          "Arsenal",
+          "Manchester United",
+          "Chelsea",
+          "Tottenham"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798405369.9527936,
+      "expires_at": 1798491769.9527936
     }
   ]
 }
