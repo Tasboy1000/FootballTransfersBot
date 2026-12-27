@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "48dcde753209a8f53e8569e3b6ee1c5f164fe0ca1a70d5e0c185875672161ba4",
-      "title": "Man City tipped to make ruthless £60m transfer decision as Gianluigi Donnarumma drops another clanger",
-      "summary": "Gianluigi Donnarumma's error in Manchester City's 2-1 win at Newcastle has intensified scrutiny of his form after a similar mistake against Hull. Pundit Micky Gray suggested City could consider re-signing James Trafford, who left for Leeds last summer, while Enzo Maresca admitted he may need to think about his goalkeeper situation. ⚽",
-      "poll": {
-        "question": "Should Manchester City drop Donnarumma?",
-        "options": [
-          "Yes, start Rulli",
-          "No, back him",
-          "Sign a new keeper"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798326841.1720917,
-      "expires_at": 1798413241.1720917
-    },
-    {
       "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
       "title": "Man City latest: Donnarumma deserves more respect, says Redknapp",
       "summary": "Manchester City will approach the January transfer window as normal while awaiting the outcome of their appeal against Premier League financial charges, with a decision expected within 30 days. Enzo Maresca said City have no fixed January plan but will meet the club next week, and that several players could leave. City's summer priorities included a back-up striker and a young right-back, with Rayan Ait-Nouri among those attracting interest. ⚽",
@@ -1969,6 +1953,15 @@
       "status": "posted",
       "recorded_at": 1798413151.9416835,
       "expires_at": 1798499551.9416835
+    },
+    {
+      "key": "48dcde753209a8f53e8569e3b6ee1c5f164fe0ca1a70d5e0c185875672161ba4",
+      "title": "Man City tipped to make ruthless £60m transfer decision as Gianluigi Donnarumma drops another clanger",
+      "summary": "Gianluigi Donnarumma's error in Manchester City's 2-1 win at Newcastle has prompted pundit Micky Gray to suggest City should consider re-signing James Trafford. Gray claimed Trafford has a £60m buyout clause at Leeds United. Enzo Maresca said he may think about resting Donnarumma but did not rule out starting him at Everton. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798413462.952037,
+      "expires_at": 1798499862.952037
     }
   ]
 }
