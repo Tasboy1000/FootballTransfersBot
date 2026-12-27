@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1b12b2756b1ca2478f3501bdf7d4d0b5d7ce41391739d630d01a032ac1614d18",
-      "title": "Furious Jamie Carragher rages at 'ridiculous' rule after Liverpool caught out by Hull",
-      "summary": "Jamie Carragher criticised the Premier League rule that requires injured players to leave the pitch for a minute after play is stopped, after Liverpool conceded while Joe Gomez was off the field against Hull. Gomez went down after a challenge from Matt Crooks, and John Egan scored from Sorba Thomas's cross during his absence. Carragher called the rule \"absolutely ridiculous\" and questioned why the fouled team should be disadvantaged. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798313262.2785063,
-      "expires_at": 1798399662.2785063
-    },
-    {
       "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
       "title": "Liverpool latest: Carra slams law that aided Hull equaliser",
       "summary": "Liverpool head coach Andoni Iraola has called for greater consistency as his side prepare to face Hull City, with illness in the camp disrupting training and Ronald Araujo suspended. Iraola said Virgil van Dijk's knee injury is being assessed after a four-match absence, with Joe Gomez and Jeremie Frimpong among the defensive options. ⚽",
@@ -1696,6 +1687,30 @@
       "status": "non_news",
       "recorded_at": 1798399499.1013634,
       "expires_at": 1798485899.1013634
+    },
+    {
+      "key": "37b3d8eb08c2f7386e7a4369b8ec18300b1d0e8172011c4db582808bdd4c6636",
+      "title": "Manchester United offered £25m defender as January transfer opportunity emerges",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798399809.2723973,
+      "expires_at": 1798486209.2723973
+    },
+    {
+      "key": "eabda06b647e92a771dffef5801c78e32f86dfe7c1341e88b64e70a0ffdb94a9",
+      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+      "summary": "Fulham head coach Alvaro Arbeloa said he did not recognise his side in the 4-0 home defeat to Brighton, admitting he must take responsibility for the performance. Fulham fans called for his sacking and booed him as he apologised after full-time, with the club now without a win in 10 matches. Arbeloa insisted he still feels the support of the owners and players ahead of the visit of Arsenal. ⚽",
+      "poll": {
+        "question": "Should Fulham stick with Alvaro Arbeloa?",
+        "options": [
+          "Yes, give him time",
+          "No, sack him now"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798399812.8334167,
+      "expires_at": 1798486212.8334167
     }
   ]
 }
