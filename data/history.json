@@ -1637,6 +1637,33 @@
       "status": "posted",
       "recorded_at": 1798396696.346929,
       "expires_at": 1798483096.346929
+    },
+    {
+      "key": "72a32e67129e27deae76556782fb06667b7455aba0a742a7457ac4a958e43655",
+      "title": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798397003.1286862,
+      "expires_at": 1798483403.1286862
+    },
+    {
+      "key": "3366478f8b53b7aba886a7889c32807869957d21890ad82c95454c499e5f54fd",
+      "title": "Marcus Rashford sets up Man Utd redemption arc in much-needed win over Nottingham Forest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798397004.2973921,
+      "expires_at": 1798483404.2973921
+    },
+    {
+      "key": "f633df99cb77bd968a15e8d9cdf8e26ffb06eba7fa61dfe1a5e46ae413046511",
+      "title": "Manchester United player ratings vs Nottingham Forest as Marcus Rashford one of three to get 8/10",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798397005.3400793,
+      "expires_at": 1798483405.3400793
     }
   ]
 }
