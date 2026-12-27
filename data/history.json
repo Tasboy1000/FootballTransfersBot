@@ -1647,6 +1647,15 @@
       "status": "posted",
       "recorded_at": 1798376547.1110072,
       "expires_at": 1798462947.1110072
+    },
+    {
+      "key": "67f06346a30e4ac7658efc5e8df1f1a80b21bc9118f7f2f1b4bafbcdb229c054",
+      "title": "Premier League boss admits ‘my team are lost’ as club told to fire him now",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798376855.456836,
+      "expires_at": 1798463255.456836
     }
   ]
 }
