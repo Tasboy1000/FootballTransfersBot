@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "88aa57a93ad186d18779484ecf76097a1d4b5508d327cc0c1c444b553012cdcc",
-      "title": "Oxford face nervous wait after Aaron Ramsey approached by Championship side over vacancy",
-      "summary": "Bristol City have approached Oxford United manager Aaron Ramsey about their vacant head coach role, with the former Arsenal midfielder yet to decide his future. Ramsey has led Oxford to promotion contention in League One, losing just twice this season, while Bristol City sit in the Championship relegation zone after sacking Michael Skubala. Oxford are also facing a new transfer restriction in January.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798286755.1944911,
-      "expires_at": 1798373155.1944911
-    },
-    {
       "key": "076a7597bb84c72b6106a69259185c650147f1973f261331ff98de3b994991cd",
       "title": "Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost",
       "summary": "",
@@ -1664,6 +1655,31 @@
       "status": "posted",
       "recorded_at": 1798372193.2531242,
       "expires_at": 1798458593.2531242
+    },
+    {
+      "key": "8c3a445b5138e7188d04efbed0681bec55af1f057f08cc3914b75293bb026572",
+      "title": "Man United’s stance revealed as Juventus and Roma enquire about Dorgu",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798373453.665174,
+      "expires_at": 1798459853.665174
+    },
+    {
+      "key": "328a4be37c011ef26413e1d5b5d2e75659d8e8bc5da2eebb41bdaf8ac708543a",
+      "title": "Mikel Arteta drops Arsenal January transfer hint as he issues plea to board",
+      "summary": "Mikel Arteta has urged Arsenal's board to keep looking to improve the squad in the January transfer window rather than stand pat while top of the Premier League. Arteta said the club must have the ambition to get better and will discuss whether deals are possible when the window opens. Arsenal have been linked with attacking reinforcements, including RB Leipzig's Antonio Nusa. ⚽",
+      "poll": {
+        "question": "Should Arsenal strengthen in January?",
+        "options": [
+          "Yes, sign a forward",
+          "Yes, but only if the right player is available",
+          "No, the squad is strong enough"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798373457.8191476,
+      "expires_at": 1798459857.8191476
     }
   ]
 }
