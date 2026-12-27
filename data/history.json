@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "81b151cf54ab180782114043aaccb8a3255484884d3332c11337d5c03edf18bd",
-      "title": "Man United rival Chelsea for transfer of former Premier League star",
-      "summary": "Manchester United are reportedly interested in Bayer Leverkusen defender Jarell Quansah, though Leverkusen's stance is that the England international is not for sale. United could face competition from Chelsea, who have also been linked with the former Liverpool centre-back. United are also said to be considering Calvin Bassey, Nathan Collins and Jarrad Branthwaite as defensive options. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798279045.5882258,
-      "expires_at": 1798365445.5882258
-    },
-    {
       "key": "ab3808d256d35fd008df551c28b26baf6cdce5a41fb562eb10edc40eaedc125e",
       "title": "Why doesn’t Serie A play on Boxing Day?",
       "summary": "",
@@ -1655,6 +1646,15 @@
       "status": "duplicate",
       "recorded_at": 1798364767.8669043,
       "expires_at": 1798451167.8669043
+    },
+    {
+      "key": "70ab5f098d7c2573d6384a0b0f5ef355758ea9c8be9ab4f000a98f6a9d09003c",
+      "title": "EFL boss threatens to leave new club after just three games in charge",
+      "summary": "Swindon Town manager Andy Woodman has warned he could leave the League Two club less than three weeks after taking charge, saying he will not accept mediocrity behind the scenes. Woodman, who replaced Ian Holloway on 8 December, has four points from his first three games, including Saturday's 1-0 win at Shrewsbury. He said the players are giving him everything but that issues off the pitch must change. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798365694.9147863,
+      "expires_at": 1798452094.9147863
     }
   ]
 }
