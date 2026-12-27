@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "4a722ac6c9c02a16c920bbfc817c8820602866dfe0b3bfb4e0f4af4102cb40b8",
-      "title": "Late Burnley error gifts Bolton victory on Boxing Day",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798296290.299682,
-      "expires_at": 1798382690.299682
-    },
-    {
-      "key": "8835cd2d8a8f33b624e10c4ebd68b4aa87afff1822674e6cbabab89226892b23",
-      "title": "Brereton Diaz heads Sheff Utd past Boro",
-      "summary": "Sheffield United beat Middlesbrough 1-0 at Bramall Lane, with Ben Brereton Diaz heading in Jordan Ayew's cross in the 18th minute. Boro's four-match unbeaten run ended despite an improved second-half display in which they failed to register a shot on target. Sheffield United were without the injured Michael Cooper and Kalvin Phillips, with Adam Davies making his first league appearance of the season in goal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798296293.1650362,
-      "expires_at": 1798382693.1650362
-    },
-    {
       "key": "1118e14cff08a7d2073672f1973a164a90a2ea077305b540da99d960f9c2a3fe",
       "title": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
       "summary": "",
@@ -1624,6 +1606,15 @@
       "status": "duplicate",
       "recorded_at": 1798382417.41216,
       "expires_at": 1798468817.41216
+    },
+    {
+      "key": "63fb22ecd58c270471efcf7a2f89ba070929357b69127597574cd23f72f9063b",
+      "title": "Why Manchester United fans are holding up green and gold cards vs Nottingham Forest",
+      "summary": "Manchester United supporters are holding up green and gold placards at Old Trafford for Sunday's Premier League match against Nottingham Forest as part of a protest against the Glazers and Ineos ownership. The green and gold colours, worn by Newton Heath before the club became Manchester United, have been used in fan protests since 2010. Fan groups have backed the demonstration, which coincides with the third anniversary of Sir Jim Ratcliffe's partial takeover.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798382729.105585,
+      "expires_at": 1798469129.105585
     }
   ]
 }
