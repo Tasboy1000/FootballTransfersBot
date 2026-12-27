@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "f9adcba5218661ea29177a51bb7ff05af09daf26270323bc97fddb80cb959f9e",
-      "title": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798303705.3940268,
-      "expires_at": 1798390105.3940268
-    },
-    {
-      "key": "52365568f122777efab3518615da788d69959b1a5e2bcedd2dc370a6889cc1ce",
-      "title": "Alejandro Garnacho transfer latest as Unai Emery gives blunt seven-word update",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798303706.4653685,
-      "expires_at": 1798390106.4653685
-    },
-    {
       "key": "769dee7fd5800a556e75e48c77378fe1011454b50cae95241029280be987b9e4",
       "title": "Garnacho wants to leave Villa in January - Emery",
       "summary": "",
@@ -1622,6 +1604,21 @@
       "status": "posted",
       "recorded_at": 1798389858.2395792,
       "expires_at": 1798476258.2395792
+    },
+    {
+      "key": "f9580519dc9ee46bd1e294aeb78d155b2f32dc64b8dcb9cec745cdd6ceb69773",
+      "title": "Mikel Arteta risks upsetting the Arsenal dressing room with his latest transfer plan",
+      "summary": "Former Arsenal striker Alan Smith has warned Mikel Arteta against signing Vinicius Junior in January, saying the winger's wages could upset the balance of the dressing room. Smith believes Arsenal still need a centre-forward and a left-sided attacker, but doubts the club can land their top targets mid-season. Vinicius has been linked with a move away from Real Madrid after falling out of favour under Jose Mourinho. ⚽",
+      "poll": {
+        "question": "Should Arsenal sign Vinicius Junior if the chance arises?",
+        "options": [
+          "Yes, he's world class",
+          "No, wages would disrupt the squad"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798390167.6832097,
+      "expires_at": 1798476567.6832097
     }
   ]
 }
