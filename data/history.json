@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "3ab845a4c7deac8e09586ce86b8c5187bca878d1ae693d65964e26f35be4fd4a",
-      "title": "Serie A’s top assist providers of 2026: Inter star out in front",
-      "summary": "Federico Dimarco has been Serie A's leading assist provider in the 2026 calendar year, setting up 16 league goals for Inter. Nicola Zalewski is second on 10, with Paulo Dybala and Juan Miranda tied on nine. Inter will hope the thigh problem that forced Dimarco off at half-time of the Supercoppa Italiana final against Lazio is not serious. ⚽",
-      "poll": {
-        "question": "Who is Serie A's best creator right now?",
-        "options": [
-          "Federico Dimarco",
-          "Nicola Zalewski",
-          "Paulo Dybala",
-          "Someone else"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798308031.4956944,
-      "expires_at": 1798394431.4956944
-    },
-    {
       "key": "671e8e57fff5b13cbbd55642904dccdc6d0614b4160321efd5d3b2583c3e8b93",
       "title": "Performance made me proud - Ipswich  caretaker head coach Aluko",
       "summary": "",
@@ -1612,6 +1595,15 @@
       "status": "posted",
       "recorded_at": 1798394219.115086,
       "expires_at": 1798480619.115086
+    },
+    {
+      "key": "a755dc4daf965171596ca015511e62a212cc7e3468c44daf228d1ba8a339af85",
+      "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
+      "summary": "Lazio and Napoli are reportedly interested in taking Newcastle winger Bazoumana Touré on loan in January, with Anderlecht also monitoring the 20-year-old. Touré has made only nine appearances since his summer move from Hoffenheim, and any Lazio deal would depend on the club's transfer block being lifted. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798394526.5125976,
+      "expires_at": 1798480926.5125976
     }
   ]
 }
