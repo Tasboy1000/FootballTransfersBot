@@ -1646,6 +1646,23 @@
       "status": "posted",
       "recorded_at": 1798365694.9147863,
       "expires_at": 1798452094.9147863
+    },
+    {
+      "key": "36ad3b56a01a18894a8919a2c3135feed73a84843ab1fa92a652e28cd02e0dbc",
+      "title": "Arsenal and Liverpool scout “one of the best” Spaniards with a €60m release clause",
+      "summary": "Arsenal, Liverpool and Aston Villa are reportedly monitoring Real Sociedad centre-back Jon Martín, with Real Madrid, Barcelona and Atlético Madrid also watching the 20-year-old. Sociedad extended his contract to 2032 in July and his release clause is said to be around €60m. Interest is currently at the scouting stage. ⚽",
+      "poll": {
+        "question": "Which club would be the best move for Jon Martín?",
+        "options": [
+          "Arsenal",
+          "Liverpool",
+          "Aston Villa",
+          "Real Madrid"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798366620.494102,
+      "expires_at": 1798453020.494102
     }
   ]
 }
