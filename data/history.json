@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "83deadca41d3a432ae4c400ace25de19bee13b42313bfdf80a43a972df261e0e",
-      "title": "Hull boss Sergej Jakirovic leaves dugout during game after being taken ill",
-      "summary": "Hull City manager Sergej Jakirovic briefly left the dugout during his side's Boxing Day clash with Liverpool after being taken ill with what appeared to be a stomach problem. He received treatment from club medical staff and returned to the technical area about ten minutes later. Liverpool led at half-time through an Alexis Mac Allister header. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798309264.5844557,
-      "expires_at": 1798395664.5844557
-    },
-    {
       "key": "d7c19cad8c2a122b7e404061860ff0b2cb4d200ce58a945f0e42f6a764d23703",
       "title": "Newcastle vs Man City team news LIVE!",
       "summary": "",
@@ -1619,6 +1610,33 @@
       "status": "posted",
       "recorded_at": 1798395452.5480402,
       "expires_at": 1798481852.5480402
+    },
+    {
+      "key": "b8282767fb99412932775c8f7840d33b819594ff9023ffd7cfab2beab05589f4",
+      "title": "Ex Milan winger Leao hails impact of Pioli and Ibrahimović on his career",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798395759.9956853,
+      "expires_at": 1798482159.9956853
+    },
+    {
+      "key": "797604f189541611c6ebfb28e380ee77131ec268a87ebc2362ca0e2d83477f01",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798395761.2482586,
+      "expires_at": 1798482161.2482586
+    },
+    {
+      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
+      "title": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798395768.0926523,
+      "expires_at": 1798482168.0926523
     }
   ]
 }
