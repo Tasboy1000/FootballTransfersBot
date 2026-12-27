@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f90d0ee2bd5ded01bf3e21a427ca92156588019b4684fe1034e5feec88acfc3d",
-      "title": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
-      "summary": "Newcastle scored against Manchester City after goalkeeper Gianluigi Donnarumma threw the ball straight to Jacob Murphy. City had earlier regained the lead through Jeremy Doku, who spared Donnarumma's blushes after his error. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798319758.3341124,
-      "expires_at": 1798406158.3341124
-    },
-    {
       "key": "d2a4bc06df6a890c91b242c965d8f23bb5739c90784abc925cf14cd121abfdce",
       "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
       "summary": "",
@@ -1700,6 +1691,33 @@
       "status": "posted",
       "recorded_at": 1798405989.4144957,
       "expires_at": 1798492389.4144957
+    },
+    {
+      "key": "35126a7c466c11b7df6d75f44361c17697f82eda6be6392d7f06bde151a14951",
+      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798406295.7591438,
+      "expires_at": 1798492695.7591438
+    },
+    {
+      "key": "1dd7466a03d5b23d4d48f9548c4cbbe21c4bbbda1d83f7f662a058777e7cef7c",
+      "title": "Disasi punishes wasteful Arsenal as Palace fightback for late draw",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798406297.2291105,
+      "expires_at": 1798492697.2291105
+    },
+    {
+      "key": "49ebac671409122b0d5a46c8e0bb52025109f96adce38c2adb316f51e09a07ef",
+      "title": "'Embarrassing...should be a RED' - Gary Neville slams players for exaggerating contact",
+      "summary": "Gary Neville criticised players for exaggerating contact during Crystal Palace's 1-1 draw with Arsenal, calling the behaviour embarrassing and arguing an incident should have been a red card. Palace came from behind through Axel Disasi's late header after Kai Havertz had put Arsenal ahead. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798406300.0650487,
+      "expires_at": 1798492700.0650487
     }
   ]
 }
