@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "908c1be03ed6f2a0ef5427de308f91517231785ef5c5d1d96fc0a300c04c221a",
-      "title": "Andoni Iraola could land himself in trouble after revealing what linesman told him during Liverpool draw",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798322833.8259661,
-      "expires_at": 1798409233.8259661
-    },
-    {
-      "key": "3d6361592816b84d2aaafde80b6cc20c2926646e03a6733840d62fcf58c5f443",
-      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "summary": "Jeremy Doku scored a stunning winner as Manchester City edged past Newcastle in the Premier League. Erling Haaland opened the scoring and set up Doku's second, while Jacob Murphy equalised after a Gianluigi Donnarumma error. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798322836.4288175,
-      "expires_at": 1798409236.4288175
-    },
-    {
       "key": "7e9fbd024cc304b355219b6163dfd7e434861d19ea7a3798418ab59a2fff0f66",
       "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
       "summary": "",
@@ -1771,6 +1753,15 @@
       "status": "non_news",
       "recorded_at": 1798409072.4433684,
       "expires_at": 1798495472.4433684
+    },
+    {
+      "key": "45fafc798c5d1bd9145758f889f5f4b8dd16081e3dded65eafc7e97e0b5b6bc8",
+      "title": "David Raya points finger at 'silly' Arsenal mistakes after Crystal Palace draw",
+      "summary": "David Raya said Arsenal were punished for \"silly\" mistakes after Axel Disasi's late header earned Crystal Palace a 1-1 draw at Selhurst Park. Kai Havertz had put Arsenal ahead, but the draw cut their lead at the top of the Premier League to four points. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798409382.503896,
+      "expires_at": 1798495782.503896
     }
   ]
 }
