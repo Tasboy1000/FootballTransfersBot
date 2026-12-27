@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "fb245f4e62faf20593c95d9a6585d4d4a76532dd75bf63aa1a4e4607aaf08fe5",
-      "title": "Man United consider shock January transfer move for ex-Premier League defender",
-      "summary": "Manchester United are reportedly considering a January move for Juventus defender Lloyd Kelly as they prioritise signing a centre-back and a striker. The 28-year-old former Bournemouth and Newcastle player has made just three Serie A starts this season and is said to be available for around £25m. United have also been linked with Al Nassr's Mohamed Simakan and Fulham's Calvin Bassey. ⚽",
-      "poll": {
-        "question": "Which centre-back should Manchester United prioritise in January?",
-        "options": [
-          "Lloyd Kelly",
-          "Mohamed Simakan",
-          "Calvin Bassey"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798321913.8123908,
-      "expires_at": 1798408313.8123908
-    },
-    {
       "key": "908c1be03ed6f2a0ef5427de308f91517231785ef5c5d1d96fc0a300c04c221a",
       "title": "Andoni Iraola could land himself in trouble after revealing what linesman told him during Liverpool draw",
       "summary": "",
@@ -1760,6 +1744,15 @@
       "status": "duplicate",
       "recorded_at": 1798407842.106927,
       "expires_at": 1798494242.106927
+    },
+    {
+      "key": "bbb7d5270db92a164b2519d2c4eb097d26e4c3cc1ad302a2091c2543bb4f501c",
+      "title": "Arsenal goal was handball - Frank",
+      "summary": "Crystal Palace head coach Thomas Frank said it was \"clear\" that Arsenal's goal in the 1-1 draw at Selhurst Park came after a handball. Kai Havertz put Arsenal ahead before Axel Disasi equalised for Palace. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798408458.1574712,
+      "expires_at": 1798494858.1574712
     }
   ]
 }
