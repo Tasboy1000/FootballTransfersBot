@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a63f6a2cfa1a912c99a4dc0301ef1831a9bb02e012c2ff31d924a39c6bb59b6c",
-      "title": "Bayern Munich 'make contact' with Man Utd over Marcus Rashford after Harry Kane injury",
-      "summary": "Bayern Munich have reportedly contacted Manchester United about signing Marcus Rashford on loan in January as attacking cover for the injured Harry Kane. Talks are said to be at a preliminary stage, with United reluctant to let Rashford leave while they sit bottom of the Premier League and need to sign a replacement. Rashford has two assists in 10 appearances this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798311110.796618,
-      "expires_at": 1798397510.796618
-    },
-    {
       "key": "89b74c8eb6f010209ade4ae62e549bee1f0f5895c027eab5fa34f337a84a2155",
       "title": "Newcastle v Man City LIVE team news confirmed as Haaland starts with Cherki and Nunes on bench",
       "summary": "Manchester City travel to Newcastle United for their Boxing Day Premier League fixture, with Erling Haaland starting and Rayan Cherki and Matheus Nunes on the bench. Enzo Maresca's side are without only Mateo Kovacic as they look to keep pace with leaders Arsenal. ⚽",
@@ -1657,6 +1648,33 @@
       "status": "posted",
       "recorded_at": 1798397316.6026332,
       "expires_at": 1798483716.6026332
+    },
+    {
+      "key": "7f0b78bee869cf86d6d0a44b1e85e29dd5c591e8976f1e9c68e858dd53d1e9c4",
+      "title": "Manchester United's first transfer window decision is their easiest after Nottingham Forest win",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798397623.321235,
+      "expires_at": 1798484023.321235
+    },
+    {
+      "key": "5a0794d9674f2ba72a7e20d5a302345fb0fe140190b0902c592bc8db7d0c5894",
+      "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798397624.4584277,
+      "expires_at": 1798484024.4584277
+    },
+    {
+      "key": "54437cabad2e5b7ef15c3c6bf42c1b989ac371725cb8a6ad0c7f9e503babd985",
+      "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798397625.3902683,
+      "expires_at": 1798484025.3902683
     }
   ]
 }
