@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b79c61973ab7290545c2e7d5e00372e2f34f98a724cce1b0e5c4ee84fd1a7503",
-      "title": "Mauricio Pochettino confirms double Man Utd injury blow with six stars ruled out",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798299369.421664,
-      "expires_at": 1798385769.421664
-    },
-    {
       "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
       "title": "Aston Villa latest: Emery confirms Garnacho wants to leave",
       "summary": "Aston Villa beat Chelsea 2-0 at Stamford Bridge, with Alysson scoring twice in the first half. Villa played the final half-hour with 10 men after Joao Gomes was sent off for two bookings, but kept a clean sheet to extend their unbeaten league run to 12 matches. ⚽",
@@ -1619,6 +1610,24 @@
       "status": "posted",
       "recorded_at": 1798385209.9294112,
       "expires_at": 1798471609.9294112
+    },
+    {
+      "key": "2d5b2cb6a9cd308ed7e8e1926996239f8815981712b93b079efa58976341aca5",
+      "title": "Manchester United v Nottingham Forest: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798385826.09033,
+      "expires_at": 1798472226.09033
+    },
+    {
+      "key": "8061aee2218db71c831dca076b66c09520114e79dc0c3f7e959f924249645265",
+      "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
+      "summary": "Joao Pedro scored a hat-trick as Chelsea beat Coventry in the Premier League on Sunday. The striker opened the scoring after Chelsea carved through the Coventry defence and completed a clinical treble. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798385829.4478123,
+      "expires_at": 1798472229.4478123
     }
   ]
 }
