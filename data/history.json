@@ -1619,6 +1619,24 @@
       "status": "non_news",
       "recorded_at": 1798395768.0926523,
       "expires_at": 1798482168.0926523
+    },
+    {
+      "key": "b25bce0583fbb516a5372dbbccd0ccd8ba1d794b161d6221edb78ae570e1a3ae",
+      "title": "“For sure…”: Chelsea boss Xabi Alonso delivers major transfer blow to Man United and Liverpool",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798396693.6175044,
+      "expires_at": 1798483093.6175044
+    },
+    {
+      "key": "f38e992a66a168f5a09b14b6f0b5a474f567abf8549f996d208a2ea8baa10728",
+      "title": "Rashford scores as Man Utd win to move out of drop zone",
+      "summary": "Manchester United beat Nottingham Forest 2-0 at Old Trafford to climb out of the Premier League relegation zone. Youri Tielemans scored from a set piece before Marcus Rashford added a second from a corner, his first United goal in two years. The win was United's third of the league season and lifted them one point above the bottom three. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798396696.346929,
+      "expires_at": 1798483096.346929
     }
   ]
 }
