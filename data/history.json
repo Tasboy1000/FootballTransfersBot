@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6dcdcb1c564a7e9b9f6e5a2d93b45ac4f2e14f4ba729975fda97c3f2f9c4c8bc",
-      "title": "Journalist reveals the reason why Florian Wirtz is not starting against Hull City",
-      "summary": "Florian Wirtz was named on the bench for Liverpool's Boxing Day trip to Hull City after being affected by illness in recent days. Cody Gakpo and Bradley Barcola were absent from the matchday squad with minor injury issues, so Andoni Iraola handed starts to youngsters Rio Ngumoha and Victor Munoz. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798304324.6039038,
-      "expires_at": 1798390724.6039038
-    },
-    {
       "key": "978bfbf257db6e15665c7a6e94cc3ab2bc0088910abac2f8e555872a28287f30",
       "title": "Serie A’s five best comebacks of 2026",
       "summary": "",
@@ -1628,6 +1619,22 @@
       "status": "duplicate",
       "recorded_at": 1798390477.307076,
       "expires_at": 1798476877.307076
+    },
+    {
+      "key": "0376019c516c02f2073e1f76b61678f5e65f9434d06ef31c0a86d9ce35ba2b99",
+      "title": "Xabi Alonso issues instant update on Joao Pedro as striker suffers fresh injury",
+      "summary": "Chelsea striker Joao Pedro is set for tests after being forced off with a suspected knee injury during his hat-trick in the 3-1 win at Coventry. Manager Xabi Alonso said the club must wait a couple of days for more information. Pedro had only just returned from a thigh injury that kept him out of eight matches. ⚽",
+      "poll": {
+        "question": "How worried should Chelsea be about Joao Pedro's knee injury?",
+        "options": [
+          "Very worried",
+          "Somewhat worried",
+          "Not worried at all"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798390791.9220984,
+      "expires_at": 1798477191.9220984
     }
   ]
 }
