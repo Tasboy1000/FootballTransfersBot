@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "82c759cbddd5ec5b5e83f88e7dc5241c9fe603fab1fab29ad4c7ed5e8cff69d4",
-      "title": "Man Utd protests: Police confirm extra measures for Nottingham Forest clash",
-      "summary": "Greater Manchester Police have confirmed additional resources will be in place for Manchester United's home clash with Nottingham Forest on Sunday. Police are not currently expecting large-scale disruption but are reviewing information after fans blocked the team bus before the Coventry game. Manager Mauricio Pochettino has called for unity amid ongoing protests against the club's ownership.",
-      "poll": {
-        "question": "Will Manchester United beat Nottingham Forest on Sunday?",
-        "options": [
-          "Yes",
-          "No",
-          "Draw"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798294756.70405,
-      "expires_at": 1798381156.70405
-    },
-    {
       "key": "4019719f7a334e5ee66cf794f6bf6dcefd5657370f1d1a2635710e26a922287d",
       "title": "Manchester United suffer double injury blow as update issued on five players",
       "summary": "",
@@ -1622,6 +1606,15 @@
       "status": "non_news",
       "recorded_at": 1798380867.1824305,
       "expires_at": 1798467267.1824305
+    },
+    {
+      "key": "ab481e29290e2ec495e81a7438e4019c44a3ddc29c0280bde279b32563579aed",
+      "title": "Altena's stunning free-kick earns Hearts derby win over Hibs",
+      "summary": "Jordi Altena's stunning second-half free-kick gave Hearts a 1-0 win over Hibs in the Edinburgh derby at Tynecastle. Claudio Braga missed a penalty for Hearts before the break, while Hibs were denied a spot-kick when VAR ruled an offence occurred before the corner was taken. Hearts stay third in the Scottish Premiership, with Hibs 11th and only off the bottom on goal difference. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798381179.5546067,
+      "expires_at": 1798467579.5546067
     }
   ]
 }
