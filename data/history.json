@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "42976752c06e71e5c32ed89e18b7c59ad30e86025cfcf9141723ffff56ea1b92",
-      "title": "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798315421.8560197,
-      "expires_at": 1798401821.8560197
-    },
-    {
       "key": "567d87a95d3c45b4da160c44e486144137e684f8dffc6a670fb1db448ecfbd61",
       "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
       "summary": "",
@@ -1665,6 +1656,21 @@
       "status": "posted",
       "recorded_at": 1798401670.0340726,
       "expires_at": 1798488070.0340726
+    },
+    {
+      "key": "28e6e9a43a677476aa03aa4732787fca76a7ed04c8b7f04f54dbf93f6c8ec95f",
+      "title": "Mauricio Pochettino stance on Marcus Rashford transfer from Man United amid Bayern Munich interest",
+      "summary": "Mauricio Pochettino says he wants Marcus Rashford to stay at Manchester United in January amid interest from Bayern Munich. Pochettino said Rashford is an important player and that he hopes he remains at the club. Rashford has scored once and provided two assists in his last three appearances under Pochettino. ⚽",
+      "poll": {
+        "question": "Should Manchester United keep or sell Marcus Rashford in January?",
+        "options": [
+          "Keep him",
+          "Sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798401978.1777222,
+      "expires_at": 1798488378.1777222
     }
   ]
 }
