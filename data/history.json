@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "732bb41d6b333d3a7ce9cfd5f4e6ea7e0fc428e77e333f30c2180b6250e80932",
-      "title": "Everton continue to slide after worrying Sunderland defeat",
-      "summary": "Everton were booed off after a 2-0 home defeat to Sunderland, extending their winless Premier League run to seven games. Nilson Angulo opened the scoring before Noah Sadiki sealed the win in the 70th minute, with fans chanting for David Moyes to be sacked. Everton have taken just two points since the November international break and are sliding towards the relegation fight. ⚽",
-      "poll": {
-        "question": "Should Everton stick with David Moyes?",
-        "options": [
-          "Yes, back him",
-          "No, make a change"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798304944.459892,
-      "expires_at": 1798391344.459892
-    },
-    {
       "key": "1df3b17132603444b6c3e9d020561b88dd6e064c787676770ed5a24844f837c3",
       "title": "Ipswich show signs of life in draw with Brentford",
       "summary": "Ipswich drew 0-0 with Brentford under interim boss Sone Aluko, showing an improved, organised performance after Gary O'Neil's sacking. Issa Diop hit the crossbar late for Ipswich, whose winless Premier League run now stands at 11 games. Brentford goalkeeper Ellery Balcombe kept a clean sheet on his Premier League debut. ⚽",
@@ -1611,6 +1596,33 @@
       "status": "posted",
       "recorded_at": 1798390791.9220984,
       "expires_at": 1798477191.9220984
+    },
+    {
+      "key": "190d4b2ea1a4a959cbb1e2aafdf68895b21216caa752a7eea64409fa6d1db991",
+      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798391431.3954253,
+      "expires_at": 1798477831.3954253
+    },
+    {
+      "key": "3c2fe6fec8ec919bf25b2238d112f448025987e264b1dc0c73a05c26c00ec1df",
+      "title": "Sportsound: Reaction as Hearts edge by Hibs in the Edinburgh derby",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798391432.9645052,
+      "expires_at": 1798477832.9645052
+    },
+    {
+      "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
+      "title": "Chelsea latest: Gusto and Penders staying in January, says Alonso",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798391434.9671605,
+      "expires_at": 1798477834.9671605
     }
   ]
 }
