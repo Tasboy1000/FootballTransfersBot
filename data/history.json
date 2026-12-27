@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9af46713eded74b1c22f337d50a3d99348a3c5fa54a80d14251c9ff20c2d0363",
-      "title": "EFL manager sent home hours before match amid squad fitness fears",
-      "summary": "Cardiff City head coach Brian Barry-Murphy missed the Boxing Day match against Millwall after being sent home by the club doctor with flu. Assistant head coach Lee Riley took charge as Cardiff lost 1-0 at home in the Championship. Riley said Barry-Murphy hopes to return for the trip to Birmingham City on 29 December, though medical staff will monitor him. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798319450.1078575,
-      "expires_at": 1798405850.1078575
-    },
-    {
       "key": "f90d0ee2bd5ded01bf3e21a427ca92156588019b4684fe1034e5feec88acfc3d",
       "title": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
       "summary": "Newcastle scored against Manchester City after goalkeeper Gianluigi Donnarumma threw the ball straight to Jacob Murphy. City had earlier regained the lead through Jeremy Doku, who spared Donnarumma's blushes after his error. ⚽",
@@ -1682,6 +1673,33 @@
       "status": "posted",
       "recorded_at": 1798405679.359688,
       "expires_at": 1798492079.359688
+    },
+    {
+      "key": "b6c5d2e4beb4eb20ad6e4bbe2c2ee60be75768694ceb6bd5774c709281a6767c",
+      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798405985.5936506,
+      "expires_at": 1798492385.5936506
+    },
+    {
+      "key": "ccf25d45086e0924c8e03c346f862d4ed1a1407d48c643f2b3e7d2f06e716959",
+      "title": "Insipid Arsenal slump to Crystal Palace draw as Mikel Arteta given clear January objective",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798405986.7983148,
+      "expires_at": 1798492386.7983148
+    },
+    {
+      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
+      "title": "Arsenal latest: Wright calls for attacking reinforcements in January",
+      "summary": "Mikel Arteta says Bukayo Saka is close to returning from his thigh injury and could be in the Arsenal squad at Crystal Palace on Sunday, though he will not start. Arteta also confirmed Cristhian Mosquera will not be allowed to leave in January, calling him key, and said Kai Havertz is set for a new contract. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798405989.4144957,
+      "expires_at": 1798492389.4144957
     }
   ]
 }
