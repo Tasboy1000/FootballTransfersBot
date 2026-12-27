@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "dc417fa797e1bc4125605810f1e4b39dd83b830a0984df5a76c47879fa5bb531",
-      "title": "Manchester United suffer double injury blow as Mauricio Pochettino rules two stars out of Nottingham Forest clash",
-      "summary": "Mauricio Pochettino has confirmed that Lisandro Martinez and Matthijs de Ligt will miss Manchester United's Premier League clash with Nottingham Forest on Sunday. Martinez has been out for United's last four matches, while De Ligt has missed the previous two league games. With Leny Yoro also injured, United's defensive options are severely stretched as they look to climb out of the relegation zone. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798300316.6511133,
-      "expires_at": 1798386716.6511133
-    },
-    {
       "key": "c2d89d61ad744cead182e0e7e8df0bd754a4a48b94116f9aa5e1d242be08a7f6",
       "title": "Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains",
       "summary": "Unai Emery has confirmed that Alejandro Garnacho wants to leave Aston Villa just five months into his loan from Chelsea. The winger has not featured since being an unused substitute against Barcelona on 3 November, and his loan includes a conditional obligation to buy worth around £42m but reportedly no break clause. Chelsea manager Xabi Alonso said no decision has been made on an early return, suggesting any change would come in the summer. ⚽",
@@ -1594,6 +1585,23 @@
       "status": "duplicate",
       "recorded_at": 1798386136.9778423,
       "expires_at": 1798472536.9778423
+    },
+    {
+      "key": "5d5324f59f347679b6a56c2f9b0e0536f31382c529490017759c86cc250cf25d",
+      "title": "Juventus open to Kelly sale as Man Utd, Palace and Sunderland circle",
+      "summary": "Juventus are reportedly open to selling defender Lloyd Kelly in January, with Manchester United, Crystal Palace and Sunderland interested. The 28-year-old former Bournemouth and Newcastle player is said to want more playing time and a return to England. Kelly has a release clause of around €40m, but Juventus would reportedly consider offers above €20m. ⚽",
+      "poll": {
+        "question": "Where should Lloyd Kelly move in January?",
+        "options": [
+          "Manchester United",
+          "Crystal Palace",
+          "Sunderland",
+          "Stay at Juventus"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798386757.0816655,
+      "expires_at": 1798473157.0816655
     }
   ]
 }
