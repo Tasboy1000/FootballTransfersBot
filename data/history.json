@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "c2d89d61ad744cead182e0e7e8df0bd754a4a48b94116f9aa5e1d242be08a7f6",
-      "title": "Unai Emery confirms Alejandro Garnacho wants early Aston Villa exit but key transfer clause remains",
-      "summary": "Unai Emery has confirmed that Alejandro Garnacho wants to leave Aston Villa just five months into his loan from Chelsea. The winger has not featured since being an unused substitute against Barcelona on 3 November, and his loan includes a conditional obligation to buy worth around £42m but reportedly no break clause. Chelsea manager Xabi Alonso said no decision has been made on an early return, suggesting any change would come in the summer. ⚽",
-      "poll": {
-        "question": "What should happen with Garnacho's loan?",
-        "options": [
-          "Return to Chelsea in January",
-          "Stay at Villa until summer",
-          "Loan elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798300627.7287974,
-      "expires_at": 1798387027.7287974
-    },
-    {
       "key": "9e7c492136f5507972c1a27cae9ade1a7d16c08d18c5e3bc47df5c29d68664bf",
       "title": "Serie A’s best goals of 2026: From Conceição’s volley to Rowe’s late stunner",
       "summary": "",
@@ -1602,6 +1586,15 @@
       "status": "posted",
       "recorded_at": 1798386757.0816655,
       "expires_at": 1798473157.0816655
+    },
+    {
+      "key": "0392093d385acd574deef62310e4404d74787bee1e54bad8ae78a52aa4d6e7e7",
+      "title": "Arsenal could finally land priority attacking target after significant transfer development",
+      "summary": "Arsenal are reportedly encouraged in their pursuit of RB Leipzig winger Antonio Nusa, with Leipzig stepping up their search for replacements ahead of the January window. Leipzig have valued the 20-year-old at around €100m and have been reluctant to sell, but contract extension talks have made little progress. Arsenal are said to have completed extensive background checks on Nusa.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798387065.948124,
+      "expires_at": 1798473465.948124
     }
   ]
 }
