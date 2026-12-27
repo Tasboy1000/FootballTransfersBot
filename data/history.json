@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "32cd9c0d9e8af2e4fe5e1396274d6a1619bcfcbedc8633239f2ead78a9a61407",
-      "title": "Mauricio Pochettino explains drastic Man Utd rule changes after star expresses 'shock'",
-      "summary": "Mauricio Pochettino has explained his changes to Manchester United's training, introducing double sessions and collective gym work to build fitness, tactical understanding and team chemistry. Goalkeeper Senne Lammens said the approach was a shock at first but that the squad has adapted. United sit bottom of the Premier League with Pochettino having won one of his eight matches in charge.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798316039.4667747,
-      "expires_at": 1798402439.4667747
-    },
-    {
       "key": "e614a84303a779addf7cd7c3181b4835bb9e26a8c82d680d3b2b1f75a151dc38",
       "title": "The referee 'panicked' - Iraola criticical over Hull equaliser",
       "summary": "",
@@ -1680,6 +1671,22 @@
       "status": "posted",
       "recorded_at": 1798402288.3451164,
       "expires_at": 1798488688.3451164
+    },
+    {
+      "key": "63541b745b74fc92dfa8a5f245c18654588820e67fd019ab5a5f3cb390738a53",
+      "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
+      "summary": "Liverpool, Chelsea and Tottenham are reportedly monitoring Benfica winger Andreas Schjelderup ahead of the January window. Liverpool have sent scouts to watch the 22-year-old Norwegian, who has four goals and seven assists this season, while Benfica could demand €45m-€55m. Tottenham previously explored a deal in the summer.",
+      "poll": {
+        "question": "Which club would be the best move for Andreas Schjelderup?",
+        "options": [
+          "Liverpool",
+          "Chelsea",
+          "Tottenham"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798402597.746408,
+      "expires_at": 1798488997.746408
     }
   ]
 }
