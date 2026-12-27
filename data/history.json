@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "671e8e57fff5b13cbbd55642904dccdc6d0614b4160321efd5d3b2583c3e8b93",
-      "title": "Performance made me proud - Ipswich  caretaker head coach Aluko",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798308646.2524714,
-      "expires_at": 1798395046.2524714
-    },
-    {
       "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
       "title": "Transfer Centre LIVE! 'Bayern Munich weighing up January move for Rashford'",
       "summary": "Mauricio Pochettino says Manchester United should be open to strengthening every area of the squad in January if the right players become available. United, bottom of the Premier League and two points from safety, are expected to prioritise defence and attack when the window opens on 1 January. Pochettino stressed the need for Premier League-ready signings with the personality to handle the pressure at the club. ⚽",
@@ -1613,6 +1604,21 @@
       "status": "posted",
       "recorded_at": 1798394834.5333807,
       "expires_at": 1798481234.5333807
+    },
+    {
+      "key": "91cc879795355a4abcd34eb7f71678a1230ce18dd6f4cd454e6a816f9664461d",
+      "title": "Arsenal target 11-G/A Bundesliga ace as Andrea Berta explores January move",
+      "summary": "Arsenal are reportedly considering a January move for Augsburg midfielder Fabian Rieder, with sporting director Andrea Berta identifying the Switzerland international as a target. Augsburg are said to want around €35m for the 24-year-old, who has five goals and six assists this season, and AC Milan are also interested. ⚽",
+      "poll": {
+        "question": "Should Arsenal sign Fabian Rieder in January?",
+        "options": [
+          "Yes, strengthen now",
+          "No, wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798395144.0365536,
+      "expires_at": 1798481544.0365536
     }
   ]
 }
