@@ -1962,6 +1962,23 @@
       "status": "non_news",
       "recorded_at": 1798413769.1083806,
       "expires_at": 1798500169.1083806
+    },
+    {
+      "key": "b2e7877982b64bf0b98ea60d0fbab57244fcb6c4ff16e54e2915d3c549ad160e",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope",
+      "summary": "Arsenal's defensive record has come under scrutiny after Axel Disasi's late header earned Crystal Palace a 1-1 draw at Selhurst Park, cutting the Gunners' lead at the top to four points. Mikel Arteta's side have now conceded in each of their past nine matches in all competitions and kept no clean sheet in seven straight Premier League games. Arteta admitted the lack of shutouts is a surprise and said his team must defend key moments better. ⚽",
+      "poll": {
+        "question": "What is Arsenal's biggest issue right now?",
+        "options": [
+          "Defensive lapses",
+          "Not killing games off",
+          "Lack of a prolific striker",
+          "Nothing - they're top"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798414080.4490678,
+      "expires_at": 1798500480.4490678
     }
   ]
 }
