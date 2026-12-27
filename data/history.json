@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "4828b124755d1a7580956ebf57998242a6e4f245834d7722c1da9cec8f609b49",
-      "title": "EFL star held back by teammates as red card sparks major head loss",
-      "summary": "West Brom midfielder Rabby Nzingoula was sent off for a second yellow card in the 88th minute of their 0-0 draw at Lincoln City on Boxing Day. The 21-year-old reacted furiously to the decision and had to be restrained by teammates, including Jayson Molumby and Matt Phillips. He now faces a one-match ban, with a longer suspension possible given his reaction. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798305870.6679173,
-      "expires_at": 1798392270.6679173
-    },
-    {
       "key": "1dd29dea6f7ab7a8919109541887bb5c3eeb192b58340b85bc4e7c6c5e66c942",
       "title": "91% pass accuracy, 13 defensive contributions: Tottenham star produces masterclass against Bournemouth",
       "summary": "",
@@ -1599,6 +1590,15 @@
       "status": "non_news",
       "recorded_at": 1798392054.1852615,
       "expires_at": 1798478454.1852615
+    },
+    {
+      "key": "e20ada95c690d14069d20cc142b7012b3950bff5aaa3d0d8f85001e8d86b07d9",
+      "title": "Crystal Palace vs Arsenal team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798392362.9796278,
+      "expires_at": 1798478762.9796278
     }
   ]
 }
