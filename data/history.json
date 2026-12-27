@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "494e3821651d1e31f5b69a200fb64802b0b3875679a43ca3be57152769fb164d",
-      "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798293221.2794259,
-      "expires_at": 1798379621.2794259
-    },
-    {
       "key": "82c759cbddd5ec5b5e83f88e7dc5241c9fe603fab1fab29ad4c7ed5e8cff69d4",
       "title": "Man Utd protests: Police confirm extra measures for Nottingham Forest clash",
       "summary": "Greater Manchester Police have confirmed additional resources will be in place for Manchester United's home clash with Nottingham Forest on Sunday. Police are not currently expecting large-scale disruption but are reviewing information after fans blocked the team bus before the Coventry game. Manager Mauricio Pochettino has called for unity amid ongoing protests against the club's ownership.",
@@ -1613,6 +1604,15 @@
       "status": "non_news",
       "recorded_at": 1798379321.2664623,
       "expires_at": 1798465721.2664623
+    },
+    {
+      "key": "633a09c6dd00aa9d70e22416a8e662c08c41912e6e057d49b7fcafc5bbdbccf4",
+      "title": "Juventus drop ‘untouchable’ tag on Yildiz as PSG circle",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798379632.4350305,
+      "expires_at": 1798466032.4350305
     }
   ]
 }
