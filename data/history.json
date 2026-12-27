@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1b1ec8a1af2dfbe45b72b51af323414031a2dd64900ff7d97e3adf94e9ecfade",
-      "title": "Four Manchester United flops could be sold in major January transfer window clear-out",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798282453.3571444,
-      "expires_at": 1798368853.3571444
-    },
-    {
       "key": "502fefbcfb06ea7d9d8c7312222fa67d0affcd3756ce3f7e0acf1336b8a4d566",
       "title": "Five standout Italy internationals of 2026: Esposito leads the way",
       "summary": "",
@@ -1669,6 +1660,15 @@
       "status": "duplicate",
       "recorded_at": 1798368778.5776703,
       "expires_at": 1798455178.5776703
+    },
+    {
+      "key": "9dc9a61d64215cf2747f97f1590c0c5bec0874785d2f240053ce512d68d63d89",
+      "title": "Mikel Arteta explains mystery surrounding Arsenal star’s lack of playing time",
+      "summary": "Mikel Arteta says Martín Zubimendi remains an important part of Arsenal's plans despite limited playing time this season. Arteta said the midfielder returned late after Spain's World Cup win and then suffered three separate injuries, making it difficult for him to get up to speed. Zubimendi has played just 107 minutes of Premier League football this campaign. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798369089.5342093,
+      "expires_at": 1798455489.5342093
     }
   ]
 }
