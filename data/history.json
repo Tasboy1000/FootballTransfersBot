@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "149d590171a5c118d07ad322a6e38885974e3218235a47635c0b6e26fb2203ec",
-      "title": "‘A joy to watch’: BBC pundit blown away by Liverpool star’s  first-half display against Hull City",
-      "summary": "Liverpool teenager Rio Ngumoha impressed on his start against Hull City, setting up Alexander Isak for a header that hit the crossbar. BBC pundit Paul Robinson called the 18-year-old's first-half display \"a joy to watch\". Ngumoha's contract runs to June 2028, with extension talks reportedly stalled amid interest from Bayern Munich. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798312648.7390258,
-      "expires_at": 1798399048.7390258
-    },
-    {
       "key": "1b12b2756b1ca2478f3501bdf7d4d0b5d7ce41391739d630d01a032ac1614d18",
       "title": "Furious Jamie Carragher rages at 'ridiculous' rule after Liverpool caught out by Hull",
       "summary": "Jamie Carragher criticised the Premier League rule that requires injured players to leave the pitch for a minute after play is stopped, after Liverpool conceded while Joe Gomez was off the field against Hull. Gomez went down after a challenge from Matt Crooks, and John Egan scored from Sorba Thomas's cross during his absence. Carragher called the rule \"absolutely ridiculous\" and questioned why the fouled team should be disadvantaged. ⚽",
@@ -1678,6 +1669,24 @@
       "status": "posted",
       "recorded_at": 1798398882.388257,
       "expires_at": 1798485282.388257
+    },
+    {
+      "key": "3fa66e648262c8f766f658ee83b5e1e2837189ca0045e2e014b9fad9c9e946ac",
+      "title": "Pochettino 'so happy' with win over Forest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798399188.7997909,
+      "expires_at": 1798485588.7997909
+    },
+    {
+      "key": "41015fa9df05910bc1a2de5f1a22b85413197f32aadb6317cd32d29675ff0ef8",
+      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "summary": "Nottingham Forest head coach Oliver Glasner admitted his side's set-up was \"not good enough\" after their 2-0 defeat to Manchester United at Old Trafford. Glasner took responsibility for the performance as Forest lost to goals from Youri Tielemans and Marcus Rashford. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798399192.4322646,
+      "expires_at": 1798485592.4322646
     }
   ]
 }
