@@ -1598,6 +1598,24 @@
       "status": "posted",
       "recorded_at": 1798388617.5915484,
       "expires_at": 1798475017.5915484
+    },
+    {
+      "key": "77f91816585dc207b719fab2561fd4cf6aedb42b4b1850faa32c6a55acf5cca6",
+      "title": "Man United make major change ahead of Nottingham Forest clash amid new protest fears",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798388924.056978,
+      "expires_at": 1798475324.056978
+    },
+    {
+      "key": "314b411dedb2ecd4508eafce10ac2d9626d49656f4952d68ce0ea3d435784aad",
+      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+      "summary": "Joao Pedro scored a hat-trick as Chelsea beat Coventry City 3-1 at the CBS Arena, with Cole Palmer providing an assist. Ephram Mason-Clark pulled one back for Coventry after a VAR review. Chelsea move up to eighth in the Premier League, while Coventry remain 16th. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798388926.8161259,
+      "expires_at": 1798475326.8161259
     }
   ]
 }
