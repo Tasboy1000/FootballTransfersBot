@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "aa4b6b0facb8fe472d762cac328c56114918a838cd16df8cb24e73109cc29879",
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "summary": "Aston Villa beat Leeds United 2-0 at Villa Park, with Nicolas Jackson scoring his 10th Premier League goal before Ilia Gruev's own goal from about 30 yards out. Gruev, making his first Premier League start of the season, fired a pass back towards his own goal without looking, and goalkeeper James Trafford could not keep it out. Leeds boss Daniel Farke called it a decisive mistake but said the team would move on. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798303094.3878045,
-      "expires_at": 1798389494.3878045
-    },
-    {
       "key": "f9adcba5218661ea29177a51bb7ff05af09daf26270323bc97fddb80cb959f9e",
       "title": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
       "summary": "",
@@ -1607,6 +1598,21 @@
       "status": "posted",
       "recorded_at": 1798388926.8161259,
       "expires_at": 1798475326.8161259
+    },
+    {
+      "key": "2c9f8038c15f177ef723619bff766311496eefa47b6793aa80f0068742bba98a",
+      "title": "Arsenal revive interest in €100m superstar with fresh enquiry ahead of January window",
+      "summary": "Arsenal have reportedly revived their interest in Juventus forward Kenan Yildiz after receiving encouragement that the Italian club could consider a January sale. Juventus would reportedly demand at least €100m, with PSG and Real Madrid also monitoring the 21-year-old. Arsenal are simultaneously pursuing RB Leipzig winger Antonio Nusa. ⚽",
+      "poll": {
+        "question": "Who should Arsenal prioritise in January?",
+        "options": [
+          "Kenan Yildiz",
+          "Antonio Nusa"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798389546.5971823,
+      "expires_at": 1798475946.5971823
     }
   ]
 }
