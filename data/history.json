@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "bb47fb9559c91d51f6a1df16f58a33dccbb1447589faa5e3c695fdc50a4b0662",
-      "title": "Dejan Lovren leaps to Mohamed Salah's defence after backlash to Christmas photo",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798281819.547015,
-      "expires_at": 1798368219.547015
-    },
-    {
-      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
-      "title": "EFL latest: Bristol City approach Ramsey over managerial vacancy",
-      "summary": "Oxford United have been handed a one-window fee restriction by the EFL, meaning they cannot pay transfer, compensation or loan fees to register players in January. The club was also fined £3,500 after two late payments were reported, and an appeal was unsuccessful. Head coach Aaron Ramsey will have limited scope to strengthen his squad next month. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798281822.965675,
-      "expires_at": 1798368222.965675
-    },
-    {
       "key": "1b1ec8a1af2dfbe45b72b51af323414031a2dd64900ff7d97e3adf94e9ecfade",
       "title": "Four Manchester United flops could be sold in major January transfer window clear-out",
       "summary": "",
@@ -1663,6 +1645,21 @@
       "status": "posted",
       "recorded_at": 1798367853.05458,
       "expires_at": 1798454253.05458
+    },
+    {
+      "key": "f770866f1c8d307beae063c8fa81da280402e782987f4329a0af6678dd6c8c63",
+      "title": "Fàbregas identifies Liverpool attacker as potential January signing amid Nico Paz uncertainty",
+      "summary": "Como are reportedly interested in signing Liverpool winger Federico Chiesa in January, with Cesc Fàbregas considering him as an attacking option amid uncertainty over Nico Paz's future. A loan move has been suggested, though no negotiations are confirmed. Liverpool manager Andoni Iraola recently said Lewis Koumas is ahead of Chiesa in the pecking order. ⚽",
+      "poll": {
+        "question": "Should Liverpool let Federico Chiesa leave on loan in January?",
+        "options": [
+          "Yes, he needs regular football",
+          "No, keep him as squad depth"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798368471.3494856,
+      "expires_at": 1798454871.3494856
     }
   ]
 }
