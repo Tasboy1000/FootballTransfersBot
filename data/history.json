@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "f770866f1c8d307beae063c8fa81da280402e782987f4329a0af6678dd6c8c63",
-      "title": "Fàbregas identifies Liverpool attacker as potential January signing amid Nico Paz uncertainty",
-      "summary": "Como are reportedly interested in signing Liverpool winger Federico Chiesa in January, with Cesc Fàbregas considering him as an attacking option amid uncertainty over Nico Paz's future. A loan move has been suggested, though no negotiations are confirmed. Liverpool manager Andoni Iraola recently said Lewis Koumas is ahead of Chiesa in the pecking order. ⚽",
-      "poll": {
-        "question": "Should Liverpool let Federico Chiesa leave on loan in January?",
-        "options": [
-          "Yes, he needs regular football",
-          "No, keep him as squad depth"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798368471.3494856,
-      "expires_at": 1798454871.3494856
-    },
-    {
       "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
       "title": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest",
       "summary": "",
@@ -1983,6 +1968,31 @@
       "status": "posted",
       "recorded_at": 1798454405.165838,
       "expires_at": 1798540805.165838
+    },
+    {
+      "key": "ce5efe501b22ad7e42b64da7ce8cd8a86ee99941a31bc81e17f9fbaea9dfdb8d",
+      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798455019.3779774,
+      "expires_at": 1798541419.3779774
+    },
+    {
+      "key": "5ff1fae6f2d4019ab2c0a46915d58b1211c727a3cb9052ec50e8413d511e913d",
+      "title": "One of Europe’s best dribblers wants to join Liverpool and play alongside Florian Wirtz – report",
+      "summary": "RB Leipzig winger Brajan Gruda is reportedly keen on a move to Liverpool, with the Germany international said to favour linking up with Florian Wirtz at Anfield. Gruda, on loan at Leipzig from Brighton until June 2027, has attracted interest from several major European clubs. Liverpool are said to be seeking a left-footed right winger for Andoni Iraola's attack. ⚽",
+      "poll": {
+        "question": "Would Brajan Gruda be a good signing for Liverpool?",
+        "options": [
+          "Yes, perfect fit",
+          "No, not good enough",
+          "Only on a permanent deal"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798455023.593582,
+      "expires_at": 1798541423.593582
     }
   ]
 }
