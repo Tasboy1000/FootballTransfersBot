@@ -2013,6 +2013,24 @@
       "status": "posted",
       "recorded_at": 1798459983.6904495,
       "expires_at": 1798546383.6904495
+    },
+    {
+      "key": "1d6e2500e21cc91d30d134c0e9ac4d2f45c39ce27ba8d664cb540cf5dfdce945",
+      "title": "Rashford raising United from the depths would be a fine redemption arc",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798460292.0724988,
+      "expires_at": 1798546692.0724988
+    },
+    {
+      "key": "e35d6f49afae6b336490da38d0f47b1fed3438110545500f3f8fbd752da30033",
+      "title": "Fulham latest: Arbeloa under increasing pressure ahead of Arsenal match",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798460294.1336374,
+      "expires_at": 1798546694.1336374
     }
   ]
 }
