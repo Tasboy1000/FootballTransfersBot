@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "36ad3b56a01a18894a8919a2c3135feed73a84843ab1fa92a652e28cd02e0dbc",
-      "title": "Arsenal and Liverpool scout “one of the best” Spaniards with a €60m release clause",
-      "summary": "Arsenal, Liverpool and Aston Villa are reportedly monitoring Real Sociedad centre-back Jon Martín, with Real Madrid, Barcelona and Atlético Madrid also watching the 20-year-old. Sociedad extended his contract to 2032 in July and his release clause is said to be around €60m. Interest is currently at the scouting stage. ⚽",
-      "poll": {
-        "question": "Which club would be the best move for Jon Martín?",
-        "options": [
-          "Arsenal",
-          "Liverpool",
-          "Aston Villa",
-          "Real Madrid"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798366620.494102,
-      "expires_at": 1798453020.494102
-    },
-    {
       "key": "1fde95594fa97f67eeeb02e3da52313d641873cd853c878e21f51edeab664ed5",
       "title": "Nine players set to miss Man Utd vs Nottingham Forest after double injury blow",
       "summary": "Manchester United will be without Lisandro Martinez and Matthijs de Ligt for Sunday's Premier League clash with Nottingham Forest, with Leny Yoro, Carlos Baleba, Benjamin Sesko, Manuel Ugarte and James McAtee also sidelined. Forest are missing Nicolas Dominguez and Chris Wood but welcome back Murillo from suspension. United sit bottom of the table and need a win at Old Trafford to climb out of the bottom three. ⚽",
@@ -1964,6 +1947,15 @@
       "status": "posted",
       "recorded_at": 1798452237.4303052,
       "expires_at": 1798538637.4303052
+    },
+    {
+      "key": "3ba190d73e579c116d38ba590d953c0df096062afde2f28b08165b8d1a8be811",
+      "title": "Gary Neville hammers 'embarrassing' Man Utd star for action in Nottingham Forest win",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798453160.3147461,
+      "expires_at": 1798539560.3147461
     }
   ]
 }
