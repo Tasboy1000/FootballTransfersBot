@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b28fcd64042135f1d94f6315b8a73b4f3a2cba6a11d7021900d24373716f8106",
-      "title": "PSG ready to send opening offer for Yildiz as Juventus set asking price",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798362296.6196883,
-      "expires_at": 1798448696.6196883
-    },
-    {
-      "key": "a9815d32c6a5aa8eb991630ba92ed122f9e319080e5cec73ee2e4b399c10df8c",
-      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
-      "summary": "Frank Lampard has backed Chelsea manager Xabi Alonso ahead of Coventry's Premier League meeting with his former club on Sunday. Lampard said Chelsea's inconsistency is not unique in the league and that Alonso is a smart coach who can turn things around. He added that a great club like Chelsea will always find a way back to the top. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798362300.613767,
-      "expires_at": 1798448700.613767
-    },
-    {
       "key": "054da4562897b28053dcc5c250221ee36a6715d9bcb6e23afa1dc9a3e177a77e",
       "title": "Do Arsenal have a midfield dilemma?",
       "summary": "Arsenal's midfield balance is under scrutiny after their 3-2 win over Manchester United, with Gary Neville questioning the Declan Rice, Martin Odegaard and Bruno Guimaraes combination. Arsenal are reportedly interested in Bournemouth's Alex Scott as they look to add competition in that area. ⚽",
@@ -1965,6 +1947,15 @@
       "status": "duplicate",
       "recorded_at": 1798448507.0269198,
       "expires_at": 1798534907.0269198
+    },
+    {
+      "key": "23c59b6d3bb4f33bd42caff235b75ef921ad974db7e48887bac6d28a206be53d",
+      "title": "Man United target versatile 28-year-old defender with Premier League experience",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798448819.1623847,
+      "expires_at": 1798535219.1623847
     }
   ]
 }
