@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "142d37748feff43541ce0b60971afa171818b387bfa106c27d77d791cced1896",
-      "title": "Tottenham eye bargain move for in-form 24-year-old before release clause rises",
-      "summary": "Tottenham are reportedly prepared to trigger Roberto Fernandez's €35m release clause in January, with the Espanyol striker emerging as a target for Roberto De Zerbi. Everton are also interested in the 24-year-old, who has scored 10 goals in 18 appearances this season. The clause rises to €40m on 15 January. ⚽",
-      "poll": {
-        "question": "Who should Roberto Fernandez join in January?",
-        "options": [
-          "Tottenham",
-          "Everton"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798393910.0110147,
-      "expires_at": 1798480310.0110147
-    },
-    {
       "key": "67122cb58914ae964c954a76aa057c57623afc8e2eb946a3e9c99fde43bff686",
       "title": "Rashford scores first PL goal in two years to put Man Utd two up",
       "summary": "Marcus Rashford scored his first Premier League goal in two years to put Manchester United two goals up against Nottingham Forest at Old Trafford. The goal comes amid reports linking the forward with a January move away from United. ⚽",
@@ -1910,6 +1895,15 @@
       "status": "posted",
       "recorded_at": 1798480096.8473227,
       "expires_at": 1798566496.8473227
+    },
+    {
+      "key": "b383c4391db109452331d86f7c9051b573280c27f5fa1d4cd30e0278454092b7",
+      "title": "Report Amad Diallo targeted by Milan after Manchester United snub",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798480404.432126,
+      "expires_at": 1798566804.432126
     }
   ]
 }
