@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "7f0b78bee869cf86d6d0a44b1e85e29dd5c591e8976f1e9c68e858dd53d1e9c4",
-      "title": "Manchester United's first transfer window decision is their easiest after Nottingham Forest win",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798397623.321235,
-      "expires_at": 1798484023.321235
-    },
-    {
-      "key": "5a0794d9674f2ba72a7e20d5a302345fb0fe140190b0902c592bc8db7d0c5894",
-      "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798397624.4584277,
-      "expires_at": 1798484024.4584277
-    },
-    {
-      "key": "54437cabad2e5b7ef15c3c6bf42c1b989ac371725cb8a6ad0c7f9e503babd985",
-      "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798397625.3902683,
-      "expires_at": 1798484025.3902683
-    },
-    {
       "key": "b514f98c6f1f41e108ede4ed1373c36f9afe9ffcd1521707819cae291e61ee16",
       "title": "Bruno Fernandes and Marcus Rashford create Man United history to lift club out of relegation zone",
       "summary": "Manchester United beat Nottingham Forest 2-0 at Old Trafford to climb out of the Premier League relegation zone, with Youri Tielemans and Marcus Rashford scoring. Bruno Fernandes set up Rashford for his 15th Premier League assist for the forward, a record for a United player assisting a single team-mate. United also kept their first league clean sheet of the season. ⚽",
@@ -1902,6 +1875,21 @@
       "status": "posted",
       "recorded_at": 1798483852.3977733,
       "expires_at": 1798570252.3977733
+    },
+    {
+      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
+      "title": "Transfer Centre LIVE Retire after 1,000 goals? Ronaldo gives update on future",
+      "summary": "Cristiano Ronaldo has said he does not know what the future holds as he closes in on 1,000 career goals, with the 41-year-old Al-Nassr forward eight strikes short of the milestone. Ronaldo, who announced his international retirement last month, said he is living in the moment and still feels in good shape. He has scored 10 goals in his last nine appearances for Al-Nassr. ⚽",
+      "poll": {
+        "question": "Should Cristiano Ronaldo retire once he reaches 1,000 career goals?",
+        "options": [
+          "Yes, go out on a high",
+          "No, keep playing"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798484164.6712077,
+      "expires_at": 1798570564.6712077
     }
   ]
 }
