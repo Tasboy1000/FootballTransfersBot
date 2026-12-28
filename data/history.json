@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "d42239e05a67a1b3420a3f5df6efa0f546f7a7c4e006c1b830de52a2786ebbff",
-      "title": "Chelsea get approval to sign Bruno Fernandes if Man Utd relegated",
-      "summary": "Former Chelsea defender Frank Sinclair has suggested Chelsea would move for Bruno Fernandes if Manchester United are relegated this season. United sit bottom of the Premier League at Christmas for the first time since 1936, with Sinclair arguing Fernandes would not want to play in the Championship. He also warned that losing key players would make an immediate return difficult. ⚽",
-      "poll": {
-        "question": "Would Bruno Fernandes leave Man Utd if they are relegated?",
-        "options": [
-          "Yes, he'd move on",
-          "No, he'd stay and fight"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798387994.0367548,
-      "expires_at": 1798474394.0367548
-    },
-    {
       "key": "51b8a12fdd4c39b577ba2e3cfef4a8d2cc0b2b176ee302e996307bbd831e5820",
       "title": "New theory on why Dominik Szoboszlai wants out of Liverpool amid Real Madrid transfer link",
       "summary": "Real Madrid and Bayern Munich are reportedly monitoring Dominik Szoboszlai amid suggestions the Liverpool midfielder has grown unsettled after falling down the midfield pecking order under Andoni Iraola. Szoboszlai signed a five-year extension in July, and talkSPORT pundit Tony Cascarino said he could see a move to Real Madrid happening. ⚽",
@@ -1988,6 +1973,24 @@
       "status": "posted",
       "recorded_at": 1798474227.0375938,
       "expires_at": 1798560627.0375938
+    },
+    {
+      "key": "b99cb779b75ced98839e67ebf41d5ece4b907e4a253daf9683d9259afa8d1b10",
+      "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798474534.3475378,
+      "expires_at": 1798560934.3475378
+    },
+    {
+      "key": "d598dc65539536240ebe025ebfb480d593c734507fa004f0ae4ff1d9b4d2d5b6",
+      "title": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798474535.4912505,
+      "expires_at": 1798560935.4912505
     }
   ]
 }
