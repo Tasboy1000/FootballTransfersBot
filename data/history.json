@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "35126a7c466c11b7df6d75f44361c17697f82eda6be6392d7f06bde151a14951",
-      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798406295.7591438,
-      "expires_at": 1798492695.7591438
-    },
-    {
-      "key": "1dd7466a03d5b23d4d48f9548c4cbbe21c4bbbda1d83f7f662a058777e7cef7c",
-      "title": "Disasi punishes wasteful Arsenal as Palace fightback for late draw",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798406297.2291105,
-      "expires_at": 1798492697.2291105
-    },
-    {
-      "key": "49ebac671409122b0d5a46c8e0bb52025109f96adce38c2adb316f51e09a07ef",
-      "title": "'Embarrassing...should be a RED' - Gary Neville slams players for exaggerating contact",
-      "summary": "Gary Neville criticised players for exaggerating contact during Crystal Palace's 1-1 draw with Arsenal, calling the behaviour embarrassing and arguing an incident should have been a red card. Palace came from behind through Axel Disasi's late header after Kai Havertz had put Arsenal ahead. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798406300.0650487,
-      "expires_at": 1798492700.0650487
-    },
-    {
       "key": "132e5542bafb7d9eb8c2ea4467d24a7f68588a60922837ec11b59799b4fe077e",
       "title": "Premier League explain why Kai Havertz’s controversial goal stood as Arsenal drop more points",
       "summary": "The Premier League Match Centre said VAR confirmed Kai Havertz's goal for Arsenal at Crystal Palace, deeming him onside in the build-up and ruling he did not commit a handball offence. Havertz volleyed Arsenal ahead in the 71st minute before Axel Disasi equalised in the 80th minute. The 1-1 draw cut Arsenal's lead at the top to four points. ⚽",
@@ -1789,6 +1762,15 @@
       "status": "posted",
       "recorded_at": 1798492513.2904701,
       "expires_at": 1798578913.2904701
+    },
+    {
+      "key": "3b6047418c198be144f2b89f96a0187c9410c6c5f875641698f28b4092dba94a",
+      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798492820.6297772,
+      "expires_at": 1798579220.6297772
     }
   ]
 }
