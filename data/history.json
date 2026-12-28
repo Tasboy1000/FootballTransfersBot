@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3292fa311eb6a56b96466b17319cf6584a1aabe88f4aba4f579f89b238402f4b",
-      "title": "Romano reveals Man United star is open to shock January move to European giants",
-      "summary": "Fabrizio Romano reports that Marcus Rashford would be open to a January move to Bayern Munich, though no agreement is close. Bayern favour a loan, while Manchester United want a permanent sale or a loan with a guaranteed obligation to buy. Bayern's interest follows attacking injuries including Harry Kane, and no formal approach has been made. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798367853.05458,
-      "expires_at": 1798454253.05458
-    },
-    {
       "key": "f770866f1c8d307beae063c8fa81da280402e782987f4329a0af6678dd6c8c63",
       "title": "Fàbregas identifies Liverpool attacker as potential January signing amid Nico Paz uncertainty",
       "summary": "Como are reportedly interested in signing Liverpool winger Federico Chiesa in January, with Cesc Fàbregas considering him as an attacking option amid uncertainty over Nico Paz's future. A loan move has been suggested, though no negotiations are confirmed. Liverpool manager Andoni Iraola recently said Lewis Koumas is ahead of Chiesa in the pecking order. ⚽",
@@ -1983,6 +1974,15 @@
       "status": "non_news",
       "recorded_at": 1798454093.0640392,
       "expires_at": 1798540493.0640392
+    },
+    {
+      "key": "a84178e5579617823a51ff2068c493328c9dbb4d22f09524d918102b46f0e986",
+      "title": "Report Yildiz already held talks with both PSG and Arsenal",
+      "summary": "Corriere dello Sport reports that Kenan Yildiz's parents have held talks with representatives of PSG and Arsenal over a possible move. Juventus are not actively pushing to sell the forward but would reportedly consider offers of at least €100m, and no written offer has yet arrived. Yildiz recently returned after almost five months out following ankle surgery. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798454405.165838,
+      "expires_at": 1798540805.165838
     }
   ]
 }
