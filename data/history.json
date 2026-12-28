@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
-      "title": "EFL latest: Oxford Utd boss Ramsey confirms Bristol City interest",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798368778.5776703,
-      "expires_at": 1798455178.5776703
-    },
-    {
       "key": "9dc9a61d64215cf2747f97f1590c0c5bec0874785d2f240053ce512d68d63d89",
       "title": "Mikel Arteta explains mystery surrounding Arsenal star’s lack of playing time",
       "summary": "Mikel Arteta says Martín Zubimendi remains an important part of Arsenal's plans despite limited playing time this season. Arteta said the midfielder returned late after Spain's World Cup win and then suffered three separate injuries, making it difficult for him to get up to speed. Zubimendi has played just 107 minutes of Premier League football this campaign. ⚽",
@@ -1993,6 +1984,15 @@
       "status": "posted",
       "recorded_at": 1798455023.593582,
       "expires_at": 1798541423.593582
+    },
+    {
+      "key": "ff5e4eb1e5431e3af8b8fdbaffe3fa7f4dab12d9165e48e60a061b94fc43d03f",
+      "title": "Jude Bellingham told he has achieved one thing Cristiano Ronaldo couldn’t at Real Madrid",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798455332.66501,
+      "expires_at": 1798541732.66501
     }
   ]
 }
