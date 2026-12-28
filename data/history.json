@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a755dc4daf965171596ca015511e62a212cc7e3468c44daf228d1ba8a339af85",
-      "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
-      "summary": "Lazio and Napoli are reportedly interested in taking Newcastle winger Bazoumana Touré on loan in January, with Anderlecht also monitoring the 20-year-old. Touré has made only nine appearances since his summer move from Hoffenheim, and any Lazio deal would depend on the club's transfer block being lifted. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798394526.5125976,
-      "expires_at": 1798480926.5125976
-    },
-    {
       "key": "7449e136d589b1aa0d09ec5c9af19bd6eae60a6ac93fe878f8ed3e1e9460e459",
       "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
       "summary": "Xabi Alonso called Joao Pedro one of the world's best strikers after the forward marked his first start in two months with a hat-trick in Chelsea's 3-1 win at Coventry. Joao Pedro was withdrawn after 65 minutes following treatment on a knee problem, and Alonso said it was too early to assess the injury. 🔵",
@@ -1895,6 +1886,15 @@
       "status": "duplicate",
       "recorded_at": 1798480404.432126,
       "expires_at": 1798566804.432126
+    },
+    {
+      "key": "beceb45b0cdab2e9b8f97ee037b98d0ab052cd2650c97a26819c234718d1d6c1",
+      "title": "Man Utd explore move for 23-year-old La Liga ace with Premier League experience",
+      "summary": "Manchester United are reportedly interested in Villarreal defender Renato Veiga as they look to strengthen their defensive options in January. The 23-year-old former Chelsea player, who can play centre-back, left-back and in midfield, is under contract at Villarreal until 2032. Villarreal are said to be reluctant to sell and could demand a premium, with other European clubs also monitoring him. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798481023.3016534,
+      "expires_at": 1798567423.3016534
     }
   ]
 }
