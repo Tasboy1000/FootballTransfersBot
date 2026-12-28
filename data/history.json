@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "67f06346a30e4ac7658efc5e8df1f1a80b21bc9118f7f2f1b4bafbcdb229c054",
-      "title": "Premier League boss admits ‘my team are lost’ as club told to fire him now",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798376855.456836,
-      "expires_at": 1798463255.456836
-    },
-    {
       "key": "10d2da17dd22134437d763298f8f462ddb23d94242f71848eddcb291a239236a",
       "title": "Penalty drama! VAR intervenes but Hearts fail to capitalise!",
       "summary": "",
@@ -2016,6 +2007,15 @@
       "status": "non_news",
       "recorded_at": 1798463081.6894412,
       "expires_at": 1798549481.6894412
+    },
+    {
+      "key": "f1f0283d19410a84b9bcf413d638ef11dd5120f276050d2a370132c76eaf4e67",
+      "title": "Lecce unveil emotional Calabro: ‘I don’t need a GPS’ to get here",
+      "summary": "Lecce have appointed Antonio Calabro as their new head coach, with the 50-year-old signing a contract until 2028 after leaving Serie B side Padova. Calabro, a Lecce native, was unveiled on Monday and said he wants to restore the team's hunger and win back the fans. His first Serie A match in charge will be at Como on 3 January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798463394.0378463,
+      "expires_at": 1798549794.0378463
     }
   ]
 }
