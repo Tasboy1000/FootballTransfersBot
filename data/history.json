@@ -1886,6 +1886,31 @@
       "status": "posted",
       "recorded_at": 1798482303.627593,
       "expires_at": 1798568703.627593
+    },
+    {
+      "key": "d0142dcaa75de8f86372987d0c6ab241beef885fc8c9566054e75de7bf476b2c",
+      "title": "Should players be sent off for feigning injury?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798482610.9366474,
+      "expires_at": 1798569010.9366474
+    },
+    {
+      "key": "0e58dd10f0fe267b597109788c6adfa83fbffd1b6d291666e9dadffe2a7d9189",
+      "title": "Erling Haaland clause in Man City contract revealed as Barcelona ‘dream’ of transfer",
+      "summary": "Reports claim Erling Haaland's Manchester City contract includes a provision allowing him to choose when to leave, with Barcelona and Real Madrid linked to a possible 2027 move. Haaland, who has scored 22 goals in 23 games this season, is under contract until 2034 and is said to be happy at City. The speculation comes as City await the outcome of their appeal against a Premier League financial rules verdict, with a decision expected at the end of January. ⚽",
+      "poll": {
+        "question": "Where will Erling Haaland be playing in 2027?",
+        "options": [
+          "Manchester City",
+          "Real Madrid",
+          "Barcelona"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798482614.3341947,
+      "expires_at": 1798569014.3341947
     }
   ]
 }
