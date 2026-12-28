@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c1dc23f0d666e2c3691b478a029d2119d264f0ea0acc633f659d4f31d1aaef31",
-      "title": "Man Utd plot move for Lloyd Kelly with Juventus willing to sell in January window",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798363841.758027,
-      "expires_at": 1798450241.758027
-    },
-    {
       "key": "6e612637ba5fa9ec63b7b0a06cc15fe4f8bc0823ddc466a1a5a0b7de571917f7",
       "title": "Man United face surprise Barcelona competition for proven Premier League goalscorer",
       "summary": "Barcelona are reportedly exploring a move for Crystal Palace striker Jean-Philippe Mateta, who is into the final six months of his contract at Selhurst Park. Manchester United are also interested in the 29-year-old, but Palace boss Thomas Frank has insisted he is not for sale and Mateta is currently sidelined with a hamstring injury. No formal negotiations between Barcelona and Palace are known. ⚽",
@@ -1964,6 +1955,24 @@
       "status": "posted",
       "recorded_at": 1798450070.493969,
       "expires_at": 1798536470.493969
+    },
+    {
+      "key": "77dee48ae19210824729f61a8aca887d74a9016b2fca9d295a4e47986f0f57ea",
+      "title": "Man City face uncertainty over Gianluigi Donnarumma’s future amid Serie A interest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798450379.2461572,
+      "expires_at": 1798536779.2461572
+    },
+    {
+      "key": "0253df931982b1319ced4468f5d33a932f92635a01ce3b323b030c3ce3a6ab51",
+      "title": "'Kuhn among Celtic wing targets' - gossip",
+      "summary": "Celtic are reportedly weighing up a move to bring Nicolas Kuhn back from Como, with the 26-year-old currently on loan at Borussia Monchengladbach. Martin O'Neill has confirmed Haissem Hassan is out of the first-team picture for disciplinary reasons but could still have a future at the club. Celtic are expected to target a winger in January after Sebastian Tounekti's season was likely ended by an ankle injury. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798450383.036595,
+      "expires_at": 1798536783.036595
     }
   ]
 }
