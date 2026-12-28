@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "d74c4bc49916c99f657706992901633021e8f2aeeef94ce0cbbd7f02ea549be6",
-      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798402284.893593,
-      "expires_at": 1798488684.893593
-    },
-    {
-      "key": "c0aff2e2c62c9226d372e62dc62914774d7c12f2041e7c0a7b7d78e9f5c9d26e",
-      "title": "Chelsea and Tottenham target €35m striker after remarkable 24-goal breakthrough season",
-      "summary": "Chelsea and Tottenham are reportedly monitoring Rosenborg striker Amin Chiakha, with Everton, Bayern Munich, Borussia Dortmund, Napoli and Monaco also said to be watching the 20-year-old. Chiakha has scored 24 goals and provided four assists in 30 appearances this season, and Rosenborg are reportedly seeking €30m-€35m including bonuses. No official offers have been made, with Fenerbahce and Feyenoord said to be preparing proposals. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798402288.3451164,
-      "expires_at": 1798488688.3451164
-    },
-    {
       "key": "63541b745b74fc92dfa8a5f245c18654588820e67fd019ab5a5f3cb390738a53",
       "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
       "summary": "Liverpool, Chelsea and Tottenham are reportedly monitoring Benfica winger Andreas Schjelderup ahead of the January window. Liverpool have sent scouts to watch the 22-year-old Norwegian, who has four goals and seven assists this season, while Benfica could demand €45m-€55m. Tottenham previously explored a deal in the summer.",
@@ -1864,6 +1846,15 @@
       "status": "posted",
       "recorded_at": 1798488189.7208574,
       "expires_at": 1798574589.7208574
+    },
+    {
+      "key": "0346b79d1a140a20dd3f7d464e9b313103a9e3c513db7c5672d9c519890fccba",
+      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+      "summary": "Liverpool, Chelsea and Roma have reportedly expressed interest in Real Madrid left-back Alvaro Carreras. AC Milan and Atletico Madrid are among the clubs monitoring Manchester United winger Amad Diallo, while Tottenham are set to step up their pursuit of Porto forward Samu Aghehowa. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798488807.0071468,
+      "expires_at": 1798575207.0071468
     }
   ]
 }
