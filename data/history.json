@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "70deec8b1eeaaa3c9784dbc6aedeaa1d944e42ec3663c15f70da2092983d5c1b",
-      "title": "Today’s Papers – PSG pounce on Yildiz as Roma and Juve battle for Man Utd defender",
-      "summary": "PSG are reportedly preparing an €80m offer for Juventus forward Kenan Yildiz, with Juventus said to value him at €100m. Roma and Juventus are also both interested in Manchester United defender Patrick Dorgu, with United seeking an obligation to buy. ⚽",
-      "poll": {
-        "question": "Should Juventus sell Kenan Yildiz for €80m?",
-        "options": [
-          "Yes, take the money",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798360434.1205182,
-      "expires_at": 1798446834.1205182
-    },
-    {
       "key": "e31b5b3004221b97d76b3e597fcd7ffa22ab6c45e26c07c2c73d09e4502f4a7e",
       "title": "‘Not preparing for any move’: Romano delivers fresh Man United transfer blow",
       "summary": "Fabrizio Romano says Darwin Núñez is not preparing for any January move, playing down reports linking the striker with Manchester United. The former Liverpool forward is on a season-long loan at Diriyah Club from Al-Hilal and has scored seven goals in 14 league appearances. United, who need attacking cover with Benjamin Šeško injured, may now look at other targets. ⚽",
@@ -1989,6 +1974,15 @@
       "status": "duplicate",
       "recorded_at": 1798446642.3445458,
       "expires_at": 1798533042.3445458
+    },
+    {
+      "key": "a76c69f13f875a9bc16a7ed714201713a6a2b31ef7103c5d5a730d70954dbbd7",
+      "title": "Report: Arsenal handed fresh encouragement in pursuit of €100m Serie A star",
+      "summary": "Juventus have reportedly denied that negotiations are underway with Paris Saint-Germain over Kenan Yildiz, according to L'Équipe. The update could encourage Arsenal, who have made fresh enquiries about the 21-year-old forward, though RB Leipzig winger Antonio Nusa remains their priority target. Juventus are said to value Yildiz at around €100m. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798446954.4029179,
+      "expires_at": 1798533354.4029179
     }
   ]
 }
