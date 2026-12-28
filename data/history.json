@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ecbc23f41cb3a83cf9f9cf9216a5f3d0eee2df2fc9853dc2a9f945c9d423b304",
-      "title": "Inzaghi’s wife reveals Al-Hilal coach’s return date after emergency surgery",
-      "summary": "Al-Hilal coach Simone Inzaghi has undergone emergency surgery, the club confirmed, with assistant Massimiliano Farris leading training in his absence. Inzaghi's wife, Gaia Lucariello, said the procedure was an appendectomy and that he is doing well and expects to return to Saudi Arabia in four days. Al-Hilal are preparing for Friday's Saudi Pro League match against Al-Nassr. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798370946.1683967,
-      "expires_at": 1798457346.1683967
-    },
-    {
       "key": "074b05403462a1f7ddb1f967a990bcfabb33b6ae5ad7e9bbc7365ceb27336492",
       "title": "Eddie Howe tipped for Premier League job as manager faces brutal fan chants",
       "summary": "Everton's 2-0 home defeat to Sunderland extended their winless Premier League run to seven games, with sections of the home crowd chanting for David Moyes to be sacked. Former Newcastle manager Eddie Howe, out of work since the summer, has been suggested as a possible replacement, though no managerial change has been confirmed. Moyes said he accepted the half-time boos but felt his players did not deserve the criticism after their second-half effort. ⚽",
@@ -1984,6 +1975,15 @@
       "status": "posted",
       "recorded_at": 1798456571.7589624,
       "expires_at": 1798542971.7589624
+    },
+    {
+      "key": "c4f852ac7cbef77ea93070d265b9b22e342413407cd188ce1f147bb8814215fc",
+      "title": "Should Havertz goal vs Palace have been disallowed for handball?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798457497.6968453,
+      "expires_at": 1798543897.6968453
     }
   ]
 }
