@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2996099777873b6c6303fc723dd5f1a974b3bd7932b88a0d229da47a527523fe",
-      "title": "Endrick drops January transfer hint amid Arsenal interest in Real Madrid star",
-      "summary": "Real Madrid striker Endrick has fuelled speculation over a January move to AC Milan by posting a photo of his wife with black and red heart emojis, the colours of the Serie A club. The Brazilian has made just 11 appearances this season, only two of them starts, and has yet to score in LaLiga. Arsenal have also been linked with the 20-year-old, though RB Leipzig winger Antonio Nusa is reportedly their top January target. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798395452.5480402,
-      "expires_at": 1798481852.5480402
-    },
-    {
       "key": "b8282767fb99412932775c8f7840d33b819594ff9023ffd7cfab2beab05589f4",
       "title": "Ex Milan winger Leao hails impact of Pioli and Ibrahimović on his career",
       "summary": "",
@@ -1889,6 +1880,24 @@
       "status": "posted",
       "recorded_at": 1798481645.7861552,
       "expires_at": 1798568045.7861552
+    },
+    {
+      "key": "5e759d7b239cf287cbdf107d2bf55c42cf5e13e57c508b291ca4a514227b9dba",
+      "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798481952.3067896,
+      "expires_at": 1798568352.3067896
+    },
+    {
+      "key": "8c6bb6e4b7bff202823dbafcc1b4a4ad3b3a33e4eb622e9849ed220504083435",
+      "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798481953.5378149,
+      "expires_at": 1798568353.5378149
     }
   ]
 }
