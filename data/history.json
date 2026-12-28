@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "ce37687e8ac398f5011e502d7bcd7ac19436f3b21a1a9191d33a897392e2cbd0",
-      "title": "Unseen footage shows Dominik Szoboszlai scold Liverpool teammate for touching his hair",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798393287.0764327,
-      "expires_at": 1798479687.0764327
-    },
-    {
-      "key": "b875fc48b8a23a153c6a26f738ae1efe812f1a36ee8a91747de2d3ab73ce4bb4",
-      "title": "Crystal Palace v Arsenal: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798393288.0030503,
-      "expires_at": 1798479688.0030503
-    },
-    {
-      "key": "69a27400402100db17b471820eb1d796470fecc69851410f43c63e9609acea30",
-      "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798393289.3643186,
-      "expires_at": 1798479689.3643186
-    },
-    {
       "key": "326e394e278df373ad9151d214ac10d663700d66b7c247b4d28e68050a176f2c",
       "title": "Man United exit could be on the cards as two European heavyweights show interest",
       "summary": "Paris Saint-Germain and Bayern Munich are reportedly exploring a January move for Manchester United forward Marcus Rashford, with intermediaries said to have approached both clubs. PSG are seeking attacking cover after injuries to Khvicha Kvaratskhelia and Desire Doue, while Bayern have lost Jamal Musiala and Harry Kane to injury. United are not actively looking to sell Rashford but could reconsider if a suitable offer arrives. ⚽",
@@ -1928,6 +1901,22 @@
       "status": "posted",
       "recorded_at": 1798479479.2241988,
       "expires_at": 1798565879.2241988
+    },
+    {
+      "key": "97e0d883e222240a1f06b406ca0dd8ea92167b90f5a40d9f6ebbd09340f72181",
+      "title": "'Scoring 1,000 goals would top winning Ballon d'Or'",
+      "summary": "Cristiano Ronaldo says reaching 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or. The 41-year-old Al-Nassr forward sits on 992 career goals and scored his 992nd in the Saudi Super Cup final on 23 December. ⚽",
+      "poll": {
+        "question": "Will Cristiano Ronaldo reach 1,000 competitive goals?",
+        "options": [
+          "Yes, this season",
+          "Yes, eventually",
+          "No"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798479787.8686268,
+      "expires_at": 1798566187.8686268
     }
   ]
 }
