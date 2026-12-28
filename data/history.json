@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "940911c3cae0371e42549d884869396a0a9746398fdff2797419dfd5454e6a8a",
-      "title": "“Made contact with the agents” – Romano issues major transfer update on Man United",
-      "summary": "Manchester United have contacted the representatives of Fulham defender Calvin Bassey as Mauricio Pochettino looks to strengthen his defence in January. Fabrizio Romano reports that Fulham are reluctant to sell mid-season and are discussing improved terms with Bassey, who has an option to extend his deal until 2028. United have also been linked with Jarell Quansah, Nathan Collins and Jarrad Branthwaite. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798353609.7070355,
-      "expires_at": 1798440009.7070355
-    },
-    {
       "key": "f9e3bc5a76eeea7767e37d871513008815f2d1feeaa0c45ba8962cd5bc162d69",
       "title": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
       "summary": "Fabrizio Romano reports that Liverpool are playing down reports linking them with a January move for Newcastle midfielder Joe Willock, with no advanced talks under way. The 27-year-old is out of contract at the end of the season. Romano added that Liverpool have made initial contact over Monaco's Lamine Camara. ⚽",
@@ -1952,6 +1943,24 @@
       "status": "posted",
       "recorded_at": 1798439550.1369534,
       "expires_at": 1798525950.1369534
+    },
+    {
+      "key": "e3520c2f9b35c08f4c9860697e22af2c05fa99ff4fe818fa86645dc025be8f1d",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798440161.2550254,
+      "expires_at": 1798526561.2550254
+    },
+    {
+      "key": "e72cf929d0e1bdd4cfebbcb43ff4b05e15fffc6de79e67388c733def64686bed",
+      "title": "“Top player”: Romano names defender Man United recruitment chief wants to sign",
+      "summary": "Fabrizio Romano reports that Manchester United head of recruitment Christopher Vivell is a driving force behind the club's interest in Borussia Dortmund defender Nico Schlotterbeck, whom he considers a top player. Dortmund insist they do not want to sell in January, and Schlotterbeck's contract runs to 2031 with a reported €50-60m release clause active next summer. United are exploring defensive reinforcements for Mauricio Pochettino. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798440164.9624736,
+      "expires_at": 1798526564.9624736
     }
   ]
 }
