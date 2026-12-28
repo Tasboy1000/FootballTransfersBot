@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "0494b4d7f84374eb48c85545e60c9afe66f77723dcb8b9058da8db6227e6a006",
-      "title": "Liverpool outcast Chiesa eyes Serie A return as Roma circle",
-      "summary": "Federico Chiesa could return to Serie A in January after making only his second Premier League appearance of the season for Liverpool on Boxing Day. Sky Sport Italia reports the winger is ready to leave Anfield, with Roma leading Italian interest after an earlier approach failed to reach an agreement. ⚽",
-      "poll": {
-        "question": "Where should Federico Chiesa go in January?",
-        "options": [
-          "Roma",
-          "Another Serie A club",
-          "Stay at Liverpool"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798382109.316092,
-      "expires_at": 1798468509.316092
-    },
-    {
       "key": "c5423e1fd88a6d0300819dd734a045d60be5e25ef92e627c592987ba353f3f68",
       "title": "Manchester United make decision over new pre-match routine amid protest fears",
       "summary": "",
@@ -2014,6 +1998,15 @@
       "status": "posted",
       "recorded_at": 1798468353.8324544,
       "expires_at": 1798554753.8324544
+    },
+    {
+      "key": "2410a69daee645418e07a94b5f537ada14d405523cc9380a659c7c754643ec9f",
+      "title": "Arsenal told key change they must make as they’re given scathing review by ex-Premier League boss",
+      "summary": "Former Arsenal winger Perry Groves says Arsenal lack attacking star quality and must play with more swagger after their 1-1 draw at Crystal Palace. He believes Mikel Arteta will push the club to sign attacking reinforcements in January. Arsenal's lead at the top of the Premier League was cut to four points by the draw. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798468662.294361,
+      "expires_at": 1798555062.294361
     }
   ]
 }
