@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "63541b745b74fc92dfa8a5f245c18654588820e67fd019ab5a5f3cb390738a53",
-      "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
-      "summary": "Liverpool, Chelsea and Tottenham are reportedly monitoring Benfica winger Andreas Schjelderup ahead of the January window. Liverpool have sent scouts to watch the 22-year-old Norwegian, who has four goals and seven assists this season, while Benfica could demand €45m-€55m. Tottenham previously explored a deal in the summer.",
-      "poll": {
-        "question": "Which club would be the best move for Andreas Schjelderup?",
-        "options": [
-          "Liverpool",
-          "Chelsea",
-          "Tottenham"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798402597.746408,
-      "expires_at": 1798488997.746408
-    },
-    {
       "key": "1c4bfc945284f2715f898ca8dfee987479677e6003c8bb78c21db799adabe49c",
       "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
       "summary": "",
@@ -1855,6 +1839,15 @@
       "status": "posted",
       "recorded_at": 1798488807.0071468,
       "expires_at": 1798575207.0071468
+    },
+    {
+      "key": "de42ccad17be3dfe40c19820588cc12f192bc4971ee2a5d58ba0b0b84845c658",
+      "title": "Elon Musk's eye-watering net worth as world's richest man tipped for Man United stake",
+      "summary": "Reports claim sources close to Manchester United still regard Elon Musk as a potential future investor, amid fan protests against the Glazers and Sir Jim Ratcliffe's Ineos. Musk joked about buying United in 2022 but later said he was not buying any sports teams, though he called United his favourite team as a child. There has been no concrete move for a stake.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798489116.5838537,
+      "expires_at": 1798575516.5838537
     }
   ]
 }
