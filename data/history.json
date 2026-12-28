@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b0ba86f6546ea27f765a6fc293c6800d1b34d2cc19218448ba0c6b0479a6ab4c",
-      "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
-      "summary": "Joao Pedro opened the scoring for Chelsea after they carved through the Coventry defence in Sunday's Premier League meeting. Chelsea were looking to build on their recent form as they faced Coventry.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798381488.832262,
-      "expires_at": 1798467888.832262
-    },
-    {
       "key": "62ab241ac08ab94bd43a4f2b466b6661dd91f19c6a8cc2433157bf04e298612e",
       "title": "Forgotten EFL man signed for £17.5m makes first appearance for club in 979 days",
       "summary": "Maxwel Cornet made his first West Ham appearance in 979 days as a second-half substitute in the 1-1 Championship draw with Norwich City at the London Stadium on Boxing Day. The winger, signed from Burnley for £17.5m in 2022, has been sidelined by injury and loan spells at Southampton and Genoa. Cornet said he is now fully fit and wants to help West Ham push for promotion. ⚽",
@@ -2014,6 +2005,15 @@
       "status": "posted",
       "recorded_at": 1798467736.402411,
       "expires_at": 1798554136.402411
+    },
+    {
+      "key": "556a70094ad81b193edc0d4b1f3925738e8136d5a92aea31c2b7b6b580604a9b",
+      "title": "Paul O’Keefe shares Cody Gakpo to Tottenham transfer update",
+      "summary": "Tottenham insider Paul O'Keefe has played down reports linking Spurs with a January move for Liverpool forward Cody Gakpo, saying a mid-season deal looks unrealistic despite Roberto De Zerbi's admiration for the Dutchman. Tottenham previously had a £69m offer for Gakpo rejected in the summer, with Liverpool valuing him at around £72m. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798468045.1906753,
+      "expires_at": 1798554445.1906753
     }
   ]
 }
