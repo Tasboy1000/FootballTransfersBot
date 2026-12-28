@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c5423e1fd88a6d0300819dd734a045d60be5e25ef92e627c592987ba353f3f68",
-      "title": "Manchester United make decision over new pre-match routine amid protest fears",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798382417.41216,
-      "expires_at": 1798468817.41216
-    },
-    {
       "key": "63fb22ecd58c270471efcf7a2f89ba070929357b69127597574cd23f72f9063b",
       "title": "Why Manchester United fans are holding up green and gold cards vs Nottingham Forest",
       "summary": "Manchester United supporters are holding up green and gold placards at Old Trafford for Sunday's Premier League match against Nottingham Forest as part of a protest against the Glazers and Ineos ownership. The green and gold colours, worn by Newton Heath before the club became Manchester United, have been used in fan protests since 2010. Fan groups have backed the demonstration, which coincides with the third anniversary of Sir Jim Ratcliffe's partial takeover.",
@@ -2007,6 +1998,15 @@
       "status": "posted",
       "recorded_at": 1798468662.294361,
       "expires_at": 1798555062.294361
+    },
+    {
+      "key": "95a0172a7d65ff01a5f27262a47f9242770a5c9d497611125f02a2252f41e02c",
+      "title": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798468970.4601974,
+      "expires_at": 1798555370.4601974
     }
   ]
 }
