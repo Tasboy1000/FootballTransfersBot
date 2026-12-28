@@ -1845,6 +1845,15 @@
       "status": "posted",
       "recorded_at": 1798489736.992485,
       "expires_at": 1798576136.992485
+    },
+    {
+      "key": "ec8605c2a68b98b0416eafef8edf8d0ed35018b66dc74c2830dfc04f8a57c8fc",
+      "title": "Elon Musk tipped to invest in Man Utd amid trend and after billionaire's admission",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798490044.3292754,
+      "expires_at": 1798576444.3292754
     }
   ]
 }
