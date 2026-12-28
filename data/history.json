@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "3fa66e648262c8f766f658ee83b5e1e2837189ca0045e2e014b9fad9c9e946ac",
-      "title": "Pochettino 'so happy' with win over Forest",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798399188.7997909,
-      "expires_at": 1798485588.7997909
-    },
-    {
-      "key": "41015fa9df05910bc1a2de5f1a22b85413197f32aadb6317cd32d29675ff0ef8",
-      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
-      "summary": "Nottingham Forest head coach Oliver Glasner admitted his side's set-up was \"not good enough\" after their 2-0 defeat to Manchester United at Old Trafford. Glasner took responsibility for the performance as Forest lost to goals from Youri Tielemans and Marcus Rashford. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798399192.4322646,
-      "expires_at": 1798485592.4322646
-    },
-    {
       "key": "be7ca116163d86ce2edcf4eb4f4e04c64718ab5b2e2c021f2b4117eb7db36dc7",
       "title": "Watch extended Sportscene highlights of Sunday's Edinburgh derby",
       "summary": "",
@@ -1905,6 +1887,21 @@
       "status": "posted",
       "recorded_at": 1798485096.1105983,
       "expires_at": 1798571496.1105983
+    },
+    {
+      "key": "aa1e33208cffc0685f5ddc9dca053ffd85a3102efbe2ba7457b9537d49e44d4a",
+      "title": "Marino ready for Italy or Germany call amid Everton interest",
+      "summary": "Paderborn striker Stefano Marino is reportedly attracting interest from Everton, with a €10m offer said to be on the table. The 22-year-old, who has scored six goals in 16 competitive games this season, is also eligible to represent Italy or Germany and his international future is expected to be decided in the coming weeks. ⚽",
+      "poll": {
+        "question": "Which nation should Stefano Marino represent?",
+        "options": [
+          "Italy",
+          "Germany"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798485716.9009864,
+      "expires_at": 1798572116.9009864
     }
   ]
 }
