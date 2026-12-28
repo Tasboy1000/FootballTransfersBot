@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7fc6f0d827e2dd6b17b865097db5a43dd19c95da9bb54f1d8fa954dcfdf0e915",
-      "title": "Roma injury news: Wesley and Pellegrini in partial training as recovery continues",
-      "summary": "Roma returned to training with Wesley and Lorenzo Pellegrini taking part in parts of the session as they continue their recovery. Gian Piero Gasperini hopes both will be available for Saturday's Serie A visit of Frosinone. Gianluca Mancini and Nahuel Molina have shown no improvement and trained separately. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798392979.986904,
-      "expires_at": 1798479379.986904
-    },
-    {
       "key": "ce37687e8ac398f5011e502d7bcd7ac19436f3b21a1a9191d33a897392e2cbd0",
       "title": "Unseen footage shows Dominik Szoboszlai scold Liverpool teammate for touching his hair",
       "summary": "",
@@ -1928,6 +1919,15 @@
       "status": "posted",
       "recorded_at": 1798479169.7262764,
       "expires_at": 1798565569.7262764
+    },
+    {
+      "key": "2e4990d7be65a7d0074f401390565e966d16facbad2f6eaef20cdafbb25a7469",
+      "title": "Man United and Liverpool set for 2027 transfer battle for €40m-rated Ligue 1 sensation",
+      "summary": "Manchester United and Liverpool are reportedly monitoring Rennes left-back Mahamadou Nagida, with the French club seeking between €35m and €40m for the 21-year-old. Nagida has two goals and six assists in 21 appearances this season and is under contract until June 2029. Rennes are reluctant to sell in January, making a 2027 move more realistic. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798479479.2241988,
+      "expires_at": 1798565879.2241988
     }
   ]
 }
