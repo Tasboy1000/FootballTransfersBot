@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d6b1d71108fac692ecf22f7a651144cc994722d33b1a2ae8fc1bd95fe7b98fc2",
-      "title": "Report: Liverpool chiefs dismiss links with 24-year-old defensive target",
-      "summary": "Liverpool are reportedly unlikely to pursue AC Milan defender Koni De Winter in January, with senior club figures dismissing links to the 24-year-old. Midfield recruitment is said to be a higher priority, with Monaco's Lamine Camara still of interest. Milan are under no pressure to sell De Winter, who is contracted until 2030. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798370013.4942596,
-      "expires_at": 1798456413.4942596
-    },
-    {
       "key": "f23032c9952b095abab0a5090063361b5ec0f03be61d55dfa0744e30dd5dbc8e",
       "title": "Endrick pushes for Milan move, drops fresh transfer hint on social media",
       "summary": "Real Madrid striker Endrick is reportedly pushing for a January move to Milan, with Gazzetta dello Sport saying he will continue to press for the switch in the coming days. The Brazilian has already expressed a desire to leave in search of more playing time, though Real Madrid and coach Jose Mourinho are reluctant to sell. His agents could request a meeting with president Florentino Perez.",
@@ -2000,6 +1991,24 @@
       "status": "posted",
       "recorded_at": 1798456260.811889,
       "expires_at": 1798542660.811889
+    },
+    {
+      "key": "83ed4fd93ed284d73d9d91cdba01769f3e373a7231543e45b8fb5e0818c5fd03",
+      "title": "Arsenal star back facing summer dilemma after Mikel Arteta's ruthless call",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798456568.8321996,
+      "expires_at": 1798542968.8321996
+    },
+    {
+      "key": "4b1726425cbeacf1ca6642939eb9e0fa748ff737f1824260d73d0aef5c8f5969",
+      "title": "Italian footballer Samuele Esposito, 19, dies in his sleep on Christmas Eve",
+      "summary": "Italian club Portici have announced the death of 19-year-old player Samuele Esposito, who passed away in his sleep on Christmas Eve. The Eccellenza side paid tribute to Esposito, describing him as a smiling and respected member of their sporting family. Portici also warned that any fundraising in his name is a scam and urged people not to send money.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798456571.7589624,
+      "expires_at": 1798542971.7589624
     }
   ]
 }
