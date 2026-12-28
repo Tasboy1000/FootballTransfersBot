@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "8c3a445b5138e7188d04efbed0681bec55af1f057f08cc3914b75293bb026572",
-      "title": "Man United’s stance revealed as Juventus and Roma enquire about Dorgu",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798373453.665174,
-      "expires_at": 1798459853.665174
-    },
-    {
-      "key": "328a4be37c011ef26413e1d5b5d2e75659d8e8bc5da2eebb41bdaf8ac708543a",
-      "title": "Mikel Arteta drops Arsenal January transfer hint as he issues plea to board",
-      "summary": "Mikel Arteta has urged Arsenal's board to keep looking to improve the squad in the January transfer window rather than stand pat while top of the Premier League. Arteta said the club must have the ambition to get better and will discuss whether deals are possible when the window opens. Arsenal have been linked with attacking reinforcements, including RB Leipzig's Antonio Nusa. ⚽",
-      "poll": {
-        "question": "Should Arsenal strengthen in January?",
-        "options": [
-          "Yes, sign a forward",
-          "Yes, but only if the right player is available",
-          "No, the squad is strong enough"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798373457.8191476,
-      "expires_at": 1798459857.8191476
-    },
-    {
       "key": "ebb3d2382bffa213f0006f97b68b357b593dfd92d1fb3982c960d17fd642991d",
       "title": "Coventry City v Chelsea: Premier League – live",
       "summary": "",
@@ -2020,6 +1995,24 @@
       "status": "posted",
       "recorded_at": 1798459671.9473767,
       "expires_at": 1798546071.9473767
+    },
+    {
+      "key": "adcf2b7aec3ba4b018daad7d69188c16442bf0813ed43d29c5fb43805405f437",
+      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798459980.2581995,
+      "expires_at": 1798546380.2581995
+    },
+    {
+      "key": "6cc419c142b8d9b59c762cd34cec8133c0e5f74a2149ab4db830b5c9d78254da",
+      "title": "Youri Tielemans names the Manchester United player who will be 'massive for us' after vital moment",
+      "summary": "Youri Tielemans has backed Marcus Rashford to be \"massive\" for Manchester United in the second half of the season after the forward scored his first goal in more than two years in the 2-0 win over Nottingham Forest. Tielemans said Rashford, who returned from a long injury, can kick on after his first goal since returning. The win lifted United out of the Premier League relegation zone. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798459983.6904495,
+      "expires_at": 1798546383.6904495
     }
   ]
 }
