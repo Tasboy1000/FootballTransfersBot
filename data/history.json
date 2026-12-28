@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "0376019c516c02f2073e1f76b61678f5e65f9434d06ef31c0a86d9ce35ba2b99",
-      "title": "Xabi Alonso issues instant update on Joao Pedro as striker suffers fresh injury",
-      "summary": "Chelsea striker Joao Pedro is set for tests after being forced off with a suspected knee injury during his hat-trick in the 3-1 win at Coventry. Manager Xabi Alonso said the club must wait a couple of days for more information. Pedro had only just returned from a thigh injury that kept him out of eight matches. ⚽",
-      "poll": {
-        "question": "How worried should Chelsea be about Joao Pedro's knee injury?",
-        "options": [
-          "Very worried",
-          "Somewhat worried",
-          "Not worried at all"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798390791.9220984,
-      "expires_at": 1798477191.9220984
-    },
-    {
       "key": "190d4b2ea1a4a959cbb1e2aafdf68895b21216caa752a7eea64409fa6d1db991",
       "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
       "summary": "",
@@ -1956,6 +1940,21 @@
       "status": "non_news",
       "recorded_at": 1798476701.5209768,
       "expires_at": 1798563101.5209768
+    },
+    {
+      "key": "c1e109e004d4d6d687b361176566680ed456b5b7f4fd2085f51860e11c6b4ee5",
+      "title": "De Zerbi approves surprise January move for 33-year-old veteran to fix Tottenham problems",
+      "summary": "Tottenham have reportedly received Roberto De Zerbi's approval to pursue a January move for Mauro Icardi, who is available as a free agent. The 33-year-old Argentine striker is seen as a possible solution to Spurs' attacking problems, though his fitness record and lack of regular football are concerns. ⚽",
+      "poll": {
+        "question": "Should Tottenham sign Mauro Icardi in January?",
+        "options": [
+          "Yes, they need a striker",
+          "No, too risky"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798477320.685788,
+      "expires_at": 1798563720.685788
     }
   ]
 }
