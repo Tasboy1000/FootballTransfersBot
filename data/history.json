@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f9e3bc5a76eeea7767e37d871513008815f2d1feeaa0c45ba8962cd5bc162d69",
-      "title": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
-      "summary": "Fabrizio Romano reports that Liverpool are playing down reports linking them with a January move for Newcastle midfielder Joe Willock, with no advanced talks under way. The 27-year-old is out of contract at the end of the season. Romano added that Liverpool have made initial contact over Monaco's Lamine Camara. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798353920.3003345,
-      "expires_at": 1798440320.3003345
-    },
-    {
       "key": "39ec4e990df6b279b0d6b95da9028fb1a03b3a3e28d0db3bfce24a36dec72213",
       "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
       "summary": "",
@@ -1961,6 +1952,15 @@
       "status": "posted",
       "recorded_at": 1798440164.9624736,
       "expires_at": 1798526564.9624736
+    },
+    {
+      "key": "40a7735048142cdd834eed5ac23b741189843c5e2d293afafd41e0c6d735af7e",
+      "title": "Arteta explains why Myles Lewis-Skelly has been left out of the Arsenal squad again",
+      "summary": "Mikel Arteta says Myles Lewis-Skelly's absence from Arsenal's squad for the 1-1 draw at Crystal Palace was a selection decision, not injury-related. Arteta said Arsenal had only 18 outfield players to fit into the squad and called leaving players out the hardest part of his job. Lewis-Skelly has made 12 Premier League appearances this season, starting six. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798440473.1623123,
+      "expires_at": 1798526873.1623123
     }
   ]
 }
