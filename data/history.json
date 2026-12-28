@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "190d4b2ea1a4a959cbb1e2aafdf68895b21216caa752a7eea64409fa6d1db991",
-      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798391431.3954253,
-      "expires_at": 1798477831.3954253
-    },
-    {
-      "key": "3c2fe6fec8ec919bf25b2238d112f448025987e264b1dc0c73a05c26c00ec1df",
-      "title": "Sportsound: Reaction as Hearts edge by Hibs in the Edinburgh derby",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798391432.9645052,
-      "expires_at": 1798477832.9645052
-    },
-    {
-      "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
-      "title": "Chelsea latest: Gusto and Penders staying in January, says Alonso",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798391434.9671605,
-      "expires_at": 1798477834.9671605
-    },
-    {
       "key": "f6223c70f76162f8950a4c4285dbf42e436524c23c7a9c569e0aa2ad6ebaf8aa",
       "title": "Tare takes swipe at Milan: ‘I want a project where you can really work’",
       "summary": "Former Milan sporting director Igli Tare says his next role must be at a club with a genuine project where he can build something with others. Tare, who left Milan in May after the club's end-of-season overhaul, said he is using his time away for family and friends but is eager to return to work. He also praised new FIGC president Adriano Galliani as an icon of Italian football. ⚽",
@@ -1955,6 +1928,15 @@
       "status": "posted",
       "recorded_at": 1798477320.685788,
       "expires_at": 1798563720.685788
+    },
+    {
+      "key": "e7ab7a378be5c3cf916cf4a26c60c523f9e92cdc0f8d7fe26e7dfd83a012530d",
+      "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
+      "summary": "Napoli sporting director Giovanni Manna says the club's €10m asking price for Amir Rrahmani is negotiable with Besiktas, though no formal offer has arrived. Manna also confirmed Napoli would be willing to discuss a deal for Matteo Politano if Besiktas meet their valuation. Rrahmani was left out of Napoli's final Serie A squad of 2026 amid his desire to leave. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798477935.2539027,
+      "expires_at": 1798564335.2539027
     }
   ]
 }
