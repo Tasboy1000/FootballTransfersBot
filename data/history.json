@@ -1948,6 +1948,22 @@
       "status": "posted",
       "recorded_at": 1798449756.8000746,
       "expires_at": 1798536156.8000746
+    },
+    {
+      "key": "9d8412c09cea9639c8fb28c794f9863d8c0768dfc4285f157b805e95642e64df",
+      "title": "Liverpool make fresh approach for 22-year-old Premier League winger ahead of January",
+      "summary": "Liverpool have reportedly renewed their interest in Brighton winger Yankuba Minteh, contacting the Seagulls to establish their current valuation ahead of the January window. Liverpool had offers of £50m and £60m rejected in the summer, with Brighton's asking price since rising. Minteh, 22, is under contract until 2029 and has made six appearances this season after recovering from a pre-season injury. ⚽",
+      "poll": {
+        "question": "Should Liverpool pay up for Yankuba Minteh in January?",
+        "options": [
+          "Yes, sign him now",
+          "Wait until summer",
+          "Look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798450070.493969,
+      "expires_at": 1798536470.493969
     }
   ]
 }
