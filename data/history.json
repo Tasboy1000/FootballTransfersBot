@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "77f91816585dc207b719fab2561fd4cf6aedb42b4b1850faa32c6a55acf5cca6",
-      "title": "Man United make major change ahead of Nottingham Forest clash amid new protest fears",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798388924.056978,
-      "expires_at": 1798475324.056978
-    },
-    {
-      "key": "314b411dedb2ecd4508eafce10ac2d9626d49656f4952d68ce0ea3d435784aad",
-      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
-      "summary": "Joao Pedro scored a hat-trick as Chelsea beat Coventry City 3-1 at the CBS Arena, with Cole Palmer providing an assist. Ephram Mason-Clark pulled one back for Coventry after a VAR review. Chelsea move up to eighth in the Premier League, while Coventry remain 16th. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798388926.8161259,
-      "expires_at": 1798475326.8161259
-    },
-    {
       "key": "2c9f8038c15f177ef723619bff766311496eefa47b6793aa80f0068742bba98a",
       "title": "Arsenal revive interest in €100m superstar with fresh enquiry ahead of January window",
       "summary": "Arsenal have reportedly revived their interest in Juventus forward Kenan Yildiz after receiving encouragement that the Italian club could consider a January sale. Juventus would reportedly demand at least €100m, with PSG and Real Madrid also monitoring the 21-year-old. Arsenal are simultaneously pursuing RB Leipzig winger Antonio Nusa. ⚽",
@@ -1961,6 +1943,15 @@
       "status": "posted",
       "recorded_at": 1798475154.6157386,
       "expires_at": 1798561554.6157386
+    },
+    {
+      "key": "b0f909dd832ed7248c2445ce69dfe4d8e6dcf0b9801ce2857ae86fcfd9bde311",
+      "title": "Man United eye surprise January move for six-time Premier League winner to help salvage their season",
+      "summary": "Manchester United are reportedly weighing up a January move for Inter defender John Stones, who could be allowed to leave for free four months after joining from Manchester City. Everton are also interested in re-signing the 32-year-old, whose Inter spell has been disrupted by a two-month hamstring injury. Inter are said to be open to offloading his salary. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798475463.5198846,
+      "expires_at": 1798561863.5198846
     }
   ]
 }
