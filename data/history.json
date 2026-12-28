@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "5d5324f59f347679b6a56c2f9b0e0536f31382c529490017759c86cc250cf25d",
-      "title": "Juventus open to Kelly sale as Man Utd, Palace and Sunderland circle",
-      "summary": "Juventus are reportedly open to selling defender Lloyd Kelly in January, with Manchester United, Crystal Palace and Sunderland interested. The 28-year-old former Bournemouth and Newcastle player is said to want more playing time and a return to England. Kelly has a release clause of around €40m, but Juventus would reportedly consider offers above €20m. ⚽",
-      "poll": {
-        "question": "Where should Lloyd Kelly move in January?",
-        "options": [
-          "Manchester United",
-          "Crystal Palace",
-          "Sunderland",
-          "Stay at Juventus"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798386757.0816655,
-      "expires_at": 1798473157.0816655
-    },
-    {
       "key": "0392093d385acd574deef62310e4404d74787bee1e54bad8ae78a52aa4d6e7e7",
       "title": "Arsenal could finally land priority attacking target after significant transfer development",
       "summary": "Arsenal are reportedly encouraged in their pursuit of RB Leipzig winger Antonio Nusa, with Leipzig stepping up their search for replacements ahead of the January window. Leipzig have valued the 20-year-old at around €100m and have been reluctant to sell, but contract extension talks have made little progress. Arsenal are said to have completed extensive background checks on Nusa.",
@@ -1996,6 +1979,15 @@
       "status": "posted",
       "recorded_at": 1798472990.6194375,
       "expires_at": 1798559390.6194375
+    },
+    {
+      "key": "f685beaff49ea04e47581e40fb1b67479709839ceaba0296220d5eab0720282b",
+      "title": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
+      "summary": "Napoli winger David Neres has reportedly received a €12m offer from Palmeiras, with the Brazilian having started just one of nine appearances this season. Inter are also said to be monitoring Napoli midfielder Andre-Frank Zambo Anguissa, whose contract runs to June 2027. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798473299.9636521,
+      "expires_at": 1798559699.9636521
     }
   ]
 }
