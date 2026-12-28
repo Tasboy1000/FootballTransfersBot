@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7449e136d589b1aa0d09ec5c9af19bd6eae60a6ac93fe878f8ed3e1e9460e459",
-      "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
-      "summary": "Xabi Alonso called Joao Pedro one of the world's best strikers after the forward marked his first start in two months with a hat-trick in Chelsea's 3-1 win at Coventry. Joao Pedro was withdrawn after 65 minutes following treatment on a knee problem, and Alonso said it was too early to assess the injury. 🔵",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798394834.5333807,
-      "expires_at": 1798481234.5333807
-    },
-    {
       "key": "91cc879795355a4abcd34eb7f71678a1230ce18dd6f4cd454e6a816f9664461d",
       "title": "Arsenal target 11-G/A Bundesliga ace as Andrea Berta explores January move",
       "summary": "Arsenal are reportedly considering a January move for Augsburg midfielder Fabian Rieder, with sporting director Andrea Berta identifying the Switzerland international as a target. Augsburg are said to want around €35m for the 24-year-old, who has five goals and six assists this season, and AC Milan are also interested. ⚽",
@@ -1895,6 +1886,15 @@
       "status": "posted",
       "recorded_at": 1798481023.3016534,
       "expires_at": 1798567423.3016534
+    },
+    {
+      "key": "1f267357b8e11c2e6f58ee472b2a1c3ba6f483dea09ba228defc68d311664182",
+      "title": "EFL club issues statement after away supporter gets drum confiscated in viral footage",
+      "summary": "Barnet have confirmed a Colchester United supporter's drum was confiscated before their League Two match at the Hive in line with club policy. The club said permission had been refused in writing and that the ban follows an earlier incident in which a steward was assaulted and injured. Barnet beat Colchester 2-0 on Boxing Day to stay top of League Two. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798481336.2603734,
+      "expires_at": 1798567736.2603734
     }
   ]
 }
