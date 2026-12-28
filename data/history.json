@@ -1965,6 +1965,24 @@
       "status": "duplicate",
       "recorded_at": 1798453782.2951553,
       "expires_at": 1798540182.2951553
+    },
+    {
+      "key": "a1e9ad97a2cc4a5eccfc3df60178f20e784e90aaa9e97e0448a1a029399ac013",
+      "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798454093.0447752,
+      "expires_at": 1798540493.0447752
+    },
+    {
+      "key": "db76a83b5bec276df2e12c4437cae650d1191f679858e072f16255d2ca040a92",
+      "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798454093.0640392,
+      "expires_at": 1798540493.0640392
     }
   ]
 }
