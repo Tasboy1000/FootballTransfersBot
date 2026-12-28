@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e31b5b3004221b97d76b3e597fcd7ffa22ab6c45e26c07c2c73d09e4502f4a7e",
-      "title": "‘Not preparing for any move’: Romano delivers fresh Man United transfer blow",
-      "summary": "Fabrizio Romano says Darwin Núñez is not preparing for any January move, playing down reports linking the striker with Manchester United. The former Liverpool forward is on a season-long loan at Diriyah Club from Al-Hilal and has scored seven goals in 14 league appearances. United, who need attacking cover with Benjamin Šeško injured, may now look at other targets. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798360747.911662,
-      "expires_at": 1798447147.911662
-    },
-    {
       "key": "877d2bb6afb8dcbec985ed8b2802dc76b1ee828500b40eecb586a2468b8da557",
       "title": "Chiakha ready for move amid links to Celtic - gossip",
       "summary": "Algerian striker Amin Chiakha says he is ready to take the next step in his career after an outstanding season with Rosenborg, amid links with Celtic and other clubs. Celtic are also facing injury concerns, with Kasper Hogh and Benjamin Nygren doubts for next Sunday's trip to Rangers and winger Sebastian Tounekti suffering a bad injury in training. ⚽",
@@ -1983,6 +1974,15 @@
       "status": "posted",
       "recorded_at": 1798446954.4029179,
       "expires_at": 1798533354.4029179
+    },
+    {
+      "key": "005e09aaac707468c6f9ed9e8fa662e2e353c4ed1c79ec1b3a64fe6606928a9e",
+      "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
+      "summary": "Palmeiras reportedly intend to keep striker Vitor Roque rather than sell in January, complicating any move for Manchester United or Chelsea. The Brazilian club are said to want to help the 21-year-old rediscover his form after an injury-disrupted 2026 season. Only an exceptional offer would reportedly make Palmeiras reconsider. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798447264.6610775,
+      "expires_at": 1798533664.6610775
     }
   ]
 }
