@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b514f98c6f1f41e108ede4ed1373c36f9afe9ffcd1521707819cae291e61ee16",
-      "title": "Bruno Fernandes and Marcus Rashford create Man United history to lift club out of relegation zone",
-      "summary": "Manchester United beat Nottingham Forest 2-0 at Old Trafford to climb out of the Premier League relegation zone, with Youri Tielemans and Marcus Rashford scoring. Bruno Fernandes set up Rashford for his 15th Premier League assist for the forward, a record for a United player assisting a single team-mate. United also kept their first league clean sheet of the season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798397942.96806,
-      "expires_at": 1798484342.96806
-    },
-    {
       "key": "89b74c8eb6f010209ade4ae62e549bee1f0f5895c027eab5fa34f337a84a2155",
       "title": "Newcastle vs Man City reaction as Maresca delivers telling Donnarumma verdict - 'can't continue'",
       "summary": "",
@@ -1890,6 +1881,33 @@
       "status": "posted",
       "recorded_at": 1798484164.6712077,
       "expires_at": 1798570564.6712077
+    },
+    {
+      "key": "1739c0fe563706fa6d53345b29f45c0f89dd2b3c6377970f3956db83f263781e",
+      "title": "Cristiano Ronaldo makes bold Ballon d’Or claim as he closes in on 1,000-goal record",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798484472.9569042,
+      "expires_at": 1798570872.9569042
+    },
+    {
+      "key": "61fb285f646264e10f5e97618515ff7bb8db38c65e0b27e1d458ba441bfb95ad",
+      "title": "Man Utd's stance on Amad January transfer as Mauricio Pochettino makes his feelings clear",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798484474.3553333,
+      "expires_at": 1798570874.3553333
+    },
+    {
+      "key": "08fae82736e63ccd549765092391002681af6e2e9c1b3c0cea9b706ad3ebb20c",
+      "title": "Bobby Kerr dies aged 79 as Sunderland pay tribute to FA Cup-winning captain",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798484475.5050037,
+      "expires_at": 1798570875.5050037
     }
   ]
 }
