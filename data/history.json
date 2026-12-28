@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "72257a6408230a12055be22cd832a70d86e500823e5972d8930bb730833b66ca",
-      "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798361983.910898,
-      "expires_at": 1798448383.910898
-    },
-    {
-      "key": "9b4d828d30720eb562eb467d155caeb31153f7f9755eba64e32ee4a008025fae",
-      "title": "Five WSL players we should all know about for 2027",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798361983.9189181,
-      "expires_at": 1798448383.9189181
-    },
-    {
-      "key": "21a93350187fd64f55ed2fd49d58e3f70a92e0a50f352597064443855609d7e9",
-      "title": "Transfer news LIVE: Garnacho bombshell, Bayern want Rashford, Mateta to Man Utd",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798361985.528887,
-      "expires_at": 1798448385.528887
-    },
-    {
-      "key": "b1ff274ace13de20497f121c9ba3a7ed81c617f1d6efec7f9cf8ebe66f94fa0a",
-      "title": "Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid",
-      "summary": "Barcelona's year-end review says Lamine Yamal scored 30 goals and provided 22 assists in 2026, winning LaLiga, the Spanish Super Cup and the World Cup with Spain. He is working to recover from a mild right hamstring injury in time for the 2 January derby at Espanyol. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798361988.7218795,
-      "expires_at": 1798448388.7218795
-    },
-    {
       "key": "b28fcd64042135f1d94f6315b8a73b4f3a2cba6a11d7021900d24373716f8106",
       "title": "PSG ready to send opening offer for Yildiz as Juventus set asking price",
       "summary": "",
@@ -1983,6 +1947,24 @@
       "status": "non_news",
       "recorded_at": 1798448193.3126855,
       "expires_at": 1798534593.3126855
+    },
+    {
+      "key": "babefd5001d43844e23d2a3dee9ed0384ee865e4410042b07f7a5dfcc3713e5d",
+      "title": "De Bruyne misses Napoli training as PSV agreement nears",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798448505.3594034,
+      "expires_at": 1798534905.3594034
+    },
+    {
+      "key": "21a93350187fd64f55ed2fd49d58e3f70a92e0a50f352597064443855609d7e9",
+      "title": "Transfer news LIVE: Man Utd stance on Rashford exit, Arsenal's Nusa alternative, Donnarumma's option",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798448507.0269198,
+      "expires_at": 1798534907.0269198
     }
   ]
 }
