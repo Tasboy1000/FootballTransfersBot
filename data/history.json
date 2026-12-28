@@ -1998,6 +1998,22 @@
       "status": "posted",
       "recorded_at": 1798465575.7882109,
       "expires_at": 1798551975.7882109
+    },
+    {
+      "key": "01bbd631e2949166a903384c43be2ea6bf3cf6458f6e50bfd1266cf23d05c20b",
+      "title": "Capello gives verdict on Zirkzee to Como and Endrick to Milan",
+      "summary": "Former Italy coach Fabio Capello says Endrick has what it takes to become a very important player for Milan, though he believes the club should prioritise a defender this month. Capello also feels Joshua Zirkzee would be the right fit for Como as they seek cover for the injured Moise Kean. ⚽",
+      "poll": {
+        "question": "Should Milan prioritise Endrick or a defender in January?",
+        "options": [
+          "Sign Endrick",
+          "Sign a defender",
+          "Both"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798466501.706243,
+      "expires_at": 1798552901.706243
     }
   ]
 }
