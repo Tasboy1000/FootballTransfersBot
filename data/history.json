@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "71b5ca46548b92746b25ce15752ecafde7ed46f21d996de11a3993851cc87ed1",
-      "title": "Every word from Enzo Maresca on Gianluigi Donnarumma position at Man City - 'the correct thing'",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798344674.0057068,
-      "expires_at": 1798431074.0057068
-    },
-    {
       "key": "fa4c4fc4aa9c7a70ab70ea172d8ce7f7e8d316e76f5ab30aab632636a4ce7a1e",
       "title": "Erling Haaland fury exposes growing Man City problem",
       "summary": "",
@@ -1943,6 +1934,15 @@
       "status": "non_news",
       "recorded_at": 1798416234.2071228,
       "expires_at": 1798502634.2071228
+    },
+    {
+      "key": "df6694363a14ec6b0020196edb5f00aa218c58238a87f6cec48dd41cc4dd601d",
+      "title": "Mauricio Pochettino explains his full-time reaction in Man United win vs Nottingham Forest",
+      "summary": "Mauricio Pochettino said he celebrated Manchester United's 2-0 win over Nottingham Forest more emotionally because his players had deserved more in recent weeks. Goals from Youri Tielemans and Marcus Rashford lifted United out of the Premier League relegation zone. Pochettino also praised the Old Trafford crowd for their support. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798431293.634552,
+      "expires_at": 1798517693.634552
     }
   ]
 }
