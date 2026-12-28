@@ -1984,6 +1984,22 @@
       "status": "non_news",
       "recorded_at": 1798455332.66501,
       "expires_at": 1798541732.66501
+    },
+    {
+      "key": "30ff7bc571737d71783857bcbc4ad106043d63ef829c29f35db9e5b14de95dcc",
+      "title": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
+      "summary": "Manchester United are set to shelve plans to sign a left-back in January after Patrick Dorgu impressed Mauricio Pochettino in the role. With Luke Shaw back fit, United's recruitment focus has shifted to a centre-back and a striker. United are also set to reject any January approaches for Dorgu, who has been linked with Juventus and Roma. ⚽",
+      "poll": {
+        "question": "Which position should Manchester United prioritise in January?",
+        "options": [
+          "Centre-back",
+          "Striker",
+          "Both equally"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798456260.811889,
+      "expires_at": 1798542660.811889
     }
   ]
 }
