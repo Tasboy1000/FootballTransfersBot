@@ -1830,6 +1830,21 @@
       "status": "posted",
       "recorded_at": 1798489116.5838537,
       "expires_at": 1798575516.5838537
+    },
+    {
+      "key": "2a0d25a7f76a66cfe4e0d1b5d4624a1df846f48817730b275faf187095b5104c",
+      "title": "Enzo Maresca labelled a tool over bold Gianluigi Donnarumma claim as Man City star faces the axe",
+      "summary": "Enzo Maresca has hinted he could rest Gianluigi Donnarumma for Manchester City's trip to Everton after the goalkeeper's error in the 2-1 win at Newcastle. Donnarumma threw the ball to Jacob Murphy, who lobbed him to equalise before Jeremy Doku scored the winner. Maresca said he may consider giving the Italy international a rest, with Geronimo Rulli a possible replacement. ⚽",
+      "poll": {
+        "question": "Should Manchester City drop Gianluigi Donnarumma against Everton?",
+        "options": [
+          "Yes, start Rulli",
+          "No, keep Donnarumma"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798489736.992485,
+      "expires_at": 1798576136.992485
     }
   ]
 }
