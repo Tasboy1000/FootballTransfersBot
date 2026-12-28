@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
-      "title": "Forest latest: Glasner takes blame for Man Utd defeat",
-      "summary": "Nottingham Forest boss Oliver Glasner says he is prepared for any formation Manchester United use at Old Trafford on Sunday. Glasner noted United changed structure at half-time against Arsenal and said his side are ready for a back three. He added that United remain dangerous despite their recent defeats. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798398570.8912969,
-      "expires_at": 1798484970.8912969
-    },
-    {
       "key": "64cd7bcb4165798beaf0051e9c3eda187d2d33393d636b434cafc9f91ce3fdff",
       "title": "Zenga slams Man City coach Maresca for Donnarumma comments",
       "summary": "Former Italy goalkeeper Walter Zenga has criticised Enzo Maresca for publicly suggesting Gianluigi Donnarumma needs a rest after his latest error for Manchester City. Zenga said goalkeepers are judged differently to outfield players and that such conversations should stay in the dressing room. Donnarumma has made four errors leading to Premier League goals this season, the most of any player. ⚽",
@@ -1914,6 +1905,15 @@
       "status": "posted",
       "recorded_at": 1798484787.5185575,
       "expires_at": 1798571187.5185575
+    },
+    {
+      "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
+      "title": "Forest latest: Atalanta's Ederson targeted",
+      "summary": "Gary Neville criticised Nottingham Forest's performance in their 2-0 defeat at Manchester United, calling them the worst team he has seen at Old Trafford this season. He said Forest were pedestrian, lacked intensity and showed no desperation to get back into the game, with many travelling fans leaving before full time. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798485096.1105983,
+      "expires_at": 1798571496.1105983
     }
   ]
 }
