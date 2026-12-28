@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1fde95594fa97f67eeeb02e3da52313d641873cd853c878e21f51edeab664ed5",
-      "title": "Nine players set to miss Man Utd vs Nottingham Forest after double injury blow",
-      "summary": "Manchester United will be without Lisandro Martinez and Matthijs de Ligt for Sunday's Premier League clash with Nottingham Forest, with Leny Yoro, Carlos Baleba, Benjamin Sesko, Manuel Ugarte and James McAtee also sidelined. Forest are missing Nicolas Dominguez and Chris Wood but welcome back Murillo from suspension. United sit bottom of the table and need a win at Old Trafford to climb out of the bottom three. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798367236.29418,
-      "expires_at": 1798453636.29418
-    },
-    {
       "key": "3292fa311eb6a56b96466b17319cf6584a1aabe88f4aba4f579f89b238402f4b",
       "title": "Romano reveals Man United star is open to shock January move to European giants",
       "summary": "Fabrizio Romano reports that Marcus Rashford would be open to a January move to Bayern Munich, though no agreement is close. Bayern favour a loan, while Manchester United want a permanent sale or a loan with a guaranteed obligation to buy. Bayern's interest follows attacking injuries including Harry Kane, and no formal approach has been made. ⚽",
@@ -1965,6 +1956,15 @@
       "status": "posted",
       "recorded_at": 1798453473.3365502,
       "expires_at": 1798539873.3365502
+    },
+    {
+      "key": "de16e5abd883fc224fb32732d64a855416a203f599c0e62b77b6c4005cf2e168",
+      "title": "Liverpool make fresh move for £60m star who dreams of joining them as club now open to selling",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798453782.2951553,
+      "expires_at": 1798540182.2951553
     }
   ]
 }
