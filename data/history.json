@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "ac98c23f62d565144b00e8a94ec29b19a44b6fc0b2f54cbc881ec8c52c6fc369",
-      "title": "Inter open door to Stones exit as Everton talks continue",
-      "summary": "Inter are prepared to let John Stones leave in January, with Everton in talks over a return for the defender. Stones joined Inter on a free transfer in the summer but has made just eight appearances, totalling 445 minutes, partly due to a muscle injury. A departure would likely push Inter to sign another centre-back this month. ⚽",
-      "poll": {
-        "question": "Should Everton re-sign John Stones?",
-        "options": [
-          "Yes, he'd strengthen the defence",
-          "No, he's past his best"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798383659.596086,
-      "expires_at": 1798470059.596086
-    },
-    {
       "key": "095292d4aedf797718aacc08ff56baecb991f4546bfe983d913dfba2394cc962",
       "title": "Man Utd vs Nottingham Forest team news LIVE!",
       "summary": "",
@@ -2007,6 +1992,15 @@
       "status": "posted",
       "recorded_at": 1798469900.5833156,
       "expires_at": 1798556300.5833156
+    },
+    {
+      "key": "ae0bf6ca2e995c802505689a796424fcb2301d591afdf46796fe718885e509e3",
+      "title": "Spurs eye major statement signing after scouting 22-year-old Liverpool target extensively",
+      "summary": "Tottenham are reportedly stepping up their pursuit of Porto striker Samu Aghehowa, with the 22-year-old emerging as their leading January target. Spurs scouts have watched him closely, and he has scored five goals in his last three appearances after returning from an ACL injury. Porto want to keep him and his contract, which runs to 2029, includes a €100m release clause. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798470210.5001574,
+      "expires_at": 1798556610.5001574
     }
   ]
 }
