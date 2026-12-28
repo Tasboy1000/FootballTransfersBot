@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "b24088fd7e091f73f78758e018587848e006b89fa7c09c901a9cb4a7cc873da5",
-      "title": "Report: Roma renew interest in Chelsea winger Garnacho",
-      "summary": "Roma have renewed their interest in Chelsea winger Alejandro Garnacho, who is expected to cut short his loan spell at Aston Villa in January. Garnacho has struggled for minutes under Unai Emery, and Chelsea would prefer a permanent sale rather than a return. Talks with Chelsea have not yet begun, and any Roma deal would need to fit their financial fair play restrictions. ⚽",
-      "poll": {
-        "question": "Where should Garnacho go next?",
-        "options": [
-          "Roma",
-          "Getafe",
-          "Stay at Villa",
-          "Another club"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798400127.0952604,
-      "expires_at": 1798486527.0952604
-    },
-    {
       "key": "9f48ff6892bc8d435c25a7e020fde0255588f134623ba64bc3dfdba2acb4c655",
       "title": "Chelsea star ordered by Xabi Alonso to apologise amid boos from fans",
       "summary": "Chelsea manager Xabi Alonso has said Wesley Fofana must take responsibility and apologise after the defender was booed by travelling fans during his substitute appearance in the 3-1 win at Coventry. Fofana had been jeered since an unauthorised interview in which he joked about his Carabao Cup penalty miss against Liverpool. Alonso said the situation needs to be reset because Chelsea need Fofana at his best. ⚽",
@@ -1878,6 +1861,15 @@
       "status": "duplicate",
       "recorded_at": 1798486332.3976488,
       "expires_at": 1798572732.3976488
+    },
+    {
+      "key": "ea0647fc9dbea4b527ecc52e9e794c99ae6c82474892b73b0220dc171e11c222",
+      "title": "Euro outfit’s latest decision could open the door for Tottenham to sign 13-goal striker",
+      "summary": "Tottenham are reportedly monitoring Eintracht Frankfurt striker Younes Ebnoutalib, with a January move said to be possible. Frankfurt may consider offers for key players in the winter window, and the 23-year-old is valued at around €45m after scoring 13 goals and providing three assists in 23 appearances this season. Spurs are expected to prioritise a forward in January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798486644.006252,
+      "expires_at": 1798573044.006252
     }
   ]
 }
