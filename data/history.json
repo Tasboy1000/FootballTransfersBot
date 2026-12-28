@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "5bda5bee9930005b6b955b6dfd4098b6811a7b7635dba2f1d2c0c3b2bd7eb4bf",
-      "title": "Latest: Liverpool threaten to hijack Man United move for in-demand English player",
-      "summary": "Liverpool, Chelsea, Aston Villa, Leeds and Bournemouth are reportedly ready to rival Manchester United for Leicester City midfielder Louis Page in January. United came close to signing the 18-year-old in the summer but a deadline-day deal collapsed, and they may prefer to wait until the summer. Leicester are said to value Page at around £12m. ⚽",
-      "poll": {
-        "question": "Where should Louis Page move next?",
-        "options": [
-          "Manchester United",
-          "Liverpool",
-          "Chelsea",
-          "Stay at Leicester"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798360122.5800428,
-      "expires_at": 1798446522.5800428
-    },
-    {
       "key": "70deec8b1eeaaa3c9784dbc6aedeaa1d944e42ec3663c15f70da2092983d5c1b",
       "title": "Today’s Papers – PSG pounce on Yildiz as Roma and Juve battle for Man Utd defender",
       "summary": "PSG are reportedly preparing an €80m offer for Juventus forward Kenan Yildiz, with Juventus said to value him at €100m. Roma and Juventus are also both interested in Manchester United defender Patrick Dorgu, with United seeking an obligation to buy. ⚽",
@@ -1997,6 +1980,15 @@
       "status": "non_news",
       "recorded_at": 1798446330.427738,
       "expires_at": 1798532730.427738
+    },
+    {
+      "key": "cf2f1405d2302102464fb0817233a792cbd3c330a3f4a8c44d1caf841d787416",
+      "title": "“It’s ended”: Gary Neville urges Man United to sanction January exit",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798446642.3445458,
+      "expires_at": 1798533042.3445458
     }
   ]
 }
