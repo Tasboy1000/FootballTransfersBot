@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "37b3d8eb08c2f7386e7a4369b8ec18300b1d0e8172011c4db582808bdd4c6636",
-      "title": "Manchester United offered £25m defender as January transfer opportunity emerges",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798399809.2723973,
-      "expires_at": 1798486209.2723973
-    },
-    {
-      "key": "eabda06b647e92a771dffef5801c78e32f86dfe7c1341e88b64e70a0ffdb94a9",
-      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
-      "summary": "Fulham head coach Alvaro Arbeloa said he did not recognise his side in the 4-0 home defeat to Brighton, admitting he must take responsibility for the performance. Fulham fans called for his sacking and booed him as he apologised after full-time, with the club now without a win in 10 matches. Arbeloa insisted he still feels the support of the owners and players ahead of the visit of Arsenal. ⚽",
-      "poll": {
-        "question": "Should Fulham stick with Alvaro Arbeloa?",
-        "options": [
-          "Yes, give him time",
-          "No, sack him now"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798399812.8334167,
-      "expires_at": 1798486212.8334167
-    },
-    {
       "key": "b24088fd7e091f73f78758e018587848e006b89fa7c09c901a9cb4a7cc873da5",
       "title": "Report: Roma renew interest in Chelsea winger Garnacho",
       "summary": "Roma have renewed their interest in Chelsea winger Alejandro Garnacho, who is expected to cut short his loan spell at Aston Villa in January. Garnacho has struggled for minutes under Unai Emery, and Chelsea would prefer a permanent sale rather than a return. Talks with Chelsea have not yet begun, and any Roma deal would need to fit their financial fair play restrictions. ⚽",
@@ -1893,6 +1869,15 @@
       "status": "posted",
       "recorded_at": 1798485716.9009864,
       "expires_at": 1798572116.9009864
+    },
+    {
+      "key": "462b50dcbc91d476b0300240c062a186adf2a9a6cfa30afc264c42c12d3522bd",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798486332.3976488,
+      "expires_at": 1798572732.3976488
     }
   ]
 }
