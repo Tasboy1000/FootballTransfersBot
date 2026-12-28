@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1bf1d839b35bd07285925eb3c4a981adf6a42124c005a8714346f3d482cb76ce",
-      "title": "Joao Pedro and Palmer combine for Chelsea's second",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798386136.9778423,
-      "expires_at": 1798472536.9778423
-    },
-    {
       "key": "5d5324f59f347679b6a56c2f9b0e0536f31382c529490017759c86cc250cf25d",
       "title": "Juventus open to Kelly sale as Man Utd, Palace and Sunderland circle",
       "summary": "Juventus are reportedly open to selling defender Lloyd Kelly in January, with Manchester United, Crystal Palace and Sunderland interested. The 28-year-old former Bournemouth and Newcastle player is said to want more playing time and a return to England. Kelly has a release clause of around €40m, but Juventus would reportedly consider offers above €20m. ⚽",
@@ -1975,6 +1966,21 @@
       "status": "posted",
       "recorded_at": 1798472371.3656597,
       "expires_at": 1798558771.3656597
+    },
+    {
+      "key": "fb0a1a588075b85f9a6de0b53c9695d82726b745cebd491dad3056f9e8383a6a",
+      "title": "‘I know they’re interested’: Paul O’Keefe names two Premier League strikers Tottenham are interested in signing",
+      "summary": "Tottenham insider Paul O'Keefe says Spurs are interested in Bournemouth forwards Evanilson and Eli Junior Kroupi as they look to strengthen their attack in January. The search follows Richarlison's expected move to Trabzonspor. Evanilson has eight goals and six assists this season, while 20-year-old Kroupi has one assist in limited league minutes. ⚽",
+      "poll": {
+        "question": "Which Bournemouth striker should Tottenham sign?",
+        "options": [
+          "Evanilson",
+          "Eli Junior Kroupi"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798472680.773172,
+      "expires_at": 1798559080.773172
     }
   ]
 }
