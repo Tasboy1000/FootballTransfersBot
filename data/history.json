@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "36962badf3134baef53f49f1a91e39e7aac93d6eafe868222479364297c54653",
-      "title": "Report: Liverpool on alert as agent prepares for crucial talks with Barcelona",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798352987.352372,
-      "expires_at": 1798439387.352372
-    },
-    {
       "key": "940911c3cae0371e42549d884869396a0a9746398fdff2797419dfd5454e6a8a",
       "title": "“Made contact with the agents” – Romano issues major transfer update on Man United",
       "summary": "Manchester United have contacted the representatives of Fulham defender Calvin Bassey as Mauricio Pochettino looks to strengthen his defence in January. Fabrizio Romano reports that Fulham are reluctant to sell mid-season and are discussing improved terms with Bassey, who has an option to extend his deal until 2028. United have also been linked with Jarell Quansah, Nathan Collins and Jarrad Branthwaite. ⚽",
@@ -1952,6 +1943,15 @@
       "status": "non_news",
       "recorded_at": 1798438324.076471,
       "expires_at": 1798524724.076471
+    },
+    {
+      "key": "d77c340ea280bf31060aaf78273a149b67117efb4ba2a2a5ed9859454a5a1d7a",
+      "title": "'Totally obsessed' Fabregas tipped for top as coach",
+      "summary": "Como head of development Osian Roberts has tipped Cesc Fabregas to reach the top of coaching, saying the Spaniard is already among the elite. Fabregas has guided Como to fourth in the Champions League league phase and fifth in Serie A, including a 4-1 win over Manchester United and a 9-1 victory over Lens. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798439550.1369534,
+      "expires_at": 1798525950.1369534
     }
   ]
 }
