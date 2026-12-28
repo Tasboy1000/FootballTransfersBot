@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b0cd007ff3ea97ce7c9eb784103f613daf44f2f3a6da2e8032b50f18711e52e1",
-      "title": "Official: Lecce confirm Calabro as new head coach",
-      "summary": "Lecce have confirmed the appointment of Antonio Calabro as their new head coach on a contract until June 2028. Calabro joins after terminating his contract with Serie B side Padova and replaces Eusebio Di Francesco, who resigned following a 5-1 defeat to Inter. Lecce sit 16th in Serie A, one point above the relegation zone. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798374383.1673424,
-      "expires_at": 1798460783.1673424
-    },
-    {
       "key": "d7ed184acf3fc36340e32049a25b41f1f34e7aa3de17ebf92312a5f33b55f3d8",
       "title": "Coventry vs Chelsea LIVE!",
       "summary": "",
@@ -2031,6 +2022,15 @@
       "status": "duplicate",
       "recorded_at": 1798460605.8998253,
       "expires_at": 1798547005.8998253
+    },
+    {
+      "key": "48fa1c4c8fb640471e866873dd54a86bfe2d9015a43d0ef9f5b3432503226ec5",
+      "title": "Inter confirm Dimarco injury as defender ruled out of Lazio showdown",
+      "summary": "Inter have confirmed Federico Dimarco suffered a strain in the adductor muscle of his right thigh after tests at the Istituto Humanitas. The left wing-back is expected to miss the next two Serie A games against Sassuolo and Lazio, with a possible return against Juventus on 10 January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798460918.19806,
+      "expires_at": 1798547318.19806
     }
   ]
 }
