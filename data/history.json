@@ -1970,6 +1970,15 @@
       "status": "posted",
       "recorded_at": 1798443848.5166821,
       "expires_at": 1798530248.5166821
+    },
+    {
+      "key": "50556a1995bc4607e17de08227ebab690c77e31bc1254f4ed3550a4d877dcbef",
+      "title": "Mikel Arteta tells Arsenal stars to 'look in the mirror' as he bemoans two major flaws",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798445377.6794395,
+      "expires_at": 1798531777.6794395
     }
   ]
 }
