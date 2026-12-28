@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "154e9d4d6cfef098165d3a5b2397422ea2baa31c53450ab7d5397a069ceb911a",
-      "title": "Hearts find away amid derby bedlam as Hibs' troubles laid bare",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798388613.6439292,
-      "expires_at": 1798475013.6439292
-    },
-    {
-      "key": "235097363794c568cf7ce6b60d08a8c3d032e48b308b03bfafafd9380b1f17d3",
-      "title": "Croatia coach backs Kovačić to leave Man City amid Milan rumours",
-      "summary": "Croatia coach Slaven Bilić says he expects Mateo Kovačić to leave Manchester City, with Milan considering a move for the midfielder on a free transfer next summer. Kovačić's City contract expires on 30 June and his representatives have reportedly offered him to Milan, though a January deal is not on the agenda. Milan's winter priorities are a centre-back and a striker, and wages would be the main obstacle to a summer move. ⚽",
-      "poll": {
-        "question": "Should Milan sign Mateo Kovačić on a free transfer?",
-        "options": [
-          "Yes, he'd fit perfectly",
-          "No, wages are too high"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798388617.5915484,
-      "expires_at": 1798475017.5915484
-    },
-    {
       "key": "77f91816585dc207b719fab2561fd4cf6aedb42b4b1850faa32c6a55acf5cca6",
       "title": "Man United make major change ahead of Nottingham Forest clash amid new protest fears",
       "summary": "",
@@ -1976,6 +1952,15 @@
       "status": "non_news",
       "recorded_at": 1798474535.4912505,
       "expires_at": 1798560935.4912505
+    },
+    {
+      "key": "472b6a5bf25be0a8a8d69b04bf31c46719c603d7eef025e5704295fbea8b7894",
+      "title": "Kenan Yildiz given €120m price tag amid PSG and Arsenal interest",
+      "summary": "Sky Sport Italia reports Juventus would demand closer to €120m for Kenan Yildiz, with PSG and Arsenal interested. Juventus had not considered selling the forward, who recently signed an improved contract, but a major sale could become necessary if they miss the Champions League again or face UEFA settlement issues. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798475154.6157386,
+      "expires_at": 1798561554.6157386
     }
   ]
 }
