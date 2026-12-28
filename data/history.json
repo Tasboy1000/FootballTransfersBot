@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b25bce0583fbb516a5372dbbccd0ccd8ba1d794b161d6221edb78ae570e1a3ae",
-      "title": "“For sure…”: Chelsea boss Xabi Alonso delivers major transfer blow to Man United and Liverpool",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798396693.6175044,
-      "expires_at": 1798483093.6175044
-    },
-    {
-      "key": "f38e992a66a168f5a09b14b6f0b5a474f567abf8549f996d208a2ea8baa10728",
-      "title": "Rashford scores as Man Utd win to move out of drop zone",
-      "summary": "Manchester United beat Nottingham Forest 2-0 at Old Trafford to climb out of the Premier League relegation zone. Youri Tielemans scored from a set piece before Marcus Rashford added a second from a corner, his first United goal in two years. The win was United's third of the league season and lifted them one point above the bottom three. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798396696.346929,
-      "expires_at": 1798483096.346929
-    },
-    {
       "key": "72a32e67129e27deae76556782fb06667b7455aba0a742a7457ac4a958e43655",
       "title": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
       "summary": "",
@@ -1920,6 +1902,15 @@
       "status": "posted",
       "recorded_at": 1798482923.5739722,
       "expires_at": 1798569323.5739722
+    },
+    {
+      "key": "95408dd4f989c98a070240cfcf017556869a828bbd46de88a550a4918cb94d19",
+      "title": "Eight Man Utd players could miss Sunderland clash as Matheus Cunha update issued",
+      "summary": "Manchester United could be without up to eight players for Wednesday's Premier League clash with Sunderland. Mauricio Pochettino said Matheus Cunha missed the 2-0 win over Nottingham Forest with a minor muscle problem and illness, while Patrick Dorgu picked up a knock before being substituted. Lisandro Martinez is close to returning, but Matthijs de Ligt, Benjamin Sesko, Leny Yoro, Carlos Baleba and Manuel Ugarte remain sidelined. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798483231.8252044,
+      "expires_at": 1798569631.8252044
     }
   ]
 }
