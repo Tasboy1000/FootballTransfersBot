@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f6223c70f76162f8950a4c4285dbf42e436524c23c7a9c569e0aa2ad6ebaf8aa",
-      "title": "Tare takes swipe at Milan: ‘I want a project where you can really work’",
-      "summary": "Former Milan sporting director Igli Tare says his next role must be at a club with a genuine project where he can build something with others. Tare, who left Milan in May after the club's end-of-season overhaul, said he is using his time away for family and friends but is eager to return to work. He also praised new FIGC president Adriano Galliani as an icon of Italian football. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798391747.5690994,
-      "expires_at": 1798478147.5690994
-    },
-    {
       "key": "6720606a5395b4c127e67765a60eed280bd0e245ca8cd92d4b29d5c539979681",
       "title": "'Goodness me, get up!' - Gary Neville unimpressed by Mount theatrics",
       "summary": "",
@@ -1937,6 +1928,15 @@
       "status": "posted",
       "recorded_at": 1798477935.2539027,
       "expires_at": 1798564335.2539027
+    },
+    {
+      "key": "95f278c8e0dc82a08f81c9683edb8e70427b22f46cedb8291373e92b786b997a",
+      "title": "Endrick offered Jose Mourinho warning by teammate as transfer speculation mounts",
+      "summary": "Real Madrid defender Raul Asencio has said Endrick should listen to Jose Mourinho and stay at the club amid speculation over a January move to AC Milan. Asencio said players look for happiness and feel important, but Endrick is well liked in the dressing room. Endrick has made 11 appearances this season, only two of them starts, and has been linked with Milan and Arsenal. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798478246.1008887,
+      "expires_at": 1798564646.1008887
     }
   ]
 }
