@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ebb3d2382bffa213f0006f97b68b357b593dfd92d1fb3982c960d17fd642991d",
-      "title": "Coventry City v Chelsea: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798374071.2892466,
-      "expires_at": 1798460471.2892466
-    },
-    {
       "key": "b0cd007ff3ea97ce7c9eb784103f613daf44f2f3a6da2e8032b50f18711e52e1",
       "title": "Official: Lecce confirm Calabro as new head coach",
       "summary": "Lecce have confirmed the appointment of Antonio Calabro as their new head coach on a contract until June 2028. Calabro joins after terminating his contract with Serie B side Padova and replaces Eusebio Di Francesco, who resigned following a 5-1 defeat to Inter. Lecce sit 16th in Serie A, one point above the relegation zone. ⚽",
@@ -2031,6 +2022,15 @@
       "status": "duplicate",
       "recorded_at": 1798460294.1336374,
       "expires_at": 1798546694.1336374
+    },
+    {
+      "key": "22121328e74fad525c20090f2636dd99c9e66fde4fceb3155361d380222e5924",
+      "title": "Bayern Munich told to sign ‘perfect’ England star to be Harry Kane’s next teammate",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798460605.8998253,
+      "expires_at": 1798547005.8998253
     }
   ]
 }
