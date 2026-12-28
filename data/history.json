@@ -1970,6 +1970,15 @@
       "status": "posted",
       "recorded_at": 1798441086.6467307,
       "expires_at": 1798527486.6467307
+    },
+    {
+      "key": "61ace4f856a14385fb86bb91dade24ef881c9af5192c4398da9285782be9db40",
+      "title": "Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798441392.4942317,
+      "expires_at": 1798527792.4942317
     }
   ]
 }
