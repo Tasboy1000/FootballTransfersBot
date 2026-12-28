@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "59d23773d75f450dc686a344b08776bf4ad72c55ef7bb1db41416f69986a88e4",
-      "title": "Watch: Match of the Day",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798409072.4433684,
-      "expires_at": 1798495472.4433684
-    },
-    {
       "key": "45fafc798c5d1bd9145758f889f5f4b8dd16081e3dded65eafc7e97e0b5b6bc8",
       "title": "David Raya points finger at 'silly' Arsenal mistakes after Crystal Palace draw",
       "summary": "David Raya said Arsenal were punished for \"silly\" mistakes after Axel Disasi's late header earned Crystal Palace a 1-1 draw at Selhurst Park. Kai Havertz had put Arsenal ahead, but the draw cut their lead at the top of the Premier League to four points. ⚽",
@@ -1702,6 +1693,32 @@
       "status": "non_news",
       "recorded_at": 1798495284.8351214,
       "expires_at": 1798581684.8351214
+    },
+    {
+      "key": "6fc32d4256cfc8f77035b3cc2d5077603934cf875cad1dea498433589bc89da7",
+      "title": "Football Daily",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798495595.8571653,
+      "expires_at": 1798581995.8571653
+    },
+    {
+      "key": "b436c0d1659ff776dbfe8e8f8b7800f22a54c049658642aa0c5cc01ab3437006",
+      "title": "Man Utd transfer blow as Premier League rivals 'open talks' for striker target",
+      "summary": "Everton have reportedly opened talks with Espanyol over a January move for striker Roberto Fernandez, who has scored 10 goals in 18 matches this season. The 24-year-old has a £29m release clause that rises by £4.2m later in January, and Manchester United, Arsenal and Tottenham are also said to be interested. United are seeking a striker with Benjamin Sesko injured as they fight relegation. ⚽",
+      "poll": {
+        "question": "Who should win the race for Roberto Fernandez?",
+        "options": [
+          "Everton",
+          "Manchester United",
+          "Arsenal",
+          "Tottenham"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798495598.9544475,
+      "expires_at": 1798581998.9544475
     }
   ]
 }
