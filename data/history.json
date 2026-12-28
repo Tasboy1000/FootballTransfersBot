@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "2c9f8038c15f177ef723619bff766311496eefa47b6793aa80f0068742bba98a",
-      "title": "Arsenal revive interest in €100m superstar with fresh enquiry ahead of January window",
-      "summary": "Arsenal have reportedly revived their interest in Juventus forward Kenan Yildiz after receiving encouragement that the Italian club could consider a January sale. Juventus would reportedly demand at least €100m, with PSG and Real Madrid also monitoring the 21-year-old. Arsenal are simultaneously pursuing RB Leipzig winger Antonio Nusa. ⚽",
-      "poll": {
-        "question": "Who should Arsenal prioritise in January?",
-        "options": [
-          "Kenan Yildiz",
-          "Antonio Nusa"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798389546.5971823,
-      "expires_at": 1798475946.5971823
-    },
-    {
       "key": "989fdcb1522c7711e02909605321b9ef499581396e6f7cd1be254944500cb67b",
       "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
       "summary": "Bologna have identified Inter midfielder Aleksandar Stanković as their top January target after Lewis Ferguson's injury, with a loan move possible. The 21-year-old has made seven Serie A appearances this season but has struggled to establish himself under Cristian Chivu. Bologna also admire Como's Samuele Ricci but see a mid-season deal as far more difficult. ⚽",
@@ -1968,6 +1953,15 @@
       "status": "posted",
       "recorded_at": 1798475773.4091215,
       "expires_at": 1798562173.4091215
+    },
+    {
+      "key": "daef23645fb37bd278c33f508e58cba9627a5209312b2fc8f4e4b4d7ab5a0e7a",
+      "title": "Aaron Ramsey warned over damaging decision as Bristol City granted permission over talks",
+      "summary": "Bristol City have been granted permission to hold talks with Oxford United manager Aaron Ramsey over their vacant head coach role. The Championship club sacked Michael Skubala earlier this month after a run of one point from seven matches. Ramsey has guided Oxford to third in League One this season despite a transfer embargo. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798476082.6073492,
+      "expires_at": 1798562482.6073492
     }
   ]
 }
