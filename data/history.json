@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "326e394e278df373ad9151d214ac10d663700d66b7c247b4d28e68050a176f2c",
-      "title": "Man United exit could be on the cards as two European heavyweights show interest",
-      "summary": "Paris Saint-Germain and Bayern Munich are reportedly exploring a January move for Manchester United forward Marcus Rashford, with intermediaries said to have approached both clubs. PSG are seeking attacking cover after injuries to Khvicha Kvaratskhelia and Desire Doue, while Bayern have lost Jamal Musiala and Harry Kane to injury. United are not actively looking to sell Rashford but could reconsider if a suitable offer arrives. ⚽",
-      "poll": {
-        "question": "Where would Rashford be the better fit?",
-        "options": [
-          "Bayern Munich",
-          "Paris Saint-Germain",
-          "Stay at Man United"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798393600.6125567,
-      "expires_at": 1798480000.6125567
-    },
-    {
       "key": "142d37748feff43541ce0b60971afa171818b387bfa106c27d77d791cced1896",
       "title": "Tottenham eye bargain move for in-form 24-year-old before release clause rises",
       "summary": "Tottenham are reportedly prepared to trigger Roberto Fernandez's €35m release clause in January, with the Espanyol striker emerging as a target for Roberto De Zerbi. Everton are also interested in the 24-year-old, who has scored 10 goals in 18 appearances this season. The clause rises to €40m on 15 January. ⚽",
@@ -1917,6 +1901,15 @@
       "status": "posted",
       "recorded_at": 1798479787.8686268,
       "expires_at": 1798566187.8686268
+    },
+    {
+      "key": "fd18fef344b55ab97e18443a2f367809c6ffd4379304f77dd38ba5d350a29400",
+      "title": "Man Utd transfer stance could open door to Amad exit",
+      "summary": "Manchester United are open to Amad Diallo leaving next month if it helps fund reinforcements for Mauricio Pochettino, with central defence and striker the priority positions. The 24-year-old has made just one three-minute substitute appearance in United's past five matches and was an unused substitute against Nottingham Forest. A permanent move or loan with an obligation to buy is seen as more likely than a standard loan. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798480096.8473227,
+      "expires_at": 1798566496.8473227
     }
   ]
 }
