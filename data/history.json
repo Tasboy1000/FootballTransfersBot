@@ -1981,6 +1981,21 @@
       "status": "posted",
       "recorded_at": 1798472680.773172,
       "expires_at": 1798559080.773172
+    },
+    {
+      "key": "fc0d5d56b9f1455e0b69aec8855485217a88e2057c6380c3b837cdb435bf5582",
+      "title": "Romano drops major transfer hint involving 23-year-old ace Man United are “literally in love with”",
+      "summary": "Fabrizio Romano reports that Manchester United are strongly interested in Bayer Leverkusen defender Jarell Quansah, with the club's recruitment staff and Christopher Vivell particularly impressed by the 23-year-old. Leverkusen are unwilling to sell in January, and Romano expects any move to happen in the summer. Liverpool also retain a buy-back clause for Quansah. ⚽",
+      "poll": {
+        "question": "Should Man United wait until summer for Jarell Quansah?",
+        "options": [
+          "Yes, wait for summer",
+          "No, push for January"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798472990.6194375,
+      "expires_at": 1798559390.6194375
     }
   ]
 }
