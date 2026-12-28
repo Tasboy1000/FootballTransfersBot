@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fce836ef9d2bd2385fec6bcb49fd27f5a073e611b25ffcf88b807c78843d871b",
-      "title": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
-      "summary": "Giorgio Chiellini has backed Milan chairman Paolo Scaroni's call for Italian football to stop looking to the past and work together on its future. Scaroni revealed he voted for Chiellini in the Lega Serie A's federal council elections, breaking an agreement with Inter president Beppe Marotta, who lost his seat. Chiellini missed out to Claudio Lotito on seniority after finishing level on votes.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798397316.6026332,
-      "expires_at": 1798483716.6026332
-    },
-    {
       "key": "7f0b78bee869cf86d6d0a44b1e85e29dd5c591e8976f1e9c68e858dd53d1e9c4",
       "title": "Manchester United's first transfer window decision is their easiest after Nottingham Forest win",
       "summary": "",
@@ -1902,6 +1893,15 @@
       "status": "posted",
       "recorded_at": 1798483541.9006054,
       "expires_at": 1798569941.9006054
+    },
+    {
+      "key": "121de85be9ab463d06661ed20f51e503a334a6f97a44b096e483c235975787dc",
+      "title": "Dovbyk targeted by Valencia on free loan with option to buy for €17m",
+      "summary": "Valencia have reportedly asked Roma to take Artem Dovbyk on a free loan with a €17m option to buy at the end of the season, interrupting his loan at Bologna. The Ukraine striker has struggled in Serie A since his €41m move from Girona in 2024, scoring once in six games for Bologna. Udinese are also said to be interested in a loan move for the 29-year-old. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798483852.3977733,
+      "expires_at": 1798570252.3977733
     }
   ]
 }
