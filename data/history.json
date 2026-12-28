@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "89b74c8eb6f010209ade4ae62e549bee1f0f5895c027eab5fa34f337a84a2155",
-      "title": "Newcastle vs Man City reaction as Maresca delivers telling Donnarumma verdict - 'can't continue'",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798398260.3814707,
-      "expires_at": 1798484660.3814707
-    },
-    {
       "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
       "title": "Forest latest: Glasner takes blame for Man Utd defeat",
       "summary": "Nottingham Forest boss Oliver Glasner says he is prepared for any formation Manchester United use at Old Trafford on Sunday. Glasner noted United changed structure at half-time against Arsenal and said his side are ready for a back three. He added that United remain dangerous despite their recent defeats. ⚽",
@@ -1908,6 +1899,21 @@
       "status": "duplicate",
       "recorded_at": 1798484475.5050037,
       "expires_at": 1798570875.5050037
+    },
+    {
+      "key": "748b5b5688111012a5803d6ea7a2f2a050de0eaa662f37cef09bbe05357f0f64",
+      "title": "Intermediary: ‘Milan intensity for Endrick, but Real Madrid refusing to discuss sale’",
+      "summary": "Transfer intermediary Giovanni Branchini says AC Milan are pressing hard to sign Endrick and have made important permanent offers, but Real Madrid do not want to discuss a sale. Jose Mourinho has ruled out letting the Brazil forward leave in January, despite Endrick publicly stating he wants more playing time. Branchini suggested Madrid could reconsider only if the proposals increase.",
+      "poll": {
+        "question": "Should Real Madrid sell Endrick to Milan in January?",
+        "options": [
+          "Yes, let him leave",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798484787.5185575,
+      "expires_at": 1798571187.5185575
     }
   ]
 }
