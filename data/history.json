@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "48661c2d8411c632ccac9a0cf937c606920f06162158d7ddc7a0411fd62268fb",
-      "title": "“Something needs to be done” – Ian Wright urges Arsenal to make January addition",
-      "summary": "Ian Wright has urged Arsenal to strengthen their attacking options in January after their 1-1 draw with Crystal Palace cut their lead at the top of the Premier League to four points. Wright said something needs to be done in the forward area to help Arsenal finish games off, and questioned the impact of substitutes Eberechi Eze and Noni Madueke. Arsenal have been linked with RB Leipzig winger Antonio Nusa and Juventus forward Kenan Yildiz. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798441086.6467307,
-      "expires_at": 1798527486.6467307
-    },
-    {
       "key": "61ace4f856a14385fb86bb91dade24ef881c9af5192c4398da9285782be9db40",
       "title": "Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up",
       "summary": "",
@@ -1349,6 +1340,15 @@
       "status": "non_news",
       "recorded_at": 1798526394.0162563,
       "expires_at": 1798612794.0162563
+    },
+    {
+      "key": "2fa982b6c0f2b0af5e2e1bb3c16cbbecfc3a0989c614bd5dfce0feb470a957f3",
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "summary": "Arsenal are expected to prioritise an elite left-sided attacker in January, though RB Leipzig's valuation of Antonio Nusa at over €100m and their reluctance to sell are seen as major obstacles. The club also plan to lower the average age of the squad and continue focusing on player sales, with at least one big-name departure expected next summer. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798527631.213312,
+      "expires_at": 1798614031.213312
     }
   ]
 }
