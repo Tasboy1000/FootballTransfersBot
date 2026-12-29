@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d64b31bc13b8ef2d5eb1ee8aaf7121f1c8c3b6e28881da7485a0b7298e91960c",
-      "title": "Manchester United fans need to relax, one goal does not change Marcus Rashford",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798494669.0427816,
-      "expires_at": 1798581069.0427816
-    },
-    {
       "key": "f70701ef463fd2a1c5d41eeb76bf3d55615e611f5de6ddd8dea6d8636d8dd675",
       "title": "PL Predictions: How will your team fare this midweek?",
       "summary": "",
@@ -1354,6 +1345,24 @@
       "status": "posted",
       "recorded_at": 1798580493.794097,
       "expires_at": 1798666893.794097
+    },
+    {
+      "key": "2fa8541a4e7149c36a5f7c1c69c7f62938f5f4388eafe239e13f734d7e5cb896",
+      "title": "Phil Parkinson delivers brutally honest verdict of Wrexham’s 2026 after losing final game of the year",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798581106.5107405,
+      "expires_at": 1798667506.5107405
+    },
+    {
+      "key": "48208fb83c8a603a773d0b29d9a27335950665906dfdf7553f22811379e20053",
+      "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798581107.6071336,
+      "expires_at": 1798667507.6071336
     }
   ]
 }
