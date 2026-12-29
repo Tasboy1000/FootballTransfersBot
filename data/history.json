@@ -1492,6 +1492,23 @@
       "status": "posted",
       "recorded_at": 1798586041.7551036,
       "expires_at": 1798672441.7551036
+    },
+    {
+      "key": "4dafb7e129eab7366730ba755d8ae0d581353a69e13cff36fe11a7225d4a8938",
+      "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
+      "summary": "Leeds United thrashed Hull City 5-0 on Tuesday to move into the Premier League top four, with Anton Stach scoring twice as a substitute. Daniel Farke's side have 30 points and the fewest goals conceded after 18 matches in the club's Premier League history. Farke said Leeds remain focused on reaching 40 points to secure survival, while fans dream of a first European campaign since 2002-03. ⚽",
+      "poll": {
+        "question": "Where will Leeds United finish this season?",
+        "options": [
+          "Top four",
+          "Europa League places",
+          "Mid-table",
+          "Relegation battle"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798586349.9028175,
+      "expires_at": 1798672749.9028175
     }
   ]
 }
