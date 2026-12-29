@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f8f5c4ea58437d020a6e4056f4d9f936987bcda3abfd93eda2a2b2d831c7e9d6",
-      "title": "Serie B side Pisa set to appoint Stankovic as new coach",
-      "summary": "Pisa have reached an agreement with Dejan Stankovic to become their new head coach, according to multiple Italian reports. The Serie B club sacked Paolo Bianco earlier in December and have been led temporarily by Primavera coach Miguel Veloso. Pisa sit 11th in Serie B with 24 points from 19 games. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798459671.9473767,
-      "expires_at": 1798546071.9473767
-    },
-    {
       "key": "adcf2b7aec3ba4b018daad7d69188c16442bf0813ed43d29c5fb43805405f437",
       "title": "McNulty's Premier League half-term report: How have teams fared so far?",
       "summary": "",
@@ -1376,6 +1367,15 @@
       "status": "duplicate",
       "recorded_at": 1798545819.8526776,
       "expires_at": 1798632219.8526776
+    },
+    {
+      "key": "479dbf6c967ed88560378e6bd4ec572f8868d7a46f7ebc74f1e94ef23178e089",
+      "title": "Video: Yildiz avoids question on Juventus future amid PSG speculation",
+      "summary": "Kenan Yildiz declined to answer a fan's question about his Juventus future on Tuesday amid speculation over a January move to Paris Saint-Germain. Reports suggest PSG could submit a formal offer in the coming days, with Juventus seeking around €120m including bonuses. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798546174.5261543,
+      "expires_at": 1798632574.5261543
     }
   ]
 }
