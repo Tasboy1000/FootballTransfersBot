@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a76c69f13f875a9bc16a7ed714201713a6a2b31ef7103c5d5a730d70954dbbd7",
-      "title": "Report: Arsenal handed fresh encouragement in pursuit of €100m Serie A star",
-      "summary": "Juventus have reportedly denied that negotiations are underway with Paris Saint-Germain over Kenan Yildiz, according to L'Équipe. The update could encourage Arsenal, who have made fresh enquiries about the 21-year-old forward, though RB Leipzig winger Antonio Nusa remains their priority target. Juventus are said to value Yildiz at around €100m. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798446954.4029179,
-      "expires_at": 1798533354.4029179
-    },
-    {
       "key": "005e09aaac707468c6f9ed9e8fa662e2e353c4ed1c79ec1b3a64fe6606928a9e",
       "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
       "summary": "Palmeiras reportedly intend to keep striker Vitor Roque rather than sell in January, complicating any move for Manchester United or Chelsea. The Brazilian club are said to want to help the 21-year-old rediscover his form after an injury-disrupted 2026 season. Only an exceptional offer would reportedly make Palmeiras reconsider. ⚽",
@@ -1382,6 +1373,21 @@
       "status": "duplicate",
       "recorded_at": 1798533023.7033224,
       "expires_at": 1798619423.7033224
+    },
+    {
+      "key": "b7f16c679fb778a82ea3cd4c3a744fa5f9dbcd22ccd77f4a938b34ca1239e9e3",
+      "title": "Everton consider turning to English manager with Champions League pedigree amid poor run",
+      "summary": "Everton are reportedly considering former Newcastle manager Eddie Howe as a potential successor to David Moyes if results do not improve. The Friedkin Group remain supportive of Moyes for now, but the club sit 14th after losing five of their last seven league games. No approach for Howe has been confirmed. ⚽",
+      "poll": {
+        "question": "Should Everton replace David Moyes with Eddie Howe?",
+        "options": [
+          "Yes, make the change",
+          "No, keep Moyes"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798533658.3649547,
+      "expires_at": 1798620058.3649547
     }
   ]
 }
