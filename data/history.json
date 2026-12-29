@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a374c6947481a88576e3448de9155c31eafaf9a25ff87080fbc4d6977f98667d",
-      "title": "A point for Palace as Arsenal plod on, Rashford’s rocket lifts United | Football Weekly – video",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798466808.9902072,
-      "expires_at": 1798553208.9902072
-    },
-    {
       "key": "202b6cbc5b9d4183a7449c3664d57c45b65555f7dc239714bf51bd829452b630",
       "title": "Napoli meetings today for Andre, De Bruyne and Rrahmani big decisions",
       "summary": "Napoli are set for a busy day of transfer talks, with Corinthians midfielder André expected to sign his contract after a fee of around €10m plus add-ons was agreed. Meetings are also planned with PSV Eindhoven over Kevin De Bruyne and Besiktas over defender Amir Rrahmani, with Milan and Inter also interested in Rrahmani. ⚽",
@@ -1426,6 +1417,15 @@
       "status": "duplicate",
       "recorded_at": 1798552644.2138305,
       "expires_at": 1798639044.2138305
+    },
+    {
+      "key": "a9de90449e290db045ada82783b4e7df9ac0df33622a5f5a32a114d5127cdd94",
+      "title": "McInnes warns of Dundee threat to Premiership leaders",
+      "summary": "Rangers manager Derek McInnes has warned his players not to take Dundee lightly when the Scottish Premiership leaders host them on Wednesday. Rangers are four points clear of Celtic after extending their unbeaten run to 20 games with a 4-1 win at Kilmarnock, while Dundee have lost six straight away matches but beat St Mirren 3-2 on Saturday. McInnes cited October's 2-2 draw at Dens Park as a reminder of Dundee's threat. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798553260.4189236,
+      "expires_at": 1798639660.4189236
     }
   ]
 }
