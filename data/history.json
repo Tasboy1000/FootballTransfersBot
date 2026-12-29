@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d8370389e5d2761bbad8ece9462ac6bf51dc7e12a6aba91d838e3bdcfad12c76",
-      "title": "Tottenham dream of a move for exciting young £100m-rated French sensation",
-      "summary": "Tottenham are reportedly prioritising a move for Bournemouth forward Eli Junior Kroupi as Roberto De Zerbi looks to strengthen his attack. Bournemouth are said to value the 20-year-old at around £100m, with Arsenal, Manchester United and Chelsea also linked. Kroupi scored 13 Premier League goals in his debut season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798473917.7925272,
-      "expires_at": 1798560317.7925272
-    },
-    {
       "key": "0e71112502fd330d75bbcc7e80a1762cefd9dfcbbce8b43d16e3b664cc6efb3a",
       "title": "Hibs hit with double stand closure over pyrotechnics displays",
       "summary": "Hibernian will close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after pyrotechnics displays by supporters. The SPFL also imposed a 500-ticket reduction at Hibs' next League Cup semi-final and warned of further stand closures if the breaches continue. Hibs urged fans to stop bringing pyrotechnics to matches. ⚽",
@@ -1386,6 +1377,30 @@
       "status": "posted",
       "recorded_at": 1798559764.583997,
       "expires_at": 1798646164.583997
+    },
+    {
+      "key": "dbec2cedffcac5968c448b720f130ecd989b63fca29ca86bc8376abd5bdce1dc",
+      "title": "The 14 players set to miss Man United vs Sunderland as Mauricio Pochettino handed double boost",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798560381.45311,
+      "expires_at": 1798646781.45311
+    },
+    {
+      "key": "a2d2262fb113a775c375e4f886bc14a8826d80bc558156174d2ead9c36ccc090",
+      "title": "Forrest: Celtic have proven 'dig deep' qualities for title race",
+      "summary": "James Forrest says Celtic know they can \"dig in deep\" as they again chase Rangers in the Scottish Premiership title race. Celtic trail the leaders by four points and visit Dundee United on Wednesday before facing Rangers on January 3. Forrest said the squad must focus on the Tannadice trip first and stick together to improve results. ⚽",
+      "poll": {
+        "question": "Who will win the Scottish Premiership title?",
+        "options": [
+          "Celtic",
+          "Rangers"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798560385.305202,
+      "expires_at": 1798646785.305202
     }
   ]
 }
