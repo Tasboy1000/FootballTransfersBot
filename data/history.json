@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "83ed4fd93ed284d73d9d91cdba01769f3e373a7231543e45b8fb5e0818c5fd03",
-      "title": "Arsenal star back facing summer dilemma after Mikel Arteta's ruthless call",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798456568.8321996,
-      "expires_at": 1798542968.8321996
-    },
-    {
-      "key": "4b1726425cbeacf1ca6642939eb9e0fa748ff737f1824260d73d0aef5c8f5969",
-      "title": "Italian footballer Samuele Esposito, 19, dies in his sleep on Christmas Eve",
-      "summary": "Italian club Portici have announced the death of 19-year-old player Samuele Esposito, who passed away in his sleep on Christmas Eve. The Eccellenza side paid tribute to Esposito, describing him as a smiling and respected member of their sporting family. Portici also warned that any fundraising in his name is a scam and urged people not to send money.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798456571.7589624,
-      "expires_at": 1798542971.7589624
-    },
-    {
       "key": "c4f852ac7cbef77ea93070d265b9b22e342413407cd188ce1f147bb8814215fc",
       "title": "Should Havertz goal vs Palace have been disallowed for handball?",
       "summary": "",
@@ -1375,6 +1357,22 @@
       "status": "posted",
       "recorded_at": 1798542720.468535,
       "expires_at": 1798629120.468535
+    },
+    {
+      "key": "450216666b94f43bf23a3b166773f5d0025c726048bdee64d1c518c9d3f1b0cc",
+      "title": "Victor Osimhen to Man Utd swap transfer mooted as Marcus Rashford 'wants to leave club'",
+      "summary": "Wayne Rooney has suggested Manchester United could explore a loan swap involving Marcus Rashford and Galatasaray striker Victor Osimhen in January, saying he believes Rashford does not want to stay at the club. Rashford scored his first United goal in more than two years in the 2-0 win over Nottingham Forest, but has made only six league starts this season. Rooney also said he would prefer United to sign Bayer Leverkusen defender Jarell Quansah over Everton's Jarrad Branthwaite. ⚽",
+      "poll": {
+        "question": "Should Manchester United swap Marcus Rashford for Victor Osimhen?",
+        "options": [
+          "Yes, make the swap",
+          "No, keep Rashford",
+          "Only if Osimhen arrives permanently"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798543028.4577358,
+      "expires_at": 1798629428.4577358
     }
   ]
 }
