@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a0257df9fe632230d078e72ba6c58982b6b3f57f41ca7eaac3d0650141b71bd5",
-      "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798446330.427738,
-      "expires_at": 1798532730.427738
-    },
-    {
       "key": "cf2f1405d2302102464fb0817233a792cbd3c330a3f4a8c44d1caf841d787416",
       "title": "“It’s ended”: Gary Neville urges Man United to sanction January exit",
       "summary": "",
@@ -1382,6 +1373,24 @@
       "status": "non_news",
       "recorded_at": 1798532707.2993584,
       "expires_at": 1798619107.2993584
+    },
+    {
+      "key": "962003e2f01a26fe4ea73c810686cb886059ec64b1ca52d03690dfdca75a1d9b",
+      "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798533016.6718974,
+      "expires_at": 1798619416.6718974
+    },
+    {
+      "key": "f2447bf263d75eaa4e763220e8973cad9d94b17933c1e8d07f3cd5de7365b4f3",
+      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798533023.7033224,
+      "expires_at": 1798619423.7033224
     }
   ]
 }
