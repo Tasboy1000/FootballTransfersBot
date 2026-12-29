@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f5f4d14e940c92c78ca79416448d43f6d167fe49ea344aa7cb36f6dd8584a327",
-      "title": "Roma’s January transfer plans hinge on Chelsea decisions",
-      "summary": "Roma's January plans could hinge on Chelsea, with Corriere dello Sport reporting that Alejandro Garnacho is back on their radar as he returns from his Aston Villa loan. Roma also remain interested in Chelsea's Jamie Gittens and are expected to meet his representatives in Rome in the coming days. Chelsea's priority is to find a new club for Garnacho. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798457811.5277946,
-      "expires_at": 1798544211.5277946
-    },
-    {
       "key": "87e1293693088825fc05358113a69335c9438d46c88f3c17a451c2758ad7bf9d",
       "title": "Ipswich hold advanced talks with ex-Valencia boss as manager hunt continues",
       "summary": "Ipswich have held advanced talks with Carlos Corberan about becoming their new manager, with Anthony Barry's candidacy having fallen through. Corberan, out of work since leaving Valencia in September, is the leading external candidate, though Ipswich have not ruled out extending Sone Aluko's interim spell. Ipswich are bottom of the Premier League, a point from safety, after a 0-0 draw with Brentford extended their winless run to 11 games. ⚽",
@@ -1391,6 +1382,24 @@
       "status": "posted",
       "recorded_at": 1798543952.0075324,
       "expires_at": 1798630352.0075324
+    },
+    {
+      "key": "6a4d85cc379c5668841a33349eebae14b8183c0f1424d861144721d6ebf4ab67",
+      "title": "talkSPORT tips – Best football bets and expert advice for Tuesday 29 December",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798544256.4683459,
+      "expires_at": 1798630656.4683459
+    },
+    {
+      "key": "141ceb1f0d74e92610f62f7872786f0a185f12d6246502bb77a60c5c7e4a130d",
+      "title": "Report: Kone could help Roma land Garnacho deal with Chelsea",
+      "summary": "Roma are reportedly interested in a January deal for Alejandro Garnacho, who has been left out of Aston Villa's matchday squad for eight consecutive Premier League games. La Gazzetta dello Sport claims Roma could offer Chelsea a right of first refusal on midfielder Manu Kone to secure a loan. Chelsea are said to prefer a permanent sale, with Al-Ittihad and Getafe also interested. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798544259.3647435,
+      "expires_at": 1798630659.3647435
     }
   ]
 }
