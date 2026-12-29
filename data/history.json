@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f1f0283d19410a84b9bcf413d638ef11dd5120f276050d2a370132c76eaf4e67",
-      "title": "Lecce unveil emotional Calabro: ‘I don’t need a GPS’ to get here",
-      "summary": "Lecce have appointed Antonio Calabro as their new head coach, with the 50-year-old signing a contract until 2028 after leaving Serie B side Padova. Calabro, a Lecce native, was unveiled on Monday and said he wants to restore the team's hunger and win back the fans. His first Serie A match in charge will be at Como on 3 January. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798463394.0378463,
-      "expires_at": 1798549794.0378463
-    },
-    {
       "key": "3636ad9ab1ecbfd3c1be152e24e62a7957eb8cc1d114f23afe94fa52b3bf8715",
       "title": "One potential obstacle in Inter’s pursuit of under-fire Man City star Donnarumma",
       "summary": "Inter are reportedly considering a summer move for Manchester City goalkeeper Gianluigi Donnarumma, who is said to be open to a return to Serie A. Italian sources suggest his salary could be the main obstacle, as he earns around €10m per season at City, more than any Inter player. Donnarumma is under contract at City until 2030, with an option to extend to 2031. ⚽",
@@ -1390,6 +1381,31 @@
       "status": "posted",
       "recorded_at": 1798549566.2955637,
       "expires_at": 1798635966.2955637
+    },
+    {
+      "key": "5be421fcfe08f4b404a4c7d3d5d75a006391e0f18c12c19d8a0d772d3e876434",
+      "title": "Cristiano Ronaldo 1000 goals: Date and game predicted for career milestone",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798549873.7282677,
+      "expires_at": 1798636273.7282677
+    },
+    {
+      "key": "ae00bf060aac240e13abcd1ce8864e5668fe3daa098304d23748600d17615761",
+      "title": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+      "summary": "Wayne Rooney says Manchester United should sell Lisandro Martinez, Joshua Zirkzee and Mason Mount in January, arguing Martinez and Zirkzee should be moved on regardless of the fee. Rooney also believes Marcus Rashford could leave soon and said high wages make offloading such players difficult. United sit 17th, one point above the relegation zone, before Wednesday's game against Sunderland. ⚽",
+      "poll": {
+        "question": "Which player should Manchester United sell first?",
+        "options": [
+          "Lisandro Martinez",
+          "Joshua Zirkzee",
+          "Mason Mount"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798549877.5572553,
+      "expires_at": 1798636277.5572553
     }
   ]
 }
