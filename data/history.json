@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "fc0d5d56b9f1455e0b69aec8855485217a88e2057c6380c3b837cdb435bf5582",
-      "title": "Romano drops major transfer hint involving 23-year-old ace Man United are “literally in love with”",
-      "summary": "Fabrizio Romano reports that Manchester United are strongly interested in Bayer Leverkusen defender Jarell Quansah, with the club's recruitment staff and Christopher Vivell particularly impressed by the 23-year-old. Leverkusen are unwilling to sell in January, and Romano expects any move to happen in the summer. Liverpool also retain a buy-back clause for Quansah. ⚽",
-      "poll": {
-        "question": "Should Man United wait until summer for Jarell Quansah?",
-        "options": [
-          "Yes, wait for summer",
-          "No, push for January"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798472990.6194375,
-      "expires_at": 1798559390.6194375
-    },
-    {
       "key": "f685beaff49ea04e47581e40fb1b67479709839ceaba0296220d5eab0720282b",
       "title": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
       "summary": "Napoli winger David Neres has reportedly received a €12m offer from Palmeiras, with the Brazilian having started just one of nine appearances this season. Inter are also said to be monitoring Napoli midfielder Andre-Frank Zambo Anguissa, whose contract runs to June 2027. ⚽",
@@ -1401,6 +1386,15 @@
       "status": "posted",
       "recorded_at": 1798558834.5636537,
       "expires_at": 1798645234.5636537
+    },
+    {
+      "key": "2b2558a6979eef3725e6a33ca59bd17e19b0d72a4be08c0876e3d965a19d6f70",
+      "title": "Mina agent lashes out at Cagliari over lack of respect",
+      "summary": "Yerry Mina's agent has criticised Cagliari after the defender was frozen out of the squad pending a sale, saying he cannot accept the club's handling of the situation. The 32-year-old Colombia international has made only five Serie A appearances this season. Cagliari are also reportedly discussing the future of Inter loanee Yanis Massolin.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798559453.5593376,
+      "expires_at": 1798645853.5593376
     }
   ]
 }
