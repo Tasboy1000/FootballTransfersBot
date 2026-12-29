@@ -1614,6 +1614,21 @@
       "status": "posted",
       "recorded_at": 1798588207.1410024,
       "expires_at": 1798674607.1410024
+    },
+    {
+      "key": "2a9f6bfd0e49e2c1f5266e3c03ad49ce9f7a562295ea4944afa67be4d081b125",
+      "title": "Michael Carrick could be set for Man United reunion as sacked boss eyed for new job",
+      "summary": "Michael Carrick is reportedly among the candidates being considered by Fulham as they weigh a change of head coach, with Alvaro Arbeloa under pressure after a poor start. Carrick, sacked by Manchester United earlier this season, is said to be on a shortlist that also includes Vitor Pereira, Kieran McKenna and Eddie Howe. Fulham sit 18th in the Premier League, one place below United. ⚽",
+      "poll": {
+        "question": "Should Fulham appoint Michael Carrick?",
+        "options": [
+          "Yes, he fits",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798588516.1858137,
+      "expires_at": 1798674916.1858137
     }
   ]
 }
