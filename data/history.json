@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "23c59b6d3bb4f33bd42caff235b75ef921ad974db7e48887bac6d28a206be53d",
-      "title": "Man United target versatile 28-year-old defender with Premier League experience",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798448819.1623847,
-      "expires_at": 1798535219.1623847
-    },
-    {
       "key": "edd7d276aa950ee0ba7a1db239aa8910c3e594278f32f318ffd43f1b7927e806",
       "title": "Paratici warns Mastantuono, confirms Fiorentina talks with Real Madrid",
       "summary": "Fiorentina director Fabio Paratici has confirmed the club has held talks with Real Madrid over Franco Mastantuono's future, saying the Argentine must be happy to stay and believe in the project. Reports had suggested Fiorentina were considering ending the 19-year-old's loan spell after limited recent playing time. Paratici said Mastantuono has featured in 15 of Fiorentina's 16 league games this season and that the club has an excellent relationship with Real Madrid. ⚽",
@@ -1361,6 +1352,15 @@
       "status": "posted",
       "recorded_at": 1798534928.9243538,
       "expires_at": 1798621328.9243538
+    },
+    {
+      "key": "7affdcabd8a7f9fc31b85677bd3746b12886c3efeb71a5d01724467592dc99f4",
+      "title": "Liverpool make contract decision on 33-year-old amid January exit possibility",
+      "summary": "Liverpool are not planning to extend Wataru Endo's contract, which expires at the end of the season, with the 33-year-old midfielder expected to leave on a free transfer. Fabrizio Romano reports clubs are already approaching Endo, who has not featured competitively this season and is recovering from a soleus injury. Liverpool are exploring the midfield market ahead of his departure. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798535239.9158323,
+      "expires_at": 1798621639.9158323
     }
   ]
 }
