@@ -1391,6 +1391,24 @@
       "status": "posted",
       "recorded_at": 1798582651.2925186,
       "expires_at": 1798669051.2925186
+    },
+    {
+      "key": "052a54721999d3b6e1da16d4bf1d19d4af6ebe3bcc2fcae08bd78ac8f91306f4",
+      "title": "Man City player ratings vs Everton with three 4/10s as Antoine Semenyo poor",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798582957.2467935,
+      "expires_at": 1798669357.2467935
+    },
+    {
+      "key": "f7162e5839c251082f3e0b283797e785ba81c42519d5656fe900f60c45a19e5e",
+      "title": "Omar Marmoush delivers perfect response to Roberto De Zerbi - but Tottenham let Brighton off hook",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798582958.3071008,
+      "expires_at": 1798669358.3071008
     }
   ]
 }
