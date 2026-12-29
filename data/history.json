@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "a1e9ad97a2cc4a5eccfc3df60178f20e784e90aaa9e97e0448a1a029399ac013",
-      "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798454093.0447752,
-      "expires_at": 1798540493.0447752
-    },
-    {
-      "key": "db76a83b5bec276df2e12c4437cae650d1191f679858e072f16255d2ca040a92",
-      "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798454093.0640392,
-      "expires_at": 1798540493.0640392
-    },
-    {
       "key": "a84178e5579617823a51ff2068c493328c9dbb4d22f09524d918102b46f0e986",
       "title": "Report Yildiz already held talks with both PSG and Arsenal",
       "summary": "Corriere dello Sport reports that Kenan Yildiz's parents have held talks with representatives of PSG and Arsenal over a possible move. Juventus are not actively pushing to sell the forward but would reportedly consider offers of at least €100m, and no written offer has yet arrived. Yildiz recently returned after almost five months out following ankle surgery. ⚽",
@@ -1377,6 +1359,15 @@
       "status": "posted",
       "recorded_at": 1798540259.187268,
       "expires_at": 1798626659.187268
+    },
+    {
+      "key": "94aceccb59c4e521f6b0ebb2bce26310f74206efc15c6e5916075f3866d460d5",
+      "title": "Report: Donnarumma ‘says yes’ to Inter but January deal remains unlikely",
+      "summary": "La Gazzetta dello Sport reports that Gianluigi Donnarumma is willing to join Inter from Manchester City and has expressed that willingness to his agent and Italy teammates. A January deal is seen as unlikely, with Inter lacking the €25m-€30m needed and City reluctant to change goalkeepers mid-season. Any summer move would hinge on Donnarumma accepting a reduced salary from his reported €10m net per season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798540567.966645,
+      "expires_at": 1798626967.966645
     }
   ]
 }
