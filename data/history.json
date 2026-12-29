@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "472b6a5bf25be0a8a8d69b04bf31c46719c603d7eef025e5704295fbea8b7894",
-      "title": "Kenan Yildiz given €120m price tag amid PSG and Arsenal interest",
-      "summary": "Sky Sport Italia reports Juventus would demand closer to €120m for Kenan Yildiz, with PSG and Arsenal interested. Juventus had not considered selling the forward, who recently signed an improved contract, but a major sale could become necessary if they miss the Champions League again or face UEFA settlement issues. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798475154.6157386,
-      "expires_at": 1798561554.6157386
-    },
-    {
       "key": "b0f909dd832ed7248c2445ce69dfe4d8e6dcf0b9801ce2857ae86fcfd9bde311",
       "title": "Man United eye surprise January move for six-time Premier League winner to help salvage their season",
       "summary": "Manchester United are reportedly weighing up a January move for Inter defender John Stones, who could be allowed to leave for free four months after joining from Manchester City. Everton are also interested in re-signing the 32-year-old, whose Inter spell has been disrupted by a two-month hamstring injury. Inter are said to be open to offloading his salary. ⚽",
@@ -1401,6 +1392,21 @@
       "status": "posted",
       "recorded_at": 1798561315.9849985,
       "expires_at": 1798647715.9849985
+    },
+    {
+      "key": "767e238032cfa9d06350a447237f390447b6934d0c9e1c0081e9aee5cc836ba4",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "summary": "Mikel Arteta says Arsenal need to use the \"special talent\" of teenager Max Dowman as they bid to retain the Premier League title. Dowman, who turns 17 on Thursday, made his second Premier League start in Sunday's 1-1 draw with Crystal Palace, his first since becoming the youngest player to start a top-flight game last season. Arteta said the winger has been close to making the difference and deserves his chance. ⚽",
+      "poll": {
+        "question": "Should Arsenal give Max Dowman more starts?",
+        "options": [
+          "Yes, start him regularly",
+          "No, ease him in"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798561626.2614663,
+      "expires_at": 1798648026.2614663
     }
   ]
 }
