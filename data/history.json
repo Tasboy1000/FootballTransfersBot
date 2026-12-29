@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "1739c0fe563706fa6d53345b29f45c0f89dd2b3c6377970f3956db83f263781e",
-      "title": "Cristiano Ronaldo makes bold Ballon d’Or claim as he closes in on 1,000-goal record",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798484472.9569042,
-      "expires_at": 1798570872.9569042
-    },
-    {
-      "key": "61fb285f646264e10f5e97618515ff7bb8db38c65e0b27e1d458ba441bfb95ad",
-      "title": "Man Utd's stance on Amad January transfer as Mauricio Pochettino makes his feelings clear",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798484474.3553333,
-      "expires_at": 1798570874.3553333
-    },
-    {
-      "key": "08fae82736e63ccd549765092391002681af6e2e9c1b3c0cea9b706ad3ebb20c",
-      "title": "Bobby Kerr dies aged 79 as Sunderland pay tribute to FA Cup-winning captain",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798484475.5050037,
-      "expires_at": 1798570875.5050037
-    },
-    {
       "key": "748b5b5688111012a5803d6ea7a2f2a050de0eaa662f37cef09bbe05357f0f64",
       "title": "Intermediary: ‘Milan intensity for Endrick, but Real Madrid refusing to discuss sale’",
       "summary": "Transfer intermediary Giovanni Branchini says AC Milan are pressing hard to sign Endrick and have made important permanent offers, but Real Madrid do not want to discuss a sale. Jose Mourinho has ruled out letting the Brazil forward leave in January, despite Endrick publicly stating he wants more playing time. Branchini suggested Madrid could reconsider only if the proposals increase.",
@@ -1348,6 +1321,15 @@
       "status": "posted",
       "recorded_at": 1798570614.2776804,
       "expires_at": 1798657014.2776804
+    },
+    {
+      "key": "0fc1a24024fbb1981a181555006e682e90836ebd149eda2aac809c3c16749266",
+      "title": "Donnarumma benched for Man City at Everton LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798570922.0061376,
+      "expires_at": 1798657322.0061376
     }
   ]
 }
