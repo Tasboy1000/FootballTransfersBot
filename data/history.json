@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "48fa1c4c8fb640471e866873dd54a86bfe2d9015a43d0ef9f5b3432503226ec5",
-      "title": "Inter confirm Dimarco injury as defender ruled out of Lazio showdown",
-      "summary": "Inter have confirmed Federico Dimarco suffered a strain in the adductor muscle of his right thigh after tests at the Istituto Humanitas. The left wing-back is expected to miss the next two Serie A games against Sassuolo and Lazio, with a possible return against Juventus on 10 January. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798460918.19806,
-      "expires_at": 1798547318.19806
-    },
-    {
       "key": "453cf93c40f2e35ac7516ab8fdab5fc032f99747702ebf3eeca86946b0f0f8c3",
       "title": "Capello hopes Juventus ‘turn down PSG offer’ for Yildiz",
       "summary": "Former Juventus coach Fabio Capello has urged the club to reject any PSG offer for Kenan Yildiz, saying he hopes the forward returns to the side soon. Juventus are reportedly willing to consider a sale of around €100m, though PSG have yet to make a formal offer. Yildiz has made only two appearances this season after ankle surgery. ⚽",
@@ -1365,6 +1356,24 @@
       "status": "posted",
       "recorded_at": 1798547101.588571,
       "expires_at": 1798633501.588571
+    },
+    {
+      "key": "1aabb5c06bf72b35aca071d7f62c99ee56724f9e69505b1b6d6a727afcf177c9",
+      "title": "Agent confirms Real Madrid reluctance to sell Endrick despite ‘big’ Milan offer",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798547409.70885,
+      "expires_at": 1798633809.70885
+    },
+    {
+      "key": "020266d27222cdac83969808755dc6dbab3185d5f95a010c8d4c8e4d0cce0b43",
+      "title": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out",
+      "summary": "Lisandro Martinez has returned to Manchester United training ahead of Wednesday's Premier League clash with Sunderland after almost four weeks out. Mason Mount is being assessed after feeling discomfort against Nottingham Forest, while Joshua Zirkzee missed training through illness and Matheus Cunha remains absent. Patrick Dorgu trained despite groin tightness, and 20-year-old forward Victor Musa was involved with the first team. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798547412.2963367,
+      "expires_at": 1798633812.2963367
     }
   ]
 }
