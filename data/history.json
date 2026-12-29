@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c4f852ac7cbef77ea93070d265b9b22e342413407cd188ce1f147bb8814215fc",
-      "title": "Should Havertz goal vs Palace have been disallowed for handball?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798457497.6968453,
-      "expires_at": 1798543897.6968453
-    },
-    {
       "key": "f5f4d14e940c92c78ca79416448d43f6d167fe49ea344aa7cb36f6dd8584a327",
       "title": "Roma’s January transfer plans hinge on Chelsea decisions",
       "summary": "Roma's January plans could hinge on Chelsea, with Corriere dello Sport reporting that Alejandro Garnacho is back on their radar as he returns from his Aston Villa loan. Roma also remain interested in Chelsea's Jamie Gittens and are expected to meet his representatives in Rome in the coming days. Chelsea's priority is to find a new club for Garnacho. ⚽",
@@ -1391,6 +1382,15 @@
       "status": "posted",
       "recorded_at": 1798543644.0821018,
       "expires_at": 1798630044.0821018
+    },
+    {
+      "key": "791f7a00a877b3945d37891a2decf18826b64d28ee5428af79f2c567f5d3d879",
+      "title": "Paul Pogba slams Man Utd legends for 'killing' squad amid humbling relegation scrap",
+      "summary": "Paul Pogba has criticised former Manchester United players for their public comments about the current squad, saying the criticism 'killed' players during his own time at the club. Patrice Evra responded that the modern generation is 'soft' and that former players speak out of frustration. United, who were bottom of the Premier League on Christmas Day, beat Nottingham Forest on Sunday and host Sunderland on Wednesday. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798543952.0075324,
+      "expires_at": 1798630352.0075324
     }
   ]
 }
