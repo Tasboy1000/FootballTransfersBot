@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "69656f21c1289261788ed6122762e13a99677a0dae969478c63d4b1a3f01daa2",
-      "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
-      "summary": "Manchester United are reportedly considering a January move for Tottenham midfielder Conor Gallagher, with Mauricio Pochettino keen to reunite with the player he coached at Chelsea. Gallagher has started just five Premier League matches for Spurs this season, and his reported £200,000-a-week wages could complicate any deal. ⚽",
-      "poll": {
-        "question": "Would Conor Gallagher be a good signing for Manchester United?",
-        "options": [
-          "Yes, he fits Pochettino",
-          "No, not good enough",
-          "Only on loan"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798475773.4091215,
-      "expires_at": 1798562173.4091215
-    },
-    {
       "key": "daef23645fb37bd278c33f508e58cba9627a5209312b2fc8f4e4b4d7ab5a0e7a",
       "title": "Aaron Ramsey warned over damaging decision as Bristol City granted permission over talks",
       "summary": "Bristol City have been granted permission to hold talks with Oxford United manager Aaron Ramsey over their vacant head coach role. The Championship club sacked Michael Skubala earlier this month after a run of one point from seven matches. Ramsey has guided Oxford to third in League One this season despite a transfer embargo. ⚽",
@@ -1413,6 +1397,24 @@
       "status": "posted",
       "recorded_at": 1798561938.6488771,
       "expires_at": 1798648338.6488771
+    },
+    {
+      "key": "324728244e0a7d4e072dfc311bddf2f9e977006431e980a45ffa650c4946f60c",
+      "title": "Wrexham vs Blackburn team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798562246.534206,
+      "expires_at": 1798648646.534206
+    },
+    {
+      "key": "f5b4b2d84c04aba5a132aee0c282b6431ff7ccadf86972400b079be5817e197f",
+      "title": "National League club axe player hours after red card and publicly transfer list another",
+      "summary": "Aldershot Town have released defender Tyrese Dyce with immediate effect after his red card in Monday's 3-1 defeat to Worthing, his second sending-off in three appearances. Manager Scott Davies decided Dyce would not be part of his future plans. The National League club also placed winger Tristan Abrahams on the transfer list, making him available for a permanent move or loan. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798562251.752849,
+      "expires_at": 1798648651.752849
     }
   ]
 }
