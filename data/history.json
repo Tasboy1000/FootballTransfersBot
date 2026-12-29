@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "babefd5001d43844e23d2a3dee9ed0384ee865e4410042b07f7a5dfcc3713e5d",
-      "title": "De Bruyne misses Napoli training as PSV agreement nears",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798448505.3594034,
-      "expires_at": 1798534905.3594034
-    },
-    {
-      "key": "21a93350187fd64f55ed2fd49d58e3f70a92e0a50f352597064443855609d7e9",
-      "title": "Transfer news LIVE: Man Utd stance on Rashford exit, Arsenal's Nusa alternative, Donnarumma's option",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798448507.0269198,
-      "expires_at": 1798534907.0269198
-    },
-    {
       "key": "23c59b6d3bb4f33bd42caff235b75ef921ad974db7e48887bac6d28a206be53d",
       "title": "Man United target versatile 28-year-old defender with Premier League experience",
       "summary": "",
@@ -1370,6 +1352,15 @@
       "status": "posted",
       "recorded_at": 1798534619.61182,
       "expires_at": 1798621019.61182
+    },
+    {
+      "key": "d7c60bd6ed996bd51c0af447f1d232217d018a97e1fb4067231bd3e9c5545e65",
+      "title": "End of an era? Man United increasingly likely to part ways with 31-year-old defender",
+      "summary": "Fabrizio Romano reports Manchester United expect Luke Shaw to leave when his contract expires next summer, though no final decision has been communicated. The 31-year-old, United's longest-serving player, has been used at left-back and centre-back by Mauricio Pochettino. Reports suggest United are still considering a 12-month extension. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798534928.9243538,
+      "expires_at": 1798621328.9243538
     }
   ]
 }
