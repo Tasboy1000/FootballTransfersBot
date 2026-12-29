@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1f5813e7550275a23f97a19781b1cad57b4a71cb83e214b02d5a3632b7214d27",
-      "title": "Ranieri on possibility of new coaching role, Italy on right track and Roma tension",
-      "summary": "Claudio Ranieri has refused to rule out a return to coaching amid reports linking him with a role at Napoli, saying he tends to leave things to fate. The 75-year-old also said Roberto Mancini is doing a great job with Italy and that the squad is on the right track. Ranieri resigned as Italy's technical director on 15 December after the change of FIGC presidency.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798481645.7861552,
-      "expires_at": 1798568045.7861552
-    },
-    {
       "key": "5e759d7b239cf287cbdf107d2bf55c42cf5e13e57c508b291ca4a514227b9dba",
       "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
       "summary": "",
@@ -1405,6 +1396,22 @@
       "status": "non_news",
       "recorded_at": 1798567516.3027189,
       "expires_at": 1798653916.3027189
+    },
+    {
+      "key": "db9cb5f0e0bce4fbd7b6a2827f773f16d4efddba7e5678c99698f50f89c520cb",
+      "title": "Report De Bruyne eager for Paris FC after PSV talks with Napoli stall",
+      "summary": "Paris FC have reportedly approached Napoli over a January move for Kevin De Bruyne after PSV Eindhoven's talks stalled. Napoli want around €7m, while PSV have offered €5m plus add-ons. The 35-year-old is said to be open to the move and keen to play in a more advanced role. ⚽",
+      "poll": {
+        "question": "Where should Kevin De Bruyne move in January?",
+        "options": [
+          "Paris FC",
+          "PSV Eindhoven",
+          "Stay at Napoli"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798568136.1534915,
+      "expires_at": 1798654536.1534915
     }
   ]
 }
