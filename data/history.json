@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
-      "title": "Forest latest: Atalanta's Ederson targeted",
-      "summary": "Gary Neville criticised Nottingham Forest's performance in their 2-0 defeat at Manchester United, calling them the worst team he has seen at Old Trafford this season. He said Forest were pedestrian, lacked intensity and showed no desperation to get back into the game, with many travelling fans leaving before full time. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798485096.1105983,
-      "expires_at": 1798571496.1105983
-    },
-    {
       "key": "aa1e33208cffc0685f5ddc9dca053ffd85a3102efbe2ba7457b9537d49e44d4a",
       "title": "Marino ready for Italy or Germany call amid Everton interest",
       "summary": "Paderborn striker Stefano Marino is reportedly attracting interest from Everton, with a €10m offer said to be on the table. The 22-year-old, who has scored six goals in 16 competitive games this season, is also eligible to represent Italy or Germany and his international future is expected to be decided in the coming weeks. ⚽",
@@ -1324,6 +1315,24 @@
       "status": "posted",
       "recorded_at": 1798571234.27337,
       "expires_at": 1798657634.27337
+    },
+    {
+      "key": "ccacad78f8a1d5cabca99d851508d708ab71ceeface7cb41a8995c4e5ba686b2",
+      "title": "Everton v Manchester City: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798571541.3735971,
+      "expires_at": 1798657941.3735971
+    },
+    {
+      "key": "ea3b4060f4236e750382778f58e89f4c6e2af2fd6afa77282c6a7a31050378af",
+      "title": "Everton receive major boost in pursuit of £29m-rated Spanish goalscoring sensation",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798571543.0871882,
+      "expires_at": 1798657943.0871882
     }
   ]
 }
