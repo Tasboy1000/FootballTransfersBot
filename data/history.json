@@ -1545,6 +1545,33 @@
       "status": "posted",
       "recorded_at": 1798586967.699169,
       "expires_at": 1798673367.699169
+    },
+    {
+      "key": "d3d7ea67723eff8f51fd926dffac5ca4d5027ef4f750e018ff996cf9c6bc5698",
+      "title": "Donnarumma dropped & Leeds move into top four",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798587273.9515815,
+      "expires_at": 1798673673.9515815
+    },
+    {
+      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
+      "title": "Arsenal latest: Arteta ready to give Dowman more opportunities",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798587275.3692064,
+      "expires_at": 1798673675.3692064
+    },
+    {
+      "key": "d4d31c1bf901fd76da3390587571528299fe4f0ecd555777d6b96a99bd5af86f",
+      "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
+      "summary": "Jack Moylan scored a hat-trick as 10-man Cardiff beat Birmingham 4-3 in a seven-goal Championship thriller at St Andrew's. Cardiff led 2-1 at half-time, went 3-2 up through Ollie Tanner, and Moylan completed his treble after Yousef Salech was sent off. Birmingham keeper James Beadle scored in stoppage time but Cardiff held on. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798587279.0727468,
+      "expires_at": 1798673679.0727468
     }
   ]
 }
