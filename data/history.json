@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "ce5efe501b22ad7e42b64da7ce8cd8a86ee99941a31bc81e17f9fbaea9dfdb8d",
-      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798455019.3779774,
-      "expires_at": 1798541419.3779774
-    },
-    {
-      "key": "5ff1fae6f2d4019ab2c0a46915d58b1211c727a3cb9052ec50e8413d511e913d",
-      "title": "One of Europe’s best dribblers wants to join Liverpool and play alongside Florian Wirtz – report",
-      "summary": "RB Leipzig winger Brajan Gruda is reportedly keen on a move to Liverpool, with the Germany international said to favour linking up with Florian Wirtz at Anfield. Gruda, on loan at Leipzig from Brighton until June 2027, has attracted interest from several major European clubs. Liverpool are said to be seeking a left-footed right winger for Andoni Iraola's attack. ⚽",
-      "poll": {
-        "question": "Would Brajan Gruda be a good signing for Liverpool?",
-        "options": [
-          "Yes, perfect fit",
-          "No, not good enough",
-          "Only on a permanent deal"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798455023.593582,
-      "expires_at": 1798541423.593582
-    },
-    {
       "key": "ff5e4eb1e5431e3af8b8fdbaffe3fa7f4dab12d9165e48e60a061b94fc43d03f",
       "title": "Jude Bellingham told he has achieved one thing Cristiano Ronaldo couldn’t at Real Madrid",
       "summary": "",
@@ -1377,6 +1352,21 @@
       "status": "posted",
       "recorded_at": 1798541182.1775198,
       "expires_at": 1798627582.1775198
+    },
+    {
+      "key": "c0dcb76094a9f81b67106955a365d2a02dfb122a77c4a3e347636e275038098d",
+      "title": "Arsenal tipped to sell Viktor Gyokeres in surprise January transfer",
+      "summary": "Gabby Agbonlahor has claimed Arsenal could sell Viktor Gyokeres in January, saying the striker's spell at the club has not worked out. Gyokeres has yet to score in 13 Premier League appearances this season, mostly as a substitute. Arsenal are reportedly looking to strengthen their attack in the winter window. ⚽",
+      "poll": {
+        "question": "Should Arsenal sell Viktor Gyokeres in January?",
+        "options": [
+          "Yes, sell him",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798541491.203654,
+      "expires_at": 1798627891.203654
     }
   ]
 }
