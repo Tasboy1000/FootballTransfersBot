@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ddfb68a8f515252f60b50bb169c2c2d519797e454898bd1e9c901a13620f9bd4",
-      "title": "Fabrizio Romano drops fresh update on struggling Man United star Amad Diallo",
-      "summary": "Fabrizio Romano reports that Paris Saint-Germain, AC Milan and Atlético Madrid have made enquiries about Amad Diallo's situation at Manchester United. The decision rests with United, and no formal offer has been confirmed. The winger has made eight Premier League appearances this season without a goal or assist and was an unused substitute against Nottingham Forest. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798450694.085681,
-      "expires_at": 1798537094.085681
-    },
-    {
       "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
       "title": "Aston Villa latest: Neville hails Emery 'as best coach in the Premier League'",
       "summary": "Gary Neville has described Unai Emery as the best coach in the Premier League, praising Aston Villa's rebuild under the Spaniard. Neville said Emery sanctioned every sale and that Villa's recent performances against Chelsea and Leeds showed energy, youth and aggressive, well-coached play. ⚽",
@@ -1343,6 +1334,15 @@
       "status": "posted",
       "recorded_at": 1798536848.6971807,
       "expires_at": 1798623248.6971807
+    },
+    {
+      "key": "ed6ac849471551baa585eba1538e231bb2584a8f092ba923a8411bcc1e650eb9",
+      "title": "Mixed reports as Juventus await official Yildiz offer from PSG",
+      "summary": "Juventus are reportedly expecting an official PSG offer for Kenan Yildiz in the coming days, with the Italian club seeking around €120m including bonuses. Reports are mixed on whether PSG would spend that much in January, and RB Leipzig's Antonio Nusa is said to be an alternative target. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798537159.5447612,
+      "expires_at": 1798623559.5447612
     }
   ]
 }
