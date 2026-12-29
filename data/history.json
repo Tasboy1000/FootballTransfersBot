@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "f951016965b89ff48861bbc1010e7c887397bf5faaafb7c8d38cf05d6e88e3b6",
-      "title": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798476390.2064085,
-      "expires_at": 1798562790.2064085
-    },
-    {
-      "key": "c9c4510980d41b849e42cc1e89d300377ab7095a79cd935f42538363a8bc7fcf",
-      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798476390.2227802,
-      "expires_at": 1798562790.2227802
-    },
-    {
-      "key": "d7c2523d32806925ff1e5e5b72872d95b9f26aebab7c04c90756628482a07b1c",
-      "title": "Tomasson will not 'throw away' Clement's Norwich work",
-      "summary": "Norwich City have appointed Jon Dahl Tomasson as head coach until the end of the 2026-27 season. Tomasson, who previously managed Blackburn Rovers and Sweden, succeeds Philippe Clement, who stepped away earlier this month after a pancreatic cancer diagnosis. Tomasson said he will not discard the foundations built under Clement and takes charge for the first time against Charlton Athletic on Tuesday. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798476392.89896,
-      "expires_at": 1798562792.89896
-    },
-    {
       "key": "aefa39276dc4c97dbc0d8a7ce3356b6d8f2918785c3f3799d6e3262addbf88f4",
       "title": "Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants",
       "summary": "",
@@ -1406,6 +1379,22 @@
       "status": "posted",
       "recorded_at": 1798562251.752849,
       "expires_at": 1798648651.752849
+    },
+    {
+      "key": "98d0e3549870254ba42ef70097a7b02f9a56d87061552770d330af555fc868ad",
+      "title": "Aluko likely to lead Ipswich in next two games",
+      "summary": "Sone Aluko is expected to remain in charge of Ipswich Town for their next two Premier League games against Chelsea and Arsenal while the club searches for a permanent successor to Gary O'Neil. O'Neil was sacked on 20 December after a 10-game winless run left Ipswich 19th, and Carlos Corberan has been linked with the role. Aluko became the first former African international to manage a Premier League game in Saturday's 0-0 draw with Brentford. ⚽",
+      "poll": {
+        "question": "Who should Ipswich appoint as their next permanent manager?",
+        "options": [
+          "Carlos Corberan",
+          "Sone Aluko",
+          "Someone else"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798562871.571539,
+      "expires_at": 1798649271.571539
     }
   ]
 }
