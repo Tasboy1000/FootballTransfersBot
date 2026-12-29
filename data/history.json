@@ -1,32 +1,6 @@
 {
   "entries": [
     {
-      "key": "6fc32d4256cfc8f77035b3cc2d5077603934cf875cad1dea498433589bc89da7",
-      "title": "Football Daily",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798495595.8571653,
-      "expires_at": 1798581995.8571653
-    },
-    {
-      "key": "b436c0d1659ff776dbfe8e8f8b7800f22a54c049658642aa0c5cc01ab3437006",
-      "title": "Man Utd transfer blow as Premier League rivals 'open talks' for striker target",
-      "summary": "Everton have reportedly opened talks with Espanyol over a January move for striker Roberto Fernandez, who has scored 10 goals in 18 matches this season. The 24-year-old has a £29m release clause that rises by £4.2m later in January, and Manchester United, Arsenal and Tottenham are also said to be interested. United are seeking a striker with Benjamin Sesko injured as they fight relegation. ⚽",
-      "poll": {
-        "question": "Who should win the race for Roberto Fernandez?",
-        "options": [
-          "Everton",
-          "Manchester United",
-          "Arsenal",
-          "Tottenham"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798495598.9544475,
-      "expires_at": 1798581998.9544475
-    },
-    {
       "key": "1d0fec60fc30952ca5509b3dc5b7840ccaba5119a7383c266e5fdc4c52bc8d2e",
       "title": "Papers: Cherki considering his Man City future",
       "summary": "Rayan Cherki is reportedly considering his future away from Manchester City after losing his place in the team, according to L'Equipe. The French forward has struggled for regular minutes at the Etihad this season. ⚽",
@@ -1372,6 +1346,15 @@
       "status": "posted",
       "recorded_at": 1798581725.3783817,
       "expires_at": 1798668125.3783817
+    },
+    {
+      "key": "f0fc773737a71084c9dae7cfa7743bf773837ff0c9ffdd6faa03dad81ccaf7e3",
+      "title": "EFL club turn to former manager as interim after boss poached",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798582033.2161021,
+      "expires_at": 1798668433.2161021
     }
   ]
 }
