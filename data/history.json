@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ae0bf6ca2e995c802505689a796424fcb2301d591afdf46796fe718885e509e3",
-      "title": "Spurs eye major statement signing after scouting 22-year-old Liverpool target extensively",
-      "summary": "Tottenham are reportedly stepping up their pursuit of Porto striker Samu Aghehowa, with the 22-year-old emerging as their leading January target. Spurs scouts have watched him closely, and he has scored five goals in his last three appearances after returning from an ACL injury. Porto want to keep him and his contract, which runs to 2029, includes a €100m release clause. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798470210.5001574,
-      "expires_at": 1798556610.5001574
-    },
-    {
       "key": "aa58cbdcb28533a9f9c1197bdbea7dd7bf2a57ff6cf37a1f5a8450f3270c85d7",
       "title": "Report Luis Henrique targeted by Paris FC and Roma after Inter struggle",
       "summary": "Inter winger Luis Henrique is reportedly a January target for Paris FC, who want to bring him back to France, and he is also among Roma's alternatives. The 25-year-old has struggled for regular minutes at San Siro, with one goal in 10 appearances this season, only two of them starts. Roma have been linked with him before but are now said to favour Alejandro Garnacho. ⚽",
@@ -1426,6 +1417,15 @@
       "status": "posted",
       "recorded_at": 1798556056.655414,
       "expires_at": 1798642456.655414
+    },
+    {
+      "key": "cc8a29ab7dd7b6393a4e5bc09bf5a35f6cf78df4f29254731826efb4fc1c56c1",
+      "title": "André medical tests with Napoli scheduled for Dec 30",
+      "summary": "Corinthians midfielder André is travelling to Italy and is scheduled to undergo his Napoli medical on Wednesday. Napoli have agreed a fee of around €10m plus bonuses, taking the total deal to roughly €12-13m, with the player set to sign a contract until June 2032. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798556676.8275726,
+      "expires_at": 1798643076.8275726
     }
   ]
 }
