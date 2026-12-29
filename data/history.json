@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "61ace4f856a14385fb86bb91dade24ef881c9af5192c4398da9285782be9db40",
-      "title": "Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798441392.4942317,
-      "expires_at": 1798527792.4942317
-    },
-    {
       "key": "a1f52e2275653db7fb564d22a7069b6eee1b9aa1f0e57996c9314d93785da939",
       "title": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
       "summary": "Manchester United are reportedly targeting Juventus defender Lloyd Kelly as a January signing, with the 28-year-old said to be available for around £25m. Kelly, who has Premier League experience with Bournemouth and Newcastle, is seen as a candidate to replace Harry Maguire. United are also seeking a forward, with Benjamin Šeško injured and Joshua Zirkzee struggling. ⚽",
@@ -1349,6 +1340,21 @@
       "status": "posted",
       "recorded_at": 1798527631.213312,
       "expires_at": 1798614031.213312
+    },
+    {
+      "key": "0e81f3c6c026415369c0d3427b0eefc016e5a7ed6260c6db19ae72e7a9f7c78c",
+      "title": "“He looks nervous”: Former scout delivers worrying verdict on Man United star",
+      "summary": "Former Manchester United chief scout Mick Brown says Bryan Mbeumo looks nervous on the ball and in front of goal amid a difficult run of form. Mbeumo has five goals and one assist in 17 Premier League appearances this season, with just one goal in his last ten league matches. He did not register a shot in United's 2-0 win over Nottingham Forest. ⚽",
+      "poll": {
+        "question": "Should Pochettino keep starting Bryan Mbeumo?",
+        "options": [
+          "Yes, back him to find form",
+          "No, drop him for now"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798527942.2314935,
+      "expires_at": 1798614342.2314935
     }
   ]
 }
