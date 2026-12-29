@@ -1581,6 +1581,21 @@
       "status": "posted",
       "recorded_at": 1798587587.2381194,
       "expires_at": 1798673987.2381194
+    },
+    {
+      "key": "385c2965144671bd3d76aac4f95d03aa0dd51457d9df83bbe428a5145e930d18",
+      "title": "Wolves drop out of top two after draw at Watford",
+      "summary": "Wolves were booed off by their travelling fans after a 0-0 draw at Watford, their fourth game without a win. Adam Armstrong was sent off late for two bookings as Cesar Peixoto's side dropped out of the Championship's automatic promotion places. ⚽",
+      "poll": {
+        "question": "Will Wolves still win automatic promotion this season?",
+        "options": [
+          "Yes, they'll bounce back",
+          "No, play-offs at best"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798587897.1149857,
+      "expires_at": 1798674297.1149857
     }
   ]
 }
