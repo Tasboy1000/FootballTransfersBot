@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "696f811eb757c069eec03275055dce6acda87feaf0f27793a0de58bc5e576605",
-      "title": "Liverpool youngster eyed by European giants ahead of January transfer window",
-      "summary": "Liverpool striker Jayden Danns is reportedly attracting interest from Monaco and Marseille, with a January loan move possible. The 20-year-old has struggled for first-team minutes and has also been hampered by injuries, while German clubs are said to be monitoring him. Liverpool are open to a loan switch for the forward. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798449756.8000746,
-      "expires_at": 1798536156.8000746
-    },
-    {
-      "key": "9d8412c09cea9639c8fb28c794f9863d8c0768dfc4285f157b805e95642e64df",
-      "title": "Liverpool make fresh approach for 22-year-old Premier League winger ahead of January",
-      "summary": "Liverpool have reportedly renewed their interest in Brighton winger Yankuba Minteh, contacting the Seagulls to establish their current valuation ahead of the January window. Liverpool had offers of £50m and £60m rejected in the summer, with Brighton's asking price since rising. Minteh, 22, is under contract until 2029 and has made six appearances this season after recovering from a pre-season injury. ⚽",
-      "poll": {
-        "question": "Should Liverpool pay up for Yankuba Minteh in January?",
-        "options": [
-          "Yes, sign him now",
-          "Wait until summer",
-          "Look elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798450070.493969,
-      "expires_at": 1798536470.493969
-    },
-    {
       "key": "77dee48ae19210824729f61a8aca887d74a9016b2fca9d295a4e47986f0f57ea",
       "title": "Man City face uncertainty over Gianluigi Donnarumma’s future amid Serie A interest",
       "summary": "",
@@ -1361,6 +1336,22 @@
       "status": "posted",
       "recorded_at": 1798535854.3413284,
       "expires_at": 1798622254.3413284
+    },
+    {
+      "key": "ba23c11f7bd2c00957e098144d1f57ee1e856d763be5a89601be69f5dc136a72",
+      "title": "Arsenal make ‘exploratory’ enquiries over €100m Premier League sensation",
+      "summary": "Arsenal have reportedly made exploratory enquiries about Aston Villa attacking midfielder Johan Manzambi as Mikel Arteta looks to add creativity. Villa have received no formal bid and are reluctant to sell the 21-year-old, who has four goals and 10 assists this season. Bayern Munich, Barcelona, PSG, Liverpool and Real Madrid are also monitoring him, with a summer move seen as more realistic. ⚽",
+      "poll": {
+        "question": "Would Johan Manzambi be a good signing for Arsenal?",
+        "options": [
+          "Yes, perfect fit",
+          "No, too expensive",
+          "Wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798536538.9853046,
+      "expires_at": 1798622938.9853046
     }
   ]
 }
