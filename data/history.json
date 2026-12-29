@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "2a0d25a7f76a66cfe4e0d1b5d4624a1df846f48817730b275faf187095b5104c",
-      "title": "Enzo Maresca labelled a tool over bold Gianluigi Donnarumma claim as Man City star faces the axe",
-      "summary": "Enzo Maresca has hinted he could rest Gianluigi Donnarumma for Manchester City's trip to Everton after the goalkeeper's error in the 2-1 win at Newcastle. Donnarumma threw the ball to Jacob Murphy, who lobbed him to equalise before Jeremy Doku scored the winner. Maresca said he may consider giving the Italy international a rest, with Geronimo Rulli a possible replacement. ⚽",
-      "poll": {
-        "question": "Should Manchester City drop Gianluigi Donnarumma against Everton?",
-        "options": [
-          "Yes, start Rulli",
-          "No, keep Donnarumma"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798489736.992485,
-      "expires_at": 1798576136.992485
-    },
-    {
       "key": "ec8605c2a68b98b0416eafef8edf8d0ed35018b66dc74c2830dfc04f8a57c8fc",
       "title": "Elon Musk tipped to invest in Man Utd amid trend and after billionaire's admission",
       "summary": "",
@@ -1360,6 +1345,15 @@
       "status": "non_news",
       "recorded_at": 1798575887.9260042,
       "expires_at": 1798662287.9260042
+    },
+    {
+      "key": "dda8e0dad6dd492721ac02aaabde9e64bd6790ae659fe10eec45cfb07cf8d963",
+      "title": "Kostoulas volleys stunning Brighton leveller as Spurs players fume at ref",
+      "summary": "Brighton's Kostoulas volleyed in a stunning equaliser against Tottenham after Omar Marmoush had fired Spurs ahead inside four minutes. Tottenham players were left fuming at the referee during the Premier League clash. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798576197.720487,
+      "expires_at": 1798662597.720487
     }
   ]
 }
