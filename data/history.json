@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "30ff7bc571737d71783857bcbc4ad106043d63ef829c29f35db9e5b14de95dcc",
-      "title": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
-      "summary": "Manchester United are set to shelve plans to sign a left-back in January after Patrick Dorgu impressed Mauricio Pochettino in the role. With Luke Shaw back fit, United's recruitment focus has shifted to a centre-back and a striker. United are also set to reject any January approaches for Dorgu, who has been linked with Juventus and Roma. ⚽",
-      "poll": {
-        "question": "Which position should Manchester United prioritise in January?",
-        "options": [
-          "Centre-back",
-          "Striker",
-          "Both equally"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798456260.811889,
-      "expires_at": 1798542660.811889
-    },
-    {
       "key": "83ed4fd93ed284d73d9d91cdba01769f3e373a7231543e45b8fb5e0818c5fd03",
       "title": "Arsenal star back facing summer dilemma after Mikel Arteta's ruthless call",
       "summary": "",
@@ -1376,6 +1360,21 @@
       "status": "duplicate",
       "recorded_at": 1798542105.8954704,
       "expires_at": 1798628505.8954704
+    },
+    {
+      "key": "6c3bc9ec00746c78be6366d28ed13e23ae0e60f5af20bbb31fe50ccd283781b2",
+      "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
+      "summary": "Arsenal goalkeeper David Raya has warned his teammates they must raise their standards to defend the Premier League title, saying what was good enough last season is not enough this year. His comments followed a 1-1 draw at Crystal Palace, where Arsenal conceded a late equaliser and dropped points for the fifth time in seven league games. Arsenal remain four points clear of Manchester City. ⚽",
+      "poll": {
+        "question": "Will Arsenal hold on to win the Premier League title?",
+        "options": [
+          "Yes, they'll win it",
+          "No, Man City will catch them"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798542720.468535,
+      "expires_at": 1798629120.468535
     }
   ]
 }
