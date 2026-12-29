@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "f732f0165e83b9f595df05fc65571ef382313988a83573c5e356a21b22c9930b",
-      "title": "Man Utd make January transfer U-turn with two targets delayed by Mauricio Pochettino decision",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798483538.359064,
-      "expires_at": 1798569938.359064
-    },
-    {
-      "key": "441fe92bd790728229a10732cd879cade2db190e56a81706e9a557a7ab3c7a74",
-      "title": "Man City look to complete £8.4m transfer for exciting defender",
-      "summary": "Manchester City are reportedly looking to complete an £8.4m move for Girona defender Holmes Junior at the end of the season. The 17-year-old Spain Under-17 international is said to have a €10m release clause that would require him to be loaned back to Girona for another season. City are said to hold an advantage through their shared City Football Group ownership. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798483541.9006054,
-      "expires_at": 1798569941.9006054
-    },
-    {
       "key": "121de85be9ab463d06661ed20f51e503a334a6f97a44b096e483c235975787dc",
       "title": "Dovbyk targeted by Valencia on free loan with option to buy for €17m",
       "summary": "Valencia have reportedly asked Roma to take Artem Dovbyk on a free loan with a €17m option to buy at the end of the season, interrupting his loan at Bologna. The Ukraine striker has struggled in Serie A since his €41m move from Girona in 2024, scoring once in six games for Bologna. Udinese are also said to be interested in a loan move for the 29-year-old. ⚽",
@@ -1363,6 +1345,15 @@
       "status": "posted",
       "recorded_at": 1798569682.6043727,
       "expires_at": 1798656082.6043727
+    },
+    {
+      "key": "bd0a4e0b7dfe7e294d17b9d1e22fb3055e8c4c6ad690ba3547b81bacf80a752e",
+      "title": "Chelsea staff 'told to delete FPL teams' after Joao Pedro return leaked",
+      "summary": "Chelsea have reportedly told staff to delete their Fantasy Premier League accounts after Joao Pedro's return from injury was leaked through a teammate's team selection. Joao Pedro scored a hat-trick in the 3-1 win at Coventry City but was forced off with a knee injury, with Xabi Alonso saying the club must wait for an update. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798569992.1438768,
+      "expires_at": 1798656392.1438768
     }
   ]
 }
