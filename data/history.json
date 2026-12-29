@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
-      "title": "Hull latest: Luck not behind bright start, insists Holden",
-      "summary": "Hull assistant head coach Dean Holden insists the Tigers' strong Premier League start is \"not luck\" after their 1-1 draw with Liverpool left them ninth. Hull face Leeds in Tuesday's Yorkshire derby with several injury concerns, but Holden says he has studied Daniel Farke's approach and is confident his side can compete. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798465575.7882109,
-      "expires_at": 1798551975.7882109
-    },
-    {
       "key": "01bbd631e2949166a903384c43be2ea6bf3cf6458f6e50bfd1266cf23d05c20b",
       "title": "Capello gives verdict on Zirkzee to Como and Endrick to Milan",
       "summary": "Former Italy coach Fabio Capello says Endrick has what it takes to become a very important player for Milan, though he believes the club should prioritise a defender this month. Capello also feels Joshua Zirkzee would be the right fit for Como as they seek cover for the injured Moise Kean. ⚽",
@@ -1415,6 +1406,15 @@
       "status": "posted",
       "recorded_at": 1798551720.5033584,
       "expires_at": 1798638120.5033584
+    },
+    {
+      "key": "7a2ce6358d940268797713665c857b9a8fb8cf6e62884b8d2b76c8f72b910ab1",
+      "title": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798552027.2957406,
+      "expires_at": 1798638427.2957406
     }
   ]
 }
