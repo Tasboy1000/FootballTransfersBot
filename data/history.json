@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b0f909dd832ed7248c2445ce69dfe4d8e6dcf0b9801ce2857ae86fcfd9bde311",
-      "title": "Man United eye surprise January move for six-time Premier League winner to help salvage their season",
-      "summary": "Manchester United are reportedly weighing up a January move for Inter defender John Stones, who could be allowed to leave for free four months after joining from Manchester City. Everton are also interested in re-signing the 32-year-old, whose Inter spell has been disrupted by a two-month hamstring injury. Inter are said to be open to offloading his salary. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798475463.5198846,
-      "expires_at": 1798561863.5198846
-    },
-    {
       "key": "69656f21c1289261788ed6122762e13a99677a0dae969478c63d4b1a3f01daa2",
       "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
       "summary": "Manchester United are reportedly considering a January move for Tottenham midfielder Conor Gallagher, with Mauricio Pochettino keen to reunite with the player he coached at Chelsea. Gallagher has started just five Premier League matches for Spurs this season, and his reported £200,000-a-week wages could complicate any deal. ⚽",
@@ -1407,6 +1398,21 @@
       "status": "posted",
       "recorded_at": 1798561626.2614663,
       "expires_at": 1798648026.2614663
+    },
+    {
+      "key": "0afa6a18c3ab2fd889cd8ba79e81521b80ae5593ed6562da082d03a74d9addda",
+      "title": "Oosterwolde back in Roma talks, Fenerbahce confirm imminent exit",
+      "summary": "Fenerbahce coach Emre Belozoglu has confirmed Jayden Oosterwolde is set to leave the club, with Roma ready to revive their move for the defender. Roma had agreed a loan with a €15m option to buy in the summer, but the deal collapsed when Oosterwolde failed a medical. The 25-year-old has since recovered from a thigh injury and is not in Fenerbahce's Super Lig squad. ⚽",
+      "poll": {
+        "question": "Should Roma try again for Jayden Oosterwolde?",
+        "options": [
+          "Yes, sign him",
+          "No, move on"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798561938.6488771,
+      "expires_at": 1798648338.6488771
     }
   ]
 }
