@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0ffafeb204d1a84db906e0415d8edcc5296d31c60c10229310de0224f17f5ac4",
-      "title": "Man United transfer news LIVE: Rashford exit talk, Nunez and Mateta linked, £80m star targeted",
-      "summary": "Gary Neville criticised Mason Mount for going down easily during Manchester United's win over Nottingham Forest, calling the behaviour embarrassing. Neville also questioned Ousmane Diomande's fall after a push from Harry Maguire, saying VAR does not fall for such play. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798445687.1410842,
-      "expires_at": 1798532087.1410842
-    },
-    {
       "key": "5f8ef78addd985355ef3597b60f8634373edc15e4e353466abc9931d22378f82",
       "title": "Today’s Papers – Yildiz drifts further away from Juventus, Inter have Donnarumma hope",
       "summary": "PSG are reportedly stepping up their pursuit of Juventus forward Kenan Yildiz, with the French club said to be preparing an improved offer and Juventus holding out for around €100m. Arsenal are also interested in the Turkey international. Inter are said to be hopeful of signing Manchester City goalkeeper Gianluigi Donnarumma in June. ⚽",
@@ -1382,6 +1373,15 @@
       "status": "duplicate",
       "recorded_at": 1798531779.3274112,
       "expires_at": 1798618179.3274112
+    },
+    {
+      "key": "0ffafeb204d1a84db906e0415d8edcc5296d31c60c10229310de0224f17f5ac4",
+      "title": "Man United transfer news LIVE: 'Talks begin' with £70m striker as Mauricio Pochettino steps in",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798532396.76896,
+      "expires_at": 1798618796.76896
     }
   ]
 }
