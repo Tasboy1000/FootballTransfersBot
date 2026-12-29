@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "763670d6ffc03f686c2479f7db1d2662d11f64dbd6226a813a3c745e7701d2c6",
-      "title": "Report: Arsenal want key assurances before sanctioning blockbuster €100m transfer",
-      "summary": "Arsenal reportedly want assurances over Antonio Nusa's fitness before committing to a move for the RB Leipzig winger, given his collapsed Brentford transfer in 2024. Leipzig value the 21-year-old at around €100m and insist he will stay in January. Nusa has 10 goals and nine assists this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798453473.3365502,
-      "expires_at": 1798539873.3365502
-    },
-    {
       "key": "de16e5abd883fc224fb32732d64a855416a203f599c0e62b77b6c4005cf2e168",
       "title": "Liverpool make fresh move for £60m star who dreams of joining them as club now open to selling",
       "summary": "",
@@ -1377,6 +1368,15 @@
       "status": "posted",
       "recorded_at": 1798539335.9759572,
       "expires_at": 1798625735.9759572
+    },
+    {
+      "key": "889a7cab15183cb80cc86d5a299ba1aee06ba89310ee7f4d0b4bcf4070cecba4",
+      "title": "Arsenal make enquiries about 46-goal Brazilian wonderkid with €60m release clause",
+      "summary": "Arsenal have reportedly contacted Vasco da Gama to assess the situation of 18-year-old forward Andrey Fernandes, though no official offer has been made. Fernandes scored 46 goals in 54 youth appearances in 2026 and has a €60m release clause, with Vasco keen to keep him and give him more first-team opportunities. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798539950.0709252,
+      "expires_at": 1798626350.0709252
     }
   ]
 }
