@@ -1367,6 +1367,15 @@
       "status": "posted",
       "recorded_at": 1798541799.4457502,
       "expires_at": 1798628199.4457502
+    },
+    {
+      "key": "6111e9615fe56f001a9fcefd21bc0445e2f87a9a893464f85dd5d9ef18971c8f",
+      "title": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798542105.8954704,
+      "expires_at": 1798628505.8954704
     }
   ]
 }
