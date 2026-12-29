@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f685beaff49ea04e47581e40fb1b67479709839ceaba0296220d5eab0720282b",
-      "title": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
-      "summary": "Napoli winger David Neres has reportedly received a €12m offer from Palmeiras, with the Brazilian having started just one of nine appearances this season. Inter are also said to be monitoring Napoli midfielder Andre-Frank Zambo Anguissa, whose contract runs to June 2027. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798473299.9636521,
-      "expires_at": 1798559699.9636521
-    },
-    {
       "key": "92ecef68a6afe5dba648ee230c356e852915c763acc1e75290651bc738dfbbf9",
       "title": "Sunderland great Kerr dies aged 79",
       "summary": "Former Sunderland captain Bobby Kerr has died at the age of 79. Kerr led the Second Division side to a famous 1-0 FA Cup final win over Leeds United in 1973 and made 433 appearances for the club between 1963 and 1979, scoring 69 goals. Sunderland paid tribute to their hall of fame inductee, nicknamed 'The Little General'. ⚽",
@@ -1395,6 +1386,15 @@
       "status": "posted",
       "recorded_at": 1798559453.5593376,
       "expires_at": 1798645853.5593376
+    },
+    {
+      "key": "1d9b31ad62f635cee26bd1ee51c3c3aaa06f533439361035d3136ed1a875deaa",
+      "title": "Andoni Iraola outlines fears as sickness sweeps through Liverpool team",
+      "summary": "Liverpool manager Andoni Iraola says illness has swept through his squad and he cannot be sure who will be available to face Aston Villa. Bradley Barcola and Cody Gakpo missed the 1-1 draw at Hull, while Florian Wirtz was only fit for a second-half cameo. Virgil van Dijk and Ryan Gravenberch remain doubts, and Milos Kerkez is suspended. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798559764.583997,
+      "expires_at": 1798646164.583997
     }
   ]
 }
