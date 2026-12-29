@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "1900de514e5a5dacc14f5cc7396470fd8d75d914def2c4b337cd421bc7e9ef4a",
-      "title": "Everton advancing in talks for Spain international as crunch £29m deadline looms",
-      "summary": "Everton are advancing in talks to sign Espanyol striker Roberto Fernandez in January and are weighing whether to trigger his £29m release clause before it rises in mid-January. The 24-year-old Spain international has scored nine goals in 17 LaLiga appearances this season. Everton are short of senior striking options, with Thierno Barry their only recognised centre-forward. ⚽",
-      "poll": {
-        "question": "Will Roberto Fernandez be a good signing for Everton?",
-        "options": [
-          "Yes, he fits well",
-          "No, too risky",
-          "Not sure"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798497449.0468943,
-      "expires_at": 1798583849.0468943
-    },
-    {
       "key": "694773bebf2195d017ecd2b441dd44375817d00e1bb7b1cf1efccca3df9dce39",
       "title": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
       "summary": "",
@@ -1436,6 +1420,15 @@
       "status": "duplicate",
       "recorded_at": 1798583577.6526585,
       "expires_at": 1798669977.6526585
+    },
+    {
+      "key": "734fb56f385529d05630c2f8356b8792b49b9a4cd328e1570a39189b734a249b",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798583884.6649532,
+      "expires_at": 1798670284.6649532
     }
   ]
 }
