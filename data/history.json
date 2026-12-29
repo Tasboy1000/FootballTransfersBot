@@ -1433,6 +1433,15 @@
       "status": "posted",
       "recorded_at": 1798552337.3847044,
       "expires_at": 1798638737.3847044
+    },
+    {
+      "key": "f2044f8e001de3b12ceaf0b2cffe475b3c8a316de3e0455311c6ddfaf0ceb49e",
+      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798552644.2138305,
+      "expires_at": 1798639044.2138305
     }
   ]
 }
