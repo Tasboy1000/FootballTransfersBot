@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
-      "title": "Arsenal latest: French club want to sign highly-rated academy player",
-      "summary": "Arsenal are reportedly facing interest from a French club in one of their highly rated academy players. Mikel Arteta, meanwhile, said Arsenal's failure to kill off the game against Crystal Palace and their poor defending of set-pieces cost them in the 1-1 draw. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798492513.2904701,
-      "expires_at": 1798578913.2904701
-    },
-    {
       "key": "3b6047418c198be144f2b89f96a0187c9410c6c5f875641698f28b4092dba94a",
       "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
       "summary": "",
@@ -1354,6 +1345,15 @@
       "status": "duplicate",
       "recorded_at": 1798577425.8568637,
       "expires_at": 1798663825.8568637
+    },
+    {
+      "key": "dfa4965bf3a7868c917fb675ccb4e5d2a16b4f1248d621826838172cff710434",
+      "title": "England star Jarell Quansah 'engaged to influencer girlfriend' after Maldives proposal",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798578958.309879,
+      "expires_at": 1798665358.309879
     }
   ]
 }
