@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "748b5b5688111012a5803d6ea7a2f2a050de0eaa662f37cef09bbe05357f0f64",
-      "title": "Intermediary: ‘Milan intensity for Endrick, but Real Madrid refusing to discuss sale’",
-      "summary": "Transfer intermediary Giovanni Branchini says AC Milan are pressing hard to sign Endrick and have made important permanent offers, but Real Madrid do not want to discuss a sale. Jose Mourinho has ruled out letting the Brazil forward leave in January, despite Endrick publicly stating he wants more playing time. Branchini suggested Madrid could reconsider only if the proposals increase.",
-      "poll": {
-        "question": "Should Real Madrid sell Endrick to Milan in January?",
-        "options": [
-          "Yes, let him leave",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798484787.5185575,
-      "expires_at": 1798571187.5185575
-    },
-    {
       "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
       "title": "Forest latest: Atalanta's Ederson targeted",
       "summary": "Gary Neville criticised Nottingham Forest's performance in their 2-0 defeat at Manchester United, calling them the worst team he has seen at Old Trafford this season. He said Forest were pedestrian, lacked intensity and showed no desperation to get back into the game, with many travelling fans leaving before full time. ⚽",
@@ -1330,6 +1315,15 @@
       "status": "non_news",
       "recorded_at": 1798570922.0061376,
       "expires_at": 1798657322.0061376
+    },
+    {
+      "key": "7ff5fcc559e045eab6d0a536cd875fb61f54954d4d38cb1b7a04f08a1b70fc98",
+      "title": "Italy captain Donnarumma dropped by Manchester City after howlers",
+      "summary": "Manchester City manager Enzo Maresca has dropped Gianluigi Donnarumma to the bench for the Premier League game at Everton, with Geronimo Rulli starting in goal. The Italy captain made his fourth error leading directly to a goal this season in the 2-1 win at Newcastle, and Maresca had said he might need a rest. Reports continue to link Donnarumma with a summer return to Inter. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798571234.27337,
+      "expires_at": 1798657634.27337
     }
   ]
 }
