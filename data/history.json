@@ -1397,6 +1397,23 @@
       "status": "posted",
       "recorded_at": 1798565663.3937173,
       "expires_at": 1798652063.3937173
+    },
+    {
+      "key": "52eca9f2f7943920c14dd8dcd44b9d3e2ce52d88ae9da7ab3a71ea84f5fe578b",
+      "title": "Kelly wanted by Manchester United, Sunderland and Crystal Palace",
+      "summary": "Juventus defender Lloyd Kelly is reportedly attracting interest from Manchester United, Crystal Palace and Sunderland, with talks said to be intensifying. The former Newcastle left-back has made 13 competitive appearances this season and has a €40m release clause, though Juventus are reportedly willing to negotiate. ⚽",
+      "poll": {
+        "question": "Where should Lloyd Kelly move in January?",
+        "options": [
+          "Manchester United",
+          "Crystal Palace",
+          "Sunderland",
+          "Stay at Juventus"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798567208.6419325,
+      "expires_at": 1798653608.6419325
     }
   ]
 }
