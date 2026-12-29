@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "5e759d7b239cf287cbdf107d2bf55c42cf5e13e57c508b291ca4a514227b9dba",
-      "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798481952.3067896,
-      "expires_at": 1798568352.3067896
-    },
-    {
-      "key": "8c6bb6e4b7bff202823dbafcc1b4a4ad3b3a33e4eb622e9849ed220504083435",
-      "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798481953.5378149,
-      "expires_at": 1798568353.5378149
-    },
-    {
       "key": "fe77dda8c31e6c548361ae1faa79a30563a85713d5d563d5002b5bd57daf1a62",
       "title": "Everton make decision on David Moyes' future after fans turned on Toffees boss",
       "summary": "Everton have no plans to sack David Moyes despite fans chanting for his dismissal during the 2-0 home defeat to Sunderland, according to The Athletic. The loss was Everton's third in a row and extended their winless league run to seven matches, leaving them 14th with 18 points. Moyes retains board support with the club five points above the relegation zone, though his contract expires this summer. ⚽",
@@ -1412,6 +1394,24 @@
       "status": "posted",
       "recorded_at": 1798568136.1534915,
       "expires_at": 1798654536.1534915
+    },
+    {
+      "key": "b0108cff4bb78de6e5b0eb840ba30213565300118ff0a07dfa05053a9eb04305",
+      "title": "Hull City vs Leeds team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798568443.3904932,
+      "expires_at": 1798654843.3904932
+    },
+    {
+      "key": "b3a5ac8a7d6c7495a70c8f66939ada38541b406601509e44e7e1535fd65582cf",
+      "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798568444.3490427,
+      "expires_at": 1798654844.3490427
     }
   ]
 }
