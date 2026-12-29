@@ -1392,6 +1392,22 @@
       "status": "non_news",
       "recorded_at": 1798547721.1787522,
       "expires_at": 1798634121.1787522
+    },
+    {
+      "key": "a60d89afc6e6063efb850343141734ddd646d7782392f99709b0c63ae556f0b2",
+      "title": "Man Utd transfer warchest 'boosted by £100m' as Mauricio Pochettino targets two players",
+      "summary": "Manchester United could have up to £150m to spend in the January window, with reports suggesting Mauricio Pochettino may be granted an extra £100m on top of an initial £50m budget. United are targeting a centre-back and a forward, with player sales such as Amad Diallo potentially raising further funds. ⚽",
+      "poll": {
+        "question": "Which position should Manchester United prioritise in January?",
+        "options": [
+          "Centre-back",
+          "Striker",
+          "Both equally"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798548337.1259356,
+      "expires_at": 1798634737.1259356
     }
   ]
 }
