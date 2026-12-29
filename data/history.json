@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "77dee48ae19210824729f61a8aca887d74a9016b2fca9d295a4e47986f0f57ea",
-      "title": "Man City face uncertainty over Gianluigi Donnarumma’s future amid Serie A interest",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798450379.2461572,
-      "expires_at": 1798536779.2461572
-    },
-    {
-      "key": "0253df931982b1319ced4468f5d33a932f92635a01ce3b323b030c3ce3a6ab51",
-      "title": "'Kuhn among Celtic wing targets' - gossip",
-      "summary": "Celtic are reportedly weighing up a move to bring Nicolas Kuhn back from Como, with the 26-year-old currently on loan at Borussia Monchengladbach. Martin O'Neill has confirmed Haissem Hassan is out of the first-team picture for disciplinary reasons but could still have a future at the club. Celtic are expected to target a winger in January after Sebastian Tounekti's season was likely ended by an ankle injury. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798450383.036595,
-      "expires_at": 1798536783.036595
-    },
-    {
       "key": "ddfb68a8f515252f60b50bb169c2c2d519797e454898bd1e9c901a13620f9bd4",
       "title": "Fabrizio Romano drops fresh update on struggling Man United star Amad Diallo",
       "summary": "Fabrizio Romano reports that Paris Saint-Germain, AC Milan and Atlético Madrid have made enquiries about Amad Diallo's situation at Manchester United. The decision rests with United, and no formal offer has been confirmed. The winger has made eight Premier League appearances this season without a goal or assist and was an unused substitute against Nottingham Forest. ⚽",
@@ -1352,6 +1334,15 @@
       "status": "posted",
       "recorded_at": 1798536538.9853046,
       "expires_at": 1798622938.9853046
+    },
+    {
+      "key": "98809a367f98935168fdd8e0730c2ba7f43806cca844a40e6909f5bf97506ebc",
+      "title": "Bournemouth latest: Rose calls for 'energy' ahead of Palace",
+      "summary": "Bournemouth boss Marco Rose says his side must stay positive as they look to end a seven-game winless run against Crystal Palace. Rose admitted the 1-0 defeat at Tottenham was disappointing but insisted the Cherries are only small details away from returning to form. With Adrien Truffert suspended, Julio Soler is set for his first Premier League start. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798536848.6971807,
+      "expires_at": 1798623248.6971807
     }
   ]
 }
