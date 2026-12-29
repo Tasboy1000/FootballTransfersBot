@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "005e09aaac707468c6f9ed9e8fa662e2e353c4ed1c79ec1b3a64fe6606928a9e",
-      "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
-      "summary": "Palmeiras reportedly intend to keep striker Vitor Roque rather than sell in January, complicating any move for Manchester United or Chelsea. The Brazilian club are said to want to help the 21-year-old rediscover his form after an injury-disrupted 2026 season. Only an exceptional offer would reportedly make Palmeiras reconsider. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798447264.6610775,
-      "expires_at": 1798533664.6610775
-    },
-    {
       "key": "663fb4fb9b2db7848c4457dd54e8c4e1e25aad04c4f7aa9396f07f6db5bdf5e8",
       "title": "Levante move early for little-used Porto defender Prpić with €7 million option",
       "summary": "Levante have signed Porto centre-back Dominik Prpić on loan until 30 June 2027, with a €7m purchase option. The deal includes a loan fee of up to €250,000 tied to his playing time, and Levante will cover his full salary. Prpić, 22, has made just one league appearance for Porto this season. ⚽",
@@ -1388,6 +1379,15 @@
       "status": "posted",
       "recorded_at": 1798533658.3649547,
       "expires_at": 1798620058.3649547
+    },
+    {
+      "key": "59619d5a4342a5f134d6044d6f34cc6fa16dc646ef82f09228f64897169b8e1b",
+      "title": "Man United attacker receives backing to revive career with January transfer",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798533985.943441,
+      "expires_at": 1798620385.943441
     }
   ]
 }
