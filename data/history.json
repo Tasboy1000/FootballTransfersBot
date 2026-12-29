@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
-      "title": "Transfer Centre LIVE Retire after 1,000 goals? Ronaldo gives update on future",
-      "summary": "Cristiano Ronaldo has said he does not know what the future holds as he closes in on 1,000 career goals, with the 41-year-old Al-Nassr forward eight strikes short of the milestone. Ronaldo, who announced his international retirement last month, said he is living in the moment and still feels in good shape. He has scored 10 goals in his last nine appearances for Al-Nassr. ⚽",
-      "poll": {
-        "question": "Should Cristiano Ronaldo retire once he reaches 1,000 career goals?",
-        "options": [
-          "Yes, go out on a high",
-          "No, keep playing"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798484164.6712077,
-      "expires_at": 1798570564.6712077
-    },
-    {
       "key": "1739c0fe563706fa6d53345b29f45c0f89dd2b3c6377970f3956db83f263781e",
       "title": "Cristiano Ronaldo makes bold Ballon d’Or claim as he closes in on 1,000-goal record",
       "summary": "",
@@ -1354,6 +1339,15 @@
       "status": "posted",
       "recorded_at": 1798570303.8261554,
       "expires_at": 1798656703.8261554
+    },
+    {
+      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
+      "title": "Man Utd latest: Juve defender on January transfer shortlist",
+      "summary": "Manchester United are prioritising a centre-back and a striker in January, with left-back seen as a position they could wait until summer to address. Patrick Dorgu is viewed as able to deputise at left-back, while United will only sanction outgoings if they can reinvest in replacements. Amad Diallo's future is under increasing speculation, and Bayern Munich are reportedly considering Marcus Rashford. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798570614.2776804,
+      "expires_at": 1798657014.2776804
     }
   ]
 }
