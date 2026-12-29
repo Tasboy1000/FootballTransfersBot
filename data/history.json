@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "694773bebf2195d017ecd2b441dd44375817d00e1bb7b1cf1efccca3df9dce39",
-      "title": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798498986.4880955,
-      "expires_at": 1798585386.4880955
-    },
-    {
       "key": "c4da69b72f3b8d3d7358e194df2a3fc93be9365e18df58611aeb09c4f3b08535",
       "title": "Man City insiders can help make two Gianluigi Donnarumma decisions",
       "summary": "Manchester City manager Enzo Maresca is weighing whether to drop Gianluigi Donnarumma after the goalkeeper's error in the 2-1 win at Newcastle, with Geronimo Rulli a possible replacement at Everton. City insiders, including Pep Guardiola and goalkeeping coach Willy Caballero, could advise on the decision given Donnarumma's extended dip in form. ⚽",
@@ -1456,6 +1447,24 @@
       "status": "posted",
       "recorded_at": 1798584503.1777852,
       "expires_at": 1798670903.1777852
+    },
+    {
+      "key": "fa85627f22590da5b4f1ab2a244cac930a8b5fafb2ef142c71e23ab32e671cc1",
+      "title": "Everton left to rue missed chances in goalless draw against Man City",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798585421.9652405,
+      "expires_at": 1798671821.9652405
+    },
+    {
+      "key": "d40db666878af7262d83adf87704bbfdd07fba332d78e7cc452d0b7c0eaf3f96",
+      "title": "Premier League news: Arteta keen to play Dowman more, Pochettino avoids the table",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798585423.1187217,
+      "expires_at": 1798671823.1187217
     }
   ]
 }
