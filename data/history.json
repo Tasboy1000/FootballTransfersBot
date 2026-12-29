@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b99cb779b75ced98839e67ebf41d5ece4b907e4a253daf9683d9259afa8d1b10",
-      "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798474534.3475378,
-      "expires_at": 1798560934.3475378
-    },
-    {
-      "key": "d598dc65539536240ebe025ebfb480d593c734507fa004f0ae4ff1d9b4d2d5b6",
-      "title": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798474535.4912505,
-      "expires_at": 1798560935.4912505
-    },
-    {
       "key": "472b6a5bf25be0a8a8d69b04bf31c46719c603d7eef025e5704295fbea8b7894",
       "title": "Kenan Yildiz given €120m price tag amid PSG and Arsenal interest",
       "summary": "Sky Sport Italia reports Juventus would demand closer to €120m for Kenan Yildiz, with PSG and Arsenal interested. Juventus had not considered selling the forward, who recently signed an improved contract, but a major sale could become necessary if they miss the Champions League again or face UEFA settlement issues. ⚽",
@@ -1401,6 +1383,15 @@
       "status": "posted",
       "recorded_at": 1798560695.9408143,
       "expires_at": 1798647095.9408143
+    },
+    {
+      "key": "b3e901ea619654679f5b147ddb8aa93a0bb5540c8995e683a525abec039df906",
+      "title": "Bayern Munich make pointed Harry Kane post as Cristiano Ronaldo, Kylian Mbappe and Lamine Yamal win awards",
+      "summary": "Kylian Mbappe was named Best Men's Player of 2026 at the Globe Soccer Awards, with Lamine Yamal taking Best Player of the Season and Cristiano Ronaldo receiving the Greatest Player of All Time award. Harry Kane, who won the Ballon d'Or in October, was left empty-handed, prompting Bayern Munich to post pictures of him with the trophy. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798561007.00656,
+      "expires_at": 1798647407.00656
     }
   ]
 }
