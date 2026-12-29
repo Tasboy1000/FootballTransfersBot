@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "6280f779fd8818d6041f346846d657c54d696a577f66fdb80ce9759f04e35e0c",
-      "title": "Monday Night Club",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798488186.170972,
-      "expires_at": 1798574586.170972
-    },
-    {
-      "key": "75f99b4f4492ee9e57273f2b47eace762ab32ef0c89500df04971d158dd8e542",
-      "title": "“He could be the one”: Rooney identifies dream signing to spearhead Man Utd revival",
-      "summary": "Wayne Rooney has said he believes Jude Bellingham could be the player to spearhead a Manchester United revival, though the midfielder is settled at Real Madrid. Bellingham, 23, is under contract at the Bernabeu until 2029 and is reportedly close to agreeing a new deal until 2033. United previously tried to sign him from Birmingham City in 2020 before he joined Borussia Dortmund. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798488189.7208574,
-      "expires_at": 1798574589.7208574
-    },
-    {
       "key": "0346b79d1a140a20dd3f7d464e9b313103a9e3c513db7c5672d9c519890fccba",
       "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
       "summary": "Liverpool, Chelsea and Roma have reportedly expressed interest in Real Madrid left-back Alvaro Carreras. AC Milan and Atletico Madrid are among the clubs monitoring Manchester United winger Amad Diallo, while Tottenham are set to step up their pursuit of Porto forward Samu Aghehowa. ⚽",
@@ -1336,6 +1318,24 @@
       "status": "posted",
       "recorded_at": 1798574038.1341493,
       "expires_at": 1798660438.1341493
+    },
+    {
+      "key": "604ea30d7b9cc42a9c41f941c5cf249a63761d50d7e86db774f8f3ed2238e952",
+      "title": "Man City's Donnarumma dropped for Everton game",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798574651.088488,
+      "expires_at": 1798661051.088488
+    },
+    {
+      "key": "32a06e4cd4a579f1a9d3e4e33d4f04be54e932a3592bc08b600df75325d9a0c7",
+      "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
+      "summary": "Bologna are reportedly targeting Hibernian striker Owen Elding as a replacement for Roma-owned Artem Dovbyk, with Atalanta also previously linked. The 20-year-old Republic of Ireland international has scored nine goals and provided two assists in 24 appearances this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798574654.5266664,
+      "expires_at": 1798661054.5266664
     }
   ]
 }
