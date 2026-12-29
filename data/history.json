@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "202b6cbc5b9d4183a7449c3664d57c45b65555f7dc239714bf51bd829452b630",
-      "title": "Napoli meetings today for Andre, De Bruyne and Rrahmani big decisions",
-      "summary": "Napoli are set for a busy day of transfer talks, with Corinthians midfielder André expected to sign his contract after a fee of around €10m plus add-ons was agreed. Meetings are also planned with PSV Eindhoven over Kevin De Bruyne and Besiktas over defender Amir Rrahmani, with Milan and Inter also interested in Rrahmani. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798467736.402411,
-      "expires_at": 1798554136.402411
-    },
-    {
       "key": "556a70094ad81b193edc0d4b1f3925738e8136d5a92aea31c2b7b6b580604a9b",
       "title": "Paul O’Keefe shares Cody Gakpo to Tottenham transfer update",
       "summary": "Tottenham insider Paul O'Keefe has played down reports linking Spurs with a January move for Liverpool forward Cody Gakpo, saying a mid-season deal looks unrealistic despite Roberto De Zerbi's admiration for the Dutchman. Tottenham previously had a £69m offer for Gakpo rejected in the summer, with Liverpool valuing him at around £72m. ⚽",
@@ -1435,6 +1426,24 @@
       "status": "posted",
       "recorded_at": 1798553568.5556808,
       "expires_at": 1798639968.5556808
+    },
+    {
+      "key": "8b3618aa04818a9bf9b778d20a6f0926833360b89022b92304c62203d8cae757",
+      "title": "Wesley Fofana issues public apology to Chelsea fans after interview backlash",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798554181.2531552,
+      "expires_at": 1798640581.2531552
+    },
+    {
+      "key": "ef4a8780fd7c8737cc6dbabee713eccf279bf5d786cb0788245c54df0e3cb47e",
+      "title": "Italy star Palestra out ‘for a few weeks’ with new injury, confirm Chelsea",
+      "summary": "Chelsea manager Xabi Alonso has confirmed that Marco Palestra has picked up another injury and will be out for a few weeks. The 21-year-old Italy wing-back missed Sunday's 3-1 win over Coventry City and has made only nine competitive appearances since his €57m move from Atalanta. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798554183.9412212,
+      "expires_at": 1798640583.9412212
     }
   ]
 }
