@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1d0fec60fc30952ca5509b3dc5b7840ccaba5119a7383c266e5fdc4c52bc8d2e",
-      "title": "Papers: Cherki considering his Man City future",
-      "summary": "Rayan Cherki is reportedly considering his future away from Manchester City after losing his place in the team, according to L'Equipe. The French forward has struggled for regular minutes at the Etihad this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798496828.9180524,
-      "expires_at": 1798583228.9180524
-    },
-    {
       "key": "1900de514e5a5dacc14f5cc7396470fd8d75d914def2c4b337cd421bc7e9ef4a",
       "title": "Everton advancing in talks for Spain international as crunch £29m deadline looms",
       "summary": "Everton are advancing in talks to sign Espanyol striker Roberto Fernandez in January and are weighing whether to trigger his £29m release clause before it rises in mid-January. The 24-year-old Spain international has scored nine goals in 17 LaLiga appearances this season. Everton are short of senior striking options, with Thierno Barry their only recognised centre-forward. ⚽",
@@ -1409,6 +1400,15 @@
       "status": "duplicate",
       "recorded_at": 1798582958.3071008,
       "expires_at": 1798669358.3071008
+    },
+    {
+      "key": "dd2b4a216c8ba326ce1384acb6bd59b1deb894fb92b04a20e15dddda0d897ef5",
+      "title": "Burnley finally win their first home game of 2026 at the last time of asking",
+      "summary": "Max Alleyne scored in the 66th minute as Burnley beat Lincoln 1-0 at Turf Moor for their first home league win since October 2025. Burnley played the final 40 minutes with 10 men after captain Josh Cullen was sent off for two bookings. Lincoln had a late equaliser ruled out for handball. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798583268.383405,
+      "expires_at": 1798669668.383405
     }
   ]
 }
