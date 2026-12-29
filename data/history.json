@@ -1354,6 +1354,15 @@
       "status": "posted",
       "recorded_at": 1798577119.2980075,
       "expires_at": 1798663519.2980075
+    },
+    {
+      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
+      "title": "EFL latest: Appleton set to return as Oxford Utd boss",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798577425.8568637,
+      "expires_at": 1798663825.8568637
     }
   ]
 }
