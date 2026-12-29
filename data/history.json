@@ -1409,6 +1409,33 @@
       "status": "posted",
       "recorded_at": 1798583268.383405,
       "expires_at": 1798669668.383405
+    },
+    {
+      "key": "e93b7a64a9effd4eb6929f4794b860be1fb4e62cc965fcff31b64de41992f29b",
+      "title": "Five star Leeds thrash Hull to move into top four",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798583575.828625,
+      "expires_at": 1798669975.828625
+    },
+    {
+      "key": "658dfb4dc46e8eb9f6d9456401d40792a1f6dbc3edaa7b45df072b6ff0d2929f",
+      "title": "Marmoush scores but Tottenham held at home by Brighton",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798583576.669412,
+      "expires_at": 1798669976.669412
+    },
+    {
+      "key": "c24fbbb73ffdadb02ea9c29f8fb621c444e814bceae4ea44b2fe6605636ea7cc",
+      "title": "Everton earn deserved point as Rulli saves Man City",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798583577.6526585,
+      "expires_at": 1798669977.6526585
     }
   ]
 }
