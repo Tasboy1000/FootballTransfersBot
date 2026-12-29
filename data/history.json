@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6bf5825fde69fdadd1a125d5d5f3be96895d279d1ce3eb9c2f4be98f4cd8b964",
-      "title": "Zoff: ‘Donnarumma exasperated by modern tactical theories’ at Manchester City",
-      "summary": "Italy legend Dino Zoff says modern goalkeepers like Gianluigi Donnarumma are exasperated by tactical demands to play out from the back. Zoff argued that too many unnecessary risks are taken and that goalkeepers should not be ashamed to clear the ball long. His comments follow further errors by the Manchester City goalkeeper in the Premier League. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798479169.7262764,
-      "expires_at": 1798565569.7262764
-    },
-    {
       "key": "2e4990d7be65a7d0074f401390565e966d16facbad2f6eaef20cdafbb25a7469",
       "title": "Man United and Liverpool set for 2027 transfer battle for €40m-rated Ligue 1 sensation",
       "summary": "Manchester United and Liverpool are reportedly monitoring Rennes left-back Mahamadou Nagida, with the French club seeking between €35m and €40m for the 21-year-old. Nagida has two goals and six assists in 21 appearances this season and is under contract until June 2029. Rennes are reluctant to sell in January, making a 2027 move more realistic. ⚽",
@@ -1440,6 +1431,15 @@
       "status": "posted",
       "recorded_at": 1798565351.5200827,
       "expires_at": 1798651751.5200827
+    },
+    {
+      "key": "76b02313d94212b37b69d19d49e0904da9b259f0882d690163344e3df692b94c",
+      "title": "Official: Frosinone buy Abraham from Hammarby for circa €4m",
+      "summary": "Frosinone have completed the permanent signing of striker Paulos Abraham from Hammarby after activating his €4m release clause. The 24-year-old has signed a contract until June 2031 and scored 35 goals with 12 assists in 76 appearances for the Swedish club. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798565663.3937173,
+      "expires_at": 1798652063.3937173
     }
   ]
 }
