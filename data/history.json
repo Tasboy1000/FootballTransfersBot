@@ -1416,6 +1416,21 @@
       "status": "posted",
       "recorded_at": 1798564730.9450524,
       "expires_at": 1798651130.9450524
+    },
+    {
+      "key": "191b31f7a1f177fb969028519302a99b6a8261fd38d8625f087c51a73c06417a",
+      "title": "Report PSG to make formal Kenan Yildiz offer on January 1",
+      "summary": "L'Equipe reports that Paris Saint-Germain are expected to make a formal offer to Juventus for Kenan Yildiz once the French transfer window opens on January 1. Juventus are seeking at least €100m, with Italian sources suggesting a figure closer to €120m, and Arsenal are also monitoring the midfielder. PSG reportedly view the Turkey international as a priority target after season-ending injuries to Khvicha Kvaratskhelia and Desire Doue. ⚽",
+      "poll": {
+        "question": "Should Juventus sell Kenan Yildiz to PSG for around €120m?",
+        "options": [
+          "Yes, accept the offer",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798565041.440041,
+      "expires_at": 1798651441.440041
     }
   ]
 }
