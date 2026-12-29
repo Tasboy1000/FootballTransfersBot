@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "de16e5abd883fc224fb32732d64a855416a203f599c0e62b77b6c4005cf2e168",
-      "title": "Liverpool make fresh move for £60m star who dreams of joining them as club now open to selling",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798453782.2951553,
-      "expires_at": 1798540182.2951553
-    },
-    {
       "key": "a1e9ad97a2cc4a5eccfc3df60178f20e784e90aaa9e97e0448a1a029399ac013",
       "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
       "summary": "",
@@ -1377,6 +1368,15 @@
       "status": "posted",
       "recorded_at": 1798539950.0709252,
       "expires_at": 1798626350.0709252
+    },
+    {
+      "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
+      "title": "Everton latest: LaLiga striker added to shortlist for January",
+      "summary": "Everton have added a LaLiga striker to their January shortlist, with David Moyes saying the club will see what offers clubs might accept and whether funds are available. Moyes did not confirm or deny a bid for Sporting's Luis Suarez, while Michael Keane is reportedly on Crystal Palace's radar. Moyes admitted the summer window has made things more difficult after Everton's winless run extended to six league games. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798540259.187268,
+      "expires_at": 1798626659.187268
     }
   ]
 }
