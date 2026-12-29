@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a1f52e2275653db7fb564d22a7069b6eee1b9aa1f0e57996c9314d93785da939",
-      "title": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
-      "summary": "Manchester United are reportedly targeting Juventus defender Lloyd Kelly as a January signing, with the 28-year-old said to be available for around £25m. Kelly, who has Premier League experience with Bournemouth and Newcastle, is seen as a candidate to replace Harry Maguire. United are also seeking a forward, with Benjamin Šeško injured and Joshua Zirkzee struggling. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798441702.112785,
-      "expires_at": 1798528102.112785
-    },
-    {
       "key": "1227198a5a0d3ece3e971e028d307d48e79176f4a3dd80f944f1d19ad3a40103",
       "title": "“He was unlucky”: Alisson defends struggling Liverpool player after Hull City draw",
       "summary": "Liverpool goalkeeper Alisson Becker has defended Alexander Isak after the striker's goalless run extended to seven appearances in the 1-1 draw at Hull City. Alisson said Isak played well and was unlucky with his chances, adding that the team must create better situations for him. Isak has not scored since his Champions League brace against Club Brugge on 25 November. ⚽",
@@ -1355,6 +1346,24 @@
       "status": "posted",
       "recorded_at": 1798527942.2314935,
       "expires_at": 1798614342.2314935
+    },
+    {
+      "key": "e74a2a1a06c16de71a29bee2a5dd328fe1ee2c73cd6e7a9a2880915341c1aa16",
+      "title": "Report: Man City face losing 23-year-old attacking sensation amid growing tensions",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798528250.4025972,
+      "expires_at": 1798614650.4025972
+    },
+    {
+      "key": "42bd5cf24676b3433141e49f199162791d5a5a5783d476019a17b9d0e12b9aca",
+      "title": "How to watch every midweek PL game on Sky Sports this week",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798528250.4129062,
+      "expires_at": 1798614650.4129062
     }
   ]
 }
