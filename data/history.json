@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a84178e5579617823a51ff2068c493328c9dbb4d22f09524d918102b46f0e986",
-      "title": "Report Yildiz already held talks with both PSG and Arsenal",
-      "summary": "Corriere dello Sport reports that Kenan Yildiz's parents have held talks with representatives of PSG and Arsenal over a possible move. Juventus are not actively pushing to sell the forward but would reportedly consider offers of at least €100m, and no written offer has yet arrived. Yildiz recently returned after almost five months out following ankle surgery. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798454405.165838,
-      "expires_at": 1798540805.165838
-    },
-    {
       "key": "ce5efe501b22ad7e42b64da7ce8cd8a86ee99941a31bc81e17f9fbaea9dfdb8d",
       "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
       "summary": "",
@@ -1368,6 +1359,15 @@
       "status": "posted",
       "recorded_at": 1798540567.966645,
       "expires_at": 1798626967.966645
+    },
+    {
+      "key": "74ba1023e9aef57bc33aed12d5be4602343a21ffe7ed24df282b6c9e3f02e27b",
+      "title": "Four killed in horror plane crash before Jay-Jay Okocha was due to board",
+      "summary": "Four people died when a passenger aircraft crashed near Owerri in southeast Nigeria moments before it was due to collect former Nigeria captain Jay-Jay Okocha. The Embraer 145, operated by XEJet, came down near Sam Mbakwe International Cargo Airport on Monday night; the co-pilot survived and was taken to hospital. Okocha and other prospective passengers were waiting to board when the plane crashed.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798540874.8952634,
+      "expires_at": 1798627274.8952634
     }
   ]
 }
