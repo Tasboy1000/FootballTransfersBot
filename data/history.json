@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "beceb45b0cdab2e9b8f97ee037b98d0ab052cd2650c97a26819c234718d1d6c1",
-      "title": "Man Utd explore move for 23-year-old La Liga ace with Premier League experience",
-      "summary": "Manchester United are reportedly interested in Villarreal defender Renato Veiga as they look to strengthen their defensive options in January. The 23-year-old former Chelsea player, who can play centre-back, left-back and in midfield, is under contract at Villarreal until 2032. Villarreal are said to be reluctant to sell and could demand a premium, with other European clubs also monitoring him. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798481023.3016534,
-      "expires_at": 1798567423.3016534
-    },
-    {
       "key": "1f267357b8e11c2e6f58ee472b2a1c3ba6f483dea09ba228defc68d311664182",
       "title": "EFL club issues statement after away supporter gets drum confiscated in viral footage",
       "summary": "Barnet have confirmed a Colchester United supporter's drum was confiscated before their League Two match at the Hive in line with club policy. The club said permission had been refused in writing and that the ban follows an earlier incident in which a steward was assaulted and injured. Barnet beat Colchester 2-0 on Boxing Day to stay top of League Two. ⚽",
@@ -1414,6 +1405,15 @@
       "status": "posted",
       "recorded_at": 1798567208.6419325,
       "expires_at": 1798653608.6419325
+    },
+    {
+      "key": "d7a0d5e7b847f8abed7e488b5f0546b17520fbf605fcbb7f4c932ad8d1888990",
+      "title": "Spurs vs Brighton team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798567516.3027189,
+      "expires_at": 1798653916.3027189
     }
   ]
 }
