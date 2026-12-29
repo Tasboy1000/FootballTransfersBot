@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "6f73bfdf3fa727f02d72bdeb266f1943096cdf40a9df1f3f215a9b9fd5977106",
-      "title": "สล็อตเว็บตรง PGSLOT ทางเข้าเล่นคาสิโนและบาคาร่า True Wallet",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798458433.0085251,
-      "expires_at": 1798544833.0085251
-    },
-    {
-      "key": "dfae93dfc124c0351059c27d627eb79288d41bd176dfac52761e0ed7e352c63c",
-      "title": "The Hotspot | Community cathedrals: The transformative potential hiding in our towns and cities",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798458434.4648523,
-      "expires_at": 1798544834.4648523
-    },
-    {
       "key": "4dc8a91d81b36d07ec70a19a22112499397aee93457d7ca96b5228315eecfd3e",
       "title": "Everton and Aston Villa emerge as Inter set to listen to offers for Stones and Jones",
       "summary": "Inter are reportedly ready to sell John Stones in January, with Everton interested in a return for the defender they had from 2012 to 2016. Inter would want a replacement lined up first. Aston Villa have also enquired about Curtis Jones, though Inter would only sell the former Liverpool midfielder if they can avoid a capital loss. ⚽",
@@ -1385,6 +1367,15 @@
       "status": "posted",
       "recorded_at": 1798544259.3647435,
       "expires_at": 1798630659.3647435
+    },
+    {
+      "key": "e7272c2d66ed19425bc1d8422b113ac46b5832213ad0568a2cb305e7d9eebf7f",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798544885.5628357,
+      "expires_at": 1798631285.5628357
     }
   ]
 }
