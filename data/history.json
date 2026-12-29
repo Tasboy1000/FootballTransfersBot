@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "462b50dcbc91d476b0300240c062a186adf2a9a6cfa30afc264c42c12d3522bd",
-      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798486332.3976488,
-      "expires_at": 1798572732.3976488
-    },
-    {
       "key": "ea0647fc9dbea4b527ecc52e9e794c99ae6c82474892b73b0220dc171e11c222",
       "title": "Euro outfit’s latest decision could open the door for Tottenham to sign 13-goal striker",
       "summary": "Tottenham are reportedly monitoring Eintracht Frankfurt striker Younes Ebnoutalib, with a January move said to be possible. Frankfurt may consider offers for key players in the winter window, and the 23-year-old is valued at around €45m after scoring 13 goals and providing three assists in 23 appearances this season. Spurs are expected to prioritise a forward in January. ⚽",
@@ -1327,6 +1318,15 @@
       "status": "duplicate",
       "recorded_at": 1798571852.2542045,
       "expires_at": 1798658252.2542045
+    },
+    {
+      "key": "209f2b8bbd52e08303233f13caa3b45c54f35319cdfd7c3a5c4258ae2076a318",
+      "title": "Report ex-Roma chief Tiago Pinto ready for Manchester United job after Bournemouth",
+      "summary": "Corriere dello Sport reports that former Roma sporting director Tiago Pinto is tipped to become Manchester United's new director of sport after two years at Bournemouth. Pinto, who previously worked at Benfica, is said to be ready to leave Bournemouth for the role at United. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798572778.7527764,
+      "expires_at": 1798659178.7527764
     }
   ]
 }
