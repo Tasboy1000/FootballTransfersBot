@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "edd7d276aa950ee0ba7a1db239aa8910c3e594278f32f318ffd43f1b7927e806",
-      "title": "Paratici warns Mastantuono, confirms Fiorentina talks with Real Madrid",
-      "summary": "Fiorentina director Fabio Paratici has confirmed the club has held talks with Real Madrid over Franco Mastantuono's future, saying the Argentine must be happy to stay and believe in the project. Reports had suggested Fiorentina were considering ending the 19-year-old's loan spell after limited recent playing time. Paratici said Mastantuono has featured in 15 of Fiorentina's 16 league games this season and that the club has an excellent relationship with Real Madrid. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798449442.049044,
-      "expires_at": 1798535842.049044
-    },
-    {
       "key": "696f811eb757c069eec03275055dce6acda87feaf0f27793a0de58bc5e576605",
       "title": "Liverpool youngster eyed by European giants ahead of January transfer window",
       "summary": "Liverpool striker Jayden Danns is reportedly attracting interest from Monaco and Marseille, with a January loan move possible. The 20-year-old has struggled for first-team minutes and has also been hampered by injuries, while German clubs are said to be monitoring him. Liverpool are open to a loan switch for the forward. ⚽",
@@ -1361,6 +1352,15 @@
       "status": "posted",
       "recorded_at": 1798535239.9158323,
       "expires_at": 1798621639.9158323
+    },
+    {
+      "key": "380b368d5c788424488874e3e6c5ed8a26fd56a52b679d4e4b189e2f8df45ff8",
+      "title": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
+      "summary": "Tottenham centre-back Alfie Dorrington is reportedly available in the January transfer window, with Hibernian and Sheffield Wednesday interested in the 21-year-old. Dorrington, who spent the end of last season on loan at Salford City, has signed with a new agency and is expected to leave Spurs next month. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798535854.3413284,
+      "expires_at": 1798622254.3413284
     }
   ]
 }
