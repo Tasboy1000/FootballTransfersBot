@@ -1382,6 +1382,15 @@
       "status": "posted",
       "recorded_at": 1798530858.7831357,
       "expires_at": 1798617258.7831357
+    },
+    {
+      "key": "d5cd5c7038cac8d759b8d0a20a120ed83e2794f8612ff9f7b05f5068483efa00",
+      "title": "Transfer news LIVE: Man Utd suffer Fernandez blow, Arsenal youngster set for exit, Liverpool latest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798531779.3274112,
+      "expires_at": 1798618179.3274112
     }
   ]
 }
