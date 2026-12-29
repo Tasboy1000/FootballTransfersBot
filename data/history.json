@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2410a69daee645418e07a94b5f537ada14d405523cc9380a659c7c754643ec9f",
-      "title": "Arsenal told key change they must make as they’re given scathing review by ex-Premier League boss",
-      "summary": "Former Arsenal winger Perry Groves says Arsenal lack attacking star quality and must play with more swagger after their 1-1 draw at Crystal Palace. He believes Mikel Arteta will push the club to sign attacking reinforcements in January. Arsenal's lead at the top of the Premier League was cut to four points by the draw. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798468662.294361,
-      "expires_at": 1798555062.294361
-    },
-    {
       "key": "95a0172a7d65ff01a5f27262a47f9242770a5c9d497611125f02a2252f41e02c",
       "title": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
       "summary": "",
@@ -1435,6 +1426,15 @@
       "status": "duplicate",
       "recorded_at": 1798554490.0074847,
       "expires_at": 1798640890.0074847
+    },
+    {
+      "key": "90aaab5001ca27b57545ee2b427f548bad9b266dde1787291f0fadff0eeff896",
+      "title": "Report Bartesaghi targeted by Atalanta with Milan open to sale",
+      "summary": "Atalanta have reportedly asked Milan about the availability of defender Davide Bartesaghi, who has struggled for regular starts under Ruben Amorim. Milan are said to be open to a January sale, with the 21-year-old Italy international valued at around €30m. Bartesaghi, who came through Atalanta's academy before joining Milan at 11, has made 15 appearances this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798555106.6688476,
+      "expires_at": 1798641506.6688476
     }
   ]
 }
