@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "e93b7a64a9effd4eb6929f4794b860be1fb4e62cc965fcff31b64de41992f29b",
-      "title": "Five star Leeds thrash Hull to move into top four",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798583575.828625,
-      "expires_at": 1798669975.828625
-    },
-    {
-      "key": "658dfb4dc46e8eb9f6d9456401d40792a1f6dbc3edaa7b45df072b6ff0d2929f",
-      "title": "Marmoush scores but Tottenham held at home by Brighton",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798583576.669412,
-      "expires_at": 1798669976.669412
-    },
-    {
-      "key": "c24fbbb73ffdadb02ea9c29f8fb621c444e814bceae4ea44b2fe6605636ea7cc",
-      "title": "Everton earn deserved point as Rulli saves Man City",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798583577.6526585,
-      "expires_at": 1798669977.6526585
-    },
-    {
       "key": "734fb56f385529d05630c2f8356b8792b49b9a4cd328e1570a39189b734a249b",
       "title": "Arsenal must use 'special talent' Dowman - Arteta",
       "summary": "",
@@ -2263,6 +2236,22 @@
       "status": "posted",
       "recorded_at": 1798669384.9485657,
       "expires_at": 1798755784.9485657
+    },
+    {
+      "key": "b05e837e1846a845925cf7f6426168a7083d864243c5369b4da84e25acb0bfe5",
+      "title": "Arsenal fans make feelings clear to Mikel Arteta with Myles Lewis-Skelly chant",
+      "summary": "Arsenal fans chanted Myles Lewis-Skelly's name during the win at Fulham after the 20-year-old was left out of the matchday squad for a third straight game. Mikel Arteta said Lewis-Skelly is not for sale in January and insisted the versatile academy graduate will return to the squad and play games. Lewis-Skelly has not started a Premier League match since late October. ⚽",
+      "poll": {
+        "question": "Should Mikel Arteta give Myles Lewis-Skelly more minutes?",
+        "options": [
+          "Yes, start him",
+          "Rotate him in",
+          "No, keep him out"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798670003.2606256,
+      "expires_at": 1798756403.2606256
     }
   ]
 }
