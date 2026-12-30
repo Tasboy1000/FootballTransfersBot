@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "68da0737aa0066249df796fdc7199d16a17ed459fe610bf4b16e63932d2752a2",
-      "title": "Declan Rice told he 'needs' to quit Arsenal - just weeks after signing new deal",
-      "summary": "Former West Ham teammate Marko Arnautovic says Declan Rice should join Real Madrid or Barcelona in the summer to take his game to another level. Rice, 27, recently signed an enhanced long-term contract at Arsenal and helped the club win the Premier League title last season. Arnautovic praised Rice's all-round ability but stressed his comments were no disrespect to Arsenal. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798564730.9450524,
-      "expires_at": 1798651130.9450524
-    },
-    {
       "key": "191b31f7a1f177fb969028519302a99b6a8261fd38d8625f087c51a73c06417a",
       "title": "Report PSG to make formal Kenan Yildiz offer on January 1",
       "summary": "L'Equipe reports that Paris Saint-Germain are expected to make a formal offer to Juventus for Kenan Yildiz once the French transfer window opens on January 1. Juventus are seeking at least €100m, with Italian sources suggesting a figure closer to €120m, and Arsenal are also monitoring the midfielder. PSG reportedly view the Turkey international as a priority target after season-ending injuries to Khvicha Kvaratskhelia and Desire Doue. ⚽",
@@ -2211,6 +2202,21 @@
       "status": "posted",
       "recorded_at": 1798650860.426228,
       "expires_at": 1798737260.426228
+    },
+    {
+      "key": "fd20226352f31eb6c948462c853b57919b225462e0efa1f9ad5e05bfdd314230",
+      "title": "Arsenal face new conditions to sign Antonio Nusa making summer transfer more appealing",
+      "summary": "RB Leipzig are reportedly stepping up efforts to keep Antonio Nusa until the summer, with the club said to be willing to lower their asking price if Arsenal wait. Leipzig had been seeking more than £84m for the Norwegian winger, who has scored 10 goals this season. Arsenal remain interested in January but already have Bukayo Saka returning and Christos Tzolis in form. ⚽",
+      "poll": {
+        "question": "Should Arsenal sign Antonio Nusa now or wait until summer?",
+        "options": [
+          "Sign him in January",
+          "Wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798651168.8905685,
+      "expires_at": 1798737568.8905685
     }
   ]
 }
