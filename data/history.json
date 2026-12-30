@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "1aabb5c06bf72b35aca071d7f62c99ee56724f9e69505b1b6d6a727afcf177c9",
-      "title": "Agent confirms Real Madrid reluctance to sell Endrick despite ‘big’ Milan offer",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798547409.70885,
-      "expires_at": 1798633809.70885
-    },
-    {
-      "key": "020266d27222cdac83969808755dc6dbab3185d5f95a010c8d4c8e4d0cce0b43",
-      "title": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out",
-      "summary": "Lisandro Martinez has returned to Manchester United training ahead of Wednesday's Premier League clash with Sunderland after almost four weeks out. Mason Mount is being assessed after feeling discomfort against Nottingham Forest, while Joshua Zirkzee missed training through illness and Matheus Cunha remains absent. Patrick Dorgu trained despite groin tightness, and 20-year-old forward Victor Musa was involved with the first team. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798547412.2963367,
-      "expires_at": 1798633812.2963367
-    },
-    {
       "key": "5ee54403055736203e56d491d52e55c5e22adbe755f2798825253fc09f1d828b",
       "title": "Elon Musk's staggering net worth amid Man Utd takeover rumours",
       "summary": "",
@@ -2294,6 +2276,15 @@
       "status": "posted",
       "recorded_at": 1798633536.5523837,
       "expires_at": 1798719936.5523837
+    },
+    {
+      "key": "020266d27222cdac83969808755dc6dbab3185d5f95a010c8d4c8e4d0cce0b43",
+      "title": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out",
+      "summary": "Lisandro Martinez has returned to Manchester United training ahead of Wednesday's Premier League game against Sunderland after almost four weeks out. Mason Mount is being assessed after feeling discomfort against Nottingham Forest, while Joshua Zirkzee missed training through illness and Matheus Cunha was also absent. Patrick Dorgu took part despite groin tightness. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798633846.1293864,
+      "expires_at": 1798720246.1293864
     }
   ]
 }
