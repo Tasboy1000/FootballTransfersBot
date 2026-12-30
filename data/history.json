@@ -1970,6 +1970,42 @@
       "status": "posted",
       "recorded_at": 1798619521.732744,
       "expires_at": 1798705921.732744
+    },
+    {
+      "key": "d5cd5c7038cac8d759b8d0a20a120ed83e2794f8612ff9f7b05f5068483efa00",
+      "title": "Transfer news LIVE: Man Utd set Amad price, Spurs want Liverpool star, Arsenal could join striker race",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798619829.477875,
+      "expires_at": 1798706229.477875
+    },
+    {
+      "key": "c167b02966ed8441a7659fc2c4ee33fdf87b97f55451c4cb9d46bbf470948a31",
+      "title": "The best sports photos of 2026 and the stories behind them",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798619830.497563,
+      "expires_at": 1798706230.497563
+    },
+    {
+      "key": "0ffafeb204d1a84db906e0415d8edcc5296d31c60c10229310de0224f17f5ac4",
+      "title": "Man United transfer news LIVE: Mauricio Pochettino 'plots 12 deals' as £50m move greenlit",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798619831.983552,
+      "expires_at": 1798706231.983552
+    },
+    {
+      "key": "869e30126ce1688b514bfbb86bf5ddb2456910efc375c6b337fc073a3230ea16",
+      "title": "The potential striker signings that could save a club's season",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798619832.8839607,
+      "expires_at": 1798706232.8839607
     }
   ]
 }
