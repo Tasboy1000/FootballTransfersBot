@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "ba23c11f7bd2c00957e098144d1f57ee1e856d763be5a89601be69f5dc136a72",
-      "title": "Arsenal make ‘exploratory’ enquiries over €100m Premier League sensation",
-      "summary": "Arsenal have reportedly made exploratory enquiries about Aston Villa attacking midfielder Johan Manzambi as Mikel Arteta looks to add creativity. Villa have received no formal bid and are reluctant to sell the 21-year-old, who has four goals and 10 assists this season. Bayern Munich, Barcelona, PSG, Liverpool and Real Madrid are also monitoring him, with a summer move seen as more realistic. ⚽",
-      "poll": {
-        "question": "Would Johan Manzambi be a good signing for Arsenal?",
-        "options": [
-          "Yes, perfect fit",
-          "No, too expensive",
-          "Wait until summer"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798536538.9853046,
-      "expires_at": 1798622938.9853046
-    },
-    {
       "key": "98809a367f98935168fdd8e0730c2ba7f43806cca844a40e6909f5bf97506ebc",
       "title": "Bournemouth latest: Rose calls for 'energy' ahead of Palace",
       "summary": "Bournemouth boss Marco Rose says his side must stay positive as they look to end a seven-game winless run against Crystal Palace. Rose admitted the 1-0 defeat at Tottenham was disappointing but insisted the Cherries are only small details away from returning to form. With Adrien Truffert suspended, Julio Soler is set for his first Premier League start. ⚽",
@@ -2040,6 +2024,21 @@
       "status": "posted",
       "recorded_at": 1798622603.0188665,
       "expires_at": 1798709003.0188665
+    },
+    {
+      "key": "4a79f9394fb224bbbf21d3326e5ccb16e044c552d60a320de01b0bf0e2178c6f",
+      "title": "Florian Wirtz jumps to Alexander Isak's defence after Andoni Iraola admission",
+      "summary": "Florian Wirtz says he has a good connection with Alexander Isak and believes the goals will come for Liverpool. Isak has not scored in his last eight appearances and missed a clear chance in the 1-1 draw at Hull, while Liverpool have scored just five league goals in December. Andoni Iraola admitted his side are not converting enough of their chances ahead of Wednesday's game against Aston Villa. ⚽",
+      "poll": {
+        "question": "Will Alexander Isak end his goal drought against Aston Villa?",
+        "options": [
+          "Yes, he scores",
+          "No, another blank"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798623215.8503184,
+      "expires_at": 1798709615.8503184
     }
   ]
 }
