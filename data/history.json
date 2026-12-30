@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "791f7a00a877b3945d37891a2decf18826b64d28ee5428af79f2c567f5d3d879",
-      "title": "Paul Pogba slams Man Utd legends for 'killing' squad amid humbling relegation scrap",
-      "summary": "Paul Pogba has criticised former Manchester United players for their public comments about the current squad, saying the criticism 'killed' players during his own time at the club. Patrice Evra responded that the modern generation is 'soft' and that former players speak out of frustration. United, who were bottom of the Premier League on Christmas Day, beat Nottingham Forest on Sunday and host Sunderland on Wednesday. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798543952.0075324,
-      "expires_at": 1798630352.0075324
-    },
-    {
       "key": "6a4d85cc379c5668841a33349eebae14b8183c0f1424d861144721d6ebf4ab67",
       "title": "talkSPORT tips – Best football bets and expert advice for Tuesday 29 December",
       "summary": "",
@@ -2147,6 +2138,21 @@
       "status": "posted",
       "recorded_at": 1798630090.1086216,
       "expires_at": 1798716490.1086216
+    },
+    {
+      "key": "d391e811540bd15c9b94613ac4375ac2b28e4795d6e764a8c9756569c00fc264",
+      "title": "Cardiff's Moylan living the dream amid transfer talk",
+      "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City after scoring a hat-trick in the 4-3 win at Birmingham, his second treble of the season. The 25-year-old leads the Championship with 19 goals and has 29 goals and 36 goal involvements across the top four tiers in 2026. Moylan, who joined Cardiff for £1.5m in the summer, says he is focused on scoring goals amid expected January transfer interest. ⚽",
+      "poll": {
+        "question": "Should Cardiff keep Jack Moylan in January?",
+        "options": [
+          "Keep him at all costs",
+          "Sell if the price is right"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798630399.0669572,
+      "expires_at": 1798716799.0669572
     }
   ]
 }
