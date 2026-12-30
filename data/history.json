@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "385c2965144671bd3d76aac4f95d03aa0dd51457d9df83bbe428a5145e930d18",
-      "title": "Wolves drop out of top two after draw at Watford",
-      "summary": "Wolves were booed off by their travelling fans after a 0-0 draw at Watford, their fourth game without a win. Adam Armstrong was sent off late for two bookings as Cesar Peixoto's side dropped out of the Championship's automatic promotion places. ⚽",
-      "poll": {
-        "question": "Will Wolves still win automatic promotion this season?",
-        "options": [
-          "Yes, they'll bounce back",
-          "No, play-offs at best"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798587897.1149857,
-      "expires_at": 1798674297.1149857
-    },
-    {
       "key": "9bacc65eaa4d472986164e9606dc1cb52b222ed0a4316a6bd4cdf4e2f4889ec3",
       "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
       "summary": "",
@@ -2302,6 +2287,15 @@
       "status": "posted",
       "recorded_at": 1798673728.8918877,
       "expires_at": 1798760128.8918877
+    },
+    {
+      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
+      "title": "Liverpool latest: Carra still worried about Reds despite win at Villa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798674345.4890895,
+      "expires_at": 1798760745.4890895
     }
   ]
 }
