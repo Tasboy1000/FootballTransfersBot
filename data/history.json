@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a33c5a28294a8bd543bd7907c4fbe11cb3d2028b7e26da467202190fcbf1454e",
-      "title": "James McClean announces retirement as Wrexham and Ryan Reynolds share posts",
-      "summary": "James McClean has announced his retirement from football at the age of 37, ending a 21-year career. The former Republic of Ireland international, capped 103 times, played for Sunderland, West Brom, Stoke, Wigan and Wrexham before returning to Derry City in January. Wrexham and co-owner Ryan Reynolds paid tribute to their former captain. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798546484.649156,
-      "expires_at": 1798632884.649156
-    },
-    {
       "key": "52f7045810e56eebdbf266f94dfe79776f80e7502f7a8a3010c3a5a04431307f",
       "title": "Roberto De Zerbi brutally lists six things Omar Marmoush is missing from his game",
       "summary": "Tottenham manager Roberto De Zerbi has publicly challenged Omar Marmoush, listing shooting, fighting, running, chances, dribbling and quality of play as areas the forward must improve. Marmoush was left out of the squad for the 1-0 win over Bournemouth but has been recalled for Tuesday's game against Brighton. De Zerbi said the Egypt international's attitude is good but his output so far is not enough. ⚽",
@@ -2277,6 +2268,15 @@
       "status": "duplicate",
       "recorded_at": 1798632600.7921615,
       "expires_at": 1798719000.7921615
+    },
+    {
+      "key": "fe9682af8f2fe5d2d30a08fb37dc2e3a6e5d0165081159077c9e140f24bc94c2",
+      "title": "Robbie Savage knee-slides after last-gasp win against son Charlie’s team – but warned it could backfire",
+      "summary": "Peterborough United came from behind to beat Reading 2-1 in League One on Tuesday, with Harry Leonard scoring twice in the 88th and 89th minutes. Manager Robbie Savage celebrated by knee-sliding in front of the away fans at full-time, admitting he \"got a bit carried away\". The win lifted Peterborough out of the relegation zone, though they could drop back into the bottom four if they lose at AFC Wimbledon on New Year's Day. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798632914.0108848,
+      "expires_at": 1798719314.0108848
     }
   ]
 }
