@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "940355f1b9901c618d264ce6b17ba2774420076ff84736545b2ef5e37ad3e234",
-      "title": "Leeds latest: Farke not willing to talk Europe until his side hit 40 points",
-      "summary": "Leeds United manager Daniel Farke says Ethan Ampadu's return from suspension is \"a big bonus\" for Tuesday's Championship trip to Hull City, though he expects only two or three changes. Farke is not looking beyond the Yorkshire derby, saying he will not discuss European qualification until Leeds reach 40 points. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798586041.7551036,
-      "expires_at": 1798672441.7551036
-    },
-    {
       "key": "4dafb7e129eab7366730ba755d8ae0d581353a69e13cff36fe11a7225d4a8938",
       "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
       "summary": "Leeds United thrashed Hull City 5-0 on Tuesday to move into the Premier League top four, with Anton Stach scoring twice as a substitute. Daniel Farke's side have 30 points and the fewest goals conceded after 18 matches in the club's Premier League history. Farke said Leeds remain focused on reaching 40 points to secure survival, while fans dream of a first European campaign since 2002-03. ⚽",
@@ -2310,6 +2301,24 @@
       "status": "posted",
       "recorded_at": 1798672177.6443799,
       "expires_at": 1798758577.6443799
+    },
+    {
+      "key": "6a6375345e1a54903c4c92360ee165f33b1913bc73e3ca15a15e91f15b4fcf23",
+      "title": "Liverpool score five as they fight back to beat 10-man Villa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798672485.2437499,
+      "expires_at": 1798758885.2437499
+    },
+    {
+      "key": "8694ab1a6e0ae5bf0782eada1e28725e95df1ba3c2bb28da8799a136f0b9971f",
+      "title": "VAR is being ruined by the 'human' element - Lampard",
+      "summary": "Coventry City manager Frank Lampard criticised the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade after his side's 3-1 home defeat. Lampard said VAR \"could be a good thing\" but argued \"the human side of it isn't working correctly.\" ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798672487.2759104,
+      "expires_at": 1798758887.2759104
     }
   ]
 }
