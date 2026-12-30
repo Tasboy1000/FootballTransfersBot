@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "8b3618aa04818a9bf9b778d20a6f0926833360b89022b92304c62203d8cae757",
-      "title": "Wesley Fofana issues public apology to Chelsea fans after interview backlash",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798554181.2531552,
-      "expires_at": 1798640581.2531552
-    },
-    {
-      "key": "ef4a8780fd7c8737cc6dbabee713eccf279bf5d786cb0788245c54df0e3cb47e",
-      "title": "Italy star Palestra out ‘for a few weeks’ with new injury, confirm Chelsea",
-      "summary": "Chelsea manager Xabi Alonso has confirmed that Marco Palestra has picked up another injury and will be out for a few weeks. The 21-year-old Italy wing-back missed Sunday's 3-1 win over Coventry City and has made only nine competitive appearances since his €57m move from Atalanta. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798554183.9412212,
-      "expires_at": 1798640583.9412212
-    },
-    {
       "key": "48d0bad3bdc19482e8265cce4ab3990d3ff315ccda0041459eaf031a88367bcb",
       "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
       "summary": "",
@@ -2252,6 +2234,15 @@
       "status": "posted",
       "recorded_at": 1798639410.7955613,
       "expires_at": 1798725810.7955613
+    },
+    {
+      "key": "f54c576cdcf4632caf2c622c0afbff52430363695adb7e319e7f7f609e56bf2f",
+      "title": "“We have to mention…” – Fabrizio Romano teases potential Man United transfer deal",
+      "summary": "Fabrizio Romano says Manchester United have a genuine appreciation for Al Hilal striker Ollie Watkins, who was mentioned in internal meetings involving Mauricio Pochettino. However, a deal is described as complicated, with Al Hilal unwilling to sell and Watkins stating he is happy in Saudi Arabia. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798640644.306184,
+      "expires_at": 1798727044.306184
     }
   ]
 }
