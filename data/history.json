@@ -1811,6 +1811,24 @@
       "status": "posted",
       "recorded_at": 1798603863.5162013,
       "expires_at": 1798690263.5162013
+    },
+    {
+      "key": "a4f7267edeb1a256b5688671088ab76e5818e585d7a803d703716232fb9f8853",
+      "title": "Gianluigi Donnarumma reaction speaks volumes but Man City fall short",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798606000.8606937,
+      "expires_at": 1798692400.8606937
+    },
+    {
+      "key": "ab173912973c02ed994c76e985efeba368f14bd893e884f8cc6c0c77d562e87c",
+      "title": "Manchester United transfer will show they have given up on one of their untouchables",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798606001.9231913,
+      "expires_at": 1798692401.9231913
     }
   ]
 }
