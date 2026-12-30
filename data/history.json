@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "5be421fcfe08f4b404a4c7d3d5d75a006391e0f18c12c19d8a0d772d3e876434",
-      "title": "Cristiano Ronaldo 1000 goals: Date and game predicted for career milestone",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798549873.7282677,
-      "expires_at": 1798636273.7282677
-    },
-    {
-      "key": "ae00bf060aac240e13abcd1ce8864e5668fe3daa098304d23748600d17615761",
-      "title": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
-      "summary": "Wayne Rooney says Manchester United should sell Lisandro Martinez, Joshua Zirkzee and Mason Mount in January, arguing Martinez and Zirkzee should be moved on regardless of the fee. Rooney also believes Marcus Rashford could leave soon and said high wages make offloading such players difficult. United sit 17th, one point above the relegation zone, before Wednesday's game against Sunderland. ⚽",
-      "poll": {
-        "question": "Which player should Manchester United sell first?",
-        "options": [
-          "Lisandro Martinez",
-          "Joshua Zirkzee",
-          "Mason Mount"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798549877.5572553,
-      "expires_at": 1798636277.5572553
-    },
-    {
       "key": "7c660b038c44c2ada9a8ff66c423dafbd944597ef9a853372f8ac5a1ddd3a70f",
       "title": "Man United dealt January blow as transfer target’s exit ruled out",
       "summary": "Alejandro Balde's agent Jorge Mendes says the defender will not leave Barcelona in January, ruling out a move to Liverpool or Manchester United. Mendes said Barcelona president Joan Laporta confirmed Balde is going nowhere. The 23-year-old left-back has made nine appearances this season, only two of them starts. ⚽",
@@ -2307,6 +2282,15 @@
       "status": "posted",
       "recorded_at": 1798636011.1941104,
       "expires_at": 1798722411.1941104
+    },
+    {
+      "key": "3c77354556cb2728c358aeb166bd88e1dd49cd2d27e3f808ffc6862e5bb7f2cb",
+      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798636318.3712761,
+      "expires_at": 1798722718.3712761
     }
   ]
 }
