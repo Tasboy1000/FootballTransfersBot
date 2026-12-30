@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "76b02313d94212b37b69d19d49e0904da9b259f0882d690163344e3df692b94c",
-      "title": "Official: Frosinone buy Abraham from Hammarby for circa €4m",
-      "summary": "Frosinone have completed the permanent signing of striker Paulos Abraham from Hammarby after activating his €4m release clause. The 24-year-old has signed a contract until June 2031 and scored 35 goals with 12 assists in 76 appearances for the Swedish club. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798565663.3937173,
-      "expires_at": 1798652063.3937173
-    },
-    {
       "key": "52eca9f2f7943920c14dd8dcd44b9d3e2ce52d88ae9da7ab3a71ea84f5fe578b",
       "title": "Kelly wanted by Manchester United, Sunderland and Crystal Palace",
       "summary": "Juventus defender Lloyd Kelly is reportedly attracting interest from Manchester United, Crystal Palace and Sunderland, with talks said to be intensifying. The former Newcastle left-back has made 13 competitive appearances this season and has a €40m release clause, though Juventus are reportedly willing to negotiate. ⚽",
@@ -2227,6 +2218,15 @@
       "status": "duplicate",
       "recorded_at": 1798651783.0977361,
       "expires_at": 1798738183.0977361
+    },
+    {
+      "key": "3799148bc50c66c31128c2b4f1519034620bdba785dfd1f8ae6bc50b60321a29",
+      "title": "De Zerbi could land 22-year-old midfielder through Tottenham’s new sporting director",
+      "summary": "Tottenham could reportedly explore a move for Inter Milan midfielder Petar Sucic as incoming sporting director Piero Ausilio looks to strengthen Roberto De Zerbi's squad. Ausilio helped bring the 22-year-old Croatian to San Siro from Dinamo Zagreb in 2025. No official offer or formal negotiations have been reported. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798652093.5169582,
+      "expires_at": 1798738493.5169582
     }
   ]
 }
