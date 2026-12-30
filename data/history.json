@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "c0dcb76094a9f81b67106955a365d2a02dfb122a77c4a3e347636e275038098d",
-      "title": "Arsenal tipped to sell Viktor Gyokeres in surprise January transfer",
-      "summary": "Gabby Agbonlahor has claimed Arsenal could sell Viktor Gyokeres in January, saying the striker's spell at the club has not worked out. Gyokeres has yet to score in 13 Premier League appearances this season, mostly as a substitute. Arsenal are reportedly looking to strengthen their attack in the winter window. ⚽",
-      "poll": {
-        "question": "Should Arsenal sell Viktor Gyokeres in January?",
-        "options": [
-          "Yes, sell him",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798541491.203654,
-      "expires_at": 1798627891.203654
-    },
-    {
       "key": "d5a68ee53d20b87a9fcbc78b7b651a43ad3aab028e3a94e78f62ade1c87d528b",
       "title": "Romano discloses fresh development concerning Man United and Liverpool-linked midfielder",
       "summary": "Fabrizio Romano reports that Stuttgart midfielder Angelo Stiller has joined Unique Sports Group as his new agency ahead of 2027 to assess his future. The Germany international, contracted to Stuttgart until June 2028, is not pushing for a January move, though the club are open to selling established players. Manchester United and Liverpool have previously been linked with the 25-year-old, but no offers have been made. ⚽",
@@ -2138,6 +2123,21 @@
       "status": "posted",
       "recorded_at": 1798627848.8999102,
       "expires_at": 1798714248.8999102
+    },
+    {
+      "key": "c0dcb76094a9f81b67106955a365d2a02dfb122a77c4a3e347636e275038098d",
+      "title": "Arsenal tipped to sell Viktor Gyokeres in surprise January transfer",
+      "summary": "Gabby Agbonlahor has predicted Arsenal could sell Viktor Gyokeres in January, saying the striker's spell at the club has \"not worked\". Gyokeres has yet to score in 13 Premier League appearances this season, mostly as a substitute, and Mikel Arteta has said Arsenal will look for opportunities to improve the squad. ⚽",
+      "poll": {
+        "question": "Should Arsenal sell Viktor Gyokeres in January?",
+        "options": [
+          "Yes, sell him",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798628157.4501429,
+      "expires_at": 1798714557.4501429
     }
   ]
 }
