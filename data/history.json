@@ -1638,6 +1638,21 @@
       "status": "posted",
       "recorded_at": 1798588824.1408322,
       "expires_at": 1798675224.1408322
+    },
+    {
+      "key": "c955dbf6b5e9f76d93cda42795ad80d13e24ebb3466babfc332d454864abb041",
+      "title": "'Be careful what you wish for' - Moyes warns fans",
+      "summary": "Everton manager David Moyes has warned fans to \"be careful what you wish for\" after criticism during the club's eight-game winless Premier League run. Moyes said he wants to build the club and hopes January signings can lift morale, with Everton 13th and six points clear of the relegation zone. ⚽",
+      "poll": {
+        "question": "Should Everton stick with David Moyes?",
+        "options": [
+          "Yes, back him",
+          "No, change needed"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798589132.5363226,
+      "expires_at": 1798675532.5363226
     }
   ]
 }
