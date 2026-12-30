@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d22537497d0f35ce2bec89ca11ee6ed08904a7b76b6441dc3361b28737fe718b",
-      "title": "Why Gianluigi Donnarumma has been dropped by Man City boss Enzo Maresca",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798571852.2542045,
-      "expires_at": 1798658252.2542045
-    },
-    {
       "key": "209f2b8bbd52e08303233f13caa3b45c54f35319cdfd7c3a5c4258ae2076a318",
       "title": "Report ex-Roma chief Tiago Pinto ready for Manchester United job after Bournemouth",
       "summary": "Corriere dello Sport reports that former Roma sporting director Tiago Pinto is tipped to become Manchester United's new director of sport after two years at Bournemouth. Pinto, who previously worked at Benfica, is said to be ready to leave Bournemouth for the role at United. ⚽",
@@ -2309,6 +2300,24 @@
       "status": "posted",
       "recorded_at": 1798657958.8078575,
       "expires_at": 1798744358.8078575
+    },
+    {
+      "key": "3a4e7e7ac1f02a03960f90caf3b95a262c0400fe2046a45a5549049f6288288d",
+      "title": "Liverpool star risks incurring fans’ wrath with comments about Man United",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798658265.442512,
+      "expires_at": 1798744665.442512
+    },
+    {
+      "key": "4dd1abd5eeef545f404e45a810912c050e68a76e95933f37cd0b169c55eb1072",
+      "title": "Aston Villa v Liverpool: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798658266.745498,
+      "expires_at": 1798744666.745498
     }
   ]
 }
