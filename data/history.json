@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "0e81f3c6c026415369c0d3427b0eefc016e5a7ed6260c6db19ae72e7a9f7c78c",
-      "title": "“He looks nervous”: Former scout delivers worrying verdict on Man United star",
-      "summary": "Former Manchester United chief scout Mick Brown says Bryan Mbeumo looks nervous on the ball and in front of goal amid a difficult run of form. Mbeumo has five goals and one assist in 17 Premier League appearances this season, with just one goal in his last ten league matches. He did not register a shot in United's 2-0 win over Nottingham Forest. ⚽",
-      "poll": {
-        "question": "Should Pochettino keep starting Bryan Mbeumo?",
-        "options": [
-          "Yes, back him to find form",
-          "No, drop him for now"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798527942.2314935,
-      "expires_at": 1798614342.2314935
-    },
-    {
       "key": "e74a2a1a06c16de71a29bee2a5dd328fe1ee2c73cd6e7a9a2880915341c1aa16",
       "title": "Report: Man City face losing 23-year-old attacking sensation amid growing tensions",
       "summary": "",
@@ -1907,6 +1892,15 @@
       "status": "posted",
       "recorded_at": 1798614295.841454,
       "expires_at": 1798700695.841454
+    },
+    {
+      "key": "908fba1e5c08a5b387cc071be3a538fa7a1f1a4c3d509611e7085d6db6136bdd",
+      "title": "Financial expert explains when Man City could learn their fate on financial charges",
+      "summary": "Manchester City's appeal hearing over Premier League financial-rule breaches concluded on December 21, with the independent Appeal Board yet to deliver its decision. Former club financial adviser Stefan Borson says a sanctions hearing may not take place until March if the appeal fails, though the process could conclude this season. Possible penalties include financial sanctions and points deductions, none of which have been confirmed. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798614604.761119,
+      "expires_at": 1798701004.761119
     }
   ]
 }
