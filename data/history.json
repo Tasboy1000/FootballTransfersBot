@@ -1680,6 +1680,24 @@
       "status": "posted",
       "recorded_at": 1798589442.5946846,
       "expires_at": 1798675842.5946846
+    },
+    {
+      "key": "f52e6599659f16a496bdbb9b525e820adf51e1d597c9fa2e9feae64b313f2011",
+      "title": "Brighton claim point at Spurs as Marmoush scores then misses sitter",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798589748.5940726,
+      "expires_at": 1798676148.5940726
+    },
+    {
+      "key": "24b4ace374badb60c64128f2f4e2cb57ca0892bf900eb7eae39d4a01d1e76a79",
+      "title": "Boro win; West Ham beat Saints & Stoke up to second - EFL highlights",
+      "summary": "Huddersfield's Joe Taylor scored a stoppage-time equaliser to earn a 1-1 draw at Stockport, who had two players sent off in the League One top-of-the-table clash. Stockport remain level on points with the Terriers at the summit. Elsewhere, Oxford missed the chance to close the gap after a 2-1 defeat at Bromley, while Luton climbed to fourth with a 3-0 win at AFC Wimbledon. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798589751.1506066,
+      "expires_at": 1798676151.1506066
     }
   ]
 }
