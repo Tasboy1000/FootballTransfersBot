@@ -2251,6 +2251,24 @@
       "status": "posted",
       "recorded_at": 1798644045.2826128,
       "expires_at": 1798730445.2826128
+    },
+    {
+      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
+      "title": "Transfer Centre LIVE! 'Bellingham signs Real Madrid contract extension'",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798644968.2732277,
+      "expires_at": 1798731368.2732277
+    },
+    {
+      "key": "a5728f08bfee93b9c13dfcbfbef8eff08a7206a8b8b82fcf9937ef747912d712",
+      "title": "Premier League players should have FPL bans after Morgan Rogers leaks Chelsea team news",
+      "summary": "Chelsea have asked players and staff to close their Fantasy Premier League accounts after Morgan Rogers appeared to leak Joao Pedro's return to the starting XI. Pedro scored a hat-trick in the 3-1 win over Coventry. Arsenal previously restricted players' fantasy selections after a similar leak involving Christos Tzolis. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798644972.5796697,
+      "expires_at": 1798731372.5796697
     }
   ]
 }
