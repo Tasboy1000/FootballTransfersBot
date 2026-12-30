@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bd0a4e0b7dfe7e294d17b9d1e22fb3055e8c4c6ad690ba3547b81bacf80a752e",
-      "title": "Chelsea staff 'told to delete FPL teams' after Joao Pedro return leaked",
-      "summary": "Chelsea have reportedly told staff to delete their Fantasy Premier League accounts after Joao Pedro's return from injury was leaked through a teammate's team selection. Joao Pedro scored a hat-trick in the 3-1 win at Coventry City but was forced off with a knee injury, with Xabi Alonso saying the club must wait for an update. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798569992.1438768,
-      "expires_at": 1798656392.1438768
-    },
-    {
       "key": "23215c99234436f6196360d2bb3b24041846fd4ac19a27a845b4a6b5002863fb",
       "title": "Why Italy star Tonali is out of Tottenham Hotspur squad, unhappy Udogie dropped again",
       "summary": "Sandro Tonali missed Tottenham's Premier League game against Brighton through illness, with Roberto De Zerbi confirming the midfielder had flu symptoms and a temperature. Destiny Udogie was dropped to the bench again, with De Zerbi saying the left-back cannot start every game amid a busy schedule. Udogie's limited playing time is fuelling reports of a possible return to Serie A with Roma. ⚽",
@@ -2275,6 +2266,31 @@
       "status": "posted",
       "recorded_at": 1798656101.4697106,
       "expires_at": 1798742501.4697106
+    },
+    {
+      "key": "d88c3b18dbf322c12d4bc7354b3fd973e8f6874a34c89aa7fa0dfa4bc25fcacc",
+      "title": "Aston Villa vs Liverpool team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798656408.2882366,
+      "expires_at": 1798742808.2882366
+    },
+    {
+      "key": "88bf94a3af467acaacd5024ab89ad63e4203caba2bab6ca7a32718d5e5d1d7dd",
+      "title": "Phil Foden backed for reunion at Champions League challengers amid cold shoulder at Man City",
+      "summary": "Phil Foden has not started a Premier League match since November 21 and was an unused substitute in Manchester City's 0-0 draw at Everton. Pundits have questioned whether the England forward should consider his future, with talkSPORT's Alex Crook suggesting Bayern Munich, managed by former City captain Vincent Kompany, could be a possible destination. City manager Enzo Maresca said Foden is working well and a chance will arrive for him. ⚽",
+      "poll": {
+        "question": "Should Phil Foden consider leaving Manchester City?",
+        "options": [
+          "Yes, for regular football",
+          "No, stay and fight",
+          "Loan move in January"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798656413.049407,
+      "expires_at": 1798742813.049407
     }
   ]
 }
