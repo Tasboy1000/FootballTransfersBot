@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "dc1700ea375b1c546a9199ce5aa537177ce7a78879696618d187824a224a499d",
-      "title": "Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798545819.8526776,
-      "expires_at": 1798632219.8526776
-    },
-    {
       "key": "479dbf6c967ed88560378e6bd4ec572f8868d7a46f7ebc74f1e94ef23178e089",
       "title": "Video: Yildiz avoids question on Juventus future amid PSG speculation",
       "summary": "Kenan Yildiz declined to answer a fan's question about his Juventus future on Tuesday amid speculation over a January move to Paris Saint-Germain. Reports suggest PSG could submit a formal offer in the coming days, with Juventus seeking around €120m including bonuses. ⚽",
@@ -2252,6 +2243,40 @@
       "status": "posted",
       "recorded_at": 1798631968.5304391,
       "expires_at": 1798718368.5304391
+    },
+    {
+      "key": "7ac13687d7449a7fca7d91db9ddbca5e963b1ca66ede694a526ad847e194a241",
+      "title": "Donnarumma’s Man City benching fuels Inter transfer speculation in Italy",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798632277.4596138,
+      "expires_at": 1798718677.4596138
+    },
+    {
+      "key": "dc1700ea375b1c546a9199ce5aa537177ce7a78879696618d187824a224a499d",
+      "title": "Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798632278.6892529,
+      "expires_at": 1798718678.6892529
+    },
+    {
+      "key": "450216666b94f43bf23a3b166773f5d0025c726048bdee64d1c518c9d3f1b0cc",
+      "title": "Victor Osimhen to Man Utd swap transfer mooted as Marcus Rashford 'wants to leave club'",
+      "summary": "Wayne Rooney has suggested Manchester United could arrange a loan swap involving Marcus Rashford and Galatasaray striker Victor Osimhen in January. Rooney said he believes Rashford does not want to stay at Old Trafford and that a move could suit both player and club. Rashford scored in United's 2-0 win over Nottingham Forest on Sunday, while Bayern Munich have been linked with him.",
+      "poll": {
+        "question": "Should Manchester United swap Marcus Rashford for Victor Osimhen?",
+        "options": [
+          "Yes, do the swap",
+          "No, keep Rashford",
+          "Sell Rashford instead"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798632293.4104474,
+      "expires_at": 1798718693.4104474
     }
   ]
 }
