@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6111e9615fe56f001a9fcefd21bc0445e2f87a9a893464f85dd5d9ef18971c8f",
-      "title": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798542105.8954704,
-      "expires_at": 1798628505.8954704
-    },
-    {
       "key": "6c3bc9ec00746c78be6366d28ed13e23ae0e60f5af20bbb31fe50ccd283781b2",
       "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
       "summary": "Arsenal goalkeeper David Raya has warned his teammates they must raise their standards to defend the Premier League title, saying what was good enough last season is not enough this year. His comments followed a 1-1 draw at Crystal Palace, where Arsenal conceded a late equaliser and dropped points for the fifth time in seven league games. Arsenal remain four points clear of Manchester City. ⚽",
@@ -2154,6 +2145,21 @@
       "status": "posted",
       "recorded_at": 1798628202.4777102,
       "expires_at": 1798714602.4777102
+    },
+    {
+      "key": "6111e9615fe56f001a9fcefd21bc0445e2f87a9a893464f85dd5d9ef18971c8f",
+      "title": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
+      "summary": "Inter Milan have made early moves as they consider signing Gianluigi Donnarumma from Manchester City in the summer, the Daily Mail reports. Donnarumma has been dropped by Enzo Maresca after a series of errors, with Geronimo Rulli starting in his place. His salary is seen as the main obstacle to a return to Italy. ⚽",
+      "poll": {
+        "question": "Should Manchester City sell Gianluigi Donnarumma this summer?",
+        "options": [
+          "Yes, sell him",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798628819.7644641,
+      "expires_at": 1798715219.7644641
     }
   ]
 }
