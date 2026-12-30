@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "e4d1cadda27ced11d1df13002974c009bf2b659ebb11c640c0098065cdeba711",
-      "title": "Konate on Liverpool exit and wanting to become best in the world",
-      "summary": "Ibrahima Konate says the circumstances behind his summer Liverpool exit were \"not what the fans think\", having joined Real Madrid on a free transfer in June. The 27-year-old centre-back, now playing regularly under Jose Mourinho, says he is happy in Madrid and aims to become the best defender in the world. Konate also thanked Liverpool fans, saying he still follows the club's games. ⚽",
-      "poll": {
-        "question": "Will Ibrahima Konate become the world's best centre-back at Real Madrid?",
-        "options": [
-          "Yes, he'll get there",
-          "No, he won't",
-          "Too early to say"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798539335.9759572,
-      "expires_at": 1798625735.9759572
-    },
-    {
       "key": "889a7cab15183cb80cc86d5a299ba1aee06ba89310ee7f4d0b4bcf4070cecba4",
       "title": "Arsenal make enquiries about 46-goal Brazilian wonderkid with €60m release clause",
       "summary": "Arsenal have reportedly contacted Vasco da Gama to assess the situation of 18-year-old forward Andrey Fernandes, though no official offer has been made. Fernandes scored 46 goals in 54 youth appearances in 2026 and has a €60m release clause, with Vasco keen to keep him and give him more first-team opportunities. ⚽",
@@ -2079,6 +2063,21 @@
       "status": "posted",
       "recorded_at": 1798625684.9267876,
       "expires_at": 1798712084.9267876
+    },
+    {
+      "key": "4cd8bce51f06fb312ccbc8de17ba20ed05d794b1ff11d75511bf13a248284ed6",
+      "title": "Enzo Maresca drops Erling Haaland hint amid Man City rest concerns",
+      "summary": "Manchester City manager Enzo Maresca has hinted Erling Haaland will start against Tottenham on Sunday, saying the striker has four days to recover. Maresca acknowledged Haaland needs rest at some point but suggested that could come in the FA Cup trip to Exeter. City made four changes for the Everton draw, including dropping goalkeeper Gianluigi Donnarumma. ⚽",
+      "poll": {
+        "question": "Should Erling Haaland start against Tottenham?",
+        "options": [
+          "Yes, he's too important",
+          "No, rest him for Exeter"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798625992.909528,
+      "expires_at": 1798712392.909528
     }
   ]
 }
