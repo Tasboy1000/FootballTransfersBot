@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
-      "title": "Man City latest: Maresca stays coy on goalkeeper choice",
-      "summary": "Manchester City manager Enzo Maresca has refused to confirm whether Geronimo Rulli will start in goal against Everton, saying only that a rest for Gianluigi Donnarumma is coming soon. Donnarumma has made four errors leading to goals in the Premier League this season, the most in the division. Rulli, 34, previously worked under Roberto De Zerbi at Marseille and is known for his distribution. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798586657.6463366,
-      "expires_at": 1798673057.6463366
-    },
-    {
       "key": "8725519e65ad4dcb52bf8d5b20c00deb95c8f64ebfff1e011659a6ca91eb46a5",
       "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
       "summary": "",
@@ -2311,6 +2302,15 @@
       "status": "posted",
       "recorded_at": 1798672796.2071338,
       "expires_at": 1798759196.2071338
+    },
+    {
+      "key": "739631cde2e4780b4a86786180d8c64754501a7779cd6ebec06a0f35daec9546",
+      "title": "'I was furious' - Jaissle criticises fourth official over Burn red card",
+      "summary": "Newcastle United head coach Matthias Jaissle criticised the fourth official after Dan Burn was sent off in the third minute of added time in the 2-2 draw with Nottingham Forest. Jaissle believes the official made the wrong call not to award Newcastle a throw-in before the high challenge on Ryan Yates. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798673105.3383214,
+      "expires_at": 1798759505.3383214
     }
   ]
 }
