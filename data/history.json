@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "869e30126ce1688b514bfbb86bf5ddb2456910efc375c6b337fc073a3230ea16",
-      "title": "The potential striker signings that could save a club's season",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798532707.2993584,
-      "expires_at": 1798619107.2993584
-    },
-    {
       "key": "962003e2f01a26fe4ea73c810686cb886059ec64b1ca52d03690dfdca75a1d9b",
       "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
       "summary": "",
@@ -1961,6 +1952,15 @@
       "status": "posted",
       "recorded_at": 1798618905.053997,
       "expires_at": 1798705305.053997
+    },
+    {
+      "key": "d2acc7c00fda92ae4e1b9a6cfcae6545ddf6332195bfa1bed9042b758ce52cdf",
+      "title": "Santos' Diogenes missing after fatal boat accident",
+      "summary": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident near Buzios, east of Rio de Janeiro, which killed three people. Brazilian reports say the victims were his mother, his 11-month-old son and the child's nanny. Santos said they are monitoring the situation and supporting the family while search teams continue looking for the 25-year-old. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798619212.1645954,
+      "expires_at": 1798705612.1645954
     }
   ]
 }
