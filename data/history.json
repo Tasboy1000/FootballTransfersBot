@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "4dafb7e129eab7366730ba755d8ae0d581353a69e13cff36fe11a7225d4a8938",
-      "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
-      "summary": "Leeds United thrashed Hull City 5-0 on Tuesday to move into the Premier League top four, with Anton Stach scoring twice as a substitute. Daniel Farke's side have 30 points and the fewest goals conceded after 18 matches in the club's Premier League history. Farke said Leeds remain focused on reaching 40 points to secure survival, while fans dream of a first European campaign since 2002-03. ⚽",
-      "poll": {
-        "question": "Where will Leeds United finish this season?",
-        "options": [
-          "Top four",
-          "Europa League places",
-          "Mid-table",
-          "Relegation battle"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798586349.9028175,
-      "expires_at": 1798672749.9028175
-    },
-    {
       "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
       "title": "Man City latest: Maresca stays coy on goalkeeper choice",
       "summary": "Manchester City manager Enzo Maresca has refused to confirm whether Geronimo Rulli will start in goal against Everton, saying only that a rest for Gianluigi Donnarumma is coming soon. Donnarumma has made four errors leading to goals in the Premier League this season, the most in the division. Rulli, 34, previously worked under Roberto De Zerbi at Marseille and is known for his distribution. ⚽",
@@ -2319,6 +2302,15 @@
       "status": "posted",
       "recorded_at": 1798672487.2759104,
       "expires_at": 1798758887.2759104
+    },
+    {
+      "key": "98809a367f98935168fdd8e0730c2ba7f43806cca844a40e6909f5bf97506ebc",
+      "title": "Bournemouth latest: Rose provides injury update on Hill after Palace win",
+      "summary": "Bournemouth boss Marco Rose says his side are only small details away from ending their seven-game winless run after the 1-0 defeat at Tottenham. Rose insists the focus is on lifting his players rather than frustration, and backed Julio Soler to impress ahead of a likely first Premier League start against Crystal Palace with Adrien Truffert suspended. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798672796.2071338,
+      "expires_at": 1798759196.2071338
     }
   ]
 }
