@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "920df1e7ade36a470e082b05d54a16f1661832f58439ea0ba526490792d911f9",
-      "title": "Mikel Arteta singles out Martin Odegaard as Arsenal boss makes Max Dowman admission",
-      "summary": "Mikel Arteta has praised Arsenal captain Martin Odegaard as \"exceptional\" and one of the best players he has played with, after Odegaard's standout display in the 1-1 draw at Crystal Palace. Arteta also said teenager Max Dowman, who turns 17 on Thursday, needs to feel important and that Arsenal must use his \"special talent\" despite his stop-start season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798584194.5065937,
-      "expires_at": 1798670594.5065937
-    },
-    {
       "key": "a7b205a676fa17b30a0596325c4f13838e8f809172e707c3d074454adb2bf293",
       "title": "Supercomputer makes confident Man Utd relegation prediction and who will win title",
       "summary": "",
@@ -2258,6 +2249,42 @@
       "status": "posted",
       "recorded_at": 1798670312.924104,
       "expires_at": 1798756712.924104
+    },
+    {
+      "key": "3b853f38d6a5640fe11d6add16834b8a976865aeecf5fe1323d45f1de069c5c6",
+      "title": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798670620.112709,
+      "expires_at": 1798757020.112709
+    },
+    {
+      "key": "2c282efdb3a6221f9174d4fa0ddb8946bebcf0773b202586bc52f5a873072672",
+      "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798670621.2221582,
+      "expires_at": 1798757021.2221582
+    },
+    {
+      "key": "2706eb65605cb80f2115a044b06f31dc18e756f3cacf69ee7260fa8a9ca64995",
+      "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798670622.4644263,
+      "expires_at": 1798757022.4644263
+    },
+    {
+      "key": "028ccde9d4cfc0e58ab85d0af818362a50dea50275e2437745731d8344da082b",
+      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798670623.9439173,
+      "expires_at": 1798757023.9439173
     }
   ]
 }
