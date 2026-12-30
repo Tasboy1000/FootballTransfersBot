@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "27e87a3dc0d3cc67c425f127cbe124d9ac2444537739e734f58dc86776755d90",
-      "title": "Manchester City drop Donnarumma then two points at improved Everton",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798585731.3593137,
-      "expires_at": 1798672131.3593137
-    },
-    {
-      "key": "ac4a17b3c5a6bed91581f64e0823f6802553a74a8f4ee0f58bf909ae39021b09",
-      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
-      "summary": "Everton and Manchester City played out a 0-0 draw at Goodison Park, with Geronimo Rulli impressing on his Premier League debut after replacing the dropped Gianluigi Donnarumma. Everton were the better side, with Rulli denying Charly Alcaraz and Kiernan Dewsbury-Hall hitting the crossbar. City missed the chance to move within a point of leaders Arsenal and sit three points behind having played a game more. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798585733.5529804,
-      "expires_at": 1798672133.5529804
-    },
-    {
       "key": "940355f1b9901c618d264ce6b17ba2774420076ff84736545b2ef5e37ad3e234",
       "title": "Leeds latest: Farke not willing to talk Europe until his side hit 40 points",
       "summary": "Leeds United manager Daniel Farke says Ethan Ampadu's return from suspension is \"a big bonus\" for Tuesday's Championship trip to Hull City, though he expects only two or three changes. Farke is not looking beyond the Yorkshire derby, saying he will not discuss European qualification until Leeds reach 40 points. ⚽",
@@ -2292,6 +2274,42 @@
       "status": "posted",
       "recorded_at": 1798671866.0632768,
       "expires_at": 1798758266.0632768
+    },
+    {
+      "key": "c359cae71cbbdc484718e62fa40d838b5478bbd75bff318fa7197918d27e2565",
+      "title": "Match of the Day: Premier League highlights",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798672173.219988,
+      "expires_at": 1798758573.219988
+    },
+    {
+      "key": "eb7ddd894293c228356f834dee142344649468aa83327a2503b7c20c91a1aab2",
+      "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798672174.5232687,
+      "expires_at": 1798758574.5232687
+    },
+    {
+      "key": "47fa2b29c84eb9de1ac23a09d961151a94b082b507be3a79ebde7cbd3d759d44",
+      "title": "Liverpool produce INCREDIBLE comeback to beat 10-man Villa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798672175.5777133,
+      "expires_at": 1798758575.5777133
+    },
+    {
+      "key": "58dc14f2589f5b8bc22239c10ea0cf9c803b115a781ec2119b4697977f0f5217",
+      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+      "summary": "Nottingham Forest came from 2-0 down to draw 2-2 with Newcastle United at St James' Park in the Premier League. The result leaves both sides with a point from a four-goal thriller. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798672177.6443799,
+      "expires_at": 1798758577.6443799
     }
   ]
 }
