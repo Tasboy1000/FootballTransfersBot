@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b276f8a9a1fecf5fe708634ab0dfa8ca9170de84f283fbcb3acf38af5790ce42",
-      "title": "Transfer notebook: Ex-Premier League club transfer chief keen on Man United sporting director job",
-      "summary": "Dougie Freedman is interested in becoming Manchester United's new sporting director after leaving Al-Diriyah this month, talkSPORT reports. United sacked Jason Wilcox on December 1 and are taking their time over a replacement, with Mauricio Pochettino and Christopher Vivell leading January recruitment. Freedman previously worked as Crystal Palace's transfer chief and has also been linked with Nottingham Forest. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798558834.5636537,
-      "expires_at": 1798645234.5636537
-    },
-    {
       "key": "2b2558a6979eef3725e6a33ca59bd17e19b0d72a4be08c0876e3d965a19d6f70",
       "title": "Mina agent lashes out at Cagliari over lack of respect",
       "summary": "Yerry Mina's agent has criticised Cagliari after the defender was frozen out of the squad pending a sale, saying he cannot accept the club's handling of the situation. The 32-year-old Colombia international has made only five Serie A appearances this season. Cagliari are also reportedly discussing the future of Inter loanee Yanis Massolin.",
@@ -2269,6 +2260,21 @@
       "status": "posted",
       "recorded_at": 1798644972.5796697,
       "expires_at": 1798731372.5796697
+    },
+    {
+      "key": "e35d6f49afae6b336490da38d0f47b1fed3438110545500f3f8fbd752da30033",
+      "title": "Fulham latest: Last chance for Arbeloa? Why he is under big pressure",
+      "summary": "Fulham manager Alvaro Arbeloa is under mounting pressure after nine games without a win, including three straight defeats in which his side conceded nine goals and scored none. Sky Sports reports that even a win over Arsenal may not be enough to save his job, with Vitor Pereira strongly linked as a potential replacement. Fulham sit 18th in the Premier League. ⚽",
+      "poll": {
+        "question": "Should Fulham sack Alvaro Arbeloa now?",
+        "options": [
+          "Yes, results demand it",
+          "No, give him more time"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798645285.5483134,
+      "expires_at": 1798731685.5483134
     }
   ]
 }
