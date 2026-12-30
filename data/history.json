@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7a2ce6358d940268797713665c857b9a8fb8cf6e62884b8d2b76c8f72b910ab1",
-      "title": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798552027.2957406,
-      "expires_at": 1798638427.2957406
-    },
-    {
       "key": "3259d698758ae2f821c2d94c8dd021fff5b186def9ae3137faee56804ff375c1",
       "title": "Uncapped Premier League star told he has to wait for England call-up – as manager tips him for Thomas Tuchel’s side",
       "summary": "",
@@ -2273,6 +2264,15 @@
       "status": "posted",
       "recorded_at": 1798637864.7562263,
       "expires_at": 1798724264.7562263
+    },
+    {
+      "key": "69a701bb3af77b6ee83b23c8b856e99d1e9ad66ae4a74cb414e278e501abc6dd",
+      "title": "Fabrizio Romano insists “Arsenal are serious” about season-defining January transfer",
+      "summary": "Fabrizio Romano says Arsenal are the front-runners for RB Leipzig winger Antonio Nusa, with talks between the club and his agents described as excellent. However, Leipzig are unwilling to sell the 21-year-old in January and would reportedly reject even a €100m offer, though a summer move could be possible. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798638482.7026403,
+      "expires_at": 1798724882.7026403
     }
   ]
 }
