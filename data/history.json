@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "52f7045810e56eebdbf266f94dfe79776f80e7502f7a8a3010c3a5a04431307f",
-      "title": "Roberto De Zerbi brutally lists six things Omar Marmoush is missing from his game",
-      "summary": "Tottenham manager Roberto De Zerbi has publicly challenged Omar Marmoush, listing shooting, fighting, running, chances, dribbling and quality of play as areas the forward must improve. Marmoush was left out of the squad for the 1-0 win over Bournemouth but has been recalled for Tuesday's game against Brighton. De Zerbi said the Egypt international's attitude is good but his output so far is not enough. ⚽",
-      "poll": {
-        "question": "Should De Zerbi keep starting Omar Marmoush?",
-        "options": [
-          "Yes, he needs games",
-          "No, drop him",
-          "Loan him back to City"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798546793.5888145,
-      "expires_at": 1798633193.5888145
-    },
-    {
       "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
       "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
       "summary": "Premier League clubs will have to end sponsorship deals with unlicensed betting firms from next season, Culture Secretary Lisa Nandy has said. The rules, which include stadium naming rights and kit advertising, will apply from August with no exemptions for existing contracts. Everton, Chelsea and Ipswich are among the clubs potentially affected. ⚽",
@@ -2277,6 +2261,30 @@
       "status": "posted",
       "recorded_at": 1798632914.0108848,
       "expires_at": 1798719314.0108848
+    },
+    {
+      "key": "78d40663bb7bf626113ca88bedef6b6138913d610aabde286c72bcdbfa41b1e9",
+      "title": "Football Italia Show: The best and worst of Serie A in 2026",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798633223.1191814,
+      "expires_at": 1798719623.1191814
+    },
+    {
+      "key": "52f7045810e56eebdbf266f94dfe79776f80e7502f7a8a3010c3a5a04431307f",
+      "title": "Roberto De Zerbi brutally lists six things Omar Marmoush is missing from his game",
+      "summary": "Roberto De Zerbi has publicly listed six areas where Omar Marmoush must improve, including shooting, running, fighting and dribbling, after dropping the forward from Tottenham's squad for the win over Bournemouth. De Zerbi said Marmoush's attitude is good but his output has not been enough, and confirmed the Manchester City loanee is back in the squad to face Brighton. ⚽",
+      "poll": {
+        "question": "Will Omar Marmoush score against Brighton?",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798633227.4549491,
+      "expires_at": 1798719627.4549491
     }
   ]
 }
