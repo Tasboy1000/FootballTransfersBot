@@ -2276,6 +2276,22 @@
       "status": "non_news",
       "recorded_at": 1798634153.873984,
       "expires_at": 1798720553.873984
+    },
+    {
+      "key": "ec07b099b72a890b8e8aa510284b9ea4323533074d12926da60ec205b940ba06",
+      "title": "Man City have already made three moves to secure their next number one",
+      "summary": "Manchester City are weighing their goalkeeper situation after Enzo Maresca dropped Gianluigi Donnarumma, with Geronimo Rulli starting the 0-0 draw at Everton. City are said to hold matching rights on James Trafford, while Pierce Charles is on loan at QPR and Oliver Whatmuff has impressed at Stockport. Inter are reportedly monitoring Donnarumma's position. ⚽",
+      "poll": {
+        "question": "Who should be Manchester City's number one?",
+        "options": [
+          "Gianluigi Donnarumma",
+          "Geronimo Rulli",
+          "James Trafford"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798634465.552042,
+      "expires_at": 1798720865.552042
     }
   ]
 }
