@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3cf4fa13e2a8f544e6e333d58a6cf394585effbb1d88fff0ff6be9a985a64c91",
-      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-      "summary": "Chelsea are reportedly open to permanent bids for Wesley Fofana but will not consider a loan exit. Manchester United could sell Amad Diallo in January, with AC Milan and PSG among the interested clubs, while Everton are ready to trigger Roberto Fernandez's £29m release clause. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798573088.3334825,
-      "expires_at": 1798659488.3334825
-    },
-    {
       "key": "1fd6b4f5e396570dedd041864632b3e902c8726266e584f22ee436d72e127727",
       "title": "Le Normand intriguing Inter idea or Coppola swap with Paris FC",
       "summary": "Inter are reportedly targeting Atletico Madrid defender Robin Le Normand, who could be available on loan with an option to buy after making only 10 starts this season. Paris FC's Diego Coppola is seen as an alternative in a possible swap involving Inter winger Luis Henrique. Reports also suggest John Stones could return to the Premier League after six months at Inter, with Manchester United among the clubs interested. ⚽",
@@ -2318,6 +2309,15 @@
       "status": "posted",
       "recorded_at": 1798659494.3419151,
       "expires_at": 1798745894.3419151
+    },
+    {
+      "key": "3181964f98b4cbadf8316742e65439137f306734700245462191427824110af9",
+      "title": "Besiktas close in on deal for Napoli defender Rrahmani",
+      "summary": "Besiktas are closing in on a deal for Napoli defender Amir Rrahmani, with the fee reportedly set to fall below €6m. Napoli had initially asked for €10m, and Rrahmani has made clear he wants to leave, missing Sunday's trip to Parma. The 32-year-old's contract expires in June. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798659802.838157,
+      "expires_at": 1798746202.838157
     }
   ]
 }
