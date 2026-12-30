@@ -2319,6 +2319,24 @@
       "status": "posted",
       "recorded_at": 1798666909.2191243,
       "expires_at": 1798753309.2191243
+    },
+    {
+      "key": "c3cfde86d7e0e7e087b7c65a61327a6cba3094e33aa58ee13c1e2b14795b27ff",
+      "title": "Arsenal stage Fulham comeback to return to winning ways and stretch lead at top of Premier League",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798667216.7109532,
+      "expires_at": 1798753616.7109532
+    },
+    {
+      "key": "c58ba7eaf225c6fcce4cf6e3110796d75168e9627939e01a7d6bd9acb53362fe",
+      "title": "Manchester United are being rescued by two players who might soon leave",
+      "summary": "Manchester United beat Sunderland 2-0 at Old Trafford for their first back-to-back Premier League wins of the season. Marcus Rashford scored early and set up Bruno Fernandes, who also missed a penalty. Rashford and Fernandes have uncertain futures, with Bayern Munich interest in Rashford and Fernandes' contract talks on hold. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798667220.1141615,
+      "expires_at": 1798753620.1141615
     }
   ]
 }
