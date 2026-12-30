@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "ccacad78f8a1d5cabca99d851508d708ab71ceeface7cb41a8995c4e5ba686b2",
-      "title": "Everton v Manchester City: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798571541.3735971,
-      "expires_at": 1798657941.3735971
-    },
-    {
-      "key": "ea3b4060f4236e750382778f58e89f4c6e2af2fd6afa77282c6a7a31050378af",
-      "title": "Everton receive major boost in pursuit of £29m-rated Spanish goalscoring sensation",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798571543.0871882,
-      "expires_at": 1798657943.0871882
-    },
-    {
       "key": "d22537497d0f35ce2bec89ca11ee6ed08904a7b76b6441dc3361b28737fe718b",
       "title": "Why Gianluigi Donnarumma has been dropped by Man City boss Enzo Maresca",
       "summary": "",
@@ -2309,6 +2291,24 @@
       "status": "posted",
       "recorded_at": 1798657341.1328368,
       "expires_at": 1798743741.1328368
+    },
+    {
+      "key": "40120c405963de1b2d675da73d424cb8609ab934e8d649b4e138d441eb6c6efb",
+      "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798657955.9633336,
+      "expires_at": 1798744355.9633336
+    },
+    {
+      "key": "183f72703584ecd16076d14e610861d096c7c2d61b7fab0b4e23f85ff565be11",
+      "title": "Official: Genoa sign Lucca from Napoli",
+      "summary": "Genoa have completed the loan signing of striker Lorenzo Lucca from Napoli, with an option to buy and a counter-option for Napoli. The 26-year-old passed his medical on Wednesday after managing just 421 minutes without scoring in Naples this season. Lucca, capped five times by Italy, has been brought in to cover for the injured Lorenzo Colombo and will wear the number 23 shirt. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798657958.8078575,
+      "expires_at": 1798744358.8078575
     }
   ]
 }
