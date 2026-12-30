@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "0afa6a18c3ab2fd889cd8ba79e81521b80ae5593ed6562da082d03a74d9addda",
-      "title": "Oosterwolde back in Roma talks, Fenerbahce confirm imminent exit",
-      "summary": "Fenerbahce coach Emre Belozoglu has confirmed Jayden Oosterwolde is set to leave the club, with Roma ready to revive their move for the defender. Roma had agreed a loan with a €15m option to buy in the summer, but the deal collapsed when Oosterwolde failed a medical. The 25-year-old has since recovered from a thigh injury and is not in Fenerbahce's Super Lig squad. ⚽",
-      "poll": {
-        "question": "Should Roma try again for Jayden Oosterwolde?",
-        "options": [
-          "Yes, sign him",
-          "No, move on"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798561938.6488771,
-      "expires_at": 1798648338.6488771
-    },
-    {
       "key": "324728244e0a7d4e072dfc311bddf2f9e977006431e980a45ffa650c4946f60c",
       "title": "Wrexham vs Blackburn team news LIVE!",
       "summary": "",
@@ -2251,6 +2236,15 @@
       "status": "posted",
       "recorded_at": 1798648087.0304418,
       "expires_at": 1798734487.0304418
+    },
+    {
+      "key": "49e21b8f416db4127d5c0d58bfd70b6b4db3803a1747cba588d76a04f80703ab",
+      "title": "72+: The EFL Podcast",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798648393.8838565,
+      "expires_at": 1798734793.8838565
     }
   ]
 }
