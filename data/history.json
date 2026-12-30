@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "087edd9177b01d0739724d38a74a849c7a55351b7a5908d57d1ef16a7672ad30",
-      "title": "Man Utd's £2m budget constraint to former chief highlights summer transfer nightmare",
-      "summary": "Manchester United's summer recruitment left them short at left-back, with former sporting director Jason Wilcox reportedly given just £2m to find a loan signing on deadline day. A move for Newcastle's Lewis Hall had failed and a late approach for Rayan Ait-Nouri did not materialise. United are expected to target a full-back and a forward in January as they fight relegation. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798556056.655414,
-      "expires_at": 1798642456.655414
-    },
-    {
       "key": "cc8a29ab7dd7b6393a4e5bc09bf5a35f6cf78df4f29254731826efb4fc1c56c1",
       "title": "André medical tests with Napoli scheduled for Dec 30",
       "summary": "Corinthians midfielder André is travelling to Italy and is scheduled to undergo his Napoli medical on Wednesday. Napoli have agreed a fee of around €10m plus bonuses, taking the total deal to roughly €12-13m, with the player set to sign a contract until June 2032. ⚽",
@@ -2258,6 +2249,15 @@
       "status": "posted",
       "recorded_at": 1798642189.911754,
       "expires_at": 1798728589.911754
+    },
+    {
+      "key": "ff6fde356d2b06bac1daf956e6f27de2d18bef92a701aaf81a2b071cb40953db",
+      "title": "Buffon on Juventus and Calciopoli: ‘We are not all mercenaries’",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798642497.467935,
+      "expires_at": 1798728897.467935
     }
   ]
 }
