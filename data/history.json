@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b3e901ea619654679f5b147ddb8aa93a0bb5540c8995e683a525abec039df906",
-      "title": "Bayern Munich make pointed Harry Kane post as Cristiano Ronaldo, Kylian Mbappe and Lamine Yamal win awards",
-      "summary": "Kylian Mbappe was named Best Men's Player of 2026 at the Globe Soccer Awards, with Lamine Yamal taking Best Player of the Season and Cristiano Ronaldo receiving the Greatest Player of All Time award. Harry Kane, who won the Ballon d'Or in October, was left empty-handed, prompting Bayern Munich to post pictures of him with the trophy. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798561007.00656,
-      "expires_at": 1798647407.00656
-    },
-    {
       "key": "f93fcd25a174ccf66f0c73641d7e3c0b9725ef2651b73ee52bbcbe8c7c9c97ed",
       "title": "14 players set to miss Liverpool vs Aston Villa clash after sickness bug strikes",
       "summary": "Liverpool could be without up to 14 players from both camps for Wednesday's Premier League game against Aston Villa after an illness bug swept through Andoni Iraola's squad. Iraola said it is impossible to say who will be available, with Virgil van Dijk and Ryan Gravenberch doubts and Milos Kerkez suspended. Villa are without Joao Gomes, Amadou Onana and Leon Goretzka, while Alejandro Garnacho remains out of first-team consideration. ⚽",
@@ -2260,6 +2251,15 @@
       "status": "posted",
       "recorded_at": 1798646856.1515753,
       "expires_at": 1798733256.1515753
+    },
+    {
+      "key": "c08d65d1b18ff1ab3341859cdd0800caf4c1cbeffbffee77fafc1e2ea7df6210",
+      "title": "Juventus injury news: Thuram targets mid-January return to training",
+      "summary": "Juventus hope to have Khéphren Thuram back in team training by mid-January as the midfielder nears the end of his recovery from knee surgery. The France international has not played this season after undergoing an operation in September and is targeting a return to group work between 10 and 15 January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798647471.601298,
+      "expires_at": 1798733871.601298
     }
   ]
 }
