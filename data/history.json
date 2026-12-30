@@ -2063,6 +2063,22 @@
       "status": "posted",
       "recorded_at": 1798625065.8657708,
       "expires_at": 1798711465.8657708
+    },
+    {
+      "key": "59242c09b89419e9009e7f808c8af4c550d8e5210a64659e36e2cc503984c05d",
+      "title": "Thomas Tuchel told who must replace Harry Kane if England star gets injured again",
+      "summary": "Pundits are debating who should lead England's attack if Harry Kane is injured again, with Dominic Calvert-Lewin backed as the front-runner after scoring 11 Premier League goals for Leeds this season. Gabby Agbonlahor questioned whether Calvert-Lewin suits England's style, suggesting Dominic Solanke and Liam Delap should also be considered. ⚽",
+      "poll": {
+        "question": "Who should start up front for England if Harry Kane is injured?",
+        "options": [
+          "Dominic Calvert-Lewin",
+          "Dominic Solanke",
+          "Liam Delap"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798625377.220789,
+      "expires_at": 1798711777.220789
     }
   ]
 }
