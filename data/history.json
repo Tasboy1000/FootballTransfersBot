@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "d3d7ea67723eff8f51fd926dffac5ca4d5027ef4f750e018ff996cf9c6bc5698",
-      "title": "Donnarumma dropped & Leeds move into top four",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798587273.9515815,
-      "expires_at": 1798673673.9515815
-    },
-    {
-      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
-      "title": "Arsenal latest: Arteta ready to give Dowman more opportunities",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798587275.3692064,
-      "expires_at": 1798673675.3692064
-    },
-    {
-      "key": "d4d31c1bf901fd76da3390587571528299fe4f0ecd555777d6b96a99bd5af86f",
-      "title": "Moylan hat-trick sees Cardiff win at Birmingham in seven-goal epic",
-      "summary": "Jack Moylan scored a hat-trick as 10-man Cardiff beat Birmingham 4-3 in a seven-goal Championship thriller at St Andrew's. Cardiff led 2-1 at half-time, went 3-2 up through Ollie Tanner, and Moylan completed his treble after Yousef Salech was sent off. Birmingham keeper James Beadle scored in stoppage time but Cardiff held on. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798587279.0727468,
-      "expires_at": 1798673679.0727468
-    },
-    {
       "key": "dbc235e4cd22dde650d390edafbf909670d5c89debf2c679db5a54ae69ecf6fd",
       "title": "Millwall hit back to beat Portsmouth in thriller",
       "summary": "Tairyk Arconte scored twice late on as Millwall came from behind to beat Portsmouth 4-2 at The Den, with captain Jake Cooper equalising twice before the comeback was completed. The result extends Millwall's unbeaten run to six games, while Portsmouth have now lost five of their last seven Championship matches. ⚽",
@@ -2293,6 +2266,51 @@
       "status": "posted",
       "recorded_at": 1798673414.6279864,
       "expires_at": 1798759814.6279864
+    },
+    {
+      "key": "abcd120cc63e90742fb667f6e385cb9606965c548e42ad40b4eeadccf54d4597",
+      "title": "'I don't agree' - VAR frustrates Emery after Mings red card",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798673722.4403129,
+      "expires_at": 1798760122.4403129
+    },
+    {
+      "key": "ce6eeb0a879a8f15dadde14f59fee4d01e713ad9186d006aa71e2b25571837e3",
+      "title": "41 final-third passes, four chances created: Liverpool star produces attacking masterclass against Aston Villa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798673724.3541722,
+      "expires_at": 1798760124.3541722
+    },
+    {
+      "key": "2bc6fd434c2a4d5164483a360e5803b2ef2e8e65df4f6970c18b0f4dc484f315",
+      "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798673725.5616887,
+      "expires_at": 1798760125.5616887
+    },
+    {
+      "key": "0f14e7efba54a9bfb1eb6d946c89ce7245dc17ff9f148e48d115e8352a370b65",
+      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798673726.6352053,
+      "expires_at": 1798760126.6352053
+    },
+    {
+      "key": "84788528d89074803a5290a46253b995e556ad4dc85f5bc44db12d2e905e181f",
+      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+      "summary": "David Brooks scored his first Premier League goal in 12 months as Bournemouth beat Crystal Palace 2-0 at Selhurst Park. The win ended Bournemouth's run of seven games without a victory across all competitions. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798673728.8918877,
+      "expires_at": 1798760128.8918877
     }
   ]
 }
