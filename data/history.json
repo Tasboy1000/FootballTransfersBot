@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "948ff165f794199652b082a96a716b5e88d2b427a6030f64e8b90ffd1171ef99",
-      "title": "Del Piero’s audacious idea of reducing football teams to 10 men",
-      "summary": "Alessandro Del Piero has suggested reducing teams to 10 players each and increasing substitutions to create more space and make football more exciting. The former Juventus and Italy forward floated the idea during a panel on the future of the game at the World Sports Summit in Dubai. ⚽",
-      "poll": {
-        "question": "Would reducing teams to 10 players make football more exciting?",
-        "options": [
-          "Yes, more space and action",
-          "No, keep 11-a-side",
-          "Only as a trial format"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798557602.5067797,
-      "expires_at": 1798644002.5067797
-    },
-    {
       "key": "b276f8a9a1fecf5fe708634ab0dfa8ca9170de84f283fbcb3acf38af5790ce42",
       "title": "Transfer notebook: Ex-Premier League club transfer chief keen on Man United sporting director job",
       "summary": "Dougie Freedman is interested in becoming Manchester United's new sporting director after leaving Al-Diriyah this month, talkSPORT reports. United sacked Jason Wilcox on December 1 and are taking their time over a replacement, with Mauricio Pochettino and Christopher Vivell leading January recruitment. Freedman previously worked as Crystal Palace's transfer chief and has also been linked with Nottingham Forest. ⚽",
@@ -2258,6 +2242,15 @@
       "status": "posted",
       "recorded_at": 1798643424.3624148,
       "expires_at": 1798729824.3624148
+    },
+    {
+      "key": "2016c2ca53ee829f23633bfaab95c6f559e758763606dadd62545e3e6e47bdc7",
+      "title": "Napoli injury news: Buongiorno close to long-awaited return",
+      "summary": "Napoli defender Alessandro Buongiorno is closing in on a return after more than five months out with a knee injury. The club's training update says the Italy international is in the advanced stage of rehabilitation and will begin working with the squad next week. Giovanni Di Lorenzo also trained with the group ahead of Sunday's trip to Parma. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798644045.2826128,
+      "expires_at": 1798730445.2826128
     }
   ]
 }
