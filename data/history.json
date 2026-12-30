@@ -2246,6 +2246,42 @@
       "status": "posted",
       "recorded_at": 1798653944.1058085,
       "expires_at": 1798740344.1058085
+    },
+    {
+      "key": "d9a317a347d3c946d206e5db221eae18a09e82bb36a12679a6810c3da988e6d2",
+      "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798654250.5116646,
+      "expires_at": 1798740650.5116646
+    },
+    {
+      "key": "300dda483c307272fcc5c418c95ce21fbd959192ccd8c209bc3e3bcb1980f2ce",
+      "title": "Man Utd vs Sunderland team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798654251.9158812,
+      "expires_at": 1798740651.9158812
+    },
+    {
+      "key": "fb0843ba0879e519ba896671cd3256e113c22d09a8ffb8982c691cffeaa863c2",
+      "title": "Coventry vs Brentford team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798654253.2581868,
+      "expires_at": 1798740653.2581868
+    },
+    {
+      "key": "aa0d7b8e433234f5fa864a1a7d90fb028cc7282f24cadafb807838df160f4172",
+      "title": "Crystal Palace vs Bournemouth team news LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798654254.316981,
+      "expires_at": 1798740654.316981
     }
   ]
 }
