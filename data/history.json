@@ -2243,6 +2243,15 @@
       "status": "non_news",
       "recorded_at": 1798640951.7307897,
       "expires_at": 1798727351.7307897
+    },
+    {
+      "key": "c4c6d75de80fea7980c8c35ca5c2325497cd837391dd5e5f52cb9cce77ea97fd",
+      "title": "French media sceptical as PSG and Juventus haggle over Yildiz",
+      "summary": "French media report PSG and Juventus remain around €40m apart over Kenan Yildiz, with PSG starting at €80m and Juventus holding out for €120m. L'Equipe and Le Parisien suggest a compromise could land between €90m and €100m, while questioning whether Yildiz can match Khvicha Kvaratskhelia's impact. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798641262.6141622,
+      "expires_at": 1798727662.6141622
     }
   ]
 }
