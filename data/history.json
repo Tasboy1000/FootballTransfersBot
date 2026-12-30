@@ -1769,6 +1769,21 @@
       "status": "posted",
       "recorded_at": 1798596206.2593846,
       "expires_at": 1798682606.2593846
+    },
+    {
+      "key": "a235d5a2fadf24e520b0e955ba37743b150616e29cf83afdf05e5d1e9861b051",
+      "title": "Manchester United prepare transfer battle for prolific €60m-rated striker",
+      "summary": "Manchester United are reportedly preparing to rival Bayern Munich for SC Freiburg striker Igor Matanović. The 23-year-old Croatia international has scored 14 goals in 24 appearances this season, and Freiburg are said to value him at around €50-60m. Freiburg's sporting director has reportedly played down a January exit.",
+      "poll": {
+        "question": "Who should win the race for Igor Matanović?",
+        "options": [
+          "Manchester United",
+          "Bayern Munich"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798596514.8543148,
+      "expires_at": 1798682914.8543148
     }
   ]
 }
