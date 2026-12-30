@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "a7b205a676fa17b30a0596325c4f13838e8f809172e707c3d074454adb2bf293",
-      "title": "Supercomputer makes confident Man Utd relegation prediction and who will win title",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798584500.5793335,
-      "expires_at": 1798670900.5793335
-    },
-    {
-      "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
-      "title": "Hull latest: Defender Mendy facing four weeks out with hamstring injury",
-      "summary": "Hull assistant head coach Dean Holden says the Tigers' strong Premier League campaign is \"not luck\" as they prepare for Tuesday's Yorkshire derby against Leeds. Hull sit ninth after holding Liverpool to a 1-1 draw on Boxing Day, though Sergej Jakirovic is likely to be without several players through injury. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798584503.1777852,
-      "expires_at": 1798670903.1777852
-    },
-    {
       "key": "fa85627f22590da5b4f1ab2a244cac930a8b5fafb2ef142c71e23ab32e671cc1",
       "title": "Everton left to rue missed chances in goalless draw against Man City",
       "summary": "",
@@ -2285,6 +2267,15 @@
       "status": "duplicate",
       "recorded_at": 1798670623.9439173,
       "expires_at": 1798757023.9439173
+    },
+    {
+      "key": "e9720d64d98e124dcdc831c02f7b25c195d97d548947dc0a9b9103577262ce42",
+      "title": "Liverpool in record-breaking comeback win as hapless Aston Villa denied historic result",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798670935.4610825,
+      "expires_at": 1798757335.4610825
     }
   ]
 }
