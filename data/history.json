@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
-      "title": "Man Utd latest: Juve defender on January transfer shortlist",
-      "summary": "Manchester United are prioritising a centre-back and a striker in January, with left-back seen as a position they could wait until summer to address. Patrick Dorgu is viewed as able to deputise at left-back, while United will only sanction outgoings if they can reinvest in replacements. Amad Diallo's future is under increasing speculation, and Bayern Munich are reportedly considering Marcus Rashford. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798570614.2776804,
-      "expires_at": 1798657014.2776804
-    },
-    {
       "key": "0fc1a24024fbb1981a181555006e682e90836ebd149eda2aac809c3c16749266",
       "title": "Donnarumma benched for Man City at Everton LIVE!",
       "summary": "",
@@ -2291,6 +2282,33 @@
       "status": "posted",
       "recorded_at": 1798656721.1754863,
       "expires_at": 1798743121.1754863
+    },
+    {
+      "key": "9c75071abaf853ca309e2b9106f2b4317cf9cb05c2252ac02e6a4d8c3c75acbe",
+      "title": "Sinisalo back in goal for Celtic, Penrice back for Rangers LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798657028.1089344,
+      "expires_at": 1798743428.1089344
+    },
+    {
+      "key": "1ef852814d698a9e75f853b6ec83216f47ffc17a424f67067626df12ad57c88b",
+      "title": "Jude Bellingham agrees new six-year Real Madrid contract and joins two top earners",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798657029.3011544,
+      "expires_at": 1798743429.3011544
+    },
+    {
+      "key": "25474ab2e01ffae6baee07e5b2d797ae004500aec6e3dfb3167a9f4f7101abf5",
+      "title": "Devine 'just couldn't give anymore' at Glens",
+      "summary": "Former Glentoran manager Declan Devine has said he left the club because he had \"hit a brick wall\" and was struggling with the physical demands of the job. Devine departed by mutual consent in September after two and a half years in charge, having led the Glens to County Antrim Shield success in 2025. He said his health has since recovered and has not ruled out a return to management. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798657031.477367,
+      "expires_at": 1798743431.477367
     }
   ]
 }
