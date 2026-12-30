@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2fa982b6c0f2b0af5e2e1bb3c16cbbecfc3a0989c614bd5dfce0feb470a957f3",
-      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-      "summary": "Arsenal are expected to prioritise an elite left-sided attacker in January, though RB Leipzig's valuation of Antonio Nusa at over €100m and their reluctance to sell are seen as major obstacles. The club also plan to lower the average age of the squad and continue focusing on player sales, with at least one big-name departure expected next summer. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798527631.213312,
-      "expires_at": 1798614031.213312
-    },
-    {
       "key": "0e81f3c6c026415369c0d3427b0eefc016e5a7ed6260c6db19ae72e7a9f7c78c",
       "title": "“He looks nervous”: Former scout delivers worrying verdict on Man United star",
       "summary": "Former Manchester United chief scout Mick Brown says Bryan Mbeumo looks nervous on the ball and in front of goal amid a difficult run of form. Mbeumo has five goals and one assist in 17 Premier League appearances this season, with just one goal in his last ten league matches. He did not register a shot in United's 2-0 win over Nottingham Forest. ⚽",
@@ -1907,6 +1898,15 @@
       "status": "duplicate",
       "recorded_at": 1798613985.4720933,
       "expires_at": 1798700385.4720933
+    },
+    {
+      "key": "2fa982b6c0f2b0af5e2e1bb3c16cbbecfc3a0989c614bd5dfce0feb470a957f3",
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "summary": "Arsenal are expected to be active in the January window, with Mikel Arteta keen to add a left-sided attacker after summer moves for Morgan Rogers and Vinicius Jr fell through. RB Leipzig's Antonio Nusa is a target but is valued at over €100m, and Arsenal believe they can cope without an elite winger given Christos Tzolis's form and Bukayo Saka's return. The club are also focused on lowering the squad's average age and raising funds through sales. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798614295.841454,
+      "expires_at": 1798700695.841454
     }
   ]
 }
