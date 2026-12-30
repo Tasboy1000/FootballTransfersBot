@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d7c60bd6ed996bd51c0af447f1d232217d018a97e1fb4067231bd3e9c5545e65",
-      "title": "End of an era? Man United increasingly likely to part ways with 31-year-old defender",
-      "summary": "Fabrizio Romano reports Manchester United expect Luke Shaw to leave when his contract expires next summer, though no final decision has been communicated. The 31-year-old, United's longest-serving player, has been used at left-back and centre-back by Mauricio Pochettino. Reports suggest United are still considering a 12-month extension. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798534928.9243538,
-      "expires_at": 1798621328.9243538
-    },
-    {
       "key": "7affdcabd8a7f9fc31b85677bd3746b12886c3efeb71a5d01724467592dc99f4",
       "title": "Liverpool make contract decision on 33-year-old amid January exit possibility",
       "summary": "Liverpool are not planning to extend Wataru Endo's contract, which expires at the end of the season, with the 33-year-old midfielder expected to leave on a free transfer. Fabrizio Romano reports clubs are already approaching Endo, who has not featured competitively this season and is recovering from a soleus injury. Liverpool are exploring the midfield market ahead of his departure. ⚽",
@@ -2015,6 +2006,15 @@
       "status": "duplicate",
       "recorded_at": 1798620759.1603968,
       "expires_at": 1798707159.1603968
+    },
+    {
+      "key": "a78fa8d6c2fc9bc40a10f705de4f7dce09325a8904265d0243b77a1f77fa85ba",
+      "title": "Report gives insight into how Arteta obsession may be harming Arsenal attackers",
+      "summary": "A report claims Mikel Arteta is strict about how Arsenal players pass and position their bodies when receiving the ball, with players told not to receive on the half-turn in certain midfield situations. The report suggests the micro-management could be limiting Arsenal's attacking expression after the 1-1 draw at Crystal Palace. Arsenal remain top of the Premier League as reigning champions. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798621374.2872932,
+      "expires_at": 1798707774.2872932
     }
   ]
 }
