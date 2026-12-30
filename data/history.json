@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "dbec2cedffcac5968c448b720f130ecd989b63fca29ca86bc8376abd5bdce1dc",
-      "title": "The 14 players set to miss Man United vs Sunderland as Mauricio Pochettino handed double boost",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798560381.45311,
-      "expires_at": 1798646781.45311
-    },
-    {
-      "key": "a2d2262fb113a775c375e4f886bc14a8826d80bc558156174d2ead9c36ccc090",
-      "title": "Forrest: Celtic have proven 'dig deep' qualities for title race",
-      "summary": "James Forrest says Celtic know they can \"dig in deep\" as they again chase Rangers in the Scottish Premiership title race. Celtic trail the leaders by four points and visit Dundee United on Wednesday before facing Rangers on January 3. Forrest said the squad must focus on the Tannadice trip first and stick together to improve results. ⚽",
-      "poll": {
-        "question": "Who will win the Scottish Premiership title?",
-        "options": [
-          "Celtic",
-          "Rangers"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798560385.305202,
-      "expires_at": 1798646785.305202
-    },
-    {
       "key": "49ea2c83803ff8fce871d9591070002c5e56d6ffe309627ae7c780e3b54fc045",
       "title": "Milan hunt for new defender, Ganiou, Sylla and Palma all have problems",
       "summary": "Milan are searching for a right-footed central defender after Mario Gila's injury ruled him out for around 10 months. Lens's Ismaelo Ganiou is their first choice but would cost €35-40m, while Union Saint-Gilloise's Massiré Sylla lacks an EU passport and Udinese's Matteo Palma, valued near €30m, is an alternative. ⚽",
@@ -2275,6 +2251,24 @@
       "status": "non_news",
       "recorded_at": 1798646518.8243718,
       "expires_at": 1798732918.8243718
+    },
+    {
+      "key": "76010943ce92c51f1ab3c78cae1a4341d0509c5b89545e615f152164ee4b9982",
+      "title": "Premier League done deals: Every completed transfer in 2027 January window",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798646854.04492,
+      "expires_at": 1798733254.04492
+    },
+    {
+      "key": "ad4c17d5dcaaa0f437c0628f196555f630822881df7a3d3deb98f062a06a6ea7",
+      "title": "Liverpool to change plan and bring in striker in January - triggering two exits",
+      "summary": "Liverpool are set to bring forward the arrival of teenage striker Djylian N'Guessan from Saint-Etienne in January, recalling him from his loan at Brest. The 18-year-old will join the Under-21s and provide first-team cover, with Jayden Danns and Will Wright likely to leave on loan. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798646856.1515753,
+      "expires_at": 1798733256.1515753
     }
   ]
 }
