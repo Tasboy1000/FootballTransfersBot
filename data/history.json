@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "6c3bc9ec00746c78be6366d28ed13e23ae0e60f5af20bbb31fe50ccd283781b2",
-      "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
-      "summary": "Arsenal goalkeeper David Raya has warned his teammates they must raise their standards to defend the Premier League title, saying what was good enough last season is not enough this year. His comments followed a 1-1 draw at Crystal Palace, where Arsenal conceded a late equaliser and dropped points for the fifth time in seven league games. Arsenal remain four points clear of Manchester City. ⚽",
-      "poll": {
-        "question": "Will Arsenal hold on to win the Premier League title?",
-        "options": [
-          "Yes, they'll win it",
-          "No, Man City will catch them"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798542720.468535,
-      "expires_at": 1798629120.468535
-    },
-    {
       "key": "450216666b94f43bf23a3b166773f5d0025c726048bdee64d1c518c9d3f1b0cc",
       "title": "Victor Osimhen to Man Utd swap transfer mooted as Marcus Rashford 'wants to leave club'",
       "summary": "Wayne Rooney has suggested Manchester United could explore a loan swap involving Marcus Rashford and Galatasaray striker Victor Osimhen in January, saying he believes Rashford does not want to stay at the club. Rashford scored his first United goal in more than two years in the 2-0 win over Nottingham Forest, but has made only six league starts this season. Rooney also said he would prefer United to sign Bayer Leverkusen defender Jarell Quansah over Everton's Jarrad Branthwaite. ⚽",
@@ -2160,6 +2145,15 @@
       "status": "posted",
       "recorded_at": 1798628819.7644641,
       "expires_at": 1798715219.7644641
+    },
+    {
+      "key": "db5aefeef043359d590d6587f995b535255a30fd078033c0432bd7d02a03710b",
+      "title": "Newspaper reveals Yildiz’s salary demands as PSG talks continue",
+      "summary": "Corriere dello Sport reports that Kenan Yildiz is seeking a €10m-a-year salary from Paris Saint-Germain, while the French club have so far offered €6m. PSG have been authorised to speak with the player's representatives but have not yet made an official bid to Juventus. Yildiz is said to be unsure whether PSG's offer reflects the key role he wants, with Juventus reportedly willing to sell for €100m or more. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798629154.028812,
+      "expires_at": 1798715554.028812
     }
   ]
 }
