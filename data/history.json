@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "48d0bad3bdc19482e8265cce4ab3990d3ff315ccda0041459eaf031a88367bcb",
-      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798554490.0074847,
-      "expires_at": 1798640890.0074847
-    },
-    {
       "key": "90aaab5001ca27b57545ee2b427f548bad9b266dde1787291f0fadff0eeff896",
       "title": "Report Bartesaghi targeted by Atalanta with Milan open to sale",
       "summary": "Atalanta have reportedly asked Milan about the availability of defender Davide Bartesaghi, who has struggled for regular starts under Ruben Amorim. Milan are said to be open to a January sale, with the 21-year-old Italy international valued at around €30m. Bartesaghi, who came through Atalanta's academy before joining Milan at 11, has made 15 appearances this season. ⚽",
@@ -2243,6 +2234,15 @@
       "status": "posted",
       "recorded_at": 1798640644.306184,
       "expires_at": 1798727044.306184
+    },
+    {
+      "key": "84960b792b684bbc3619dd867fa18bf1778afd705fefb8388e110994fd44708f",
+      "title": "Premier League boosted bet builders including 9/1 Arsenal shot + £40 in free bets with talkSPORT BET",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798640951.7307897,
+      "expires_at": 1798727351.7307897
     }
   ]
 }
