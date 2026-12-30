@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "a60d89afc6e6063efb850343141734ddd646d7782392f99709b0c63ae556f0b2",
-      "title": "Man Utd transfer warchest 'boosted by £100m' as Mauricio Pochettino targets two players",
-      "summary": "Manchester United could have up to £150m to spend in the January window, with reports suggesting Mauricio Pochettino may be granted an extra £100m on top of an initial £50m budget. United are targeting a centre-back and a forward, with player sales such as Amad Diallo potentially raising further funds. ⚽",
-      "poll": {
-        "question": "Which position should Manchester United prioritise in January?",
-        "options": [
-          "Centre-back",
-          "Striker",
-          "Both equally"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798548337.1259356,
-      "expires_at": 1798634737.1259356
-    },
-    {
       "key": "52a4120b42221d5f302784c90892a56e9d9ab4b051b9af4e141de658e4fcf7dd",
       "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
       "summary": "Milan have learned Manchester United want around €60m for Amad Diallo, according to Calciomercato. The Rossoneri are exploring a possible loan with an option to buy, though no formal talks have taken place. PSG and Atletico Madrid are also interested in the 24-year-old, who has been left out of United's squad for three of their last four Premier League games. ⚽",
@@ -2292,6 +2276,21 @@
       "status": "posted",
       "recorded_at": 1798634465.552042,
       "expires_at": 1798720865.552042
+    },
+    {
+      "key": "7da59e173de32f50396b9bf50f0f212213f2f523b0e8f1fa5d2540881bba5457",
+      "title": "Why Roma prefer Chiesa over Garnacho as Chelsea and Liverpool set their terms",
+      "summary": "Roma reportedly favour a January move for Liverpool's Federico Chiesa over Alejandro Garnacho, partly because Liverpool would not demand an obligation to buy. Chelsea are said to want a loan for Garnacho with a mandatory purchase clause of at least €50m, which Roma cannot currently commit to. Roma would also need Liverpool to cover part of Chiesa's wages. ⚽",
+      "poll": {
+        "question": "Who should Roma sign in January?",
+        "options": [
+          "Federico Chiesa",
+          "Alejandro Garnacho"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798634776.8482919,
+      "expires_at": 1798721176.8482919
     }
   ]
 }
