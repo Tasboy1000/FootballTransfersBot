@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d55f23a6700c0625e77fec3e04fc5ce81d1134794659f3dd15e0a74f9534fee5",
-      "title": "Oxford to appoint Appleton as interim head coach",
-      "summary": "Oxford United are set to appoint former manager Michael Appleton as interim head coach, according to BBC Radio Oxford. Current boss Aaron Ramsey is closing in on a move to Bristol City, and Oxford intend to run a full recruitment process rather than make a permanent appointment. Appleton managed Oxford for 173 games between 2014 and 2017. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798574038.1341493,
-      "expires_at": 1798660438.1341493
-    },
-    {
       "key": "604ea30d7b9cc42a9c41f941c5cf249a63761d50d7e86db774f8f3ed2238e952",
       "title": "Man City's Donnarumma dropped for Everton game",
       "summary": "",
@@ -2318,6 +2309,15 @@
       "status": "posted",
       "recorded_at": 1798660420.0913618,
       "expires_at": 1798746820.0913618
+    },
+    {
+      "key": "fcc29db9539980ba9f95647cdad4b294acdaa983ddcd5b9bfb7a68124e80c69f",
+      "title": "100 seconds on the clock - Rashford fires Man Utd into early lead!",
+      "summary": "Marcus Rashford fired Manchester United into an early lead against Sunderland at Old Trafford, scoring inside the opening two minutes. United were looking for back-to-back Premier League wins, though Bruno Fernandes missed a penalty. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798660727.465424,
+      "expires_at": 1798747127.465424
     }
   ]
 }
