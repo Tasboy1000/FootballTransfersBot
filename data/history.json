@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "450216666b94f43bf23a3b166773f5d0025c726048bdee64d1c518c9d3f1b0cc",
-      "title": "Victor Osimhen to Man Utd swap transfer mooted as Marcus Rashford 'wants to leave club'",
-      "summary": "Wayne Rooney has suggested Manchester United could explore a loan swap involving Marcus Rashford and Galatasaray striker Victor Osimhen in January, saying he believes Rashford does not want to stay at the club. Rashford scored his first United goal in more than two years in the 2-0 win over Nottingham Forest, but has made only six league starts this season. Rooney also said he would prefer United to sign Bayer Leverkusen defender Jarell Quansah over Everton's Jarrad Branthwaite. ⚽",
-      "poll": {
-        "question": "Should Manchester United swap Marcus Rashford for Victor Osimhen?",
-        "options": [
-          "Yes, make the swap",
-          "No, keep Rashford",
-          "Only if Osimhen arrives permanently"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798543028.4577358,
-      "expires_at": 1798629428.4577358
-    },
-    {
       "key": "bd9582ba66251818676d3fabb8d184cc2b044024f3d5328c83cb27c32ff0ffa9",
       "title": "Tottenham have agreement in place with former Inter director Ausilio",
       "summary": "Tottenham have an agreement in place to appoint former Inter sporting director Piero Ausilio, according to reports. The 52-year-old, who left Inter in September after 16 years, is expected to sign a long-term deal once a UK work permit is secured. Manchester United had also shown interest before the agreement with Spurs materialised. ⚽",
@@ -2154,6 +2138,15 @@
       "status": "posted",
       "recorded_at": 1798629154.028812,
       "expires_at": 1798715554.028812
+    },
+    {
+      "key": "b2451b65e49d722dbe492d3eacaac1c2e5372496dbdaddde7f6b05fd920a7c3f",
+      "title": "Video: André leaves Brazil for Napoli medical",
+      "summary": "Corinthians midfielder André has left Brazil and is travelling to Italy for medical tests ahead of a move to Napoli. The 20-year-old is expected to undergo his medical at Rome's Villa Stuart before heading to Naples, with Italian sources reporting a fee of around €12-13m. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798629464.796548,
+      "expires_at": 1798715864.796548
     }
   ]
 }
