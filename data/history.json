@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "ed6ac849471551baa585eba1538e231bb2584a8f092ba923a8411bcc1e650eb9",
-      "title": "Mixed reports as Juventus await official Yildiz offer from PSG",
-      "summary": "Juventus are reportedly expecting an official PSG offer for Kenan Yildiz in the coming days, with the Italian club seeking around €120m including bonuses. Reports are mixed on whether PSG would spend that much in January, and RB Leipzig's Antonio Nusa is said to be an alternative target. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798537159.5447612,
-      "expires_at": 1798623559.5447612
-    },
-    {
-      "key": "8fb2e24b993ae8890b3e6c3f50a3e691e9029b99165122d479b6024ae813341d",
-      "title": "World Cup star Julian Quinones in mourning as model wife dies after Christmas post",
-      "summary": "Al Qadsiah have announced the death of the wife of their striker Julian Quinones, Ana Gabriela Amato. The Mexican Football Federation and national team coach Rafael Marquez offered their condolences to Quinones, who scored the opening goal of the 2026 World Cup. The club asked for privacy for the player and his family.",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798537183.5713866,
-      "expires_at": 1798623583.5713866
-    },
-    {
       "key": "187840865e74be570dfdd5fc2f33dccd4309825e9689a6d50eab8c1c5a47c2bd",
       "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
       "summary": "",
@@ -2045,6 +2027,15 @@
       "status": "posted",
       "recorded_at": 1798623524.1725085,
       "expires_at": 1798709924.1725085
+    },
+    {
+      "key": "180ec686b9a2e24bf836bf15a8dc8dae5df795000184129d08a9e1df3139410c",
+      "title": "Just in: Arsenal prepared to take major transfer gamble in January",
+      "summary": "Arsenal are reportedly prepared to go through the January window without signing an elite left-sided attacker despite Mikel Arteta's desire to strengthen. The club believe Christos Tzolis's form, Noni Madueke's versatility and Bukayo Saka's expected return give them enough attacking quality. RB Leipzig's Antonio Nusa remains a priority target but is valued at over €100m and Leipzig are reluctant to sell mid-season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798623832.688358,
+      "expires_at": 1798710232.688358
     }
   ]
 }
