@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "fa85627f22590da5b4f1ab2a244cac930a8b5fafb2ef142c71e23ab32e671cc1",
-      "title": "Everton left to rue missed chances in goalless draw against Man City",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798585421.9652405,
-      "expires_at": 1798671821.9652405
-    },
-    {
-      "key": "d40db666878af7262d83adf87704bbfdd07fba332d78e7cc452d0b7c0eaf3f96",
-      "title": "Premier League news: Arteta keen to play Dowman more, Pochettino avoids the table",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798585423.1187217,
-      "expires_at": 1798671823.1187217
-    },
-    {
       "key": "27e87a3dc0d3cc67c425f127cbe124d9ac2444537739e734f58dc86776755d90",
       "title": "Manchester City drop Donnarumma then two points at improved Everton",
       "summary": "",
@@ -2301,6 +2283,15 @@
       "status": "posted",
       "recorded_at": 1798671556.4625363,
       "expires_at": 1798757956.4625363
+    },
+    {
+      "key": "e178e46b1c9a411380624f5a460b682f3160c08db3397074968f147adb3239eb",
+      "title": "Palace latest: 'Big mistake' from ref not to show Hill red card, says Frank",
+      "summary": "Crystal Palace manager Thomas Frank praised his experienced players for stepping up after the 1-1 draw with Arsenal, saying their fight and togetherness will be crucial in the relegation battle. Frank also said the referee made a \"big mistake\" by not showing Hill a red card. Palace are unbeaten in six matches across all competitions but remain in the relegation zone ahead of Wednesday's trip to Bournemouth. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798671866.0632768,
+      "expires_at": 1798758266.0632768
     }
   ]
 }
