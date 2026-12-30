@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9ea1ac2403212dbeb56ab9c851791e6eaf22a73353531ca6095626c8bcbc1271",
-      "title": "Marmoush scores but wasteful Spurs draw with Brighton",
-      "summary": "Omar Marmoush scored inside four minutes on his return to the Tottenham side but missed a clear chance as Spurs drew 1-1 with Brighton. Charalampos Kostoulas volleyed Brighton level on 33 minutes, and Pedro Porro hit a post late on as Tottenham were left to rue their finishing. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798580493.794097,
-      "expires_at": 1798666893.794097
-    },
-    {
       "key": "2fa8541a4e7149c36a5f7c1c69c7f62938f5f4388eafe239e13f734d7e5cb896",
       "title": "Phil Parkinson delivers brutally honest verdict of Wrexham’s 2026 after losing final game of the year",
       "summary": "",
@@ -2319,6 +2310,15 @@
       "status": "posted",
       "recorded_at": 1798666601.7889876,
       "expires_at": 1798753001.7889876
+    },
+    {
+      "key": "cc5db3cadbdf9d814f1d94fc1edd88d5e1d6f2f294575f11b3cb2a8003fef86f",
+      "title": "Brentford score three in win over 10-man Coventry",
+      "summary": "Brentford scored three times to beat 10-man Coventry City in the Premier League. The visitors took advantage after Coventry were reduced to 10 men. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798666909.2191243,
+      "expires_at": 1798753309.2191243
     }
   ]
 }
