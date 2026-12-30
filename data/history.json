@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9174412119daea0a278cecf307ea1fa57bdbe21f040647631e00cfa1e4fd2639",
-      "title": "Tare: ‘Milan are on the right track, Isaksen was the first name on my list’",
-      "summary": "Former Milan and Lazio director Igli Tare says Milan are on the right track under Ruben Amorim and believes they should strengthen both attack and defence in January to signal a Scudetto challenge. Tare also revealed Gustav Isaksen was the first name on his list during his time at Lazio, where Gennaro Gattuso's side sit top of Serie A. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798555747.9332592,
-      "expires_at": 1798642147.9332592
-    },
-    {
       "key": "087edd9177b01d0739724d38a74a849c7a55351b7a5908d57d1ef16a7672ad30",
       "title": "Man Utd's £2m budget constraint to former chief highlights summer transfer nightmare",
       "summary": "Manchester United's summer recruitment left them short at left-back, with former sporting director Jason Wilcox reportedly given just £2m to find a loan signing on deadline day. A move for Newcastle's Lewis Hall had failed and a late approach for Rayan Ait-Nouri did not materialise. United are expected to target a full-back and a forward in January as they fight relegation. ⚽",
@@ -2252,6 +2243,21 @@
       "status": "non_news",
       "recorded_at": 1798641877.9116414,
       "expires_at": 1798728277.9116414
+    },
+    {
+      "key": "570af7b9de494271e713f0653ebf9dd80b5feb4dccfe8fbc4fee12f1befabd51",
+      "title": "Big boost for Arsenal as injured star could return vs Fulham tonight",
+      "summary": "Arsenal could welcome Bukayo Saka back from injury for tonight's Premier League trip to Fulham, according to the Telegraph. The England winger has not featured since the 2-2 Champions League draw at Bayern Munich in October, and a return is not yet guaranteed. ⚽",
+      "poll": {
+        "question": "Should Arsenal start Bukayo Saka against Fulham if he is fit?",
+        "options": [
+          "Yes, start him",
+          "No, use him from the bench"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798642189.911754,
+      "expires_at": 1798728589.911754
     }
   ]
 }
