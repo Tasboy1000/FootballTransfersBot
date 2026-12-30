@@ -1910,6 +1910,15 @@
       "status": "non_news",
       "recorded_at": 1798615219.5381434,
       "expires_at": 1798701619.5381434
+    },
+    {
+      "key": "7d8de3b7887ba8f98b0f76b702c0db2e9b90b80b41dfb78420c41890e7248b24",
+      "title": "Latest: Arsenal handed major challenge in pursuit of €120m attacker Yildiz",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798616137.8688707,
+      "expires_at": 1798702537.8688707
     }
   ]
 }
