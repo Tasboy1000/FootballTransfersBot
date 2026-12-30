@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
-      "title": "Everton latest: LaLiga striker added to shortlist for January",
-      "summary": "Everton have added a LaLiga striker to their January shortlist, with David Moyes saying the club will see what offers clubs might accept and whether funds are available. Moyes did not confirm or deny a bid for Sporting's Luis Suarez, while Michael Keane is reportedly on Crystal Palace's radar. Moyes admitted the summer window has made things more difficult after Everton's winless run extended to six league games. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798540259.187268,
-      "expires_at": 1798626659.187268
-    },
-    {
       "key": "94aceccb59c4e521f6b0ebb2bce26310f74206efc15c6e5916075f3866d460d5",
       "title": "Report: Donnarumma ‘says yes’ to Inter but January deal remains unlikely",
       "summary": "La Gazzetta dello Sport reports that Gianluigi Donnarumma is willing to join Inter from Manchester City and has expressed that willingness to his agent and Italy teammates. A January deal is seen as unlikely, with Inter lacking the €25m-€30m needed and City reluctant to change goalkeepers mid-season. Any summer move would hinge on Donnarumma accepting a reduced salary from his reported €10m net per season. ⚽",
@@ -2123,6 +2114,15 @@
       "status": "posted",
       "recorded_at": 1798626614.6849627,
       "expires_at": 1798713014.6849627
+    },
+    {
+      "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
+      "title": "Everton latest: 'Proud' players determined to turn form, says Moyes",
+      "summary": "Everton manager David Moyes says the club will assess possible January offers and whether funds are available, amid a six-game winless run. Moyes acknowledged the summer window has made things more difficult and called for a reset, with Michael Keane reportedly on Crystal Palace's radar. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798626922.995458,
+      "expires_at": 1798713322.995458
     }
   ]
 }
