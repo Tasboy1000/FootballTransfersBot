@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "191b31f7a1f177fb969028519302a99b6a8261fd38d8625f087c51a73c06417a",
-      "title": "Report PSG to make formal Kenan Yildiz offer on January 1",
-      "summary": "L'Equipe reports that Paris Saint-Germain are expected to make a formal offer to Juventus for Kenan Yildiz once the French transfer window opens on January 1. Juventus are seeking at least €100m, with Italian sources suggesting a figure closer to €120m, and Arsenal are also monitoring the midfielder. PSG reportedly view the Turkey international as a priority target after season-ending injuries to Khvicha Kvaratskhelia and Desire Doue. ⚽",
-      "poll": {
-        "question": "Should Juventus sell Kenan Yildiz to PSG for around €120m?",
-        "options": [
-          "Yes, accept the offer",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798565041.440041,
-      "expires_at": 1798651441.440041
-    },
-    {
       "key": "9adeff0a2bf6078512615074b97c2b78ca3cba131df186106540c92a546f1bf3",
       "title": "Liverpool make decision on £4.3m teenager as transfer to become official on January 1",
       "summary": "Liverpool are set to finalise the £4.3m signing of striker Djylian N'Guessan from Saint-Étienne on January 1, with the 18-year-old having spent the first half of the season on loan at Brest. The France Under-20 international is expected to join Liverpool's under-21s and provide first-team cover, while Jayden Danns and Will Wright could be loaned out in January. ⚽",
@@ -2217,6 +2202,22 @@
       "status": "posted",
       "recorded_at": 1798651168.8905685,
       "expires_at": 1798737568.8905685
+    },
+    {
+      "key": "1f307181f598b3d18c5bd06817dc189c4851846528c44fcb92419b41d7525653",
+      "title": "Bristol City appoint Oxford's Ramsey as head coach",
+      "summary": "Bristol City have appointed Aaron Ramsey as their new head coach on a three-and-a-half-year deal. The 36-year-old leaves Oxford United, who are third in League One, to take over a Championship side sitting 23rd and without a win in 11 games. Ramsey's first match in charge is at home to West Ham on Friday. ⚽",
+      "poll": {
+        "question": "Will Aaron Ramsey keep Bristol City in the Championship this season?",
+        "options": [
+          "Yes, comfortably",
+          "Yes, just about",
+          "No, they will be relegated"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798651476.6757689,
+      "expires_at": 1798737876.6757689
     }
   ]
 }
