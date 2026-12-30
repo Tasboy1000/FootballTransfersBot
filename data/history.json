@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ca1fb1f285a4a4ece7707cb35e3a43315db12da0e541215edf0b05b7aa50e3ea",
-      "title": "Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return",
-      "summary": "Barcelona dominated LaLiga's 2025/26 awards, with Lamine Yamal named Best Player, Hansi Flick Best Coach and Joan García Best Save, while Real Madrid's Arda Güler and Carlos Espí took the other prizes. Yamal, who has been out since injuring his right thigh on 2 December, is racing to be fit for the Espanyol derby. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798541182.1775198,
-      "expires_at": 1798627582.1775198
-    },
-    {
       "key": "c0dcb76094a9f81b67106955a365d2a02dfb122a77c4a3e347636e275038098d",
       "title": "Arsenal tipped to sell Viktor Gyokeres in surprise January transfer",
       "summary": "Gabby Agbonlahor has claimed Arsenal could sell Viktor Gyokeres in January, saying the striker's spell at the club has not worked out. Gyokeres has yet to score in 13 Premier League appearances this season, mostly as a substitute. Arsenal are reportedly looking to strengthen their attack in the winter window. ⚽",
@@ -2123,6 +2114,30 @@
       "status": "posted",
       "recorded_at": 1798627538.4829054,
       "expires_at": 1798713938.4829054
+    },
+    {
+      "key": "cd04faf9575bad0f703ab1c555f974ee03365ca80e8617292f9a5d646bcc2ece",
+      "title": "Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798627845.453679,
+      "expires_at": 1798714245.453679
+    },
+    {
+      "key": "e4d1cadda27ced11d1df13002974c009bf2b659ebb11c640c0098065cdeba711",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "summary": "Ibrahima Konate says the circumstances behind his summer Liverpool exit were \"not what the fans think\" after he joined Real Madrid on a free transfer when his contract expired. The 27-year-old French defender, now playing regularly under Jose Mourinho, says he wants to become the best centre-back in the world. Konate also said he still loves Liverpool and its supporters. ⚽",
+      "poll": {
+        "question": "Will Ibrahima Konate become the world's best centre-back at Real Madrid?",
+        "options": [
+          "Yes, he will",
+          "No, he won't"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798627848.8999102,
+      "expires_at": 1798714248.8999102
     }
   ]
 }
