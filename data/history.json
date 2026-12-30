@@ -1937,6 +1937,15 @@
       "status": "non_news",
       "recorded_at": 1798616752.3945546,
       "expires_at": 1798703152.3945546
+    },
+    {
+      "key": "e16d7c16ace832db38d991619993015ee9228d70d0ba16acb9fb93f99998271f",
+      "title": "The 'next Van Dijk' thriving after Barca & Chelsea setbacks",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798617059.243148,
+      "expires_at": 1798703459.243148
     }
   ]
 }
