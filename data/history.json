@@ -2254,6 +2254,15 @@
       "status": "posted",
       "recorded_at": 1798652712.0717099,
       "expires_at": 1798739112.0717099
+    },
+    {
+      "key": "91fa887f38598b64ba2f5822aac46fb092338abb546fbca5400ce7ece8d28e3d",
+      "title": "Aaron Ramsey appointed at Championship club – six months after joining Oxford",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798653019.7390833,
+      "expires_at": 1798739419.7390833
     }
   ]
 }
