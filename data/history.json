@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "889a7cab15183cb80cc86d5a299ba1aee06ba89310ee7f4d0b4bcf4070cecba4",
-      "title": "Arsenal make enquiries about 46-goal Brazilian wonderkid with €60m release clause",
-      "summary": "Arsenal have reportedly contacted Vasco da Gama to assess the situation of 18-year-old forward Andrey Fernandes, though no official offer has been made. Fernandes scored 46 goals in 54 youth appearances in 2026 and has a €60m release clause, with Vasco keen to keep him and give him more first-team opportunities. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798539950.0709252,
-      "expires_at": 1798626350.0709252
-    },
-    {
       "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
       "title": "Everton latest: LaLiga striker added to shortlist for January",
       "summary": "Everton have added a LaLiga striker to their January shortlist, with David Moyes saying the club will see what offers clubs might accept and whether funds are available. Moyes did not confirm or deny a bid for Sporting's Luis Suarez, while Michael Keane is reportedly on Crystal Palace's radar. Moyes admitted the summer window has made things more difficult after Everton's winless run extended to six league games. ⚽",
@@ -2096,6 +2087,42 @@
       "status": "posted",
       "recorded_at": 1798626302.8629127,
       "expires_at": 1798712702.8629127
+    },
+    {
+      "key": "51de6a8de6fca730b68764957a945f5312425f5dc88a6f6ef152fb69bf59a558",
+      "title": "South Africa vs England Third Test LIVE commentary: Fleming team changes ahead of decisive Cape Town clash",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798626610.308906,
+      "expires_at": 1798713010.308906
+    },
+    {
+      "key": "0438b496d3cc88eb895c23f6e211f9ff37c3101ab2ca824ffb69166265321a5e",
+      "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798626611.3274457,
+      "expires_at": 1798713011.3274457
+    },
+    {
+      "key": "123840e49ef224cdef579a495bd830557ec8142127feb444fc8c8b437bd2595f",
+      "title": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798626612.5169196,
+      "expires_at": 1798713012.5169196
+    },
+    {
+      "key": "b58a9e4cb6cd84547f591e659b62b0eb49796ef230d7775dfa61eee8132f2c77",
+      "title": "Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal",
+      "summary": "Real Madrid have loaned academy midfielder Thiago Pitarch to Racing de Santander until 30 June 2027, with no option to buy. The 19-year-old has made just two appearances this season and asked to leave after struggling for minutes under Jose Mourinho. It is Real Madrid's first departure of the January window. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798626614.6849627,
+      "expires_at": 1798713014.6849627
     }
   ]
 }
