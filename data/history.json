@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "479dbf6c967ed88560378e6bd4ec572f8868d7a46f7ebc74f1e94ef23178e089",
-      "title": "Video: Yildiz avoids question on Juventus future amid PSG speculation",
-      "summary": "Kenan Yildiz declined to answer a fan's question about his Juventus future on Tuesday amid speculation over a January move to Paris Saint-Germain. Reports suggest PSG could submit a formal offer in the coming days, with Juventus seeking around €120m including bonuses. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798546174.5261543,
-      "expires_at": 1798632574.5261543
-    },
-    {
       "key": "a33c5a28294a8bd543bd7907c4fbe11cb3d2028b7e26da467202190fcbf1454e",
       "title": "James McClean announces retirement as Wrexham and Ryan Reynolds share posts",
       "summary": "James McClean has announced his retirement from football at the age of 37, ending a 21-year career. The former Republic of Ireland international, capped 103 times, played for Sunderland, West Brom, Stoke, Wigan and Wrexham before returning to Derry City in January. Wrexham and co-owner Ryan Reynolds paid tribute to their former captain. ⚽",
@@ -2277,6 +2268,15 @@
       "status": "posted",
       "recorded_at": 1798632293.4104474,
       "expires_at": 1798718693.4104474
+    },
+    {
+      "key": "791f7a00a877b3945d37891a2decf18826b64d28ee5428af79f2c567f5d3d879",
+      "title": "Paul Pogba slams Man Utd legends for 'killing' squad amid humbling relegation scrap",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798632600.7921615,
+      "expires_at": 1798719000.7921615
     }
   ]
 }
