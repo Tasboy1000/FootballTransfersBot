@@ -1653,6 +1653,33 @@
       "status": "posted",
       "recorded_at": 1798589132.5363226,
       "expires_at": 1798675532.5363226
+    },
+    {
+      "key": "e15c1508f5b05ba249dce0cc7c0605ba6070b5255d810d9121daa175dbca811b",
+      "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798589439.3022907,
+      "expires_at": 1798675839.3022907
+    },
+    {
+      "key": "cdf0ef3272bfb84a55a848fe24b93b1f4d5de574a0026c788bf1a7a0166fdba4",
+      "title": "Leeds score five at Hull in derby demolition to go fourth",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798589440.3775072,
+      "expires_at": 1798675840.3775072
+    },
+    {
+      "key": "254e7f2f4408696d105b000e1586336e652a8d57bb20561d65069113727be804",
+      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
+      "summary": "Bottom-of-the-table Preston stunned promotion-chasing West Brom with a 6-0 win at The Hawthorns in the Championship. Graham Alexander's side led 4-0 at half-time and went on to record a fifth straight unbeaten away match and a first clean sheet in seven games. West Brom boss James Morrison apologised for the performance, calling it a reset moment. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798589442.5946846,
+      "expires_at": 1798675842.5946846
     }
   ]
 }
