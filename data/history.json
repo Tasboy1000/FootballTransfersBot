@@ -2255,6 +2255,21 @@
       "status": "posted",
       "recorded_at": 1798638791.7391615,
       "expires_at": 1798725191.7391615
+    },
+    {
+      "key": "547cc4e00ea56c78915922420303021d6bb5c06a6d737958caaac57ebbb98e05",
+      "title": "Valencia ready to pay part of Dovbyk loan fee to convince Roma",
+      "summary": "Valencia are reportedly willing to pay part of a loan fee to convince Roma to let Artem Dovbyk return to Spain in January. Fresh talks were held on Wednesday, with Dovbyk having agreed terms with Valencia ahead of Real Sociedad. The striker is currently on loan at Bologna, where he has made only five Serie A appearances, and the two Italian clubs are working on ending the loan early. ⚽",
+      "poll": {
+        "question": "Will Artem Dovbyk be a success back in LaLiga?",
+        "options": [
+          "Yes, he'll score regularly",
+          "No, he'll struggle again"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798639410.7955613,
+      "expires_at": 1798725810.7955613
     }
   ]
 }
