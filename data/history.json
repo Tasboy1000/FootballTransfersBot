@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "324728244e0a7d4e072dfc311bddf2f9e977006431e980a45ffa650c4946f60c",
-      "title": "Wrexham vs Blackburn team news LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798562246.534206,
-      "expires_at": 1798648646.534206
-    },
-    {
-      "key": "f5b4b2d84c04aba5a132aee0c282b6431ff7ccadf86972400b079be5817e197f",
-      "title": "National League club axe player hours after red card and publicly transfer list another",
-      "summary": "Aldershot Town have released defender Tyrese Dyce with immediate effect after his red card in Monday's 3-1 defeat to Worthing, his second sending-off in three appearances. Manager Scott Davies decided Dyce would not be part of his future plans. The National League club also placed winger Tristan Abrahams on the transfer list, making him available for a permanent move or loan. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798562251.752849,
-      "expires_at": 1798648651.752849
-    },
-    {
       "key": "98d0e3549870254ba42ef70097a7b02f9a56d87061552770d330af555fc868ad",
       "title": "Aluko likely to lead Ipswich in next two games",
       "summary": "Sone Aluko is expected to remain in charge of Ipswich Town for their next two Premier League games against Chelsea and Arsenal while the club searches for a permanent successor to Gary O'Neil. O'Neil was sacked on 20 December after a 10-game winless run left Ipswich 19th, and Carlos Corberan has been linked with the role. Aluko became the first former African international to manage a Premier League game in Saturday's 0-0 draw with Brentford. ⚽",
@@ -2245,6 +2227,15 @@
       "status": "non_news",
       "recorded_at": 1798648393.8838565,
       "expires_at": 1798734793.8838565
+    },
+    {
+      "key": "55ece6bac4f83424ef1cdd3c96590fe6dc3fae0d93fc0a92dc279b7050aeaf01",
+      "title": "Chelsea step up pursuit of 16-year-old wonderkid as Barcelona and Bayern enter race",
+      "summary": "Chelsea are reportedly stepping up their pursuit of 16-year-old Dinamo Tbilisi winger Tornike Kvaratskhelia, with Barcelona and Bayern Munich also interested. The Georgian prospect has already made his senior debut, and his representative says no agreement is expected before next summer. Post-Brexit rules mean Chelsea would have to wait until he turns 18 in February 2028 to bring him to England. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798648705.0830398,
+      "expires_at": 1798735105.0830398
     }
   ]
 }
