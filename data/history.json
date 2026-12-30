@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "98809a367f98935168fdd8e0730c2ba7f43806cca844a40e6909f5bf97506ebc",
-      "title": "Bournemouth latest: Rose calls for 'energy' ahead of Palace",
-      "summary": "Bournemouth boss Marco Rose says his side must stay positive as they look to end a seven-game winless run against Crystal Palace. Rose admitted the 1-0 defeat at Tottenham was disappointing but insisted the Cherries are only small details away from returning to form. With Adrien Truffert suspended, Julio Soler is set for his first Premier League start. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798536848.6971807,
-      "expires_at": 1798623248.6971807
-    },
-    {
       "key": "ed6ac849471551baa585eba1538e231bb2584a8f092ba923a8411bcc1e650eb9",
       "title": "Mixed reports as Juventus await official Yildiz offer from PSG",
       "summary": "Juventus are reportedly expecting an official PSG offer for Kenan Yildiz in the coming days, with the Italian club seeking around €120m including bonuses. Reports are mixed on whether PSG would spend that much in January, and RB Leipzig's Antonio Nusa is said to be an alternative target. ⚽",
@@ -2039,6 +2030,21 @@
       "status": "posted",
       "recorded_at": 1798623215.8503184,
       "expires_at": 1798709615.8503184
+    },
+    {
+      "key": "22eef00dd779150f6babd08c0af2117f1fd90e733276c6f7edc9c5e159713685",
+      "title": "Talks held: Man United risk missing out on €40m transfer target to PL relegation rivals",
+      "summary": "Nottingham Forest have reportedly opened talks over a €40m move for Sporting Lisbon wing-back Maxi Araujo, a player recently linked with Manchester United. Forest manager Oliver Glasner is said to be keen to strengthen at wing-back. United sit 17th in the Premier League, a point above the relegation zone, with Forest four points ahead in 14th. ⚽",
+      "poll": {
+        "question": "Should Manchester United compete with Nottingham Forest for Maxi Araujo?",
+        "options": [
+          "Yes, sign him",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798623524.1725085,
+      "expires_at": 1798709924.1725085
     }
   ]
 }
