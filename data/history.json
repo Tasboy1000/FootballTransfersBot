@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "80785d928a6d0d23c410c7a1884927ecf1a036f119d0f17e5a990b56bfbbf3b2",
-      "title": "Awkward moment Cristiano Ronaldo’s retirement plan seemingly leaked by teammate",
-      "summary": "Joao Felix appeared to hint that Cristiano Ronaldo's career is nearing its end while accepting the best player award in the Middle East at the Globe Soccer Awards in Dubai. Felix said he is enjoying every moment with Ronaldo because \"we know he's about to finish\", adding that Ronaldo has told him a few things but he will not reveal them. Ronaldo, who has 992 career goals, laughed off the remarks and said reaching 1,000 goals would mean more to him than his first Champions League win or Ballon d'Or. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798543644.0821018,
-      "expires_at": 1798630044.0821018
-    },
-    {
       "key": "791f7a00a877b3945d37891a2decf18826b64d28ee5428af79f2c567f5d3d879",
       "title": "Paul Pogba slams Man Utd legends for 'killing' squad amid humbling relegation scrap",
       "summary": "Paul Pogba has criticised former Manchester United players for their public comments about the current squad, saying the criticism 'killed' players during his own time at the club. Patrice Evra responded that the modern generation is 'soft' and that former players speak out of frustration. United, who were bottom of the Premier League on Christmas Day, beat Nottingham Forest on Sunday and host Sunderland on Wednesday. ⚽",
@@ -2147,6 +2138,15 @@
       "status": "posted",
       "recorded_at": 1798629781.2535615,
       "expires_at": 1798716181.2535615
+    },
+    {
+      "key": "d02860df0d87f338e0042bebe7a795c0b9712147b03e3dfb52ad02240355021c",
+      "title": "Mackay leaves Hibs amid recruitment restructure",
+      "summary": "Hibernian sporting director Malky Mackay has left the club amid a restructure of its football operations, with chairman Ian Gordon acknowledging supporter frustration over poor league results. David Marshall steps up to become technical director, while manager Marink Reedijk will play a key role in recruitment on a new technical panel. Hibs are second bottom of the Scottish Premiership and Gordon said the immediate focus is the January transfer window. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798630090.1086216,
+      "expires_at": 1798716490.1086216
     }
   ]
 }
