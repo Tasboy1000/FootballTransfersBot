@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "52a4120b42221d5f302784c90892a56e9d9ab4b051b9af4e141de658e4fcf7dd",
-      "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
-      "summary": "Milan have learned Manchester United want around €60m for Amad Diallo, according to Calciomercato. The Rossoneri are exploring a possible loan with an option to buy, though no formal talks have taken place. PSG and Atletico Madrid are also interested in the 24-year-old, who has been left out of United's squad for three of their last four Premier League games. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798549566.2955637,
-      "expires_at": 1798635966.2955637
-    },
-    {
       "key": "5be421fcfe08f4b404a4c7d3d5d75a006391e0f18c12c19d8a0d772d3e876434",
       "title": "Cristiano Ronaldo 1000 goals: Date and game predicted for career milestone",
       "summary": "",
@@ -2300,6 +2291,22 @@
       "status": "posted",
       "recorded_at": 1798635394.1781235,
       "expires_at": 1798721794.1781235
+    },
+    {
+      "key": "6dcc8b09dc460b42aff79686fc1a15421da3c4bc9b4cbfe3860f2d8e230d67a4",
+      "title": "De Rossi already ‘asked for’ Lucca in June as Napoli striker arrives for medical",
+      "summary": "Napoli striker Lorenzo Lucca has arrived for medical tests ahead of a loan move to Genoa with an option to buy for €30m, while Napoli retain a €1.5m buy-back clause. Genoa coach Daniele De Rossi said he had asked for Lucca back in June and believes the striker can make a significant contribution. ⚽",
+      "poll": {
+        "question": "Will Lorenzo Lucca be a success at Genoa?",
+        "options": [
+          "Yes, he'll score regularly",
+          "Too early to say",
+          "No, he'll struggle"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798636011.1941104,
+      "expires_at": 1798722411.1941104
     }
   ]
 }
