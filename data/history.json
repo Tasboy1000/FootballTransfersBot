@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "734fb56f385529d05630c2f8356b8792b49b9a4cd328e1570a39189b734a249b",
-      "title": "Arsenal must use 'special talent' Dowman - Arteta",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798583884.6649532,
-      "expires_at": 1798670284.6649532
-    },
-    {
       "key": "920df1e7ade36a470e082b05d54a16f1661832f58439ea0ba526490792d911f9",
       "title": "Mikel Arteta singles out Martin Odegaard as Arsenal boss makes Max Dowman admission",
       "summary": "Mikel Arteta has praised Arsenal captain Martin Odegaard as \"exceptional\" and one of the best players he has played with, after Odegaard's standout display in the 1-1 draw at Crystal Palace. Arteta also said teenager Max Dowman, who turns 17 on Thursday, needs to feel important and that Arsenal must use his \"special talent\" despite his stop-start season. ⚽",
@@ -2252,6 +2243,21 @@
       "status": "posted",
       "recorded_at": 1798670003.2606256,
       "expires_at": 1798756403.2606256
+    },
+    {
+      "key": "e0311ecface9a98de3033016a2935195fc4f17b64c5a23be5b0aac67e0060f9e",
+      "title": "Liverpool hit Aston Villa for FIVE in epic comeback after Tyrone Mings red card",
+      "summary": "Liverpool came from two goals down to beat Aston Villa 5-2, ending Villa's 13-match unbeaten Premier League run. Tyrone Mings was sent off shortly before half-time for a challenge on Alexis Mac Allister, and Trey Nyoni pulled one back before the break. Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz completed the comeback after Villa had led through Pau Torres and a John McGinn penalty. ⚽",
+      "poll": {
+        "question": "Was Tyrone Mings' red card the right decision?",
+        "options": [
+          "Yes, clear red",
+          "No, harsh call"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798670312.924104,
+      "expires_at": 1798756712.924104
     }
   ]
 }
