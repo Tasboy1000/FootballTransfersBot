@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "604ea30d7b9cc42a9c41f941c5cf249a63761d50d7e86db774f8f3ed2238e952",
-      "title": "Man City's Donnarumma dropped for Everton game",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798574651.088488,
-      "expires_at": 1798661051.088488
-    },
-    {
-      "key": "32a06e4cd4a579f1a9d3e4e33d4f04be54e932a3592bc08b600df75325d9a0c7",
-      "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
-      "summary": "Bologna are reportedly targeting Hibernian striker Owen Elding as a replacement for Roma-owned Artem Dovbyk, with Atalanta also previously linked. The 20-year-old Republic of Ireland international has scored nine goals and provided two assists in 24 appearances this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798574654.5266664,
-      "expires_at": 1798661054.5266664
-    },
-    {
       "key": "cb7a2c0588f7834ea9e4be36f732257241018a8e11aefcf34d3dd8ca36dc498d",
       "title": "Man United 'very close' to appointing new sporting director in raid on Premier League rivals",
       "summary": "Manchester United are reportedly close to appointing Bournemouth's Tiago Pinto as their new sporting director. Pinto would succeed Jason Wilcox, who left the club by mutual agreement earlier this month. The former Roma and Benfica executive joined Bournemouth in May 2024. ⚽",
@@ -2327,6 +2309,15 @@
       "status": "posted",
       "recorded_at": 1798661037.0720859,
       "expires_at": 1798747437.0720859
+    },
+    {
+      "key": "5f596cb901f438b5057f6780e7502eff32e8d9dfa9ba14c272ca3f45eaccb825",
+      "title": "Chelsea latest: Who is youngster Ezenwata?",
+      "summary": "Chelsea handed 18-year-old striker Chizaram Ezenwata his first-team debut as a shock starter against Ipswich, with Joao Pedro on the bench. Ezenwata joined Chelsea's academy from Charlton at U15 level, extended his contract until 2029 in October and was the U18s' top scorer in 2024/25. Manager Xabi Alonso said the forward has been impressive in training and can help the team. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798661346.003117,
+      "expires_at": 1798747746.003117
     }
   ]
 }
