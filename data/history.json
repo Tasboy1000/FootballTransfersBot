@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1db75197c13151f7e182cb67777e06276818d52f571f2a68b96c600580b2859e",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798526394.0162563,
-      "expires_at": 1798612794.0162563
-    },
-    {
       "key": "2fa982b6c0f2b0af5e2e1bb3c16cbbecfc3a0989c614bd5dfce0feb470a957f3",
       "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
       "summary": "Arsenal are expected to prioritise an elite left-sided attacker in January, though RB Leipzig's valuation of Antonio Nusa at over €100m and their reluctance to sell are seen as major obstacles. The club also plan to lower the average age of the squad and continue focusing on player sales, with at least one big-name departure expected next summer. ⚽",
@@ -1880,6 +1871,15 @@
       "status": "non_news",
       "recorded_at": 1798612754.4183514,
       "expires_at": 1798699154.4183514
+    },
+    {
+      "key": "0d5ab46654d06e8380450475db261569c47f379e7aceb4ca3f22871344fb0370",
+      "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
+      "summary": "Chelsea manager Xabi Alonso has backed Morgan Rogers after the England international faced criticism from sections of the club's supporters over recent performances. Alonso said Rogers gives everything and that there are no doubts about his commitment, attitude and quality. Rogers, signed from Aston Villa for a reported £117m in the summer, has seven goals and six assists in 20 appearances this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798613063.9818025,
+      "expires_at": 1798699463.9818025
     }
   ]
 }
