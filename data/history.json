@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "962003e2f01a26fe4ea73c810686cb886059ec64b1ca52d03690dfdca75a1d9b",
-      "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798533016.6718974,
-      "expires_at": 1798619416.6718974
-    },
-    {
-      "key": "f2447bf263d75eaa4e763220e8973cad9d94b17933c1e8d07f3cd5de7365b4f3",
-      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798533023.7033224,
-      "expires_at": 1798619423.7033224
-    },
-    {
       "key": "b7f16c679fb778a82ea3cd4c3a744fa5f9dbcd22ccd77f4a938b34ca1239e9e3",
       "title": "Everton consider turning to English manager with Champions League pedigree amid poor run",
       "summary": "Everton are reportedly considering former Newcastle manager Eddie Howe as a potential successor to David Moyes if results do not improve. The Friedkin Group remain supportive of Moyes for now, but the club sit 14th after losing five of their last seven league games. No approach for Howe has been confirmed. ⚽",
@@ -1961,6 +1943,33 @@
       "status": "posted",
       "recorded_at": 1798619212.1645954,
       "expires_at": 1798705612.1645954
+    },
+    {
+      "key": "a6042f3469e8e04990fdefd5fdaf5c313f4640299b99d00e9eb6f5d5e949d030",
+      "title": "‘He can do everything’ – Arsenal player urged to leave for a move to Real Madrid or Barca",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798619518.5096385,
+      "expires_at": 1798705918.5096385
+    },
+    {
+      "key": "d24c2ac42e7a484437374c175886f0064eec70f69fe61a01fcfed7a465c7fa7b",
+      "title": "Footballer Diogenes, 25, missing after tragic boat accident that killed mum and son",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798619519.551031,
+      "expires_at": 1798705919.551031
+    },
+    {
+      "key": "102574038d856ab31862026d1de7148e62b38e8641c842b2eba31240c9e0e3b2",
+      "title": "Fabian Hurzeler fires back at Andy Robertson over Brighton controversy - 'Everyone heard it'",
+      "summary": "Brighton boss Fabian Hurzeler has dismissed Tottenham's complaints about his side's equaliser in Tuesday's 1-1 Premier League draw, insisting everyone heard the referee's whistle before Pascal Gross took the free-kick. Andy Robertson claimed Spurs were caught out because the whistle came as Gross ran up, though he admitted his side should have defended better. Charalampos Kostoulas volleyed Brighton level after Omar Marmoush's early opener. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798619521.732744,
+      "expires_at": 1798705921.732744
     }
   ]
 }
