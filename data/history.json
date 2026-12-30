@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "187840865e74be570dfdd5fc2f33dccd4309825e9689a6d50eab8c1c5a47c2bd",
-      "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798537489.53577,
-      "expires_at": 1798623889.53577
-    },
-    {
       "key": "6c994ea414116188b55295eb9db473277155570670a83097c53c5f5138e8f0ec",
       "title": "Two Serie A clubs interested in pinching Mastantuono from Fiorentina",
       "summary": "Reports claim at least two Serie A clubs are interested in a loan deal for Franco Mastantuono if he cuts short his spell at Fiorentina in January. Napoli and Como are both said to be keen, with Napoli currently ahead in the race. Mastantuono has reportedly grown unhappy with his role in Florence after being benched for Fiorentina's final two matches of 2026. ⚽",
@@ -2036,6 +2027,15 @@
       "status": "posted",
       "recorded_at": 1798623832.688358,
       "expires_at": 1798710232.688358
+    },
+    {
+      "key": "29bfc15c848c55bafcef8cf3998cbbcc475626a7bcfa5c531b0b8eb36d0d096a",
+      "title": "Man United make transfer U-turn after impressive performances of 22-year-old",
+      "summary": "Manchester United are reportedly reconsidering their January priorities after Patrick Dorgu's encouraging performances under Mauricio Pochettino. United had been expected to target a left-back, but could now postpone that search and focus funds on a centre-back and a striker. Dorgu is also unlikely to be allowed to leave in January despite interest from Roma and Juventus. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798624139.8365998,
+      "expires_at": 1798710539.8365998
     }
   ]
 }
