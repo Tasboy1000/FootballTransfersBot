@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "e7272c2d66ed19425bc1d8422b113ac46b5832213ad0568a2cb305e7d9eebf7f",
-      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798544885.5628357,
-      "expires_at": 1798631285.5628357
-    },
-    {
       "key": "dc1700ea375b1c546a9199ce5aa537177ce7a78879696618d187824a224a499d",
       "title": "Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'",
       "summary": "",
@@ -2153,6 +2144,87 @@
       "status": "posted",
       "recorded_at": 1798631020.7965527,
       "expires_at": 1798717420.7965527
+    },
+    {
+      "key": "6028f3a3cd11063d9b8924954f8aa69e02f1958f36f7e0ef17e110bcc3f6708c",
+      "title": "Why there is only one Premier League game on New Year’s Day?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798631329.4180846,
+      "expires_at": 1798717729.4180846
+    },
+    {
+      "key": "2267730cbf1eada76de6a995269463b8e58ab00b9b1b2422b6e9580c301a4a14",
+      "title": "Man Utd suffer transfer blow as Premier League rivals open talks for £40m target",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798631330.7024035,
+      "expires_at": 1798717730.7024035
+    },
+    {
+      "key": "6b28dba8f83bb0a95b983dbc0542fae458149f9bf43349a686a07a4bbfbd185c",
+      "title": "Meet the ex-Barnet coach now one of football's most exciting tacticians",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798631332.2905347,
+      "expires_at": 1798717732.2905347
+    },
+    {
+      "key": "b6a5628b8dc2e8df59693203b1a161393ea821dbe3ae82503c041574896f0bae",
+      "title": "How a South African teenager ended up playing with England's 1966 winners",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798631333.0832202,
+      "expires_at": 1798717733.0832202
+    },
+    {
+      "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
+      "title": "Ipswich latest: Aluko set to take charge for Arsenal visit",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798631334.8005307,
+      "expires_at": 1798717734.8005307
+    },
+    {
+      "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
+      "title": "Forest latest: Talks opened over Sporting left-back",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798631335.995942,
+      "expires_at": 1798717735.995942
+    },
+    {
+      "key": "943877d63a1e2b8de84fc689fc2d9d68c27aa7641486db7b5aef85fe14f024ac",
+      "title": "George Best's £120,000 funeral sparked cost complaints, newly-released papers reveal",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798631336.971283,
+      "expires_at": 1798717736.971283
+    },
+    {
+      "key": "6b454f2955d7003c20b57efa39928c38187334cb45e50faba02461a460d5431d",
+      "title": "Fifa said NI players needed British passport in 2006",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798631338.328031,
+      "expires_at": 1798717738.328031
+    },
+    {
+      "key": "e7272c2d66ed19425bc1d8422b113ac46b5832213ad0568a2cb305e7d9eebf7f",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "summary": "Paul Pogba has urged former Manchester United players to stop criticising the current squad in the media, saying such comments had a negative effect on him during his playing days. United beat Nottingham Forest 2-0 on Sunday to climb to 17th, one point above the relegation zone. Patrice Evra defended ex-players' criticism, arguing the current squad's standards have fallen short. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798631342.5023713,
+      "expires_at": 1798717742.5023713
     }
   ]
 }
