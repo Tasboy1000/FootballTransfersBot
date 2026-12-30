@@ -2294,6 +2294,22 @@
       "status": "posted",
       "recorded_at": 1798665059.511728,
       "expires_at": 1798751459.511728
+    },
+    {
+      "key": "73ea3333f2fae0d1e6f3847d0c6f01b1226c8f1d7e18e0474726c13dcf39aaab",
+      "title": "Arsenal in historic 140-year first to leave Alvaro Arbeloa on brink of sacking",
+      "summary": "Arsenal came from behind to beat Fulham 2-1 at Craven Cottage, with Piero Hincapié and Christos Tzolis scoring after Calvin Bassey's early opener. The win moved the Premier League leaders six points clear after Manchester City's goalless draw at Everton and set a club record for away victories in a calendar year. Fulham manager Alvaro Arbeloa remains under pressure after the defeat. ⚽",
+      "poll": {
+        "question": "Will Arsenal win the Premier League title this season?",
+        "options": [
+          "Yes, comfortably",
+          "Yes, narrowly",
+          "No, Man City will catch them"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798666291.4063494,
+      "expires_at": 1798752691.4063494
     }
   ]
 }
