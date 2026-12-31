@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "3b57a7a664cf717770c2ae8cd0a98d6fcf230a7b1c77cbbf3d8d62895f33d8af",
-      "title": "The amateur goalkeepers with millions of online fans",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798617367.3151145,
-      "expires_at": 1798703767.3151145
-    },
-    {
-      "key": "310ef6a2bc7bca65626ef8b9f8430fabee57dafd85b51f7f526f414c3259891c",
-      "title": "The Welshman trying to improve world's second-worst team",
-      "summary": "Anguilla have appointed Ewan Gunter as head coach as they look to improve their standing in international football. The Caribbean island's men's team is ranked 210th in the world, with only San Marino below them. Gunter, 30, was previously a Fifa development coach in the country and has overseen a Concacaf Nations League campaign in which Anguilla lost all four matches. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798617369.442461,
-      "expires_at": 1798703769.442461
-    },
-    {
       "key": "98d4d43f2b2d5e770b2a318c3835d57cafbcfb3759641975f888e58cfd48cc8e",
       "title": "Romano explains Man United stance after being offered England international Tomori",
       "summary": "Fabrizio Romano says Fikayo Tomori has been offered to Manchester United in the January window, but he is not aware of United advancing talks for the AC Milan defender. Tomori, 29, is under contract at Milan until June 2027. United are prioritising defensive reinforcements, with Lloyd Kelly, Calvin Bassey and Mohamed Simakan also linked. ⚽",
@@ -2332,6 +2314,15 @@
       "status": "duplicate",
       "recorded_at": 1798702967.872887,
       "expires_at": 1798789367.872887
+    },
+    {
+      "key": "28958d56d0de7e87ced0647c624ffdcb582d26c72c5858097cea944fa4797b14",
+      "title": "Mikel Arteta explains why Myles Lewis-Skelly remains out of Arsenal squad",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798703887.7110677,
+      "expires_at": 1798790287.7110677
     }
   ]
 }
