@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a78fa8d6c2fc9bc40a10f705de4f7dce09325a8904265d0243b77a1f77fa85ba",
-      "title": "Report gives insight into how Arteta obsession may be harming Arsenal attackers",
-      "summary": "A report claims Mikel Arteta is strict about how Arsenal players pass and position their bodies when receiving the ball, with players told not to receive on the half-turn in certain midfield situations. The report suggests the micro-management could be limiting Arsenal's attacking expression after the 1-1 draw at Crystal Palace. Arsenal remain top of the Premier League as reigning champions. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798621374.2872932,
-      "expires_at": 1798707774.2872932
-    },
-    {
       "key": "21685f8c39cd50e69f9d494006632feb01e285d2510c722b68db991900cd2896",
       "title": "Woltemade hits back at critics, confirms he wants to stay at Juventus",
       "summary": "Nick Woltemade says he is happy at Juventus and would like to stay beyond the summer, though the club has no option to buy in his loan from Newcastle. The striker, who has eight goals and four assists in 20 appearances this season, hit back at critics, saying they called him a bad player only weeks ago. ⚽",
@@ -2264,6 +2255,15 @@
       "status": "posted",
       "recorded_at": 1798707572.119257,
       "expires_at": 1798793972.119257
+    },
+    {
+      "key": "962dd02c58c255d4c38d958b9ccbae55c989acc75dda5684134d476af7611ca7",
+      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798707878.0500615,
+      "expires_at": 1798794278.0500615
     }
   ]
 }
