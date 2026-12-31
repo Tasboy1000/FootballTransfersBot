@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
-      "title": "Aston Villa latest: 'Mings let his team down,' says Carra after red card",
-      "summary": "Gary Neville has praised Unai Emery as the best coach in the Premier League, saying Aston Villa's rebuild was sanctioned by the Spaniard and that the club is in a strong position. Neville said Villa's energy, youth and aggressive style make them everything Manchester United are not. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798673414.6279864,
-      "expires_at": 1798759814.6279864
-    },
-    {
       "key": "abcd120cc63e90742fb667f6e385cb9606965c548e42ad40b4eeadccf54d4597",
       "title": "'I don't agree' - VAR frustrates Emery after Mings red card",
       "summary": "",
@@ -1311,6 +1302,22 @@
       "status": "non_news",
       "recorded_at": 1798752298.8155482,
       "expires_at": 1798838698.8155482
+    },
+    {
+      "key": "5ebc9bb6bf63135975c8e37764903ff8a917e8104cf84e6301ac5c4a2e68f214",
+      "title": "‘One to watch’: Guardian journalist names £51m Arsenal star who could leave in January",
+      "summary": "The Guardian's Ed Aarons has named Arsenal midfielder Martin Zubimendi as a player to watch in the January transfer window, citing his lack of regular playing time and interest from La Liga clubs. The 27-year-old Spain international, signed from Real Sociedad for upwards of £51m in July 2025, is yet to start a Premier League game this season. Arsenal's reported interest in Bournemouth's Alex Scott adds to the uncertainty over his future. ⚽",
+      "poll": {
+        "question": "Should Arsenal let Zubimendi leave in January?",
+        "options": [
+          "Yes, sell him",
+          "No, keep him",
+          "Only on loan"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798760014.772375,
+      "expires_at": 1798846414.772375
     }
   ]
 }
