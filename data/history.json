@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2fa982b6c0f2b0af5e2e1bb3c16cbbecfc3a0989c614bd5dfce0feb470a957f3",
-      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-      "summary": "Arsenal are expected to be active in the January window, with Mikel Arteta keen to add a left-sided attacker after summer moves for Morgan Rogers and Vinicius Jr fell through. RB Leipzig's Antonio Nusa is a target but is valued at over €100m, and Arsenal believe they can cope without an elite winger given Christos Tzolis's form and Bukayo Saka's return. The club are also focused on lowering the squad's average age and raising funds through sales. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798614295.841454,
-      "expires_at": 1798700695.841454
-    },
-    {
       "key": "908fba1e5c08a5b387cc071be3a538fa7a1f1a4c3d509611e7085d6db6136bdd",
       "title": "Financial expert explains when Man City could learn their fate on financial charges",
       "summary": "Manchester City's appeal hearing over Premier League financial-rule breaches concluded on December 21, with the independent Appeal Board yet to deliver its decision. Former club financial adviser Stefan Borson says a sanctions hearing may not take place until March if the appeal fails, though the process could conclude this season. Possible penalties include financial sanctions and points deductions, none of which have been confirmed. ⚽",
@@ -2368,6 +2359,15 @@
       "status": "duplicate",
       "recorded_at": 1798700490.1528244,
       "expires_at": 1798786890.1528244
+    },
+    {
+      "key": "68a996504d00f18ef4ab7475779145e813852ca53e90ed1ade5d47cfded22e3a",
+      "title": "“People maybe misunderstand” – Man United captain Bruno Fernandes defends teammate",
+      "summary": "Bruno Fernandes has defended Manchester United teammate Marcus Rashford, saying people may misunderstand his demeanour and that Rashford has always enjoyed playing football. Rashford scored and assisted Fernandes in Wednesday's 2-0 win over Sunderland, United's first back-to-back Premier League victories of the season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798700800.1451194,
+      "expires_at": 1798787200.1451194
     }
   ]
 }
