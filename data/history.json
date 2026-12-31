@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3c176390ea3e2ec07d144fe784aea88aac99a0f73349b61d10083b83fdacb718",
-      "title": "Man Utd untouchable is entering last-chance saloon ahead of Mauricio Pochettino overhaul",
-      "summary": "Manchester United are reportedly open to offers for Amad Diallo, with Sunderland, AC Milan and Atletico Madrid among the clubs linked. The 24-year-old has been an unused substitute in five of Mauricio Pochettino's nine games in charge and has played just three minutes in the last five. Injuries in attack could hand him a route back into the side before the January window opens. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798625684.9267876,
-      "expires_at": 1798712084.9267876
-    },
-    {
       "key": "4cd8bce51f06fb312ccbc8de17ba20ed05d794b1ff11d75511bf13a248284ed6",
       "title": "Enzo Maresca drops Erling Haaland hint amid Man City rest concerns",
       "summary": "Manchester City manager Enzo Maresca has hinted Erling Haaland will start against Tottenham on Sunday, saying the striker has four days to recover. Maresca acknowledged Haaland needs rest at some point but suggested that could come in the FA Cup trip to Exeter. City made four changes for the Everton draw, including dropping goalkeeper Gianluigi Donnarumma. ⚽",
@@ -2314,6 +2305,42 @@
       "status": "posted",
       "recorded_at": 1798711892.1632264,
       "expires_at": 1798798292.1632264
+    },
+    {
+      "key": "859c3b352ed4e7b91f1285a2575985e22751d7aeacb0ae1c61352b722785f7e4",
+      "title": "Man Utd transfer target spotted at Old Trafford hours ahead of January window",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798712198.5014837,
+      "expires_at": 1798798598.5014837
+    },
+    {
+      "key": "033bf73e62c3ae6febccfd7117f3471f01ef5a75cd5827285e73256c3a86958e",
+      "title": "Oxford appoint Appleton as interim head coach",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798712200.0480466,
+      "expires_at": 1798798600.0480466
+    },
+    {
+      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
+      "title": "Arsenal latest: Arteta's praise for 'unbelievable' Raya throw",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798712203.8440967,
+      "expires_at": 1798798603.8440967
+    },
+    {
+      "key": "337da8737d9ded5e694f2cb90822b039406034bf3d00426a4d7c6ee59e555ec8",
+      "title": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798712205.0948493,
+      "expires_at": 1798798605.0948493
     }
   ]
 }
