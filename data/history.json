@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d30ae4ef82415d7dfe1ee1dd093faffabc84dbaae05f84d6c9d06dc2e57e1961",
-      "title": "Personal terms agreed: Arsenal lead Man Utd & Chelsea in race to sign 20 G/A star",
-      "summary": "Arsenal reportedly lead the race to sign RB Leipzig winger Antonio Nusa in January, with the Norway international said to have agreed preliminary personal terms. Manchester United, Chelsea, Barcelona, Bayern Munich and Paris Saint-Germain are also interested. Leipzig are said to have lowered their asking price from around €125-130m, though a deal would still cost about €100m. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798624757.5862308,
-      "expires_at": 1798711157.5862308
-    },
-    {
       "key": "8fb2e24b993ae8890b3e6c3f50a3e691e9029b99165122d479b6024ae813341d",
       "title": "World Cup star Julian Quinones in mourning as model wife dies after Christmas post",
       "summary": "Al Qadsiah striker Julian Quinones is mourning the death of his wife, Ana Gabriela Amato. The Saudi club and the Mexican Football Federation have offered their condolences, and Mexico coach Rafael Marquez also paid his respects. Quinones, who scored the opening goal of the 2026 World Cup, was on holiday in Mexico when the news became public. ⚽",
@@ -2296,6 +2287,22 @@
       "status": "posted",
       "recorded_at": 1798710966.3650813,
       "expires_at": 1798797366.3650813
+    },
+    {
+      "key": "da597b3da2e24e50e57e272dadd49f0dab64f58c825c1fc912595fb65e0bc9a1",
+      "title": "Modric undecided on Milan future but backs Amorim",
+      "summary": "Luka Modric says he has not yet decided whether to play beyond this season but is happy at Milan and will inform the club first when he makes a choice. The 41-year-old, under contract until June 2027, praised coach Ruben Amorim for his humility and attention to detail. ⚽",
+      "poll": {
+        "question": "Should Luka Modric stay at Milan beyond this season?",
+        "options": [
+          "Yes, extend again",
+          "No, retire",
+          "Move elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798711275.0375957,
+      "expires_at": 1798797675.0375957
     }
   ]
 }
