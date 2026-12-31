@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b5c059c8aa5fed78f74ee4be2fb85a750bc7fc0e611d50a5b93a41a4d8e822f6",
-      "title": "Brazilian footballer missing after tragic accident at sea as Neymar makes emotional plea",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798620450.209179,
-      "expires_at": 1798706850.209179
-    },
-    {
-      "key": "962dd02c58c255d4c38d958b9ccbae55c989acc75dda5684134d476af7611ca7",
-      "title": "Santos goalkeeper Diógenes missing after boat accident at Brazilian resort",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798620451.2792184,
-      "expires_at": 1798706851.2792184
-    },
-    {
       "key": "45d9f7df4e6692c14fc24a77a30d9a84524f29fa1d9dfa3c8489231b39e677f1",
       "title": "Report: Dortmund consider January loan move for Liverpool defender",
       "summary": "",
@@ -2257,6 +2239,15 @@
       "status": "non_news",
       "recorded_at": 1798706341.9859462,
       "expires_at": 1798792741.9859462
+    },
+    {
+      "key": "f00f81a164327bc02a5bbef7b8bb03246cef9d7d4d0d8e11286f565392c29ccc",
+      "title": "Fabrizio Romano explains why Endrick is unlikely to join Man United from Real Madrid",
+      "summary": "Fabrizio Romano says Manchester United did not enquire about Real Madrid forward Endrick during recent discussions over Madrid players, as the club are targeting a different profile of centre-forward. Endrick is reportedly keen on a move to AC Milan, though Real Madrid remain reluctant to let him leave. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798706957.2481267,
+      "expires_at": 1798793357.2481267
     }
   ]
 }
