@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "key": "7177ca84d34e0584d0e0772a4f37a24bd325996c800d77e83b86f59a094162f2",
-      "title": "Highs, lows & controversy - Scottish sport 2026 in pictures",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798634153.873984,
-      "expires_at": 1798720553.873984
-    },
-    {
-      "key": "ec07b099b72a890b8e8aa510284b9ea4323533074d12926da60ec205b940ba06",
-      "title": "Man City have already made three moves to secure their next number one",
-      "summary": "Manchester City are weighing their goalkeeper situation after Enzo Maresca dropped Gianluigi Donnarumma, with Geronimo Rulli starting the 0-0 draw at Everton. City are said to hold matching rights on James Trafford, while Pierce Charles is on loan at QPR and Oliver Whatmuff has impressed at Stockport. Inter are reportedly monitoring Donnarumma's position. ⚽",
-      "poll": {
-        "question": "Who should be Manchester City's number one?",
-        "options": [
-          "Gianluigi Donnarumma",
-          "Geronimo Rulli",
-          "James Trafford"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798634465.552042,
-      "expires_at": 1798720865.552042
-    },
-    {
       "key": "7da59e173de32f50396b9bf50f0f212213f2f523b0e8f1fa5d2540881bba5457",
       "title": "Why Roma prefer Chiesa over Garnacho as Chelsea and Liverpool set their terms",
       "summary": "Roma reportedly favour a January move for Liverpool's Federico Chiesa over Alejandro Garnacho, partly because Liverpool would not demand an obligation to buy. Chelsea are said to want a loan for Garnacho with a mandatory purchase clause of at least €50m, which Roma cannot currently commit to. Roma would also need Liverpool to cover part of Chiesa's wages. ⚽",
@@ -2151,6 +2126,24 @@
       "status": "posted",
       "recorded_at": 1798720573.2085567,
       "expires_at": 1798806973.2085567
+    },
+    {
+      "key": "85bfa65beea27dcb1566f1f0466af52b06e493da96467ef50597e9163958322d",
+      "title": "Dev's Digest: Team of the Season race heats up",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798720900.4347477,
+      "expires_at": 1798807300.4347477
+    },
+    {
+      "key": "83a8c54702abe6389f88305390a4dba21e9eae90e17881e04aa95b27635c7b8f",
+      "title": "2026 Calendar Year Table: Encouraging signs for Manchester United but not for Tottenham",
+      "summary": "Arsenal top the Premier League's 2026 calendar-year table with 81 points from 37 games, eight clear of Manchester City. Manchester United finished sixth with 58 points, helped by their strong end to last season, while Tottenham ranked 15th with 40 points and a goal difference of minus 12. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798720904.849726,
+      "expires_at": 1798807304.849726
     }
   ]
 }
