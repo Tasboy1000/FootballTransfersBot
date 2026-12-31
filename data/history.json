@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "34a612be1913ce201ea0a690849f5bc7aeb83980422e05cc73c16aa67126b97d",
-      "title": "Liverpool could sanction January exit for out-of-favour winger struggling for minutes",
-      "summary": "Federico Chiesa's representatives have reportedly offered the Liverpool winger to Roma ahead of the January window. The 29-year-old has made only two Premier League appearances this season and is said to be keen on a return to Serie A. Roma are considering a move but any deal would depend on Liverpool contributing to his wages. ⚽",
-      "poll": {
-        "question": "Should Liverpool let Federico Chiesa leave in January?",
-        "options": [
-          "Yes, sell or loan him",
-          "No, keep him as cover"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798618597.2223418,
-      "expires_at": 1798704997.2223418
-    },
-    {
       "key": "5fe4a681380fd5a499704298d6d1957b231e8bd7e6f7b243a0af3bbf9f632fbf",
       "title": "Today’s Papers – Donnarumma closer to Inter, Chiesa wants Roma move",
       "summary": "Federico Chiesa has asked Liverpool to let him leave in January, with Roma keen on a move for the winger. The 29-year-old has made just two Premier League appearances this season, and any deal would depend on Liverpool contributing to his wages. ⚽",
@@ -2341,6 +2326,24 @@
       "status": "posted",
       "recorded_at": 1798704809.989557,
       "expires_at": 1798791209.989557
+    },
+    {
+      "key": "0b7189df16098f3941b7e3a07978c7f49060f51f01d42d55f0f16889b1723ab9",
+      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798705115.3108964,
+      "expires_at": 1798791515.3108964
+    },
+    {
+      "key": "799561e8b3188ea608beec7d310ce413a1aa6a4ed7b3aabdc2b45902549aff4a",
+      "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798705115.3326964,
+      "expires_at": 1798791515.3326964
     }
   ]
 }
