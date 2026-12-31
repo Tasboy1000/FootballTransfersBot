@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fc1cf2cc7e17e349573474282bb31210b5f37d062d8a64f2f3d37df20ccd089a",
-      "title": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
-      "summary": "Mauricio Pochettino says he deliberately avoided looking at the Premier League table during his first weeks at Manchester United, focusing instead on improving the team. United beat Nottingham Forest on Sunday to climb out of the bottom three and face Sunderland on Wednesday. Pochettino insists there is still plenty of work to do and wants his players to keep their focus. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798590059.4430816,
-      "expires_at": 1798676459.4430816
-    },
-    {
       "key": "7dfa6c61948e0fc7453c66c93c12c7b82dc76112049972a530ac8d7cdaed89b7",
       "title": "Mauricio Pochettino hints at Manchester United fitness boost vs Sunderland",
       "summary": "",
@@ -2257,6 +2248,24 @@
       "status": "posted",
       "recorded_at": 1798676207.565553,
       "expires_at": 1798762607.565553
+    },
+    {
+      "key": "ffe13f48f67010085ddb3c39a57e9b5ed92ed1e8bf62da196a18f48cb655b37e",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798676513.6883988,
+      "expires_at": 1798762913.6883988
+    },
+    {
+      "key": "97ffd5f8d2776de8a4468afe884602d87bbf619ce243a91267b37471027e31ab",
+      "title": "How Arsenal keep finding different ways to win",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798676514.3677518,
+      "expires_at": 1798762914.3677518
     }
   ]
 }
