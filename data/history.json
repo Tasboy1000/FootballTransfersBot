@@ -2248,6 +2248,51 @@
       "status": "duplicate",
       "recorded_at": 1798679286.2174425,
       "expires_at": 1798765686.2174425
+    },
+    {
+      "key": "bd29bf71358ea0cfe443f7b41fe8812ff0a79bc9203d882dcfd78450bf760724",
+      "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798679901.8150275,
+      "expires_at": 1798766301.8150275
+    },
+    {
+      "key": "98e39bdcc5478f28c3acda483307a9ea8c84e57089ba36e2c32866dc6ba44382",
+      "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798679902.9282703,
+      "expires_at": 1798766302.9282703
+    },
+    {
+      "key": "77edf21f304d8bffacf09500add4b2218134fcab905254011d90073ebaa89a40",
+      "title": "Brentford get back to winning ways after beating Coventry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798679904.1185195,
+      "expires_at": 1798766304.1185195
+    },
+    {
+      "key": "cb38d003b4655dc28915fdf26ceb4952c48c89e15dbe1ca56bed5051e938b42d",
+      "title": "Man Utd beat Sunderland to earn consecutive wins",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798679905.1609256,
+      "expires_at": 1798766305.1609256
+    },
+    {
+      "key": "4f7dc58844f3a9e7e931c12713f7b6aeffc35936a764d3756021c4d6669bc453",
+      "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798679906.600941,
+      "expires_at": 1798766306.600941
     }
   ]
 }
