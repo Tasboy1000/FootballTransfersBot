@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "e15c1508f5b05ba249dce0cc7c0605ba6070b5255d810d9121daa175dbca811b",
-      "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798589439.3022907,
-      "expires_at": 1798675839.3022907
-    },
-    {
-      "key": "cdf0ef3272bfb84a55a848fe24b93b1f4d5de574a0026c788bf1a7a0166fdba4",
-      "title": "Leeds score five at Hull in derby demolition to go fourth",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798589440.3775072,
-      "expires_at": 1798675840.3775072
-    },
-    {
-      "key": "254e7f2f4408696d105b000e1586336e652a8d57bb20561d65069113727be804",
-      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
-      "summary": "Bottom-of-the-table Preston stunned promotion-chasing West Brom with a 6-0 win at The Hawthorns in the Championship. Graham Alexander's side led 4-0 at half-time and went on to record a fifth straight unbeaten away match and a first clean sheet in seven games. West Brom boss James Morrison apologised for the performance, calling it a reset moment. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798589442.5946846,
-      "expires_at": 1798675842.5946846
-    },
-    {
       "key": "f52e6599659f16a496bdbb9b525e820adf51e1d597c9fa2e9feae64b313f2011",
       "title": "Brighton claim point at Spurs as Marmoush scores then misses sitter",
       "summary": "",
@@ -2275,6 +2248,24 @@
       "status": "posted",
       "recorded_at": 1798675587.6895611,
       "expires_at": 1798761987.6895611
+    },
+    {
+      "key": "1634b836672225fb067115899882d25f1394d2ffc5de4438ba7a597e4409645d",
+      "title": "Coventry can't afford defensive errors",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798675895.581288,
+      "expires_at": 1798762295.581288
+    },
+    {
+      "key": "b4190b87530f31b75525567d6a5bd16cd0dc8b78347d494a2f7e9b4688735306",
+      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+      "summary": "Dundee goalkeeper Owen Goodman was sent off in the 11th minute at Ibrox after picking up the ball outside his box following a drop ball, with Rangers scoring from the resulting free-kick. Dundee interim manager David Longwell said the referee's communication was unclear, while former referee Bobby Madden argued the red card was a mistake. Rangers went on to win 3-0. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798675897.9429166,
+      "expires_at": 1798762297.9429166
     }
   ]
 }
