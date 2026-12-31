@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "edbd5c51cb504c168946a414089cd6abe25560fd108a3e6f88b4fa608c0abbbf",
-      "title": "Transfer Centre LIVE! 'Bellingham signs Real Madrid contract extension'",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798644968.2732277,
-      "expires_at": 1798731368.2732277
-    },
-    {
-      "key": "a5728f08bfee93b9c13dfcbfbef8eff08a7206a8b8b82fcf9937ef747912d712",
-      "title": "Premier League players should have FPL bans after Morgan Rogers leaks Chelsea team news",
-      "summary": "Chelsea have asked players and staff to close their Fantasy Premier League accounts after Morgan Rogers appeared to leak Joao Pedro's return to the starting XI. Pedro scored a hat-trick in the 3-1 win over Coventry. Arsenal previously restricted players' fantasy selections after a similar leak involving Christos Tzolis. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798644972.5796697,
-      "expires_at": 1798731372.5796697
-    },
-    {
       "key": "e35d6f49afae6b336490da38d0f47b1fed3438110545500f3f8fbd752da30033",
       "title": "Fulham latest: Last chance for Arbeloa? Why he is under big pressure",
       "summary": "Fulham manager Alvaro Arbeloa is under mounting pressure after nine games without a win, including three straight defeats in which his side conceded nine goals and scored none. Sky Sports reports that even a win over Arsenal may not be enough to save his job, with Vitor Pereira strongly linked as a potential replacement. Fulham sit 18th in the Premier League. ⚽",
@@ -2029,6 +2011,15 @@
       "status": "no_image",
       "recorded_at": 1798727707.7523484,
       "expires_at": 1798814107.7523484
+    },
+    {
+      "key": "26c58610fa8c57d8f6ff2a25428b1436ff2d0490623d66bff1cbaa013ce547d7",
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798731406.5387857,
+      "expires_at": 1798817806.5387857
     }
   ]
 }
