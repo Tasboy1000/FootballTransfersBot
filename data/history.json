@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b99df316c4bf0d380172631d0d87cb4d8b1ac36495fed89d82c697ae393d02db",
-      "title": "Enzo Maresca says Man City are 'where we want to be' after Everton draw",
-      "summary": "Enzo Maresca said Manchester City are \"where we want to be\" heading into 2027 despite a flat 0-0 draw at Everton. City managed just one shot on target and remain three points behind Arsenal, with Maresca admitting his side were far from their best but praising their resilience to take a point. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798603863.5162013,
-      "expires_at": 1798690263.5162013
-    },
-    {
       "key": "a4f7267edeb1a256b5688671088ab76e5818e585d7a803d703716232fb9f8853",
       "title": "Gianluigi Donnarumma reaction speaks volumes but Man City fall short",
       "summary": "",
@@ -2376,6 +2367,15 @@
       "status": "duplicate",
       "recorded_at": 1798681166.087972,
       "expires_at": 1798767566.087972
+    },
+    {
+      "key": "2d796cd1f186a5a5773734f2f1bc158cfdca8e9a813f4024111348910ae9cd8f",
+      "title": "Mauricio Pochettino names Manchester United player who can be the best in the world",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798690372.388819,
+      "expires_at": 1798776772.388819
     }
   ]
 }
