@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c8ec09f60c07d7ec46ec4e6b2a6b8986da66a2b245d9a558e8d3c29b499f100a",
-      "title": "Chelsea face Arsenal competition for exciting 16-goal attacking prospect",
-      "summary": "Chelsea are stepping up their pursuit of Oxford United winger Mo Missanga, with Arsenal and Leeds United also monitoring the 18-year-old. Chelsea have had multiple offers rejected but talks continue, with a potential fee of around £1m. Missanga has four goals and one assist in 21 League One appearances this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798664726.3630874,
-      "expires_at": 1798751126.3630874
-    },
-    {
       "key": "43fe7b266f625e0371fde6a6ca34ace9627e341e2d3384e6b2d275880a3d3b2b",
       "title": "BBC reporter spots what several Arsenal players did instead of celebrating with Christos Tzolis after his goal",
       "summary": "Arsenal came from behind to lead Fulham at Craven Cottage, with Piero Hincapié equalising before Christos Tzolis put the Gunners ahead just before half-time. David Raya's quick 50-yard throw released Kai Havertz, who squared for Tzolis to tap in. Several Arsenal players celebrated with Raya rather than the scorer. ⚽",
@@ -1536,6 +1527,22 @@
       "status": "posted",
       "recorded_at": 1798751067.4498959,
       "expires_at": 1798837467.4498959
+    },
+    {
+      "key": "ddcc3d59c712e15d159ef7699beddebe54e7310a044c82f5b66da1c031b72a97",
+      "title": "Everton submit €35m bid for Tottenham and Arsenal target, given permission to speak to player – David Ornstein",
+      "summary": "Everton have submitted an offer matching Roberto Fernandez's €35m release clause at Espanyol, and the Spanish club have granted permission to speak with the striker, according to David Ornstein. The 24-year-old, who has nine La Liga goals this season, must decide on his future, with Tottenham and Arsenal also linked. His release clause is set to rise from 15 January. ⚽",
+      "poll": {
+        "question": "Where should Roberto Fernandez go?",
+        "options": [
+          "Everton",
+          "Tottenham",
+          "Arsenal"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798751376.0883348,
+      "expires_at": 1798837776.0883348
     }
   ]
 }
