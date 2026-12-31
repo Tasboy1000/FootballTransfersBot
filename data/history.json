@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "78d40663bb7bf626113ca88bedef6b6138913d610aabde286c72bcdbfa41b1e9",
-      "title": "Football Italia Show: The best and worst of Serie A in 2026",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798633223.1191814,
-      "expires_at": 1798719623.1191814
-    },
-    {
-      "key": "52f7045810e56eebdbf266f94dfe79776f80e7502f7a8a3010c3a5a04431307f",
-      "title": "Roberto De Zerbi brutally lists six things Omar Marmoush is missing from his game",
-      "summary": "Roberto De Zerbi has publicly listed six areas where Omar Marmoush must improve, including shooting, running, fighting and dribbling, after dropping the forward from Tottenham's squad for the win over Bournemouth. De Zerbi said Marmoush's attitude is good but his output has not been enough, and confirmed the Manchester City loanee is back in the squad to face Brighton. ⚽",
-      "poll": {
-        "question": "Will Omar Marmoush score against Brighton?",
-        "options": [
-          "Yes",
-          "No"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798633227.4549491,
-      "expires_at": 1798719627.4549491
-    },
-    {
       "key": "9f457754005c5950ea6de13ff26d45beb53ff3f398c67346b17309e1be1c589b",
       "title": "Quiz: How well do you remember the Championship in 2026?",
       "summary": "",
@@ -2175,6 +2151,15 @@
       "status": "posted",
       "recorded_at": 1798719586.5541031,
       "expires_at": 1798805986.5541031
+    },
+    {
+      "key": "d02860df0d87f338e0042bebe7a795c0b9712147b03e3dfb52ad02240355021c",
+      "title": "Mackay leaves Hibs amid recruitment restructure",
+      "summary": "Hibernian sporting director Malky Mackay has left the club amid fan frustration over their poor Scottish Premiership form. Chairman Ian Gordon said the club had a responsibility to address supporters' concerns, with Hibs second bottom. David Marshall steps up to become technical director as part of a restructure of football operations. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798719915.2608354,
+      "expires_at": 1798806315.2608354
     }
   ]
 }
