@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "020266d27222cdac83969808755dc6dbab3185d5f95a010c8d4c8e4d0cce0b43",
-      "title": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out",
-      "summary": "Lisandro Martinez has returned to Manchester United training ahead of Wednesday's Premier League game against Sunderland after almost four weeks out. Mason Mount is being assessed after feeling discomfort against Nottingham Forest, while Joshua Zirkzee missed training through illness and Matheus Cunha was also absent. Patrick Dorgu took part despite groin tightness. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798633846.1293864,
-      "expires_at": 1798720246.1293864
-    },
-    {
       "key": "7177ca84d34e0584d0e0772a4f37a24bd325996c800d77e83b86f59a094162f2",
       "title": "Highs, lows & controversy - Scottish sport 2026 in pictures",
       "summary": "",
@@ -2151,6 +2142,15 @@
       "status": "posted",
       "recorded_at": 1798720243.9844756,
       "expires_at": 1798806643.9844756
+    },
+    {
+      "key": "c906da2e6f6cb5c25cf8d5875aa27e4724fcb50c02aaa9e95e5c4c52c72ef857",
+      "title": "Done deal: Roma have agreement to send Dovbyk to Valencia",
+      "summary": "Roma have reached an agreement with Valencia to send striker Artem Dovbyk on loan for the rest of the season, with Valencia holding an option to buy for around €17m-€18m. Dovbyk is set to cut short his loan at Bologna, where he has scored once in five Serie A appearances, and travel to Spain for his medical. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798720573.2085567,
+      "expires_at": 1798806973.2085567
     }
   ]
 }
