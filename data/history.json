@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "db5aefeef043359d590d6587f995b535255a30fd078033c0432bd7d02a03710b",
-      "title": "Newspaper reveals Yildiz’s salary demands as PSG talks continue",
-      "summary": "Corriere dello Sport reports that Kenan Yildiz is seeking a €10m-a-year salary from Paris Saint-Germain, while the French club have so far offered €6m. PSG have been authorised to speak with the player's representatives but have not yet made an official bid to Juventus. Yildiz is said to be unsure whether PSG's offer reflects the key role he wants, with Juventus reportedly willing to sell for €100m or more. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798629154.028812,
-      "expires_at": 1798715554.028812
-    },
-    {
       "key": "b2451b65e49d722dbe492d3eacaac1c2e5372496dbdaddde7f6b05fd920a7c3f",
       "title": "Video: André leaves Brazil for Napoli medical",
       "summary": "Corinthians midfielder André has left Brazil and is travelling to Italy for medical tests ahead of a move to Napoli. The 20-year-old is expected to undergo his medical at Rome's Villa Stuart before heading to Naples, with Italian sources reporting a fee of around €12-13m. ⚽",
@@ -2253,6 +2244,22 @@
       "status": "posted",
       "recorded_at": 1798715300.6738806,
       "expires_at": 1798801700.6738806
+    },
+    {
+      "key": "6930b6fb1016e6c57fd43318d743ad8078d4281996cc53ba5725344e4ba56f4b",
+      "title": "Arsenal ready to rival Chelsea for £100million Alex Scott amid Myles Lewis-Skelly saga",
+      "summary": "Arsenal are reportedly ready to step up their interest in Bournemouth midfielder Alex Scott, emerging as serious rivals to Chelsea for the £100m-rated England international. Bournemouth would prefer to keep Scott until the end of the season but would consider a January sale if their valuation is met. The move comes amid uncertainty over Myles Lewis-Skelly's Arsenal future, with reports of frustration over his lack of recent matchday involvement despite Mikel Arteta insisting he is not for sale. ⚽",
+      "poll": {
+        "question": "Should Arsenal prioritise Alex Scott over keeping Myles Lewis-Skelly?",
+        "options": [
+          "Sign Scott, sell Lewis-Skelly",
+          "Sign Scott, keep both",
+          "Keep Lewis-Skelly, no Scott"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798715627.8723388,
+      "expires_at": 1798802027.8723388
     }
   ]
 }
