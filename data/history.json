@@ -1,40 +1,6 @@
 {
   "entries": [
     {
-      "key": "7ac13687d7449a7fca7d91db9ddbca5e963b1ca66ede694a526ad847e194a241",
-      "title": "Donnarumma’s Man City benching fuels Inter transfer speculation in Italy",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798632277.4596138,
-      "expires_at": 1798718677.4596138
-    },
-    {
-      "key": "dc1700ea375b1c546a9199ce5aa537177ce7a78879696618d187824a224a499d",
-      "title": "Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798632278.6892529,
-      "expires_at": 1798718678.6892529
-    },
-    {
-      "key": "450216666b94f43bf23a3b166773f5d0025c726048bdee64d1c518c9d3f1b0cc",
-      "title": "Victor Osimhen to Man Utd swap transfer mooted as Marcus Rashford 'wants to leave club'",
-      "summary": "Wayne Rooney has suggested Manchester United could arrange a loan swap involving Marcus Rashford and Galatasaray striker Victor Osimhen in January. Rooney said he believes Rashford does not want to stay at Old Trafford and that a move could suit both player and club. Rashford scored in United's 2-0 win over Nottingham Forest on Sunday, while Bayern Munich have been linked with him.",
-      "poll": {
-        "question": "Should Manchester United swap Marcus Rashford for Victor Osimhen?",
-        "options": [
-          "Yes, do the swap",
-          "No, keep Rashford",
-          "Sell Rashford instead"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798632293.4104474,
-      "expires_at": 1798718693.4104474
-    },
-    {
       "key": "791f7a00a877b3945d37891a2decf18826b64d28ee5428af79f2c567f5d3d879",
       "title": "Paul Pogba slams Man Utd legends for 'killing' squad amid humbling relegation scrap",
       "summary": "",
@@ -2128,6 +2094,15 @@
       "status": "posted",
       "recorded_at": 1798718559.1677473,
       "expires_at": 1798804959.1677473
+    },
+    {
+      "key": "b6cb5cf1401884e00f1a282a0669d3969ff7f70be840a6a11f53cc79a03080f0",
+      "title": "Arsenal's Dowman signs first professional contract",
+      "summary": "Max Dowman has signed his first professional contract at Arsenal, running until 2029 with an option to extend by two further years. The 17-year-old midfielder, the youngest goalscorer in Premier League history, has made 12 appearances in all competitions this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798718884.8558826,
+      "expires_at": 1798805284.8558826
     }
   ]
 }
