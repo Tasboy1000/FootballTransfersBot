@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "c359cae71cbbdc484718e62fa40d838b5478bbd75bff318fa7197918d27e2565",
-      "title": "Match of the Day: Premier League highlights",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798672173.219988,
-      "expires_at": 1798758573.219988
-    },
-    {
-      "key": "eb7ddd894293c228356f834dee142344649468aa83327a2503b7c20c91a1aab2",
-      "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798672174.5232687,
-      "expires_at": 1798758574.5232687
-    },
-    {
-      "key": "47fa2b29c84eb9de1ac23a09d961151a94b082b507be3a79ebde7cbd3d759d44",
-      "title": "Liverpool produce INCREDIBLE comeback to beat 10-man Villa",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798672175.5777133,
-      "expires_at": 1798758575.5777133
-    },
-    {
-      "key": "58dc14f2589f5b8bc22239c10ea0cf9c803b115a781ec2119b4697977f0f5217",
-      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
-      "summary": "Nottingham Forest came from 2-0 down to draw 2-2 with Newcastle United at St James' Park in the Premier League. The result leaves both sides with a point from a four-goal thriller. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798672177.6443799,
-      "expires_at": 1798758577.6443799
-    },
-    {
       "key": "6a6375345e1a54903c4c92360ee165f33b1913bc73e3ca15a15e91f15b4fcf23",
       "title": "Liverpool score five as they fight back to beat 10-man Villa",
       "summary": "",
