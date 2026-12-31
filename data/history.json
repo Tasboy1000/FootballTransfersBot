@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "4a79f9394fb224bbbf21d3326e5ccb16e044c552d60a320de01b0bf0e2178c6f",
-      "title": "Florian Wirtz jumps to Alexander Isak's defence after Andoni Iraola admission",
-      "summary": "Florian Wirtz says he has a good connection with Alexander Isak and believes the goals will come for Liverpool. Isak has not scored in his last eight appearances and missed a clear chance in the 1-1 draw at Hull, while Liverpool have scored just five league goals in December. Andoni Iraola admitted his side are not converting enough of their chances ahead of Wednesday's game against Aston Villa. ⚽",
-      "poll": {
-        "question": "Will Alexander Isak end his goal drought against Aston Villa?",
-        "options": [
-          "Yes, he scores",
-          "No, another blank"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798623215.8503184,
-      "expires_at": 1798709615.8503184
-    },
-    {
       "key": "22eef00dd779150f6babd08c0af2117f1fd90e733276c6f7edc9c5e159713685",
       "title": "Talks held: Man United risk missing out on €40m transfer target to PL relegation rivals",
       "summary": "Nottingham Forest have reportedly opened talks over a €40m move for Sporting Lisbon wing-back Maxi Araujo, a player recently linked with Manchester United. Forest manager Oliver Glasner is said to be keen to strengthen at wing-back. United sit 17th in the Premier League, a point above the relegation zone, with Forest four points ahead in 14th. ⚽",
@@ -2272,6 +2257,33 @@
       "status": "posted",
       "recorded_at": 1798709420.896514,
       "expires_at": 1798795820.896514
+    },
+    {
+      "key": "d54044f8de160bc155d323d4702b01bc18862656ff28125cf257eed30a670903",
+      "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798709725.2278857,
+      "expires_at": 1798796125.2278857
+    },
+    {
+      "key": "33d42d00103b893b2d68705dc07ab54866dbc0b1798c811e67fcb09286778bf4",
+      "title": "Surprise FA Cup winners and unthinkable Arsenal heartbreak: Football predictions for 2027",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798709725.2545106,
+      "expires_at": 1798796125.2545106
+    },
+    {
+      "key": "0b6847ea1437d9455357622130cdcf297cefb61fb12d1f24fd91c32c7379c428",
+      "title": "Carra still concerned about Liverpool despite Villa recovery",
+      "summary": "Jamie Carragher says he remains worried about Liverpool despite their 5-2 comeback win at Aston Villa, arguing their performance was too frantic and lacked control. Villa led 2-0 before Tyrone Mings was sent off for a dangerous challenge on Alexis Mac Allister, and Liverpool scored five after the break. Carragher said the first-half display was not acceptable, while Andoni Iraola admitted his side panicked after conceding. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798709727.9595034,
+      "expires_at": 1798796127.9595034
     }
   ]
 }
