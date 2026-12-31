@@ -2350,6 +2350,15 @@
       "status": "non_news",
       "recorded_at": 1798702660.1261292,
       "expires_at": 1798789060.1261292
+    },
+    {
+      "key": "f5df6520d466f5742bb585ad75026596df06b7b896941efc19f88e01a5e42070",
+      "title": "Pochettino confirms major Man United update in terms of new signings in January",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798702967.872887,
+      "expires_at": 1798789367.872887
     }
   ]
 }
