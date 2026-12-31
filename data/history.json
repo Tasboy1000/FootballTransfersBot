@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "22eef00dd779150f6babd08c0af2117f1fd90e733276c6f7edc9c5e159713685",
-      "title": "Talks held: Man United risk missing out on €40m transfer target to PL relegation rivals",
-      "summary": "Nottingham Forest have reportedly opened talks over a €40m move for Sporting Lisbon wing-back Maxi Araujo, a player recently linked with Manchester United. Forest manager Oliver Glasner is said to be keen to strengthen at wing-back. United sit 17th in the Premier League, a point above the relegation zone, with Forest four points ahead in 14th. ⚽",
-      "poll": {
-        "question": "Should Manchester United compete with Nottingham Forest for Maxi Araujo?",
-        "options": [
-          "Yes, sign him",
-          "No, look elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798623524.1725085,
-      "expires_at": 1798709924.1725085
-    },
-    {
       "key": "180ec686b9a2e24bf836bf15a8dc8dae5df795000184129d08a9e1df3139410c",
       "title": "Just in: Arsenal prepared to take major transfer gamble in January",
       "summary": "Arsenal are reportedly prepared to go through the January window without signing an elite left-sided attacker despite Mikel Arteta's desire to strengthen. The club believe Christos Tzolis's form, Noni Madueke's versatility and Bukayo Saka's expected return give them enough attacking quality. RB Leipzig's Antonio Nusa remains a priority target but is valued at over €100m and Leipzig are reluctant to sell mid-season. ⚽",
@@ -2284,6 +2269,24 @@
       "status": "posted",
       "recorded_at": 1798709727.9595034,
       "expires_at": 1798796127.9595034
+    },
+    {
+      "key": "ab031545d592900847034631b26b0b7d6d244e641db63805402ba91360289277",
+      "title": "'He's part of my plans' - Arteta will not Lewis-Skelly leave Arsenal",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798710034.8093343,
+      "expires_at": 1798796434.8093343
+    },
+    {
+      "key": "87a59a193f91c24925f13c1b027faf73e2bd3915077b52d58b6f56dacdaa51d3",
+      "title": "Mikel Arteta gives new Myles Lewis-Skelly exit update after THIRD Arsenal snub",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798710036.05452,
+      "expires_at": 1798796436.05452
     }
   ]
 }
