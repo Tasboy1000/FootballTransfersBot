@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "0d5ab46654d06e8380450475db261569c47f379e7aceb4ca3f22871344fb0370",
-      "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
-      "summary": "Chelsea manager Xabi Alonso has backed Morgan Rogers after the England international faced criticism from sections of the club's supporters over recent performances. Alonso said Rogers gives everything and that there are no doubts about his commitment, attitude and quality. Rogers, signed from Aston Villa for a reported £117m in the summer, has seven goals and six assists in 20 appearances this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798613063.9818025,
-      "expires_at": 1798699463.9818025
-    },
-    {
       "key": "404d54ae31259f52c9322fbe09cf9e5be750165cbb2ea94b76771f3035811df1",
       "title": "Report: Man United handed potential opportunity to sign Premier League defender",
       "summary": "Nottingham Forest could reportedly consider substantial offers for full-back Neco Williams in January, with former Manchester United chief scout Mick Brown suggesting the defender may not suit Oliver Glasner's system. Williams, under contract until 2030, has recently been benched against Everton and Manchester United. United and Tottenham have previously been linked, though no bid has been reported and United's priorities are said to be centre-back and attack. ⚽",
@@ -2359,6 +2350,15 @@
       "status": "non_news",
       "recorded_at": 1798698947.888624,
       "expires_at": 1798785347.888624
+    },
+    {
+      "key": "98b99fc712f391f25de644bd14a868525761b339bc5ddbe3c60bd01bfcf6912c",
+      "title": "“Not for sale” – Arsenal face growing uncertainty over marquee transfer",
+      "summary": "Sky Germany's Florian Plettenberg reports RB Leipzig have not set a January price for Antonio Nusa and have no intention of selling him this month, describing their internal 'not for sale' stance as credible. Leipzig would expect a fee similar to Yan Diomande's if they sell in the summer, with Arsenal pushing but the price remaining the key issue. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798699565.4994638,
+      "expires_at": 1798785965.4994638
     }
   ]
 }
