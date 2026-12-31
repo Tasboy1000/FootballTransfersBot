@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "aa5da88350d8d6c90931450175210bf96773771e75cb283239c7c631e655b29e",
-      "title": "Manchester United eyeing potentially controversial £60m transfer deal",
-      "summary": "Manchester United are reportedly targeting Bayer Leverkusen defender Jarell Quansah, with the former Liverpool academy player high on their list of defensive options. The Sun claims United could pay up to £60m for the 23-year-old, alongside Borussia Dortmund's Nico Schlotterbeck. Quansah left Liverpool for Leverkusen and has impressed in the Bundesliga. ⚽",
-      "poll": {
-        "question": "Should Manchester United sign Jarell Quansah from Bayer Leverkusen?",
-        "options": [
-          "Yes, he's a top defender",
-          "No, too risky"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798612448.6863086,
-      "expires_at": 1798698848.6863086
-    },
-    {
       "key": "9ffe016e4e59091c01fea2314298055669c7f29292bc5235c5d3caea17681ec4",
       "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
       "summary": "",
@@ -2365,6 +2350,24 @@
       "status": "non_news",
       "recorded_at": 1798697412.6756072,
       "expires_at": 1798783812.6756072
+    },
+    {
+      "key": "898a09a64433498858b49a8e11daf3569853a72d72fd4188c5f9dcb57260f475",
+      "title": "Man Utd weigh up move for 29-year-old Serie A winner ahead of January window",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798698946.8158894,
+      "expires_at": 1798785346.8158894
+    },
+    {
+      "key": "9313b105e147d1fafa4897cac910533fc24471cfacb800f55e26e64277da1326",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798698947.888624,
+      "expires_at": 1798785347.888624
     }
   ]
 }
