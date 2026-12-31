@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "791f7a00a877b3945d37891a2decf18826b64d28ee5428af79f2c567f5d3d879",
-      "title": "Paul Pogba slams Man Utd legends for 'killing' squad amid humbling relegation scrap",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798632600.7921615,
-      "expires_at": 1798719000.7921615
-    },
-    {
       "key": "fe9682af8f2fe5d2d30a08fb37dc2e3a6e5d0165081159077c9e140f24bc94c2",
       "title": "Robbie Savage knee-slides after last-gasp win against son Charlie’s team – but warned it could backfire",
       "summary": "Peterborough United came from behind to beat Reading 2-1 in League One on Tuesday, with Harry Leonard scoring twice in the 88th and 89th minutes. Manager Robbie Savage celebrated by knee-sliding in front of the away fans at full-time, admitting he \"got a bit carried away\". The win lifted Peterborough out of the relegation zone, though they could drop back into the bottom four if they lose at AFC Wimbledon on New Year's Day. ⚽",
@@ -2103,6 +2094,15 @@
       "status": "posted",
       "recorded_at": 1798718884.8558826,
       "expires_at": 1798805284.8558826
+    },
+    {
+      "key": "5bd3698169067a4d43a1e6a77927286f336b341b3d01dad50b5cc4296e05cbd5",
+      "title": "Man Utd have clicked under Pochettino - Mainoo",
+      "summary": "Kobbie Mainoo says Mauricio Pochettino's methods have finally clicked at Manchester United after back-to-back 2-0 home wins over Nottingham Forest and Sunderland. The midfielder credited extra training time during two blank midweeks for helping the side adapt to Pochettino's demand for intensity. United, now 15th, face Brighton away on Saturday. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798719211.1103196,
+      "expires_at": 1798805611.1103196
     }
   ]
 }
