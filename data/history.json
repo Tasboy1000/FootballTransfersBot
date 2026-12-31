@@ -2354,6 +2354,87 @@
       "status": "posted",
       "recorded_at": 1798680533.007146,
       "expires_at": 1798766933.007146
+    },
+    {
+      "key": "60e9a2b28f955b37973d05b17126fd9e06e64a0f7983730fd6a1a127e3f2b128",
+      "title": "Man Utd beat Sunderland to ease relegation fears",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680840.5134103,
+      "expires_at": 1798767240.5134103
+    },
+    {
+      "key": "da094b0f3f527a250d12eac5f156bb8ebd48d4692d00d1a09ca76521b74300a7",
+      "title": "Newcastle's fortress crumbles again to surrender two-goal lead in Forest draw",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680841.7053983,
+      "expires_at": 1798767241.7053983
+    },
+    {
+      "key": "3622ad30abf09d104271c352e83321d58edf6444804260522d6593271b0dc1e3",
+      "title": "Bournemouth end winless run to keep Palace in drop zone",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680844.4698353,
+      "expires_at": 1798767244.4698353
+    },
+    {
+      "key": "96d45055495c0a6292191141720ec24cfedb397ac10c6f77a735fc3c3cfb6d7c",
+      "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680847.310083,
+      "expires_at": 1798767247.310083
+    },
+    {
+      "key": "6a923dac45e86c12ce0b0c3b0bd44451cbf1b40845cfb7da9cdd9a12c38958f0",
+      "title": "Rashford and Bruno on target as Man Utd overcome Sunderland",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680849.5737395,
+      "expires_at": 1798767249.5737395
+    },
+    {
+      "key": "21b7be5921db23fbd472762f847174f12166c288a611cf01357a18b2ac50b5a1",
+      "title": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680850.8728154,
+      "expires_at": 1798767250.8728154
+    },
+    {
+      "key": "9b1ccf2db08b58bf54df32a4ef1b8ffd46f7bc459991e073ba9bbad5e3bbe8d9",
+      "title": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680852.8604379,
+      "expires_at": 1798767252.8604379
+    },
+    {
+      "key": "d0bee7670dd478b411e5d6292c6b1f9689e64f8e9ad12961cbe9ba72f3d5a24c",
+      "title": "Man Utd ease relegation fears with Sunderland win as Marcus Rashford conundrum grows",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680854.2651956,
+      "expires_at": 1798767254.2651956
+    },
+    {
+      "key": "fc887d48daa97632eeab2375b7b18f028ee9cfe578998432b0df74ca72dd0aca",
+      "title": "Villa down to 10 as Mings sees RED for foul on Mac Allister",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798680855.915909,
+      "expires_at": 1798767255.915909
     }
   ]
 }
