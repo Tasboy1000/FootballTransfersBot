@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7dd42a61e746c308aa3348e24c907ba481eabbe6de049f53f39387b889be6ca0",
-      "title": "Brighton latest: Hurzeler praises 'resilience' of squad after Spurs draw",
-      "summary": "Brighton head coach Fabian Hurzeler says he was convinced Luka Vuskovic was a special talent after their first conversation. The 19-year-old defender, Brighton's £46m record signing, is set to face former club Tottenham for the first time on Tuesday. Hurzeler praised Vuskovic's consistency and mentality, and declined to say whether Brighton or Spurs got the better of the summer deals involving Vuskovic and Jan Paul van Hecke. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798622603.0188665,
-      "expires_at": 1798709003.0188665
-    },
-    {
       "key": "4a79f9394fb224bbbf21d3326e5ccb16e044c552d60a320de01b0bf0e2178c6f",
       "title": "Florian Wirtz jumps to Alexander Isak's defence after Andoni Iraola admission",
       "summary": "Florian Wirtz says he has a good connection with Alexander Isak and believes the goals will come for Liverpool. Isak has not scored in his last eight appearances and missed a clear chance in the 1-1 draw at Hull, while Liverpool have scored just five league goals in December. Andoni Iraola admitted his side are not converting enough of their chances ahead of Wednesday's game against Aston Villa. ⚽",
@@ -2239,6 +2230,21 @@
       "status": "posted",
       "recorded_at": 1798708799.5046976,
       "expires_at": 1798795199.5046976
+    },
+    {
+      "key": "027612b2251318713e379560437983c79074f76ae0e0fb246a43d511e0b0f215",
+      "title": "Andoni Iraola told how to fix Alexander Isak issue as Liverpool star achieves unwanted first",
+      "summary": "Alexander Isak has now gone eight successive Premier League appearances without scoring, his longest such run in England, after drawing a blank in Liverpool's 5-2 win at Aston Villa. Andy Gray said Andoni Iraola should keep selecting the striker, arguing one goal could spark a run of form. Liverpool host Coventry City on Saturday, with Hugo Ekitike still sidelined. ⚽",
+      "poll": {
+        "question": "Should Andoni Iraola keep starting Alexander Isak?",
+        "options": [
+          "Yes, back him to score",
+          "No, rest him for now"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798709109.231431,
+      "expires_at": 1798795509.231431
     }
   ]
 }
