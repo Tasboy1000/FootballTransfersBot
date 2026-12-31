@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "cd04faf9575bad0f703ab1c555f974ee03365ca80e8617292f9a5d646bcc2ece",
-      "title": "Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798627845.453679,
-      "expires_at": 1798714245.453679
-    },
-    {
-      "key": "e4d1cadda27ced11d1df13002974c009bf2b659ebb11c640c0098065cdeba711",
-      "title": "Konate on Liverpool exit and wanting to become best in the world",
-      "summary": "Ibrahima Konate says the circumstances behind his summer Liverpool exit were \"not what the fans think\" after he joined Real Madrid on a free transfer when his contract expired. The 27-year-old French defender, now playing regularly under Jose Mourinho, says he wants to become the best centre-back in the world. Konate also said he still loves Liverpool and its supporters. ⚽",
-      "poll": {
-        "question": "Will Ibrahima Konate become the world's best centre-back at Real Madrid?",
-        "options": [
-          "Yes, he will",
-          "No, he won't"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798627848.8999102,
-      "expires_at": 1798714248.8999102
-    },
-    {
       "key": "c0dcb76094a9f81b67106955a365d2a02dfb122a77c4a3e347636e275038098d",
       "title": "Arsenal tipped to sell Viktor Gyokeres in surprise January transfer",
       "summary": "Gabby Agbonlahor has predicted Arsenal could sell Viktor Gyokeres in January, saying the striker's spell at the club has \"not worked\". Gyokeres has yet to score in 13 Premier League appearances this season, mostly as a substitute, and Mikel Arteta has said Arsenal will look for opportunities to improve the squad. ⚽",
@@ -2287,6 +2263,24 @@
       "status": "posted",
       "recorded_at": 1798713743.4484894,
       "expires_at": 1798800143.4484894
+    },
+    {
+      "key": "89cb636f01354c2a499dc7eb104475649700eecc2093b52ab537bea8bd2bcb89",
+      "title": "Ref Watch LIVE! Another Maguire penalty, plus much more, analysed",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798714356.6898994,
+      "expires_at": 1798800756.6898994
+    },
+    {
+      "key": "5f2ac7d549eaf31d1caf62f73ce1d7aa9d15680a8eb849038094d3cd4f6c5aa6",
+      "title": "Arsenal need backing in January - and this time Andrea Berta can't afford to get it wrong",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798714357.790772,
+      "expires_at": 1798800757.790772
     }
   ]
 }
