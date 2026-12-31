@@ -1502,6 +1502,22 @@
       "status": "posted",
       "recorded_at": 1798750450.772025,
       "expires_at": 1798836850.772025
+    },
+    {
+      "key": "07ab65f90eda0a3f1356056a24a00127a9ed691dbaae03a09470a30fe76970a2",
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "summary": "Everton have been granted permission by Espanyol to speak with Spain striker Roberto Fernandez about a January move. Everton have committed to triggering his £29m release clause, though no formal offer has been submitted yet. The 24-year-old has scored nine goals in 17 La Liga matches this season and has two Spain caps. ⚽",
+      "poll": {
+        "question": "Will Roberto Fernandez be a good signing for Everton?",
+        "options": [
+          "Yes, exactly what they need",
+          "No, too risky",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798750758.2967472,
+      "expires_at": 1798837158.2967472
     }
   ]
 }
