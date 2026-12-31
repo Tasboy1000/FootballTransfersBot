@@ -2338,6 +2338,22 @@
       "status": "posted",
       "recorded_at": 1798680224.0325212,
       "expires_at": 1798766624.0325212
+    },
+    {
+      "key": "0373d32aed8442b61df58de6bfc36297dadbfb231fb00b6833e805cb95dd6309",
+      "title": "Duran at the double as Celtic remain in touch at the top",
+      "summary": "Camilo Duran scored twice as Celtic beat Dundee United 2-1 at Tannadice to stay four points behind Scottish Premiership leaders Rangers. Duran headed Celtic ahead before Bert Esselink equalised, then converted a rebound after his penalty was saved. Celtic face Rangers at Ibrox on Sunday. ⚽",
+      "poll": {
+        "question": "Who will win the Old Firm at Ibrox?",
+        "options": [
+          "Rangers",
+          "Celtic",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798680533.007146,
+      "expires_at": 1798766933.007146
     }
   ]
 }
