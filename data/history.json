@@ -2435,6 +2435,15 @@
       "status": "duplicate",
       "recorded_at": 1798680855.915909,
       "expires_at": 1798767255.915909
+    },
+    {
+      "key": "76292fa82b9b791965ebcfeb78a52d96652e70fddc348917b5728da9db9dd867",
+      "title": "Man Utd beat Sunderland for back-to-back wins",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798681166.087972,
+      "expires_at": 1798767566.087972
     }
   ]
 }
