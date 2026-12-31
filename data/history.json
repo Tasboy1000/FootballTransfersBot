@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "a0240c069fb71e338f5931f4e866b4ac37fb1c591fc01a66af8466a37d755ea9",
-      "title": "Report: Chiesa approves Roma move as Liverpool decision looms",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798624447.1738708,
-      "expires_at": 1798710847.1738708
-    },
-    {
-      "key": "cd10171bb241df86a8d0cd62fd423b09ebe3902c69cd88c5b99d65f7ca8a3a5d",
-      "title": "Rangers set to offer Raskin new deal - Gossip",
-      "summary": "Rangers are expected to offer midfielder Nicolas Raskin a new contract, with the player said to have no intention of leaving this season. The Ibrox club reportedly have no plans to move for Besiktas winger Vaclav Cerny despite reports in Turkey linking him with a January return. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798624449.836682,
-      "expires_at": 1798710849.836682
-    },
-    {
       "key": "d30ae4ef82415d7dfe1ee1dd093faffabc84dbaae05f84d6c9d06dc2e57e1961",
       "title": "Personal terms agreed: Arsenal lead Man Utd & Chelsea in race to sign 20 G/A star",
       "summary": "Arsenal reportedly lead the race to sign RB Leipzig winger Antonio Nusa in January, with the Norway international said to have agreed preliminary personal terms. Manchester United, Chelsea, Barcelona, Bayern Munich and Paris Saint-Germain are also interested. Leipzig are said to have lowered their asking price from around €125-130m, though a deal would still cost about €100m. ⚽",
@@ -2296,6 +2278,24 @@
       "status": "posted",
       "recorded_at": 1798710656.8919115,
       "expires_at": 1798797056.8919115
+    },
+    {
+      "key": "efa7119f4002a2907f24d2754e477cab9c248a472aa3c730c30ef7aa9bdc92b5",
+      "title": "Chiesa reacts after first Premier League goal of 2026-27: ‘I’ve done my job and I’m happy’",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798710963.7319593,
+      "expires_at": 1798797363.7319593
+    },
+    {
+      "key": "f9f4c7db7ea2148a07e09a4d32efa229e44d6d5f2a31d3f25fd08412556038b6",
+      "title": "“For a few weeks” – Pochettino confirms injury to Man United midfielder",
+      "summary": "Mauricio Pochettino has confirmed that Mason Mount is expected to be out for several weeks after picking up an injury in Manchester United's 2-0 win over Nottingham Forest. Mount completed the full 90 minutes but missed training and the subsequent 2-0 victory over Sunderland. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798710966.3650813,
+      "expires_at": 1798797366.3650813
     }
   ]
 }
