@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "180ec686b9a2e24bf836bf15a8dc8dae5df795000184129d08a9e1df3139410c",
-      "title": "Just in: Arsenal prepared to take major transfer gamble in January",
-      "summary": "Arsenal are reportedly prepared to go through the January window without signing an elite left-sided attacker despite Mikel Arteta's desire to strengthen. The club believe Christos Tzolis's form, Noni Madueke's versatility and Bukayo Saka's expected return give them enough attacking quality. RB Leipzig's Antonio Nusa remains a priority target but is valued at over €100m and Leipzig are reluctant to sell mid-season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798623832.688358,
-      "expires_at": 1798710232.688358
-    },
-    {
       "key": "29bfc15c848c55bafcef8cf3998cbbcc475626a7bcfa5c531b0b8eb36d0d096a",
       "title": "Man United make transfer U-turn after impressive performances of 22-year-old",
       "summary": "Manchester United are reportedly reconsidering their January priorities after Patrick Dorgu's encouraging performances under Mauricio Pochettino. United had been expected to target a left-back, but could now postpone that search and focus funds on a centre-back and a striker. Dorgu is also unlikely to be allowed to leave in January despite interest from Roma and Juventus. ⚽",
@@ -2287,6 +2278,15 @@
       "status": "duplicate",
       "recorded_at": 1798710036.05452,
       "expires_at": 1798796436.05452
+    },
+    {
+      "key": "12a13b53c5adc1edc0551a07ef52e5a43817deff0c1e3cafb2c58013381fbda8",
+      "title": "Video: Chiesa nets first Premier League goal in 15 months in Aston Villa 2-5 Liverpool",
+      "summary": "Federico Chiesa scored with his first touch after coming off the bench to give Liverpool a 3-2 lead in their 5-2 comeback win at Aston Villa. It was the winger's first Premier League goal in 15 months, having made just three league appearances totalling 32 minutes this season. Chiesa has been linked with a January return to Serie A. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798710346.4071918,
+      "expires_at": 1798796746.4071918
     }
   ]
 }
