@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b2451b65e49d722dbe492d3eacaac1c2e5372496dbdaddde7f6b05fd920a7c3f",
-      "title": "Video: André leaves Brazil for Napoli medical",
-      "summary": "Corinthians midfielder André has left Brazil and is travelling to Italy for medical tests ahead of a move to Napoli. The 20-year-old is expected to undergo his medical at Rome's Villa Stuart before heading to Naples, with Italian sources reporting a fee of around €12-13m. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798629464.796548,
-      "expires_at": 1798715864.796548
-    },
-    {
       "key": "3cab6dcd13e2fed762c3d12a8674225a45eee16b791675dde0b47300de090326",
       "title": "Jude Bellingham sees rare goal in crazy game as contract decision makes him untouchable",
       "summary": "Jude Bellingham has reportedly signed a new Real Madrid contract running until 2032, with an official announcement expected in the coming days. The England midfielder's current deal was due to expire in 2029, and the extension is said to place him among the world's best-paid players. ⚽",
@@ -2260,6 +2251,15 @@
       "status": "posted",
       "recorded_at": 1798715627.8723388,
       "expires_at": 1798802027.8723388
+    },
+    {
+      "key": "d7485da32bc6ce6ae931c2771d217a4ef4d3717b713762272e54e86eea84681a",
+      "title": "Unai Emery launches angry rant after red card vs Liverpool as apology issued",
+      "summary": "Unai Emery criticised the inconsistency of VAR after Tyrone Mings was sent off in Aston Villa's 5-2 defeat to Liverpool, comparing it to James McAtee avoiding a red card against Villa in September. Mings apologised to teammates and fans for the red card but said he did not believe the challenge was malicious or aggressive. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798715953.583085,
+      "expires_at": 1798802353.583085
     }
   ]
 }
