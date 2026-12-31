@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1135d299532dc8f558e04ecebb28114cf85b186a23aae021f738e30b4e691026",
-      "title": "Chelsea decide transfer stance for star who’s fallen out of favour with Xabi Alonso",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798613985.4720933,
-      "expires_at": 1798700385.4720933
-    },
-    {
       "key": "2fa982b6c0f2b0af5e2e1bb3c16cbbecfc3a0989c614bd5dfce0feb470a957f3",
       "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
       "summary": "Arsenal are expected to be active in the January window, with Mikel Arteta keen to add a left-sided attacker after summer moves for Morgan Rogers and Vinicius Jr fell through. RB Leipzig's Antonio Nusa is a target but is valued at over €100m, and Arsenal believe they can cope without an elite winger given Christos Tzolis's form and Bukayo Saka's return. The club are also focused on lowering the squad's average age and raising funds through sales. ⚽",
@@ -2359,6 +2350,24 @@
       "status": "posted",
       "recorded_at": 1798700181.5418487,
       "expires_at": 1798786581.5418487
+    },
+    {
+      "key": "5c92e616693c0a8b65e0b0afd2ef5e4e80658ace37b205252524a1df301621e4",
+      "title": "The 10 biggest sporting villains of 2026 – from Premier League scoundrel to Gianni Infantino",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798700488.9765556,
+      "expires_at": 1798786888.9765556
+    },
+    {
+      "key": "24fe85db0cec8585bf9163f871294ffdd280cd2a548d5f149b1e8ce41d3547e7",
+      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798700490.1528244,
+      "expires_at": 1798786890.1528244
     }
   ]
 }
