@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "908fba1e5c08a5b387cc071be3a538fa7a1f1a4c3d509611e7085d6db6136bdd",
-      "title": "Financial expert explains when Man City could learn their fate on financial charges",
-      "summary": "Manchester City's appeal hearing over Premier League financial-rule breaches concluded on December 21, with the independent Appeal Board yet to deliver its decision. Former club financial adviser Stefan Borson says a sanctions hearing may not take place until March if the appeal fails, though the process could conclude this season. Possible penalties include financial sanctions and points deductions, none of which have been confirmed. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798614604.761119,
-      "expires_at": 1798701004.761119
-    },
-    {
       "key": "71751a835c171e8aa38b26f4f5eee807e5f29d9a7f57d15d305d3d68d87ca2db",
       "title": "Wayne Rooney names Man United star who doesn’t want to be there and advises “creative” swap deal",
       "summary": "",
@@ -2368,6 +2359,15 @@
       "status": "posted",
       "recorded_at": 1798700800.1451194,
       "expires_at": 1798787200.1451194
+    },
+    {
+      "key": "ffef36d373749a7f27ce4af3d751918a1bf093628bb3a5fe429b6a4a7992344a",
+      "title": "The 10 best Manchester United long reads of 2026",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798701106.1081312,
+      "expires_at": 1798787506.1081312
     }
   ]
 }
