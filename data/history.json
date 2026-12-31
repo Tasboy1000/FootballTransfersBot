@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "7da59e173de32f50396b9bf50f0f212213f2f523b0e8f1fa5d2540881bba5457",
-      "title": "Why Roma prefer Chiesa over Garnacho as Chelsea and Liverpool set their terms",
-      "summary": "Roma reportedly favour a January move for Liverpool's Federico Chiesa over Alejandro Garnacho, partly because Liverpool would not demand an obligation to buy. Chelsea are said to want a loan for Garnacho with a mandatory purchase clause of at least €50m, which Roma cannot currently commit to. Roma would also need Liverpool to cover part of Chiesa's wages. ⚽",
-      "poll": {
-        "question": "Who should Roma sign in January?",
-        "options": [
-          "Federico Chiesa",
-          "Alejandro Garnacho"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798634776.8482919,
-      "expires_at": 1798721176.8482919
-    },
-    {
       "key": "fd7f6f732fb959fcb571dac45e1ca175d84c1d51b8e0f1ddda66c40dc91ab183",
       "title": "Footballer Diógenes dies aged 25 in tragic speedboat crash which also killed mum and baby son",
       "summary": "Santos goalkeeper Diógenes Vinicius has died aged 25 following a speedboat accident near Búzios, east of Rio de Janeiro. The club confirmed the deaths of Diógenes, his 11-month-old son Miguel, his mother Vilma Maria Silva and the child's nanny Kátia Regina Nunes, and declared three days of official mourning. Diógenes made 20 first-team appearances for Santos and ended last season as the starting goalkeeper. ⚽",
@@ -2144,6 +2129,33 @@
       "status": "posted",
       "recorded_at": 1798720904.849726,
       "expires_at": 1798807304.849726
+    },
+    {
+      "key": "b49d0f0e3ae7d29869afc3f133972467b7d7a34fb9b12a00245876fda1819526",
+      "title": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798721232.7064202,
+      "expires_at": 1798807632.7064202
+    },
+    {
+      "key": "0171880bf0a379aa6e86527aca2bb3b78653bc0a0027394ebe84bbda29464e11",
+      "title": "How Pochettino has reawakened Man Utd's difference-makers",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798721235.2732203,
+      "expires_at": 1798807635.2732203
+    },
+    {
+      "key": "ec07b099b72a890b8e8aa510284b9ea4323533074d12926da60ec205b940ba06",
+      "title": "Man City have already made three moves to secure their next number one",
+      "summary": "Manchester City's goalkeeper situation remains unsettled after Enzo Maresca dropped Gianluigi Donnarumma, with Geronimo Rulli starting the draw at Everton. City have also protected their future options by securing matching rights on James Trafford, buying back Pierce Charles and developing Oliver Whatmuff. Inter are reportedly monitoring Donnarumma's position. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798721238.396315,
+      "expires_at": 1798807638.396315
     }
   ]
 }
