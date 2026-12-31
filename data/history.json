@@ -1518,6 +1518,24 @@
       "status": "posted",
       "recorded_at": 1798750758.2967472,
       "expires_at": 1798837158.2967472
+    },
+    {
+      "key": "d2f19f69db61c972771ef43fb77c99b82e6df1fb51325a7dc7eef53d9b43b9b4",
+      "title": "‘Deal on’: Sky Germany journalist drops significant update on Rio Ngumoha’s Liverpool future",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798751065.5181484,
+      "expires_at": 1798837465.5181484
+    },
+    {
+      "key": "bba334c9ed1fd89905fbcadde6d6526188dd298bab0c050e2c7f2b2c5fb9010c",
+      "title": "Black football pioneer Stacey dies aged 82",
+      "summary": "Steve Stacey, the first footballer of African-American heritage to play professionally in the English Football League, has died aged 82. Bristol-born Stacey made 119 appearances for Wrexham from 1966 and later became Ipswich Town's first black player, also playing for Charlton Athletic and Exeter City. Wrexham confirmed he died on Christmas Eve in Australia, where he had lived for four decades. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798751067.4498959,
+      "expires_at": 1798837467.4498959
     }
   ]
 }
