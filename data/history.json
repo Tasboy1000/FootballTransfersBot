@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "29bfc15c848c55bafcef8cf3998cbbcc475626a7bcfa5c531b0b8eb36d0d096a",
-      "title": "Man United make transfer U-turn after impressive performances of 22-year-old",
-      "summary": "Manchester United are reportedly reconsidering their January priorities after Patrick Dorgu's encouraging performances under Mauricio Pochettino. United had been expected to target a left-back, but could now postpone that search and focus funds on a centre-back and a striker. Dorgu is also unlikely to be allowed to leave in January despite interest from Roma and Juventus. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798624139.8365998,
-      "expires_at": 1798710539.8365998
-    },
-    {
       "key": "a0240c069fb71e338f5931f4e866b4ac37fb1c591fc01a66af8466a37d755ea9",
       "title": "Report: Chiesa approves Roma move as Liverpool decision looms",
       "summary": "",
@@ -2287,6 +2278,24 @@
       "status": "posted",
       "recorded_at": 1798710346.4071918,
       "expires_at": 1798796746.4071918
+    },
+    {
+      "key": "9d6937249f5980f13867a111100f8054ff2e63cf8487e8fbb617f95e933ebe02",
+      "title": "Disney+ and Premier Sports to share every LaLiga match in UK and Ireland from January",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798710652.626818,
+      "expires_at": 1798797052.626818
+    },
+    {
+      "key": "3f5c6264303d174e06c36d40bff94a4b8b376d314de14fb97695d103278e2211",
+      "title": "Liverpool and Man United are closely monitoring ‘modern midfielder’ worth €50m",
+      "summary": "Liverpool and Manchester United are among several European clubs monitoring PSV Eindhoven midfielder Paul Wanner, according to reports. The 21-year-old Austrian international is also on the shortlists of Newcastle, Aston Villa, Real Madrid, Barcelona and Bundesliga clubs, though no formal offers have been made. PSV signed Wanner from Bayern Munich in 2025 and could demand around €45-50m, with a summer move seen as more realistic than a January departure. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798710656.8919115,
+      "expires_at": 1798797056.8919115
     }
   ]
 }
