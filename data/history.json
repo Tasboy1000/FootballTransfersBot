@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "404d54ae31259f52c9322fbe09cf9e5be750165cbb2ea94b76771f3035811df1",
-      "title": "Report: Man United handed potential opportunity to sign Premier League defender",
-      "summary": "Nottingham Forest could reportedly consider substantial offers for full-back Neco Williams in January, with former Manchester United chief scout Mick Brown suggesting the defender may not suit Oliver Glasner's system. Williams, under contract until 2030, has recently been benched against Everton and Manchester United. United and Tottenham have previously been linked, though no bid has been reported and United's priorities are said to be centre-back and attack. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798613371.7135744,
-      "expires_at": 1798699771.7135744
-    },
-    {
       "key": "14f83f80bde104734e04829fc4f61f8a7cd0e16061d4a4fe9e52e5cb9488ec75",
       "title": "“It’s pretty unlikely” – Pochettino warned over Man United interest in English attacker",
       "summary": "Football finance expert Stefan Borson says a Manchester United move for Ollie Watkins is \"pretty unlikely\" because of the financial package involved, with Watkins having said he has no interest in returning to the Premier League from Al-Hilal. Ivan Toney remains on United's radar but no formal offer has been confirmed, and Crystal Palace's Jean-Philippe Mateta has also been linked. United are looking to strengthen their attack under Mauricio Pochettino while Benjamin Šeško recovers from injury. ⚽",
@@ -2359,6 +2350,15 @@
       "status": "posted",
       "recorded_at": 1798699565.4994638,
       "expires_at": 1798785965.4994638
+    },
+    {
+      "key": "66a77cff6a0117e00f77f5e6470eeca80d5c232fec58c3027d4e05f85860dfb7",
+      "title": "Liverpool defender makes January transfer decision amid European interest",
+      "summary": "Jeremie Frimpong reportedly plans to stay at Liverpool through the January transfer window despite interest from several top European clubs. Borussia Dortmund had been linked with a loan move for the 26-year-old, but Sky Germany's Florian Plettenberg says a mid-season departure is unlikely. Frimpong has struggled for consistent minutes since joining from Bayer Leverkusen in 2025. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798699873.244491,
+      "expires_at": 1798786273.244491
     }
   ]
 }
