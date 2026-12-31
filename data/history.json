@@ -2349,6 +2349,22 @@
       "status": "posted",
       "recorded_at": 1798693738.829389,
       "expires_at": 1798780138.829389
+    },
+    {
+      "key": "12ced57905881df0080c66bae41a8ae1b4e092253343f44880ec2291256054d4",
+      "title": "Liverpool news: Andoni Iraola approves £42m deal with star to arrive next week",
+      "summary": "Liverpool are reportedly interested in Real Madrid left-back Álvaro Carreras, with Andoni Iraola keen to strengthen his defence in January. Madrid signed the 23-year-old from Benfica for around £42m last year but he has struggled for minutes since Marc Cucurella's arrival, and Chelsea, Roma and Juventus are also linked. Liverpool are also working to bring teenage striker Djylian N'Guessan from his Brest loan earlier than planned, with the 18-year-old expected to join the U21 set-up. ⚽",
+      "poll": {
+        "question": "Should Liverpool sign Álvaro Carreras in January?",
+        "options": [
+          "Yes, sign him now",
+          "Wait until summer",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798695882.335471,
+      "expires_at": 1798782282.335471
     }
   ]
 }
