@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "9f457754005c5950ea6de13ff26d45beb53ff3f398c67346b17309e1be1c589b",
-      "title": "Quiz: How well do you remember the Championship in 2026?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798633533.1879084,
-      "expires_at": 1798719933.1879084
-    },
-    {
-      "key": "a33c5a28294a8bd543bd7907c4fbe11cb3d2028b7e26da467202190fcbf1454e",
-      "title": "James McClean announces retirement as Wrexham and Ryan Reynolds share posts",
-      "summary": "James McClean has announced his retirement from football at the age of 37, ending a 21-year career. The former Republic of Ireland international, capped 103 times, played for Sunderland, Wigan, West Brom, Stoke and Wrexham before returning to Derry City in January. Wrexham and co-owner Ryan Reynolds paid tribute to the winger, who won back-to-back promotions with the club. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798633536.5523837,
-      "expires_at": 1798719936.5523837
-    },
-    {
       "key": "020266d27222cdac83969808755dc6dbab3185d5f95a010c8d4c8e4d0cce0b43",
       "title": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out",
       "summary": "Lisandro Martinez has returned to Manchester United training ahead of Wednesday's Premier League game against Sunderland after almost four weeks out. Mason Mount is being assessed after feeling discomfort against Nottingham Forest, while Joshua Zirkzee missed training through illness and Matheus Cunha was also absent. Patrick Dorgu took part despite groin tightness. ⚽",
@@ -2160,6 +2142,15 @@
       "status": "posted",
       "recorded_at": 1798719915.2608354,
       "expires_at": 1798806315.2608354
+    },
+    {
+      "key": "d4a75d844a32a8b2773a913ca829ff54c71f6930744257de0e55fa342f9bd405",
+      "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
+      "summary": "AC Milan have reportedly identified Manchester United winger Amad Diallo as their main alternative to Endrick if Real Madrid refuse to sanction a January exit. United value the 24-year-old at around €45m, and no formal approach has been made. Milan are also seeking a centre-back after Mario Gila was ruled out for the season with a knee injury. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798720243.9844756,
+      "expires_at": 1798806643.9844756
     }
   ]
 }
