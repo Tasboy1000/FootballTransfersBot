@@ -2358,6 +2358,24 @@
       "status": "duplicate",
       "recorded_at": 1798690372.388819,
       "expires_at": 1798776772.388819
+    },
+    {
+      "key": "0117afd9caad5d9d2e5007c1f889fe7a86864a6608ba516c86f31897045d144f",
+      "title": "Rayan Cherki offers reminder of what Man City are and should be",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798693735.6563733,
+      "expires_at": 1798780135.6563733
+    },
+    {
+      "key": "4388ac092cc448c65fc2e61cd558afc6a7a308accc7be37753be23cdd94247cb",
+      "title": "Man Utd news: Negotiations underway for £40m move as Pochettino warned over ‘panic buy’",
+      "summary": "Manchester United are reportedly targeting Juventus defender Lloyd Kelly, who is said to be available for around £25m, though a former Everton CEO has warned the move would be a panic buy and suggested a loan instead. United are also said to be on the back foot after Nottingham Forest opened negotiations with shortlisted target Maximiliano Araújo, with a £40m bid reported. Mauricio Pochettino's side are prioritising signings who can make an immediate impact in January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798693738.829389,
+      "expires_at": 1798780138.829389
     }
   ]
 }
