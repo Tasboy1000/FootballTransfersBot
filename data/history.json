@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b28428d7ba1d91a2b336e5ef2b28f0fca9f1f2e105022e0fcbea7ed35cb8b058",
-      "title": "Papers: Everton and Man Utd keen on Stones as doubts linger over Martinez's future",
-      "summary": "Manchester United and Everton are reportedly interested in bringing John Stones back to England in January, according to the Daily Mirror. Borussia Dortmund are said to be weighing a January loan move for Liverpool's Jeremie Frimpong. Lisandro Martinez has resumed training amid doubts over his Manchester United future. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798588824.1408322,
-      "expires_at": 1798675224.1408322
-    },
-    {
       "key": "c955dbf6b5e9f76d93cda42795ad80d13e24ebb3466babfc332d454864abb041",
       "title": "'Be careful what you wish for' - Moyes warns fans",
       "summary": "Everton manager David Moyes has warned fans to \"be careful what you wish for\" after criticism during the club's eight-game winless Premier League run. Moyes said he wants to build the club and hopes January signings can lift morale, with Everton 13th and six points clear of the relegation zone. ⚽",
@@ -2272,6 +2263,15 @@
       "status": "duplicate",
       "recorded_at": 1798674656.5512345,
       "expires_at": 1798761056.5512345
+    },
+    {
+      "key": "2e58cb411829863cc3fe19f9bb015a81154b2d170089ca9175ddaac5e6c9f267",
+      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798675274.6127572,
+      "expires_at": 1798761674.6127572
     }
   ]
 }
