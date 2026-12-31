@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fe9682af8f2fe5d2d30a08fb37dc2e3a6e5d0165081159077c9e140f24bc94c2",
-      "title": "Robbie Savage knee-slides after last-gasp win against son Charlie’s team – but warned it could backfire",
-      "summary": "Peterborough United came from behind to beat Reading 2-1 in League One on Tuesday, with Harry Leonard scoring twice in the 88th and 89th minutes. Manager Robbie Savage celebrated by knee-sliding in front of the away fans at full-time, admitting he \"got a bit carried away\". The win lifted Peterborough out of the relegation zone, though they could drop back into the bottom four if they lose at AFC Wimbledon on New Year's Day. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798632914.0108848,
-      "expires_at": 1798719314.0108848
-    },
-    {
       "key": "78d40663bb7bf626113ca88bedef6b6138913d610aabde286c72bcdbfa41b1e9",
       "title": "Football Italia Show: The best and worst of Serie A in 2026",
       "summary": "",
@@ -2103,6 +2094,69 @@
       "status": "posted",
       "recorded_at": 1798719211.1103196,
       "expires_at": 1798805611.1103196
+    },
+    {
+      "key": "0c8fb938393fac64b49ba337901370811b8191f593cb4cb6b230e2a57dcf80b1",
+      "title": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798719536.3426015,
+      "expires_at": 1798805936.3426015
+    },
+    {
+      "key": "3966e54c2765c62541c3ea234a3ffff859d3eca0a4af9f0e17fc663683d77e7f",
+      "title": "Arsenal confirm Max Dowman contract after young star's record-breaking year",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798719537.345872,
+      "expires_at": 1798805937.345872
+    },
+    {
+      "key": "70337a5501b9b1ad8397dfd214e77d869840fb017c1ed1845dd1ee696feace45",
+      "title": "Dowman signs first professional Arsenal contract after turning 17",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798719538.3995392,
+      "expires_at": 1798805938.3995392
+    },
+    {
+      "key": "448232cf2ac6272ab989ba729b759fa8e24c28cd1b47e1f04df2fdb8193881fb",
+      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798719539.4351418,
+      "expires_at": 1798805939.4351418
+    },
+    {
+      "key": "0bba68b29d1aabbec76db66c1489824a8a795077e7fb3c3914ab27e89e2267c0",
+      "title": "January transfer window 2027: what every Women’s Super League club wants",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798719539.4566934,
+      "expires_at": 1798805939.4566934
+    },
+    {
+      "key": "d8c799fabdb51fb56039f93ad319d04711dd841e3240c0a108882e25fa0ceef2",
+      "title": "Man United risk losing another transfer target as talks opened for £40million move",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798719540.8445842,
+      "expires_at": 1798805940.8445842
+    },
+    {
+      "key": "fe9682af8f2fe5d2d30a08fb37dc2e3a6e5d0165081159077c9e140f24bc94c2",
+      "title": "Robbie Savage knee-slides after last-gasp win against son Charlie’s team – but warned it could backfire",
+      "summary": "Peterborough United came from behind to beat Reading 2-1 in League One, with Harry Leonard scoring twice late on. Manager Robbie Savage celebrated with a knee-slide in front of the away fans, admitting he \"got a bit carried away\". The win lifted Peterborough out of the relegation zone.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798719544.9109046,
+      "expires_at": 1798805944.9109046
     }
   ]
 }
