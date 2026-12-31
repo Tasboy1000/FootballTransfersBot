@@ -2241,6 +2241,15 @@
       "status": "non_news",
       "recorded_at": 1798714357.790772,
       "expires_at": 1798800757.790772
+    },
+    {
+      "key": "da9d10a25fea657ea94e26fb27e05b433f76aed3242ef84c0315b63ecabefcd9",
+      "title": "PSG yet to make Yildiz offer as Juventus set €120m threshold",
+      "summary": "PSG have still not made an offer to Juventus for Kenan Yildiz, with Tuttosport reporting the French champions have also failed to convince the player and the financial gap has cooled talks. Juventus see €120m as the starting point for any discussion. Chelsea are said to be keenest, ahead of Arsenal, while Bayern Munich are monitoring him. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798714973.669491,
+      "expires_at": 1798801373.669491
     }
   ]
 }
