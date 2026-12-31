@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "6111e9615fe56f001a9fcefd21bc0445e2f87a9a893464f85dd5d9ef18971c8f",
-      "title": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
-      "summary": "Inter Milan have made early moves as they consider signing Gianluigi Donnarumma from Manchester City in the summer, the Daily Mail reports. Donnarumma has been dropped by Enzo Maresca after a series of errors, with Geronimo Rulli starting in his place. His salary is seen as the main obstacle to a return to Italy. ⚽",
-      "poll": {
-        "question": "Should Manchester City sell Gianluigi Donnarumma this summer?",
-        "options": [
-          "Yes, sell him",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798628819.7644641,
-      "expires_at": 1798715219.7644641
-    },
-    {
       "key": "db5aefeef043359d590d6587f995b535255a30fd078033c0432bd7d02a03710b",
       "title": "Newspaper reveals Yildiz’s salary demands as PSG talks continue",
       "summary": "Corriere dello Sport reports that Kenan Yildiz is seeking a €10m-a-year salary from Paris Saint-Germain, while the French club have so far offered €6m. PSG have been authorised to speak with the player's representatives but have not yet made an official bid to Juventus. Yildiz is said to be unsure whether PSG's offer reflects the key role he wants, with Juventus reportedly willing to sell for €100m or more. ⚽",
@@ -2250,6 +2235,24 @@
       "status": "posted",
       "recorded_at": 1798714973.669491,
       "expires_at": 1798801373.669491
+    },
+    {
+      "key": "f97811f0e3b1c539b8112e5b92577cc959db7ed2101d6bc0714cf099593c6c8d",
+      "title": "What were the most-read Scottish sport stories of 2026?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798715298.3602657,
+      "expires_at": 1798801698.3602657
+    },
+    {
+      "key": "db98d198f712205e95910b879380050e5f64cfb07854e2335b3d7c7247673ecc",
+      "title": "Mauricio Pochettino might have to change his winning formula at Manchester United",
+      "summary": "Manchester United's midfield options are stretched for the trip to Brighton, with Andrey Santos suspended after a fifth booking and Mason Mount a doubt following a knock against Nottingham Forest. Mauricio Pochettino has recently used a midfielder on the left of his front three to add control, but may have to revert to a natural winger. Carlos Baleba is expected back from a hamstring injury towards the end of January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798715300.6738806,
+      "expires_at": 1798801700.6738806
     }
   ]
 }
