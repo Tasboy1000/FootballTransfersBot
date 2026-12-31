@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "f52e6599659f16a496bdbb9b525e820adf51e1d597c9fa2e9feae64b313f2011",
-      "title": "Brighton claim point at Spurs as Marmoush scores then misses sitter",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798589748.5940726,
-      "expires_at": 1798676148.5940726
-    },
-    {
-      "key": "24b4ace374badb60c64128f2f4e2cb57ca0892bf900eb7eae39d4a01d1e76a79",
-      "title": "Boro win; West Ham beat Saints & Stoke up to second - EFL highlights",
-      "summary": "Huddersfield's Joe Taylor scored a stoppage-time equaliser to earn a 1-1 draw at Stockport, who had two players sent off in the League One top-of-the-table clash. Stockport remain level on points with the Terriers at the summit. Elsewhere, Oxford missed the chance to close the gap after a 2-1 defeat at Bromley, while Luton climbed to fourth with a 3-0 win at AFC Wimbledon. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798589751.1506066,
-      "expires_at": 1798676151.1506066
-    },
-    {
       "key": "fc1cf2cc7e17e349573474282bb31210b5f37d062d8a64f2f3d37df20ccd089a",
       "title": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
       "summary": "Mauricio Pochettino says he deliberately avoided looking at the Premier League table during his first weeks at Manchester United, focusing instead on improving the team. United beat Nottingham Forest on Sunday to climb out of the bottom three and face Sunderland on Wednesday. Pochettino insists there is still plenty of work to do and wants his players to keep their focus. ⚽",
@@ -2266,6 +2248,15 @@
       "status": "posted",
       "recorded_at": 1798675897.9429166,
       "expires_at": 1798762297.9429166
+    },
+    {
+      "key": "8754e0ed3b7fd84f98bbff9a1eb7abd07dc9a8763e026d222532e24a51341bc0",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "summary": "Marcus Rashford has two goals and three assists in four appearances since returning to the Manchester United fold, and his future is set to shape the club's January window. Mauricio Pochettino said United are not thinking about selling Rashford, while Gary Neville argued his recent form makes an exit hard to justify. United still prioritise a striker and centre-back, with Amad Diallo, Lisandro Martinez and Joshua Zirkzee among those facing uncertain futures. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798676207.565553,
+      "expires_at": 1798762607.565553
     }
   ]
 }
