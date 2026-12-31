@@ -2157,6 +2157,24 @@
       "status": "posted",
       "recorded_at": 1798719544.9109046,
       "expires_at": 1798805944.9109046
+    },
+    {
+      "key": "6028f3a3cd11063d9b8924954f8aa69e02f1958f36f7e0ef17e110bcc3f6708c",
+      "title": "Why there is only one Premier League game on New Year’s Day?",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798719583.0289595,
+      "expires_at": 1798805983.0289595
+    },
+    {
+      "key": "2267730cbf1eada76de6a995269463b8e58ab00b9b1b2422b6e9580c301a4a14",
+      "title": "Man Utd suffer transfer blow as Premier League rivals open talks for £40m target",
+      "summary": "Nottingham Forest have reportedly opened talks with Sporting Lisbon over Maxi Araujo, with a fee of around £40m on the table for the Uruguay international. Manchester United had been expected to move for a left-back in January but are now prioritising a striker and centre-back, partly due to Patrick Dorgu's form. Araujo, 26, has two goals and four assists in 21 games this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798719586.5541031,
+      "expires_at": 1798805986.5541031
     }
   ]
 }
