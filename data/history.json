@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7d8de3b7887ba8f98b0f76b702c0db2e9b90b80b41dfb78420c41890e7248b24",
-      "title": "Latest: Arsenal handed major challenge in pursuit of €120m attacker Yildiz",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798616137.8688707,
-      "expires_at": 1798702537.8688707
-    },
-    {
       "key": "105524e131b62c3029b8f8c5017c27b884f8750d6d11fc7a595900c3760b4010",
       "title": "Three top clubs eyeing Manchester United star who’s available for £50m",
       "summary": "",
@@ -2350,6 +2341,15 @@
       "status": "duplicate",
       "recorded_at": 1798701435.708508,
       "expires_at": 1798787835.708508
+    },
+    {
+      "key": "43447c69f09e9bd0777a9807535edb1f1b33d44a30aab3abd09c905db34402c1",
+      "title": "Man United transfer news LIVE: £42m target arrives at Old Trafford as Pochettino makes promise",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798702660.1261292,
+      "expires_at": 1798789060.1261292
     }
   ]
 }
