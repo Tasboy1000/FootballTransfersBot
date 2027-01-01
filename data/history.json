@@ -807,6 +807,21 @@
       "status": "posted",
       "recorded_at": 1798810822.7816586,
       "expires_at": 1798897222.7816586
+    },
+    {
+      "key": "51d0ed9fc7fa309afb30153f57f27a3edd28af55136a620d56d18e67fb3eae6d",
+      "title": "Jose Mourinho in major Trent Alexander-Arnold U-turn after green lighting transfer",
+      "summary": "Marca reports that Real Madrid coach Jose Mourinho is preparing to use Trent Alexander-Arnold in midfield, a reversal of his earlier stance that the England international is not a midfielder. Alexander-Arnold has made just 12 appearances this season and only two minutes of La Liga football since late November. Mourinho has said he does not expect the 28-year-old to leave in January. ⚽",
+      "poll": {
+        "question": "Where is Trent Alexander-Arnold best used?",
+        "options": [
+          "Right-back",
+          "Midfield"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798811130.3200629,
+      "expires_at": 1798897530.3200629
     }
   ]
 }
