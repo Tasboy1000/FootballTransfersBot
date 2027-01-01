@@ -1508,6 +1508,15 @@
       "status": "posted",
       "recorded_at": 1798832750.5748444,
       "expires_at": 1798919150.5748444
+    },
+    {
+      "key": "ac5136dc16aebf38b3bc1569c427aa594edd12631ccbc10de2cdcff1c8ecd4df",
+      "title": "Burnley match 2026 home win total with New Year's Day fightback",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798833368.5178666,
+      "expires_at": 1798919768.5178666
     }
   ]
 }
