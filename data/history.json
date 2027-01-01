@@ -1635,6 +1635,30 @@
       "status": "posted",
       "recorded_at": 1798842982.3571415,
       "expires_at": 1798929382.3571415
+    },
+    {
+      "key": "833c12ce50fab1ba81243b3ab87c822a59634f91253c4848c83640662f068f6b",
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798843290.7048519,
+      "expires_at": 1798929690.7048519
+    },
+    {
+      "key": "ba24c82185b389447a21222527e979b74a7b5e5ee4012df8f974120650230a4e",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "summary": "Mikel Arteta says Bukayo Saka is close to returning for Arsenal and could feature against Ipswich on Saturday. The forward has been out for over two months with a quad injury sustained in the Champions League against Bayern Munich and has returned to training with the squad. ⚽",
+      "poll": {
+        "question": "Should Saka start against Ipswich or come off the bench?",
+        "options": [
+          "Start",
+          "Bench"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798843294.003353,
+      "expires_at": 1798929694.003353
     }
   ]
 }
