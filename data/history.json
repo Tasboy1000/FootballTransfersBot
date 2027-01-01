@@ -1226,6 +1226,21 @@
       "status": "posted",
       "recorded_at": 1798824676.1450224,
       "expires_at": 1798911076.1450224
+    },
+    {
+      "key": "a0ef798816dfd6e894f94b8f11b5993e64ffbbc33ac42cf87288fad4196e6931",
+      "title": "Tottenham handed major transfer concern as Euro giants make enquiry for key star",
+      "summary": "Barcelona have reportedly made enquiries about Tottenham defender Micky van de Ven as they search for a left-sided centre-back in January. The 25-year-old Netherlands international is under a long-term contract at Spurs, who are said to be reluctant to consider a sale. Barcelona are also assessing other defensive options, including Alessandro Bastoni, Nico Schlotterbeck and Josko Gvardiol. ⚽",
+      "poll": {
+        "question": "Should Tottenham sell Micky van de Ven to Barcelona?",
+        "options": [
+          "Yes, for the right price",
+          "No, he is untouchable"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798824985.7313101,
+      "expires_at": 1798911385.7313101
     }
   ]
 }
