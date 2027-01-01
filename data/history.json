@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "94a73ea991501a2d4ecc48398a8d6f0b0af57afac490d5b38362421231a201d8",
-      "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
-      "summary": "Christian Pulisic has backed Milan striker Gonçalo Ramos to start scoring, saying the first season in Serie A is not easy and that the team must help him. Pulisic also described Real Madrid forward Endrick as \"strong\" amid Milan's continued interest in the Brazilian. Milan sit third in Serie A, seven points behind leaders Lazio, after a 1-1 draw with Como. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798718559.1677473,
-      "expires_at": 1798804959.1677473
-    },
-    {
       "key": "b6cb5cf1401884e00f1a282a0669d3969ff7f70be840a6a11f53cc79a03080f0",
       "title": "Arsenal's Dowman signs first professional contract",
       "summary": "Max Dowman has signed his first professional contract at Arsenal, running until 2029 with an option to extend by two further years. The 17-year-old midfielder, the youngest goalscorer in Premier League history, has made 12 appearances in all competitions this season. ⚽",
@@ -852,6 +843,30 @@
       "status": "non_news",
       "recorded_at": 1798804934.0162823,
       "expires_at": 1798891334.0162823
+    },
+    {
+      "key": "123ebdb5e33b533e8091886ab61540b0efdd269ec1f715fe2bdf51bbc1ed2d13",
+      "title": "Millwall vs Wolves LIVE!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798805243.3249786,
+      "expires_at": 1798891643.3249786
+    },
+    {
+      "key": "9cdb3b1ec5cb616cdddb86ced922db2884b6bb80f0f60b0fc95416b60236e0c3",
+      "title": "Real Madrid start 2027 without Courtois and Endrick after training-ground injuries",
+      "summary": "Real Madrid will start 2027 without Thibaut Courtois and Endrick after both were injured in training. Courtois suffered a grade-two ankle sprain and is expected to miss three to four weeks, while Endrick has a broken foot requiring surgery and faces three to five months out. Madrid, eight points behind Barcelona, host Getafe on 3 January. ⚽",
+      "poll": {
+        "question": "Who should start in goal for Real Madrid while Courtois is out?",
+        "options": [
+          "Lunin",
+          "Another option"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798805246.5958774,
+      "expires_at": 1798891646.5958774
     }
   ]
 }
