@@ -1668,6 +1668,30 @@
       "status": "posted",
       "recorded_at": 1798843603.6071794,
       "expires_at": 1798930003.6071794
+    },
+    {
+      "key": "a07a6beeb1b58504edde90f94e58bda793f1e8c5a278c28f1d4627d5a289bc04",
+      "title": "Man United wonderkid recalled from loan disaster with decision made on future",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798843913.0818086,
+      "expires_at": 1798930313.0818086
+    },
+    {
+      "key": "29bca0931a4f43a5c06bc5d524eb4b1aff287c779f791f9b54fcc5583ae9b6de",
+      "title": "Mikel Arteta issues Declan Rice demand after Arsenal boss raises concern",
+      "summary": "Mikel Arteta says he speaks to Declan Rice every week about his body language, calling him Arsenal's \"thermostat\" who must raise the team's temperature rather than show fatigue. Arteta admitted Rice had to be substituted at Fulham because he was struggling to finish the game, but said resting such an important player is not easy. Arteta also said Bukayo Saka could feature against Ipswich after two months out with a thigh injury. ⚽",
+      "poll": {
+        "question": "Should Arsenal rest Declan Rice more often?",
+        "options": [
+          "Yes, manage his minutes",
+          "No, he must play every game"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798843916.9760914,
+      "expires_at": 1798930316.9760914
     }
   ]
 }
