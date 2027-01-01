@@ -1081,6 +1081,23 @@
       "status": "posted",
       "recorded_at": 1798820363.3796794,
       "expires_at": 1798906763.3796794
+    },
+    {
+      "key": "20a142a1a5bbfee99722a065d22b046fd73f8bd555aa942ee9e4846f749b078f",
+      "title": "Aaron Ramsdale eyed up for Premier League return as interest heats up for exiled goalkeeper",
+      "summary": "Ipswich Town and West Ham United are interested in signing Southampton goalkeeper Aaron Ramsdale, with Serie A clubs also said to be monitoring him. The 28-year-old has not made a matchday squad for Southampton this season, with his only appearances coming for their Under-21s. Ramsdale spent last season on loan at Newcastle, who chose not to activate their buy option. ⚽",
+      "poll": {
+        "question": "Where should Aaron Ramsdale go in January?",
+        "options": [
+          "Ipswich Town",
+          "West Ham United",
+          "Serie A club",
+          "Stay at Southampton"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798820672.188172,
+      "expires_at": 1798907072.188172
     }
   ]
 }
