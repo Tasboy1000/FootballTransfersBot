@@ -1394,6 +1394,33 @@
       "status": "posted",
       "recorded_at": 1798829333.5810416,
       "expires_at": 1798915733.5810416
+    },
+    {
+      "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
+      "title": "Forest latest: 'Offer rejected for Premier League defender'",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798829641.0898168,
+      "expires_at": 1798916041.0898168
+    },
+    {
+      "key": "9f194253b832077940c2fee2d6ed899802191ecf5230709b2475a903d726a3da",
+      "title": "Mauricio Pochettino gives blunt response to Harry Maguire and Luke Shaw's Man Utd futures",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798829642.236051,
+      "expires_at": 1798916042.236051
+    },
+    {
+      "key": "a5194c5bc5b3b3cedcee9abf8e3853f1ef681a4b1c902d23e757fb549c00b493",
+      "title": "Xabi Alonso reveals Wesley Fofana's fate after Chelsea star apologises to fans",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798829643.2757583,
+      "expires_at": 1798916043.2757583
     }
   ]
 }
