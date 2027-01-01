@@ -774,6 +774,15 @@
       "status": "posted",
       "recorded_at": 1798809876.625746,
       "expires_at": 1798896276.625746
+    },
+    {
+      "key": "48118e4d26c6d59bc6ab89fd63c14f085a49153ba9864f996628de2973628c1e",
+      "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798810184.1584437,
+      "expires_at": 1798896584.1584437
     }
   ]
 }
