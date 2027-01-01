@@ -1113,6 +1113,23 @@
       "status": "posted",
       "recorded_at": 1798820979.9090908,
       "expires_at": 1798907379.9090908
+    },
+    {
+      "key": "afcd3ac76f37459f53ec9180d020ff3f2d5e67002483a1cde941e63f59c7c1a7",
+      "title": "Man Utd, Chelsea and Liverpool join Tottenham in race for 21-year-old midfield talent",
+      "summary": "Newcastle United are reportedly monitoring CSKA Moscow midfielder Matvey Kislyak, with Manchester United, Chelsea, Liverpool, Tottenham and Brighton also said to be watching the 21-year-old. CSKA are understood to value him at around €35m, while Galatasaray are exploring a loan deal worth €20m-€25m with an option to buy. Premier League clubs could face complications due to UK government sanctions on transactions involving Russian clubs. ⚽",
+      "poll": {
+        "question": "Which club would be the best move for Matvey Kislyak?",
+        "options": [
+          "Newcastle",
+          "Manchester United",
+          "Chelsea",
+          "Liverpool"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798821594.7987983,
+      "expires_at": 1798907994.7987983
     }
   ]
 }
