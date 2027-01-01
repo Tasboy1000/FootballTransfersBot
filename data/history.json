@@ -846,6 +846,22 @@
       "status": "posted",
       "recorded_at": 1798811746.2435033,
       "expires_at": 1798898146.2435033
+    },
+    {
+      "key": "bc4b0f86878380a9e1b4deddc0e58f8d688b54a9a975ff424707c5e6c3622128",
+      "title": "Milan: 2026 in review – Collapse, clear-out and the Amorim revolution",
+      "summary": "AC Milan ended 2026 third in Serie A under new coach Ruben Amorim, seven points behind leaders Lazio, after a summer overhaul that followed a late-season collapse and a fifth-place finish. RedBird spent around €165m on players including club-record signing Goncalo Ramos, Diego Moreira and Mario Gila, while Rafael Leao left for Galatasaray. Milan also revived their Europa League hopes with wins over Olympiacos and Sunderland. ⚽",
+      "poll": {
+        "question": "Can Amorim's Milan win the Serie A title this season?",
+        "options": [
+          "Yes, they will catch Lazio",
+          "No, Lazio hold on",
+          "Top four only"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798812055.2511778,
+      "expires_at": 1798898455.2511778
     }
   ]
 }
