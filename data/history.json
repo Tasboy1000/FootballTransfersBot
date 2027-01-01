@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "962dd02c58c255d4c38d958b9ccbae55c989acc75dda5684134d476af7611ca7",
-      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798707878.0500615,
-      "expires_at": 1798794278.0500615
-    },
-    {
       "key": "3dac0a5d49d275faf6c4322452a55a9473cc4413b0fd4273b45cea67d9196c8b",
       "title": "Hibs' Elding linked with Bologna - gossip",
       "summary": "Hibernian forward Owen Elding is reportedly attracting interest from Bologna, according to a gossip round-up. Hibs are also said to be close to appointing two data specialists as part of their new recruitment structure. ⚽",
@@ -939,6 +930,15 @@
       "status": "posted",
       "recorded_at": 1798794114.1262505,
       "expires_at": 1798880514.1262505
+    },
+    {
+      "key": "5ded7ecd4a44c730b00e41d01912e858bd877052b5880709ebe261040694b089",
+      "title": "Manchester United could face Bruno Fernandes and Bryan Mbeumo January nightmare",
+      "summary": "Bruno Fernandes and Bryan Mbeumo are both one yellow card away from suspension ahead of Manchester United's trip to Brighton on Saturday. A booking for either would rule them out of the midweek clash with Newcastle, with Andrey Santos already suspended and several senior players injured. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798794422.938737,
+      "expires_at": 1798880822.938737
     }
   ]
 }
