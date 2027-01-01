@@ -1532,6 +1532,15 @@
       "status": "posted",
       "recorded_at": 1798833684.917044,
       "expires_at": 1798920084.917044
+    },
+    {
+      "key": "f481476e8dc8d8acc2ea3a93abcb4d4f6ddac6d8a8ded36ccc3f4b1adad77ce3",
+      "title": "Man Utd confirm second decision of January transfer window with another imminent",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798833992.9702282,
+      "expires_at": 1798920392.9702282
     }
   ]
 }
