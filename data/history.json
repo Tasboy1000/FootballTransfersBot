@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "c8afe01e693def943ab385886f4b640d0f3dd630ad9060392626db7d9abe73c6",
-      "title": "WSL latest: Man Utd forward Schuller to join Frankfurt on loan",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798721563.8709333,
-      "expires_at": 1798807963.8709333
-    },
-    {
-      "key": "9f457754005c5950ea6de13ff26d45beb53ff3f398c67346b17309e1be1c589b",
-      "title": "Quiz: How well do you remember the Championship in 2026?",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798721563.880655,
-      "expires_at": 1798807963.880655
-    },
-    {
       "key": "948a940adfb89b887d51e072250235eb925822fd9b78031cb0051e816ae267f6",
       "title": "Watch: Morgan Rogers reacts to cheeky new Chelsea chant referencing recent hotel incident",
       "summary": "",
@@ -714,6 +696,15 @@
       "status": "posted",
       "recorded_at": 1798806788.8615375,
       "expires_at": 1798893188.8615375
+    },
+    {
+      "key": "8c94103b403fbbedf021452e3c77169ab2e7a6fac1b524c096a487feaca3e9e3",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "summary": "Manchester City manager Enzo Maresca says he discussed the difficulty of succeeding a club legend with Everton boss David Moyes, who replaced Sir Alex Ferguson at Manchester United in 2013. Maresca, who took over from Pep Guardiola in the summer, said rebuilding after Guardiola is \"very difficult\" but described it as a nice challenge. He also said Phil Foden's lack of playing time is \"a matter of time\" and that City may need to sell before buying in January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798808022.1187968,
+      "expires_at": 1798894422.1187968
     }
   ]
 }
