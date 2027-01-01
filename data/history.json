@@ -994,6 +994,15 @@
       "status": "non_news",
       "recorded_at": 1798815752.2339482,
       "expires_at": 1798902152.2339482
+    },
+    {
+      "key": "9c269057c07511a477f007dc754d682c7c5b05cd3287240bc2e94c7290178337",
+      "title": "Mauricio Pochettino hints at contract talks for Manchester United duo",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798816060.5306137,
+      "expires_at": 1798902460.5306137
     }
   ]
 }
