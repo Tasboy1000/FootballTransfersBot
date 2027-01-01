@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "da9d10a25fea657ea94e26fb27e05b433f76aed3242ef84c0315b63ecabefcd9",
-      "title": "PSG yet to make Yildiz offer as Juventus set €120m threshold",
-      "summary": "PSG have still not made an offer to Juventus for Kenan Yildiz, with Tuttosport reporting the French champions have also failed to convince the player and the financial gap has cooled talks. Juventus see €120m as the starting point for any discussion. Chelsea are said to be keenest, ahead of Arsenal, while Bayern Munich are monitoring him. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798714973.669491,
-      "expires_at": 1798801373.669491
-    },
-    {
       "key": "f97811f0e3b1c539b8112e5b92577cc959db7ed2101d6bc0714cf099593c6c8d",
       "title": "What were the most-read Scottish sport stories of 2026?",
       "summary": "",
@@ -821,6 +812,15 @@
       "status": "non_news",
       "recorded_at": 1798801217.8143644,
       "expires_at": 1798887617.8143644
+    },
+    {
+      "key": "d5a441ec46bdc883ab089b4bb4521b4a2e162b090028bcf6ffa655d8f06192e4",
+      "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
+      "summary": "Manchester United reportedly have a January transfer budget of around £160m and have identified Borussia Dortmund centre-back Nico Schlotterbeck as a priority target. United believe the Germany international could strengthen their defence immediately, but there is concern Dortmund will not sell mid-season, making a summer move more likely. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798801528.4032433,
+      "expires_at": 1798887928.4032433
     }
   ]
 }
