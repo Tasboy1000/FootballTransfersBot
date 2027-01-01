@@ -1322,6 +1322,24 @@
       "status": "posted",
       "recorded_at": 1798826847.7413085,
       "expires_at": 1798913247.7413085
+    },
+    {
+      "key": "258c9373fbe8b4113df88bfd9d1b563ff85b392893a7d571a1cd88ed9cbf2cc3",
+      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798827154.17255,
+      "expires_at": 1798913554.17255
+    },
+    {
+      "key": "3e0f956f6a2b4adfafb2e018a30d09440e7aff4a4635eabb48c4ce663c1fbbbc",
+      "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798827155.2704382,
+      "expires_at": 1798913555.2704382
     }
   ]
 }
