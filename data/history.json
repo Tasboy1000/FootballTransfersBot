@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d7485da32bc6ce6ae931c2771d217a4ef4d3717b713762272e54e86eea84681a",
-      "title": "Unai Emery launches angry rant after red card vs Liverpool as apology issued",
-      "summary": "Unai Emery criticised the inconsistency of VAR after Tyrone Mings was sent off in Aston Villa's 5-2 defeat to Liverpool, comparing it to James McAtee avoiding a red card against Villa in September. Mings apologised to teammates and fans for the red card but said he did not believe the challenge was malicious or aggressive. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798715953.583085,
-      "expires_at": 1798802353.583085
-    },
-    {
       "key": "1284894dfe9a96f6decfc0108aa89d7628447d19b24a7d20947baebb968a10b0",
       "title": "January's Blood Red celebrates the 40th anniversary of John Aldridge signing for Liverpool",
       "summary": "",
@@ -787,6 +778,22 @@
       "status": "posted",
       "recorded_at": 1798801528.4032433,
       "expires_at": 1798887928.4032433
+    },
+    {
+      "key": "fac1a300a2804a76865fa7d90339f174cb0c1cd9dd94fe867e5e9c4462544e49",
+      "title": "“Better chance of getting him now” – Arsenal tipped to pull off ambitious January transfer",
+      "summary": "Former player Clinton Morrison has suggested Arsenal could have a better chance of signing Real Madrid's Vinicius Junior now than in the summer, floating the possibility of a January loan move. Morrison said on BBC 5 Live that he thinks a big deal could happen at Arsenal, though he does not believe they will definitely get the Brazilian. Vinicius signed a new contract at Real Madrid after being linked with the Gunners.",
+      "poll": {
+        "question": "Would a January loan move for Vinicius Junior be realistic for Arsenal?",
+        "options": [
+          "Yes, it could happen",
+          "No, Real Madrid won't let him go",
+          "Only a permanent deal makes sense"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798802454.9397,
+      "expires_at": 1798888854.9397
     }
   ]
 }
