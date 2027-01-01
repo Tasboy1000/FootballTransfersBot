@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "0b7189df16098f3941b7e3a07978c7f49060f51f01d42d55f0f16889b1723ab9",
-      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798705115.3108964,
-      "expires_at": 1798791515.3108964
-    },
-    {
-      "key": "799561e8b3188ea608beec7d310ce413a1aa6a4ed7b3aabdc2b45902549aff4a",
-      "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798705115.3326964,
-      "expires_at": 1798791515.3326964
-    },
-    {
       "key": "0ffafeb204d1a84db906e0415d8edcc5296d31c60c10229310de0224f17f5ac4",
       "title": "Man United transfer news: Mauricio Pochettino gets his wish as talks begin for £40m target",
       "summary": "",
@@ -956,6 +938,15 @@
       "status": "non_news",
       "recorded_at": 1798791026.9971387,
       "expires_at": 1798877426.9971387
+    },
+    {
+      "key": "ba3aa5d885e0d10e75b764243272b340592cb3a6011ba6cef69f95671d934378",
+      "title": "Man Utd academy stars who quit club as JJ Gabriel joins record transfer and £43m star",
+      "summary": "Manchester United academy prospect JJ Gabriel has agreed a deal to join Real Madrid, with a fee agreed between the clubs for the 16-year-old. Gabriel, who never made a senior appearance for United, is initially set to join Real's youth set-up. The Mirror notes his exit echoes Paul Pogba's departure, while Alvaro Carreras left United for £5m before Real Madrid signed him for £43m.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798791641.764918,
+      "expires_at": 1798878041.764918
     }
   ]
 }
