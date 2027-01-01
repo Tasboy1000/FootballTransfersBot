@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3dac0a5d49d275faf6c4322452a55a9473cc4413b0fd4273b45cea67d9196c8b",
-      "title": "Hibs' Elding linked with Bologna - gossip",
-      "summary": "Hibernian forward Owen Elding is reportedly attracting interest from Bologna, according to a gossip round-up. Hibs are also said to be close to appointing two data specialists as part of their new recruitment structure. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798708799.5046976,
-      "expires_at": 1798795199.5046976
-    },
-    {
       "key": "027612b2251318713e379560437983c79074f76ae0e0fb246a43d511e0b0f215",
       "title": "Andoni Iraola told how to fix Alexander Isak issue as Liverpool star achieves unwanted first",
       "summary": "Alexander Isak has now gone eight successive Premier League appearances without scoring, his longest such run in England, after drawing a blank in Liverpool's 5-2 win at Aston Villa. Andy Gray said Andoni Iraola should keep selecting the striker, arguing one goal could spark a run of form. Liverpool host Coventry City on Saturday, with Hugo Ekitike still sidelined. ⚽",
@@ -939,6 +930,23 @@
       "status": "posted",
       "recorded_at": 1798794422.938737,
       "expires_at": 1798880822.938737
+    },
+    {
+      "key": "394885c8b7ec51b35582615275465621ab35c058094d66620d395af12760538b",
+      "title": "“Direct calls” held as Fabrizio Romano names potential transfer destinations for Chelsea misfit",
+      "summary": "Alejandro Garnacho is reportedly set to leave Aston Villa this month after an unsuccessful loan spell, having played just seven games in all competitions. Fabrizio Romano says Roma have held two direct calls with his representatives and he is high on their shortlist, with clubs in Saudi Arabia and Turkey also interested. Chelsea have no plans to bring him back. ⚽",
+      "poll": {
+        "question": "Where should Garnacho go next?",
+        "options": [
+          "Roma",
+          "Saudi Arabia",
+          "Turkey",
+          "Stay at Villa"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798795346.5133827,
+      "expires_at": 1798881746.5133827
     }
   ]
 }
