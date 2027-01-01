@@ -828,6 +828,21 @@
       "status": "posted",
       "recorded_at": 1798804316.5582676,
       "expires_at": 1798890716.5582676
+    },
+    {
+      "key": "4736d3a04fcce88747fc35b954b1185f1a924341cc166e170100225fb96b4ae5",
+      "title": "Enzo Maresca delivers Gianluigi Donnarumma update after Man City axe",
+      "summary": "Enzo Maresca says he has not yet decided whether Gianluigi Donnarumma will return to the Manchester City side for Sunday's game against Tottenham. Donnarumma was dropped for the draw at Everton, with Geronimo Rulli starting in his place. Maresca said both goalkeepers are ready and he will choose after two more training sessions. ⚽",
+      "poll": {
+        "question": "Who should start in goal for Manchester City against Tottenham?",
+        "options": [
+          "Gianluigi Donnarumma",
+          "Geronimo Rulli"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798804625.8337736,
+      "expires_at": 1798891025.8337736
     }
   ]
 }
