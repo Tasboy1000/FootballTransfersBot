@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2d796cd1f186a5a5773734f2f1bc158cfdca8e9a813f4024111348910ae9cd8f",
-      "title": "Mauricio Pochettino names Manchester United player who can be the best in the world",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798690372.388819,
-      "expires_at": 1798776772.388819
-    },
-    {
       "key": "0117afd9caad5d9d2e5007c1f889fe7a86864a6608ba516c86f31897045d144f",
       "title": "Rayan Cherki offers reminder of what Man City are and should be",
       "summary": "",
@@ -987,6 +978,31 @@
       "status": "non_news",
       "recorded_at": 1798762480.8622684,
       "expires_at": 1798848880.8622684
+    },
+    {
+      "key": "37535f9c29319897aeb9195f2c5d0e4b39e7b45942eb571649d1982b6eeae649",
+      "title": "Donnarumma, 115 appeal, Maresca pressure - your Man City questions answered",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798776952.0480042,
+      "expires_at": 1798863352.0480042
+    },
+    {
+      "key": "5f257635dd50fb885c6677f9c8cdb1cad62201e8156c96442c16dd20faa5a8ae",
+      "title": "Mateta deal, striker plans and Shaw exit - Manchester United transfer questions answered",
+      "summary": "Manchester United are expected to be active in January, with Mauricio Pochettino prioritising a centre-back who can go straight into the team and a striker. Crystal Palace's Jean-Philippe Mateta is of interest but a deal is complicated by his hamstring injury and Palace's relegation battle, while Ivan Toney and Ollie Watkins look difficult to sign. Luke Shaw will not leave this month and left-back is no longer a priority after Patrick Dorgu's form. ⚽",
+      "poll": {
+        "question": "Which position should Manchester United prioritise in January?",
+        "options": [
+          "Centre-back",
+          "Striker",
+          "Both equally"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798776955.2064557,
+      "expires_at": 1798863355.2064557
     }
   ]
 }
