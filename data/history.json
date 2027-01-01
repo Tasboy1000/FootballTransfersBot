@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "da597b3da2e24e50e57e272dadd49f0dab64f58c825c1fc912595fb65e0bc9a1",
-      "title": "Modric undecided on Milan future but backs Amorim",
-      "summary": "Luka Modric says he has not yet decided whether to play beyond this season but is happy at Milan and will inform the club first when he makes a choice. The 41-year-old, under contract until June 2027, praised coach Ruben Amorim for his humility and attention to detail. ⚽",
-      "poll": {
-        "question": "Should Luka Modric stay at Milan beyond this season?",
-        "options": [
-          "Yes, extend again",
-          "No, retire",
-          "Move elsewhere"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798711275.0375957,
-      "expires_at": 1798797675.0375957
-    },
-    {
       "key": "f666f40322a53bad329b2063e0a1670d29b90d489de38893c17b0e536e5ded48",
       "title": "Maguire penalty award at Arsenal was incorrect - panel",
       "summary": "The Premier League's Key Match Incidents Panel has ruled that Manchester United's penalty in their 3-2 defeat at Arsenal on 20 December should not have been awarded. Harry Maguire won the spot-kick after going down claiming he was held by Gabriel, and Bruno Fernandes converted, though the panel voted 4:1 that the incident did not meet the threshold for VAR intervention. ⚽",
@@ -868,6 +852,15 @@
       "status": "posted",
       "recorded_at": 1798797202.1836638,
       "expires_at": 1798883602.1836638
+    },
+    {
+      "key": "457eb803828db1b6d48f67468ad8e89e6f68afd2b55fd68279c9c79c693c8ba7",
+      "title": "Fleetwood Town player has contract terminated due to gross misconduct",
+      "summary": "Fleetwood Town have terminated the contract of midfielder Harrison Neal on the grounds of gross misconduct. The club said Neal had been suspended since the beginning of December following a non-football-related incident and that an internal disciplinary process has now concluded. Neal, 25, joined Fleetwood from Carlisle United in January 2025 and made 95 appearances for the club. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798797820.2374818,
+      "expires_at": 1798884220.2374818
     }
   ]
 }
