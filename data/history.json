@@ -732,6 +732,21 @@
       "status": "posted",
       "recorded_at": 1798808948.6136723,
       "expires_at": 1798895348.6136723
+    },
+    {
+      "key": "b2d30e2adc28b402f3a3bc3ccff84c5604dab492d220d1bdbdd262ec261a12db",
+      "title": "“Massive” interest in Manchester United star as Fabrizio Romano shares major update",
+      "summary": "Bruno Fernandes has paused contract talks with Manchester United, according to Fabrizio Romano, despite the club activating an extension to keep him until 2028. Romano says interest in the Portugal midfielder from Italy, Turkey and the Saudi Pro League remains strong, and a summer 2027 exit should not be underestimated. United are still trying to agree a new deal before the end of the season. ⚽",
+      "poll": {
+        "question": "Should Manchester United keep Bruno Fernandes or cash in?",
+        "options": [
+          "Keep him",
+          "Sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798809257.6210082,
+      "expires_at": 1798895657.6210082
     }
   ]
 }
