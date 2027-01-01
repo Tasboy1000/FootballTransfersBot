@@ -1718,6 +1718,33 @@
       "status": "posted",
       "recorded_at": 1798844538.189906,
       "expires_at": 1798930938.189906
+    },
+    {
+      "key": "d815ab748139325e77c69c345e2352ae4a8b4aa1b8360a1e5c19f58f5e531d0e",
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798844846.120606,
+      "expires_at": 1798931246.120606
+    },
+    {
+      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
+      "title": "Arsenal latest: 'He changes the temperature' - Rice is our thermostat, says Arteta",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798844847.183936,
+      "expires_at": 1798931247.183936
+    },
+    {
+      "key": "d2048dcacfd2df226d46bca28868aa34ce4401bc32b03d14a416ab9a9be62008",
+      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798844848.5336406,
+      "expires_at": 1798931248.5336406
     }
   ]
 }
