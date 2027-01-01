@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1284894dfe9a96f6decfc0108aa89d7628447d19b24a7d20947baebb968a10b0",
-      "title": "January's Blood Red celebrates the 40th anniversary of John Aldridge signing for Liverpool",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798716278.2491453,
-      "expires_at": 1798802678.2491453
-    },
-    {
       "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
       "title": "Forest latest: Glasner reveals Ndoye set to miss a 'couple of games'",
       "summary": "Nottingham Forest winger Dan Ndoye is set to miss a couple of games through injury, according to manager Oliver Glasner. Gary Neville criticised Forest's performance in their defeat at Manchester United, calling them the worst team he has seen at Old Trafford this season. ⚽",
@@ -794,6 +785,15 @@
       "status": "posted",
       "recorded_at": 1798802454.9397,
       "expires_at": 1798888854.9397
+    },
+    {
+      "key": "51bd29806a651b504ea0a3c015ee50b62c4bf739ebef7741d94fec2196e58d60",
+      "title": "Sergej Jakirovic has not seen Hull player since before Christmas as January decision looms",
+      "summary": "Hull City manager Sergej Jakirovic says he has not seen on-loan Roma forward Robinio Vaz since 19 December and does not know where the 19-year-old is. Jakirovic confirmed Vaz will return to Roma in the January window after making just six appearances, none of them Premier League starts. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798802765.5981176,
+      "expires_at": 1798889165.5981176
     }
   ]
 }
