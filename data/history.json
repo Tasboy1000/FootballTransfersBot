@@ -812,6 +812,15 @@
       "status": "posted",
       "recorded_at": 1798800291.214388,
       "expires_at": 1798886691.214388
+    },
+    {
+      "key": "3a953ea4e6548eed3c9926c450824ae6322c05b4adaa5c514d00f7b299e14668",
+      "title": "All done deals from January 2027",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798800598.112061,
+      "expires_at": 1798886998.112061
     }
   ]
 }
