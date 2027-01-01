@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f666f40322a53bad329b2063e0a1670d29b90d489de38893c17b0e536e5ded48",
-      "title": "Maguire penalty award at Arsenal was incorrect - panel",
-      "summary": "The Premier League's Key Match Incidents Panel has ruled that Manchester United's penalty in their 3-2 defeat at Arsenal on 20 December should not have been awarded. Harry Maguire won the spot-kick after going down claiming he was held by Gabriel, and Bruno Fernandes converted, though the panel voted 4:1 that the incident did not meet the threshold for VAR intervention. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798711582.384342,
-      "expires_at": 1798797982.384342
-    },
-    {
       "key": "cb0fc582ab28b9ffd14d28f99f6033ab4706bc0a74db31872aa657516b3330b0",
       "title": "The five biggest victims of terrible transfers from Eden Hazard to Philippe Coutinho",
       "summary": "",
@@ -861,6 +852,15 @@
       "status": "posted",
       "recorded_at": 1798797820.2374818,
       "expires_at": 1798884220.2374818
+    },
+    {
+      "key": "524636b7e6202f7982bd15ac2f29d5f4495c0b2bffd72333bbdae37054f1a090",
+      "title": "Busy start to 2027 in Serie A: Biggest games to watch",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798798128.1117144,
+      "expires_at": 1798884528.1117144
     }
   ]
 }
