@@ -1608,6 +1608,24 @@
       "status": "posted",
       "recorded_at": 1798842358.453481,
       "expires_at": 1798928758.453481
+    },
+    {
+      "key": "3dc1617c6d4c44c7e2c1ad25c9e197a6dce2cbc7fe0a21063e4d91d1d3ecbae8",
+      "title": "Alejandro Garnacho in talks to join Champions League side to end nightmare Aston Villa loan",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798842668.9194741,
+      "expires_at": 1798929068.9194741
+    },
+    {
+      "key": "e54945ac28e27dabce47446d383e9b9b76680c98b91279e327e78c4cfa806645",
+      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798842669.9517374,
+      "expires_at": 1798929069.9517374
     }
   ]
 }
