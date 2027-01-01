@@ -1593,6 +1593,21 @@
       "status": "posted",
       "recorded_at": 1798842047.8959358,
       "expires_at": 1798928447.8959358
+    },
+    {
+      "key": "ff2324f2f65cb4fe499135316bf4bb5570867f44fedcd9c95af7371823644194",
+      "title": "Everton latest: Redknapp concerned after 'abysmal' performance at Leeds",
+      "summary": "Everton's takeover by The Friedkin Group is progressing, with multiple bidders in the next phase of due diligence and a preferred bidder expected before the summer transfer window. David Moyes retains the owners' backing despite the 3-1 defeat at Leeds and will be supported in January, with a striker the priority and Espanyol's Roberto Fernandez among the options. ⚽",
+      "poll": {
+        "question": "Should Everton prioritise a striker or a defender in January?",
+        "options": [
+          "Striker",
+          "Versatile defender"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798842358.453481,
+      "expires_at": 1798928758.453481
     }
   ]
 }
