@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
-      "title": "Forest latest: Glasner reveals Ndoye set to miss a 'couple of games'",
-      "summary": "Nottingham Forest winger Dan Ndoye is set to miss a couple of games through injury, according to manager Oliver Glasner. Gary Neville criticised Forest's performance in their defeat at Manchester United, calling them the worst team he has seen at Old Trafford this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798717907.378154,
-      "expires_at": 1798804307.378154
-    },
-    {
       "key": "94a73ea991501a2d4ecc48398a8d6f0b0af57afac490d5b38362421231a201d8",
       "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
       "summary": "Christian Pulisic has backed Milan striker Gonçalo Ramos to start scoring, saying the first season in Serie A is not easy and that the team must help him. Pulisic also described Real Madrid forward Endrick as \"strong\" amid Milan's continued interest in the Brazilian. Milan sit third in Serie A, seven points behind leaders Lazio, after a 1-1 draw with Como. ⚽",
@@ -821,6 +812,22 @@
       "status": "posted",
       "recorded_at": 1798804006.260062,
       "expires_at": 1798890406.260062
+    },
+    {
+      "key": "24660a6cdd1d3b1b2be17ab66b8a4ea65b25dac963761d162835138f1feab587",
+      "title": "Report indicates Chelsea are more likely to sign cheap alternative to Alex Scott",
+      "summary": "Chelsea are reportedly considering a January move for Monaco midfielder Lamine Camara as a cheaper alternative to Bournemouth's Alex Scott. The Independent reports Chelsea's need for a big midfield signing has eased after Romeo Lavia's improved form. Liverpool have also been linked with Camara, while Arsenal are said to be contenders for Scott. ⚽",
+      "poll": {
+        "question": "Who should Chelsea prioritise in midfield?",
+        "options": [
+          "Lamine Camara",
+          "Alex Scott",
+          "Neither"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798804316.5582676,
+      "expires_at": 1798890716.5582676
     }
   ]
 }
