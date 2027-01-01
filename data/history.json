@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "027612b2251318713e379560437983c79074f76ae0e0fb246a43d511e0b0f215",
-      "title": "Andoni Iraola told how to fix Alexander Isak issue as Liverpool star achieves unwanted first",
-      "summary": "Alexander Isak has now gone eight successive Premier League appearances without scoring, his longest such run in England, after drawing a blank in Liverpool's 5-2 win at Aston Villa. Andy Gray said Andoni Iraola should keep selecting the striker, arguing one goal could spark a run of form. Liverpool host Coventry City on Saturday, with Hugo Ekitike still sidelined. ⚽",
-      "poll": {
-        "question": "Should Andoni Iraola keep starting Alexander Isak?",
-        "options": [
-          "Yes, back him to score",
-          "No, rest him for now"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798709109.231431,
-      "expires_at": 1798795509.231431
-    },
-    {
       "key": "6149bba7d6a68f13ac09e28bc8cabbf4e863e849e8e44e78e9a7a302acd1e92d",
       "title": "Pio Esposito names Italy’s best footballer and argues ‘I’m not like Lamine Yamal’",
       "summary": "",
@@ -947,6 +932,15 @@
       "status": "posted",
       "recorded_at": 1798795346.5133827,
       "expires_at": 1798881746.5133827
+    },
+    {
+      "key": "fda4fbed8af7eae621fe7543e205d0448f2dcef36dad7bbcd3263cdd7eaa0313",
+      "title": "Man Utd ‘close in on transfer’ as Mauricio Pochettino intervenes in PSG revenge mission",
+      "summary": "Manchester United are reportedly in talks to sign 17-year-old Paris FC centre-back Mohamed Sylla, according to L'Equipe. Paris Saint-Germain are also interested in the France U17 international, but United are said to be making progress on a deal. Sylla would likely join United's academy initially rather than the first team. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798795655.3350537,
+      "expires_at": 1798882055.3350537
     }
   ]
 }
