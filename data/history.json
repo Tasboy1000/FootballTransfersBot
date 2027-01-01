@@ -1148,6 +1148,21 @@
       "status": "posted",
       "recorded_at": 1798822821.921651,
       "expires_at": 1798909221.921651
+    },
+    {
+      "key": "0c45b188c4adda24243cab4834a79ce23028da2ccbac0586f11ed80f8106c011",
+      "title": "Harry Kane injury update given as huge Bayern Munich declaration made",
+      "summary": "Bayern Munich supervisory board member Uli Hoeness says Harry Kane could return from his ankle injury sooner than expected. Kane has been out since suffering a syndesmosis tear in November that required surgery. Hoeness also said Bayern would be open to a six-month loan for an attacker in January, with the club fourth in the Bundesliga. ⚽",
+      "poll": {
+        "question": "Should Bayern sign an attacker on loan in January?",
+        "options": [
+          "Yes, they need cover",
+          "No, wait for Kane"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798823131.3164601,
+      "expires_at": 1798909531.3164601
     }
   ]
 }
