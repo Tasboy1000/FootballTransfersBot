@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ea6f267736dd50cfedd88dbbf90bc1c0b1eb69dfa289b02504ae70244a5abae5",
-      "title": "The 10 best Man City long reads of 2026",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798697412.6756072,
-      "expires_at": 1798783812.6756072
-    },
-    {
       "key": "898a09a64433498858b49a8e11daf3569853a72d72fd4188c5f9dcb57260f475",
       "title": "Man Utd weigh up move for 29-year-old Serie A winner ahead of January window",
       "summary": "",
@@ -1012,6 +1003,15 @@
       "status": "posted",
       "recorded_at": 1798783676.1153946,
       "expires_at": 1798870076.1153946
+    },
+    {
+      "key": "22e55c18bdd0dd45e4dae67b0253b40a13e230555800a84da827ef6d5088180e",
+      "title": "Liverpool in line to make 9 transfers this month as Andoni Iraola hatches plan",
+      "summary": "Liverpool are expected to be active in the January window, with Andoni Iraola seeking a left-back and midfield cover for the injured Ryan Gravenberch. Alvaro Carreras, Alejandro Balde, David Raum and Rayan Ait-Nouri are among the left-back options discussed, while Federico Chiesa, Wataru Endo and Cody Gakpo are among those linked with exits. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798783983.7866647,
+      "expires_at": 1798870383.7866647
     }
   ]
 }
