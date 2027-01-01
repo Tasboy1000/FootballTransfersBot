@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "b6cb5cf1401884e00f1a282a0669d3969ff7f70be840a6a11f53cc79a03080f0",
-      "title": "Arsenal's Dowman signs first professional contract",
-      "summary": "Max Dowman has signed his first professional contract at Arsenal, running until 2029 with an option to extend by two further years. The 17-year-old midfielder, the youngest goalscorer in Premier League history, has made 12 appearances in all competitions this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798718884.8558826,
-      "expires_at": 1798805284.8558826
-    },
-    {
       "key": "5bd3698169067a4d43a1e6a77927286f336b341b3d01dad50b5cc4296e05cbd5",
       "title": "Man Utd have clicked under Pochettino - Mainoo",
       "summary": "Kobbie Mainoo says Mauricio Pochettino's methods have finally clicked at Manchester United after back-to-back 2-0 home wins over Nottingham Forest and Sunderland. The midfielder credited extra training time during two blank midweeks for helping the side adapt to Pochettino's demand for intensity. United, now 15th, face Brighton away on Saturday. ⚽",
@@ -867,6 +858,15 @@
       "status": "posted",
       "recorded_at": 1798805246.5958774,
       "expires_at": 1798891646.5958774
+    },
+    {
+      "key": "f36ef9bf0d55393eb418f04e91461eb32fa43e707e67f4a5d25728b06d189610",
+      "title": "Enzo Maresca drops Man City transfer hint - 'need to adjust'",
+      "summary": "Enzo Maresca says Manchester City must be ready to act in the January window if unhappy players ask to leave. He said the squad is dynamic and that City may need to \"adjust\" in every transfer window, though no specific targets have been identified. Rayan Ait-Nouri is seen as the most likely departure after playing no Premier League minutes this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798805555.2124135,
+      "expires_at": 1798891955.2124135
     }
   ]
 }
