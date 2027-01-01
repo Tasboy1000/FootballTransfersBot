@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "de36c93fed642a8056307cfd9d3173e354655be63fe97ee9d9ae3b39d64c76dc",
-      "title": "Today’s Papers – Esposito talks, Pjanic calls for ‘Juve DNA’",
-      "summary": "Gianluigi Donnarumma is reportedly prepared to take a pay cut to join Inter Milan in June, according to La Gazzetta dello Sport. The goalkeeper has been dropped by Manchester City, with his salary previously seen as the main obstacle to a return to Italy. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798707572.119257,
-      "expires_at": 1798793972.119257
-    },
-    {
       "key": "962dd02c58c255d4c38d958b9ccbae55c989acc75dda5684134d476af7611ca7",
       "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
       "summary": "",
@@ -931,6 +922,23 @@
       "status": "non_news",
       "recorded_at": 1798793801.2604177,
       "expires_at": 1798880201.2604177
+    },
+    {
+      "key": "ce4b8b2a4acf9b6e71e25d910950ec43570c8abc8fddb6a304cfc2b9c1444d1d",
+      "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
+      "summary": "Fabio Capello says injuries to key players are the only thing that can stop Serie A leaders Lazio from winning the 2026-27 Scudetto. In his La Gazzetta dello Sport column, he also named Inter, Milan and Roma as title contenders and said Inter's priority is a new central defender. ⚽",
+      "poll": {
+        "question": "Who will win the 2026-27 Serie A title?",
+        "options": [
+          "Lazio",
+          "Inter",
+          "Milan",
+          "Roma"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798794114.1262505,
+      "expires_at": 1798880514.1262505
     }
   ]
 }
