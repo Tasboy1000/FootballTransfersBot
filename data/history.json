@@ -1367,6 +1367,15 @@
       "status": "posted",
       "recorded_at": 1798828695.0943809,
       "expires_at": 1798915095.0943809
+    },
+    {
+      "key": "95d31ec4ea8fd83b908bf6634ab01ec292f44c2e4901bced1e45a52df96534d3",
+      "title": "Handwritten note with emotional message and £20 left with Man Utd fans at bar",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798829019.6892626,
+      "expires_at": 1798915419.6892626
     }
   ]
 }
