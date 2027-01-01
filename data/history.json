@@ -831,6 +831,21 @@
       "status": "posted",
       "recorded_at": 1798811438.0330932,
       "expires_at": 1798897838.0330932
+    },
+    {
+      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
+      "title": "Liverpool latest: Iraola anticipating 'some movement' in window",
+      "summary": "Liverpool are weighing up a January move for Monaco holding midfielder Lamine Camara, with Sky Sports reporting the club may accelerate a deal but would likely need to sell a player first. Andoni Iraola is short of midfield options with Wataru Endo out of favour and Ryan Gravenberch troubled by a heel issue. ⚽",
+      "poll": {
+        "question": "Should Liverpool prioritise signing a defensive midfielder in January?",
+        "options": [
+          "Yes, sign Camara now",
+          "No, wait until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798811746.2435033,
+      "expires_at": 1798898146.2435033
     }
   ]
 }
