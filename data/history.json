@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "51d41c5e8c361d9652de1bed2de4e557f3e45add2852dc5dd22e5d688818c50b",
-      "title": "Late Brazilian footballer’s widow releases statement after surviving horror speedboat incident",
-      "summary": "The widow of Santos goalkeeper Diógenes has issued a statement after surviving the speedboat accident that killed the 25-year-old, their 11-month-old son Miguel, his mother and the child's nanny. Maria Clara Coutinho said the boat was travelling at high speed when it capsized in rough waves near Búzios, and alleged it carried only one life jacket. She said legal measures are already underway. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798713435.71538,
-      "expires_at": 1798799835.71538
-    },
-    {
       "key": "8540f30013ac2c5c8d433338f02c013e2137fc95e379b2e23d57b15b72f817ae",
       "title": "Leoni finally earns Premier League debut 16 months on from €35m Parma transfer",
       "summary": "Giovanni Leoni made his Premier League debut as a late substitute in Liverpool's 5-2 win at Aston Villa, almost 16 months after joining from Parma. The 20-year-old defender had been sidelined by a serious knee injury sustained on his first competitive appearance in September 2025 and recently built up minutes with the U21s. ⚽",
@@ -798,6 +789,22 @@
       "status": "posted",
       "recorded_at": 1798799056.3105156,
       "expires_at": 1798885456.3105156
+    },
+    {
+      "key": "220a84d92e9a5023929c043b8c1e5a56c3aed6f9715b1a15b582a32564d1942f",
+      "title": "Direct talks held: Arsenal making “progress” on €100m-plus attacker transfer",
+      "summary": "Arsenal are reportedly making progress on a deal for Juventus attacker Kenan Yildiz, with fresh direct talks held between the parties. The Turkey international is said to prefer a Premier League move, and Arsenal are seeking an agreement with the player before approaching Juventus, with PSG also interested. ⚽",
+      "poll": {
+        "question": "Would Kenan Yildiz be a good signing for Arsenal?",
+        "options": [
+          "Yes, he'd add creativity",
+          "No, too expensive",
+          "Not sure"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798799982.1720128,
+      "expires_at": 1798886382.1720128
     }
   ]
 }
