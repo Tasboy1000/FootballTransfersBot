@@ -1036,6 +1036,15 @@
       "status": "non_news",
       "recorded_at": 1798818518.4534547,
       "expires_at": 1798904918.4534547
+    },
+    {
+      "key": "5fa9e471c10ec2b235345210877945f7df703aeac4c55a959135bbfaddfba1f0",
+      "title": "Mauricio Pochettino sends message to Paul Pogba after he hit back at Man Utd legends",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798819132.1590025,
+      "expires_at": 1798905532.1590025
     }
   ]
 }
