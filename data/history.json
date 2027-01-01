@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "e6097721dfb7962ac07c3cd14ab521ed18ed80693fcaa157e3155959e6285f7d",
-      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798704194.774092,
-      "expires_at": 1798790594.774092
-    },
-    {
-      "key": "dc13c4612389cc4fbbf1d0561c4e39a5e787d46b52e034a4232bf5bc42426fa5",
-      "title": "Transfer news LIVE: Van Bommel at Man Utd, Liverpool adding striker, Lewis-Skelly latest",
-      "summary": "PSV Eindhoven attacker Ruben van Bommel was in attendance at Old Trafford for Manchester United's win over Sunderland, according to reports in the Netherlands. United are said to be keen on the 22-year-old left winger, who was accompanied by his father, Belgium manager Mark van Bommel. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798704197.354683,
-      "expires_at": 1798790597.354683
-    },
-    {
       "key": "6bd055641966610fa8b9a61a31ddff364b164c0623a236ff62e4b30f99ff0bf4",
       "title": "“He’s our player” – Pochettino hints at Man United transfer rethink after successive wins",
       "summary": "Mauricio Pochettino has indicated Marcus Rashford remains in his plans, saying \"he's our player\" and that it is not in Manchester United's minds to think otherwise. Rashford scored and assisted in the 2-0 win over Sunderland, following his goal against Nottingham Forest. The forward has been linked with Bayern Munich and Paris Saint-Germain ahead of the January window. ⚽",
@@ -965,6 +947,15 @@
       "status": "posted",
       "recorded_at": 1798789497.603864,
       "expires_at": 1798875897.603864
+    },
+    {
+      "key": "4d9d11febf9151c3db1f57eee83a5f9fb7674a06fee4b789915ab36081b7e072",
+      "title": "Man United eye 10 January transfers as Mauricio Pochettino begins big revamp",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798790721.0524418,
+      "expires_at": 1798877121.0524418
     }
   ]
 }
