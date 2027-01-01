@@ -1421,6 +1421,23 @@
       "status": "duplicate",
       "recorded_at": 1798829643.2757583,
       "expires_at": 1798916043.2757583
+    },
+    {
+      "key": "9d9e55fec9972b28a6962e7361a935f04eaaa6b375defc8dea6fdf4029d1368e",
+      "title": "Man City star seeking January exit – months after being denied Man United move",
+      "summary": "Rayan Ait-Nouri is seeking a January exit from Manchester City after making no Premier League appearances this season, according to talkSPORT. The 25-year-old left-back has featured only five times across the Champions League and Carabao Cup, and City rejected a deadline-day enquiry from Manchester United in the summer. Juventus, Roma, Atletico Madrid and Al Ittihad are reportedly interested, with the player said to favour a move to Juventus. ⚽",
+      "poll": {
+        "question": "Where should Rayan Ait-Nouri go in January?",
+        "options": [
+          "Juventus",
+          "Atletico Madrid",
+          "Manchester United",
+          "Stay at Man City"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798829957.1612642,
+      "expires_at": 1798916357.1612642
     }
   ]
 }
