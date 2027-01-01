@@ -1517,6 +1517,21 @@
       "status": "duplicate",
       "recorded_at": 1798833368.5178666,
       "expires_at": 1798919768.5178666
+    },
+    {
+      "key": "6ef479c82644d37a832b3371aad1088cc316d43d2ee7048c6e8dbeffe4c19416",
+      "title": "Frank Lampard interested in Coventry reunion with ex-Chelsea star",
+      "summary": "Coventry City manager Frank Lampard is targeting a January move for Aston Villa striker Tammy Abraham, according to talkSPORT. Abraham, who scored 15 league goals under Lampard at Chelsea in 2019-20, has started just once for Villa this season and has been told he can leave. Coventry sit 17th in the Premier League, three points above the relegation zone. ⚽",
+      "poll": {
+        "question": "Would Tammy Abraham be a good signing for Coventry?",
+        "options": [
+          "Yes, he'd score the goals they need",
+          "No, he's not the answer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798833684.917044,
+      "expires_at": 1798920084.917044
     }
   ]
 }
