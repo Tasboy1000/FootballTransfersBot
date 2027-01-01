@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "66a77cff6a0117e00f77f5e6470eeca80d5c232fec58c3027d4e05f85860dfb7",
-      "title": "Liverpool defender makes January transfer decision amid European interest",
-      "summary": "Jeremie Frimpong reportedly plans to stay at Liverpool through the January transfer window despite interest from several top European clubs. Borussia Dortmund had been linked with a loan move for the 26-year-old, but Sky Germany's Florian Plettenberg says a mid-season departure is unlikely. Frimpong has struggled for consistent minutes since joining from Bayer Leverkusen in 2025. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798699873.244491,
-      "expires_at": 1798786273.244491
-    },
-    {
       "key": "9733e80f5320bcaba9af67bcc432db74c179317f9c34c67b51fc745ea1862370",
       "title": "Kobbie Mainoo explains what has changed inside Man United dressing room",
       "summary": "Kobbie Mainoo says Mauricio Pochettino has helped Manchester United's players rediscover their confidence after a difficult spell. United beat Sunderland 2-0 at Old Trafford for back-to-back Premier League wins and clean sheets, climbing to 15th, four points above the relegation zone. ⚽",
@@ -1003,6 +994,22 @@
       "status": "duplicate",
       "recorded_at": 1798785511.5080464,
       "expires_at": 1798871911.5080464
+    },
+    {
+      "key": "7a19deb0683e8ee2cb3b6f6f4116c26ac8109a4457ba9f905493ecf9322b5484",
+      "title": "35 G/A star makes decision on Manchester United or Tottenham transfer",
+      "summary": "Benfica striker Vangelis Pavlidis is reportedly unwilling to leave the club in January despite interest from Manchester United, Tottenham and Barcelona. The Greece international has scored 30 goals in each of his last two seasons and already has 30 goals in 28 games this term. Benfica are also reluctant to lose their top scorer mid-season, with a summer move seen as more likely. ⚽",
+      "poll": {
+        "question": "Should Manchester United or Tottenham push harder for Pavlidis in the summer?",
+        "options": [
+          "Manchester United",
+          "Tottenham",
+          "Neither"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798786432.8033113,
+      "expires_at": 1798872832.8033113
     }
   ]
 }
