@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "8540f30013ac2c5c8d433338f02c013e2137fc95e379b2e23d57b15b72f817ae",
-      "title": "Leoni finally earns Premier League debut 16 months on from €35m Parma transfer",
-      "summary": "Giovanni Leoni made his Premier League debut as a late substitute in Liverpool's 5-2 win at Aston Villa, almost 16 months after joining from Parma. The 20-year-old defender had been sidelined by a serious knee injury sustained on his first competitive appearance in September 2025 and recently built up minutes with the U21s. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798713743.4484894,
-      "expires_at": 1798800143.4484894
-    },
-    {
       "key": "89cb636f01354c2a499dc7eb104475649700eecc2093b52ab537bea8bd2bcb89",
       "title": "Ref Watch LIVE! Another Maguire penalty, plus much more, analysed",
       "summary": "",
@@ -805,6 +796,22 @@
       "status": "posted",
       "recorded_at": 1798799982.1720128,
       "expires_at": 1798886382.1720128
+    },
+    {
+      "key": "205f7478d15bd65a7e2ca72cbdfe1771f3a53eca7d07a2dbf6801f370bedd666",
+      "title": "Jamie Carragher's Alexander Isak concern flagged as fan feeling sums up Liverpool struggles",
+      "summary": "Jamie Carragher has raised concerns over Alexander Isak's form at Liverpool, saying the striker looks fatigued and does not generate the anticipation from fans that top centre-forwards usually do. Isak has scored 10 times this season but is on an eight-match Premier League goal drought, with Hugo Ekitike's return set to increase competition for his place. ⚽",
+      "poll": {
+        "question": "Should Liverpool rest Alexander Isak?",
+        "options": [
+          "Yes, he needs a break",
+          "No, keep playing him",
+          "Start Ekitike instead"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798800291.214388,
+      "expires_at": 1798886691.214388
     }
   ]
 }
