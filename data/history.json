@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "07ab65f90eda0a3f1356056a24a00127a9ed691dbaae03a09470a30fe76970a2",
-      "title": "Everton to open talks with Espanyol striker Fernandez",
-      "summary": "Everton have been granted permission by Espanyol to speak with Spain striker Roberto Fernandez about a January move. Everton have committed to triggering his £29m release clause, though no formal offer has been submitted yet. The 24-year-old has scored nine goals in 17 La Liga matches this season and has two Spain caps. ⚽",
-      "poll": {
-        "question": "Will Roberto Fernandez be a good signing for Everton?",
-        "options": [
-          "Yes, exactly what they need",
-          "No, too risky",
-          "Too early to say"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798750758.2967472,
-      "expires_at": 1798837158.2967472
-    },
-    {
       "key": "d2f19f69db61c972771ef43fb77c99b82e6df1fb51325a7dc7eef53d9b43b9b4",
       "title": "‘Deal on’: Sky Germany journalist drops significant update on Rio Ngumoha’s Liverpool future",
       "summary": "",
@@ -1612,6 +1596,24 @@
       "status": "posted",
       "recorded_at": 1798836792.347149,
       "expires_at": 1798923192.347149
+    },
+    {
+      "key": "585d5002ea8fca571a45cad6f607f170a5bba66fc47ace40ff92f7b9fa0478b4",
+      "title": "Arsenal make initial enquiries for €100m-rated PSG target admired by Arteta",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798837410.7797768,
+      "expires_at": 1798923810.7797768
+    },
+    {
+      "key": "689f15ca28967624fe122a97673697c30aeba4fdfea45c1318ca7fcb115bcd70",
+      "title": "Harvey Elliott targeted for ANOTHER loan spell as Liverpool open talks with Hull",
+      "summary": "Hull City have opened talks with Liverpool over a loan move for Harvey Elliott until the end of the season, with an option to buy in the summer. Elliott has struggled on loan at Valencia, making seven La Liga appearances, and is said to be eager to return to England. Hull's move could put a January approach for Brentford's Fabio Carvalho on hold. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798837413.4637985,
+      "expires_at": 1798923813.4637985
     }
   ]
 }
