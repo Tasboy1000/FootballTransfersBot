@@ -916,6 +916,21 @@
       "status": "posted",
       "recorded_at": 1798813288.7160652,
       "expires_at": 1798899688.7160652
+    },
+    {
+      "key": "5d920307235ac89a4af0af855bf8e2c465f1e76dcd76a7db2a1a9bbd99fc8adc",
+      "title": "Fabrizio Romano names Arsenal’s “ideal” transfer target as he predicts “absolute madness” for 2027",
+      "summary": "Fabrizio Romano says Arsenal view RB Leipzig winger Antonio Nusa as their ideal target for the position. However, Leipzig are unwilling to sell in January, with a summer deal potentially costing more than €100m. ⚽",
+      "poll": {
+        "question": "Should Arsenal wait until summer for Nusa or sign an alternative in January?",
+        "options": [
+          "Wait for Nusa",
+          "Sign an alternative now"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798813597.474405,
+      "expires_at": 1798899997.474405
     }
   ]
 }
