@@ -1208,6 +1208,24 @@
       "status": "posted",
       "recorded_at": 1798824366.7839143,
       "expires_at": 1798910766.7839143
+    },
+    {
+      "key": "27465ec3d188cc9de0047458a72a552c68345f7bc6b99afd28f997f0fc849dfc",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798824673.180083,
+      "expires_at": 1798911073.180083
+    },
+    {
+      "key": "f17771e3dfaad464730d659205bfc67ce53277f5bd7738c6c8b12b4ffcb0b383",
+      "title": "Bolton win at Wrexham",
+      "summary": "Bolton beat Wrexham 2-1 at the Racecourse Ground, with Ruben Rodrigues and Gaizka Larrazabal scoring either side of half-time. Ryan Longman pulled one back for Wrexham, whose manager Phil Parkinson marked his 1,000th match in management with a defeat. Bolton move above Wrexham and within three points of the Championship play-off places. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798824676.1450224,
+      "expires_at": 1798911076.1450224
     }
   ]
 }
