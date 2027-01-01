@@ -1559,6 +1559,22 @@
       "status": "posted",
       "recorded_at": 1798841118.3721414,
       "expires_at": 1798927518.3721414
+    },
+    {
+      "key": "b04d7569446a11579f4259cfd79d14ca258a3ebc456f92e819ec707966d62335",
+      "title": "Calvert-Lewin shines as Leeds thrash Everton on poor night for Pickford",
+      "summary": "Leeds United beat Everton 3-1 at Elland Road on New Year's Day, with Dominic Calvert-Lewin scoring against his former club and Noah Okafor and Sean Longstaff also on target. Everton, who had Charly Alcaraz's late consolation, have now gone nine Premier League games without a win. The result lifted Leeds to fourth in the table. ⚽",
+      "poll": {
+        "question": "Will Everton be dragged into a relegation battle?",
+        "options": [
+          "Yes, they're in real trouble",
+          "No, they'll pull clear",
+          "Too early to say"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798841428.9874654,
+      "expires_at": 1798927828.9874654
     }
   ]
 }
