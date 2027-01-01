@@ -1172,6 +1172,24 @@
       "status": "posted",
       "recorded_at": 1798823439.1788538,
       "expires_at": 1798909839.1788538
+    },
+    {
+      "key": "b4bb3ca8c1596c3cc6f6c32a8b3ebe18cdd1b68177cb1e118c94cf4c77db4ae3",
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798823745.2624474,
+      "expires_at": 1798910145.2624474
+    },
+    {
+      "key": "878f97c8a1733f5fdc8a894351d523b8783d744a1fefed732c1d64031f3c1e0a",
+      "title": "West Ham battle to late win at Bristol City",
+      "summary": "West Ham beat Bristol City 2-1 at Ashton Gate as Aaron Ramsey lost his first game in charge of the Robins. Taty Castellanos headed the Hammers ahead early, Elijah Morrison equalised with his first senior goal, but substitute Mohamadou Kante struck the winner six minutes from time. West Ham stay sixth in the Championship. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798823749.525508,
+      "expires_at": 1798910149.525508
     }
   ]
 }
