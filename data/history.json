@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f5df6520d466f5742bb585ad75026596df06b7b896941efc19f88e01a5e42070",
-      "title": "Pochettino confirms major Man United update in terms of new signings in January",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798702967.872887,
-      "expires_at": 1798789367.872887
-    },
-    {
       "key": "28958d56d0de7e87ced0647c624ffdcb582d26c72c5858097cea944fa4797b14",
       "title": "Mikel Arteta explains why Myles Lewis-Skelly remains out of Arsenal squad",
       "summary": "",
@@ -974,6 +965,15 @@
       "status": "posted",
       "recorded_at": 1798789190.7415924,
       "expires_at": 1798875590.7415924
+    },
+    {
+      "key": "43447c69f09e9bd0777a9807535edb1f1b33d44a30aab3abd09c905db34402c1",
+      "title": "Man United transfer news LIVE: £132m double deal, John Stones latest, Amad twist",
+      "summary": "Amad Diallo's Manchester United future is in doubt, with the winger reportedly open to leaving after falling down the pecking order under Mauricio Pochettino. AC Milan could turn to Amad after Endrick was ruled out for at least three months with a serious injury. No formal approach has been made and United's stance on a sale is unclear. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798789497.603864,
+      "expires_at": 1798875897.603864
     }
   ]
 }
