@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "43447c69f09e9bd0777a9807535edb1f1b33d44a30aab3abd09c905db34402c1",
-      "title": "Man United transfer news LIVE: £42m target arrives at Old Trafford as Pochettino makes promise",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798702660.1261292,
-      "expires_at": 1798789060.1261292
-    },
-    {
       "key": "f5df6520d466f5742bb585ad75026596df06b7b896941efc19f88e01a5e42070",
       "title": "Pochettino confirms major Man United update in terms of new signings in January",
       "summary": "",
@@ -974,6 +965,15 @@
       "status": "posted",
       "recorded_at": 1798788578.051002,
       "expires_at": 1798874978.051002
+    },
+    {
+      "key": "d8b8a7de0931fa9f81dc1fa8544b5f9cf2ee48923572232adda8aa652537c888",
+      "title": "Talks on hold: Worrying transfer update for Chelsea",
+      "summary": "Chelsea's contract talks with defender Levi Colwill have reportedly been put on hold with no breakthrough in negotiations. Sky Sports reports that rival clubs are monitoring the England international's situation, though Chelsea hold an option to extend his current deal, which runs to 2029, by a further year. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798789190.7415924,
+      "expires_at": 1798875590.7415924
     }
   ]
 }
