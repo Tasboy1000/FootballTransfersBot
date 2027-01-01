@@ -1286,6 +1286,24 @@
       "status": "posted",
       "recorded_at": 1798826225.8809311,
       "expires_at": 1798912625.8809311
+    },
+    {
+      "key": "5c8093873fc4d935f55983d1b17501cc85e200a640f184ba3dac38e277b413ca",
+      "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798826532.6623313,
+      "expires_at": 1798912932.6623313
+    },
+    {
+      "key": "a535fa5578d7da6e9eb28cfa3e1a94458ad51bf223349f8b168117ab9b4e8a73",
+      "title": "Napoli: 2026 in review – Conte’s exit and a difficult centenary year",
+      "summary": "Napoli's centenary year brought the departure of Antonio Conte, who left after a second-place Serie A finish, and a difficult autumn under new coach Massimiliano Allegri. Napoli sit tenth in Serie A and face a Champions League decider against Viking, with Aurelio De Laurentiis publicly backing Allegri. The January clear-out has begun, with Lorenzo Lucca joining Genoa on loan, Amir Rrahmani close to Besiktas and Kevin De Bruyne said to want to leave. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798826536.5920663,
+      "expires_at": 1798912936.5920663
     }
   ]
 }
