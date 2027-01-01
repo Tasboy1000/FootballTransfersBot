@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "key": "859c3b352ed4e7b91f1285a2575985e22751d7aeacb0ae1c61352b722785f7e4",
-      "title": "Man Utd transfer target spotted at Old Trafford hours ahead of January window",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798712198.5014837,
-      "expires_at": 1798798598.5014837
-    },
-    {
-      "key": "033bf73e62c3ae6febccfd7117f3471f01ef5a75cd5827285e73256c3a86958e",
-      "title": "Oxford appoint Appleton as interim head coach",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798712200.0480466,
-      "expires_at": 1798798600.0480466
-    },
-    {
-      "key": "cd4a51461c8f9477bc0fe26f06146e28b6f4dc83667ac83b55e3c1b763939cd2",
-      "title": "Arsenal latest: Arteta's praise for 'unbelievable' Raya throw",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798712203.8440967,
-      "expires_at": 1798798603.8440967
-    },
-    {
-      "key": "337da8737d9ded5e694f2cb90822b039406034bf3d00426a4d7c6ee59e555ec8",
-      "title": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798712205.0948493,
-      "expires_at": 1798798605.0948493
-    },
-    {
       "key": "4cc78a7ab7dbee6a73af32a937edd63644048a5b60c0a7d0bde5ecf439fa585f",
       "title": "Just in: Tottenham could abandon January striker plans to land £100m summer target",
       "summary": "Tottenham could delay signing a centre-forward until the summer rather than commit to an expensive January deal that does not fully suit Roberto De Zerbi. Porto's Samu Aghehowa and Benfica's Vangelis Pavlidis are among the targets considered, but both reportedly have release clauses of around £83.5m. Bournemouth's Eli Junior Kroupi is said to be high on Spurs' list for the summer. ⚽",
@@ -834,6 +798,21 @@
       "status": "non_news",
       "recorded_at": 1798798128.1117144,
       "expires_at": 1798884528.1117144
+    },
+    {
+      "key": "6a6f6fffd19d3ba43871cd91b16ae32313bf233c96a9f2d4bdffff9e1a91ec20",
+      "title": "“Unhappy” Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
+      "summary": "Myles Lewis-Skelly is reportedly unsettled at Arsenal after being left out of the matchday squad for the last three Premier League games. The 20-year-old's representatives have asked the club for an explanation, with Chelsea, Liverpool, Manchester United and Manchester City said to be monitoring his situation. Mikel Arteta has previously insisted the defender is not for sale. ⚽",
+      "poll": {
+        "question": "Should Arsenal keep Lewis-Skelly or sell him?",
+        "options": [
+          "Keep him",
+          "Sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798798747.1440766,
+      "expires_at": 1798885147.1440766
     }
   ]
 }
