@@ -1438,6 +1438,22 @@
       "status": "posted",
       "recorded_at": 1798829957.1612642,
       "expires_at": 1798916357.1612642
+    },
+    {
+      "key": "6371cb66a506fd12eb6a01916a33abf0580becd4f5eb351add051cd504e553bb",
+      "title": "Manchester United eye 22-year-old winger after impressive 13-G/A campaign",
+      "summary": "Manchester United are reportedly interested in signing PSV Eindhoven winger Ruben van Bommel in January. The 22-year-old has seven goals and six assists in 22 appearances this season, and several clubs across Europe are monitoring him. PSV are reluctant to sell mid-season and would demand a substantial fee. ⚽",
+      "poll": {
+        "question": "Would Ruben van Bommel be a good signing for Manchester United?",
+        "options": [
+          "Yes, sign him now",
+          "Wait until summer",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798830270.2404494,
+      "expires_at": 1798916670.2404494
     }
   ]
 }
