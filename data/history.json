@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "89cb636f01354c2a499dc7eb104475649700eecc2093b52ab537bea8bd2bcb89",
-      "title": "Ref Watch LIVE! Another Maguire penalty, plus much more, analysed",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798714356.6898994,
-      "expires_at": 1798800756.6898994
-    },
-    {
-      "key": "5f2ac7d549eaf31d1caf62f73ce1d7aa9d15680a8eb849038094d3cd4f6c5aa6",
-      "title": "Arsenal need backing in January - and this time Andrea Berta can't afford to get it wrong",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798714357.790772,
-      "expires_at": 1798800757.790772
-    },
-    {
       "key": "da9d10a25fea657ea94e26fb27e05b433f76aed3242ef84c0315b63ecabefcd9",
       "title": "PSG yet to make Yildiz offer as Juventus set €120m threshold",
       "summary": "PSG have still not made an offer to Juventus for Kenan Yildiz, with Tuttosport reporting the French champions have also failed to convince the player and the financial gap has cooled talks. Juventus see €120m as the starting point for any discussion. Chelsea are said to be keenest, ahead of Arsenal, while Bayern Munich are monitoring him. ⚽",
@@ -821,6 +803,15 @@
       "status": "non_news",
       "recorded_at": 1798800598.112061,
       "expires_at": 1798886998.112061
+    },
+    {
+      "key": "ebdb8059b9b569c0b05d92d550b8893c54265074374c820daa779d37b5b2ef3e",
+      "title": "Steve Stacey, first footballer of African-American heritage to play in England, dies aged 82",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798800908.3518453,
+      "expires_at": 1798887308.3518453
     }
   ]
 }
