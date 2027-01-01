@@ -1692,6 +1692,23 @@
       "status": "posted",
       "recorded_at": 1798843916.9760914,
       "expires_at": 1798930316.9760914
+    },
+    {
+      "key": "940355f1b9901c618d264ce6b17ba2774420076ff84736545b2ef5e37ad3e234",
+      "title": "Leeds latest: Redknapp calls CL hopes 'a reality' but where will Leeds finish?",
+      "summary": "Leeds United will assess Noah Okafor, Gabriel Gudmundsson, Anton Stach and Joe Rodon before their home game against Everton. Daniel Farke said the quartet need to be handled carefully after recent injury returns. Leeds have won six of their last nine Premier League games and begin the new year in fifth place. ⚽",
+      "poll": {
+        "question": "Where will Leeds United finish this season?",
+        "options": [
+          "Top four",
+          "Europa League places",
+          "Mid-table",
+          "Below mid-table"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798844227.7923858,
+      "expires_at": 1798930627.7923858
     }
   ]
 }
