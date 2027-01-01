@@ -1577,6 +1577,23 @@
       "status": "posted",
       "recorded_at": 1798835546.961655,
       "expires_at": 1798921946.961655
+    },
+    {
+      "key": "508c529254930e42b8a939d50bb1daf3f8e9b8762ee01368a7ec17e0c173781e",
+      "title": "Tottenham identify PL winner as one of four potential January attacking signings",
+      "summary": "Tottenham are reportedly considering a January move for Liverpool forward Cody Gakpo as Roberto De Zerbi looks to strengthen his attack. Former Spurs scout Bryan King named Gakpo among four forward targets, alongside Marcus Thuram, Samu Aghehowa and Younes Ebnoutalib. Liverpool would be reluctant to lose Gakpo mid-season. ⚽",
+      "poll": {
+        "question": "Which forward should Tottenham prioritise in January?",
+        "options": [
+          "Cody Gakpo",
+          "Marcus Thuram",
+          "Samu Aghehowa",
+          "Younes Ebnoutalib"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798835857.9096382,
+      "expires_at": 1798922257.9096382
     }
   ]
 }
