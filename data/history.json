@@ -958,6 +958,15 @@
       "status": "posted",
       "recorded_at": 1798814829.5766344,
       "expires_at": 1798901229.5766344
+    },
+    {
+      "key": "be406b8076d4f814dce79649a28d7ebf9a362a1f2df5dcccaeafe80eea176ce3",
+      "title": "Servais double steers Millwall past Wolves",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798815135.9891527,
+      "expires_at": 1798901535.9891527
     }
   ]
 }
