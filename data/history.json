@@ -783,6 +783,21 @@
       "status": "duplicate",
       "recorded_at": 1798810184.1584437,
       "expires_at": 1798896584.1584437
+    },
+    {
+      "key": "1d22998efa86b541ee25131c182e032adc85996851af90a629896ab5d53765c4",
+      "title": "Arsenal & Man United both transfer suitors for €50m Premier League star",
+      "summary": "Arsenal and Manchester United are reportedly tracking Brentford defender Sepp van den Berg, according to journalist Ekrem Konur. Brentford are said to want around €50m for the 25-year-old Dutch centre-back, who has impressed since rebuilding his career after a spell at Liverpool. ⚽",
+      "poll": {
+        "question": "Which club needs Sepp van den Berg more?",
+        "options": [
+          "Arsenal",
+          "Manchester United"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798810804.348582,
+      "expires_at": 1798897204.348582
     }
   ]
 }
