@@ -1098,6 +1098,21 @@
       "status": "posted",
       "recorded_at": 1798820672.188172,
       "expires_at": 1798907072.188172
+    },
+    {
+      "key": "77e24610230fcb9881b2aadffe40c6767e68ff16c245dffe435b388e837202ad",
+      "title": "Andoni Iraola admits Liverpool star could leave in January in new transfer statement",
+      "summary": "Liverpool manager Andoni Iraola says Federico Chiesa may look to leave in January after another frustrating spell with limited playing time. Chiesa has featured for just 31 minutes in the Premier League this season, though he scored off the bench in the 5-2 win over Aston Villa. Iraola said players who are not playing often want to leave and that a decision will be made on what is best for the player and the team. ⚽",
+      "poll": {
+        "question": "Should Liverpool let Federico Chiesa leave in January?",
+        "options": [
+          "Yes, let him go",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798820979.9090908,
+      "expires_at": 1798907379.9090908
     }
   ]
 }
