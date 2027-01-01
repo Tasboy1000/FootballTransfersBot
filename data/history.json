@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "1634b836672225fb067115899882d25f1394d2ffc5de4438ba7a597e4409645d",
-      "title": "Coventry can't afford defensive errors",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798675895.581288,
-      "expires_at": 1798762295.581288
-    },
-    {
-      "key": "b4190b87530f31b75525567d6a5bd16cd0dc8b78347d494a2f7e9b4688735306",
-      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
-      "summary": "Dundee goalkeeper Owen Goodman was sent off in the 11th minute at Ibrox after picking up the ball outside his box following a drop ball, with Rangers scoring from the resulting free-kick. Dundee interim manager David Longwell said the referee's communication was unclear, while former referee Bobby Madden argued the red card was a mistake. Rangers went on to win 3-0. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798675897.9429166,
-      "expires_at": 1798762297.9429166
-    },
-    {
       "key": "8754e0ed3b7fd84f98bbff9a1eb7abd07dc9a8763e026d222532e24a51341bc0",
       "title": "Why Man Utd's January agenda hangs on Rashford's future",
       "summary": "Marcus Rashford has two goals and three assists in four appearances since returning to the Manchester United fold, and his future is set to shape the club's January window. Mauricio Pochettino said United are not thinking about selling Rashford, while Gary Neville argued his recent form makes an exit hard to justify. United still prioritise a striker and centre-back, with Amad Diallo, Lisandro Martinez and Joshua Zirkzee among those facing uncertain futures. ⚽",
@@ -1228,6 +1210,15 @@
       "status": "posted",
       "recorded_at": 1798760014.772375,
       "expires_at": 1798846414.772375
+    },
+    {
+      "key": "99def9aad8c752b68b5b9bd2d335c7a521a7c64b01beb5b97ca18e864f715449",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798762480.8622684,
+      "expires_at": 1798848880.8622684
     }
   ]
 }
