@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "ffef36d373749a7f27ce4af3d751918a1bf093628bb3a5fe429b6a4a7992344a",
-      "title": "The 10 best Manchester United long reads of 2026",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798701106.1081312,
-      "expires_at": 1798787506.1081312
-    },
-    {
-      "key": "636db298b424279d1060f6a299078a9c0c840e3c64565c34c0617d030a42e71a",
-      "title": "January transfer window 2027: what every Premier League club wants",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798701127.8604248,
-      "expires_at": 1798787527.8604248
-    },
-    {
       "key": "65b5af951c2e1263e3f4fe6ff909b1606e164c2639ce693bbbc962896c8d3dd6",
       "title": "Hits and misses: Rashford emerges as Poch's main man",
       "summary": "",
@@ -983,6 +965,15 @@
       "status": "non_news",
       "recorded_at": 1798787045.1739838,
       "expires_at": 1798873445.1739838
+    },
+    {
+      "key": "aba28cc45ab8e055aeee7d291c9d3a3be18cd7aa3f884c3da8bcb1ea314cbb11",
+      "title": "One signing each Premier League club must make in the January transfer window",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798787657.865521,
+      "expires_at": 1798874057.865521
     }
   ]
 }
