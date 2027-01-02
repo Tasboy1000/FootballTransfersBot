@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "be406b8076d4f814dce79649a28d7ebf9a362a1f2df5dcccaeafe80eea176ce3",
-      "title": "Servais double steers Millwall past Wolves",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798815135.9891527,
-      "expires_at": 1798901535.9891527
-    },
-    {
       "key": "380d2b3cf0726b062bddaeb0d82b59b5b8c358e43d258623d6e277e1c5560455",
       "title": "15 players could miss Brighton vs Man United as Mauricio Pochettino set for double boost",
       "summary": "Manchester United could be boosted by the returns of Lisandro Martinez and Matthijs de Ligt for Saturday's trip to Brighton, though Mason Mount is out for a few weeks with a small injury. Matheus Cunha, Benjamin Sesko, Manuel Ugarte, Leny Yoro and Carlos Baleba remain sidelined. Brighton are without Kaoru Mitoma, Evan Ferguson and others, but Olivier Boscagli could return and Lewis Dunk is racing to be fit. ⚽",
@@ -1738,6 +1729,60 @@
       "status": "posted",
       "recorded_at": 1798901269.3827949,
       "expires_at": 1798987669.3827949
+    },
+    {
+      "key": "b7320a2712e08fedffbf301233e9a440b1a3df4e28712f9aef2f883344ef1bb2",
+      "title": "Brighton put brakes on Manchester United revival with thrilling 4-2 victory",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798901577.6359541,
+      "expires_at": 1798987977.6359541
+    },
+    {
+      "key": "18238350c4cafa6063416bd9dbf3b69554e522d81df793f2b3c1eb8db2746306",
+      "title": "Mauricio Pochettino must make transfer demand of Manchester United bosses after Brighton farce",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798901578.8150046,
+      "expires_at": 1798987978.8150046
+    },
+    {
+      "key": "5c8123513bca383029126a7559a5452b271c0ecca37c37a2d589e06262b19fd4",
+      "title": "'It's a real shock' - Merse 'flabbergasted' by Benitez's Ipswich appointment",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798901580.1777577,
+      "expires_at": 1798987980.1777577
+    },
+    {
+      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
+      "title": "Man Utd latest: Pochettino without 10 first-team players for Brighton game",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798901581.725236,
+      "expires_at": 1798987981.725236
+    },
+    {
+      "key": "a2ad5232165acbb4376f81f350945682ced823db03072a3187203ae4cc13e133",
+      "title": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798901583.0346239,
+      "expires_at": 1798987983.0346239
+    },
+    {
+      "key": "4181dfc606e1fe47d3b97bd8834291e9a05e707703fa491670d93f18d2b50dbe",
+      "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798901584.3124018,
+      "expires_at": 1798987984.3124018
     }
   ]
 }
