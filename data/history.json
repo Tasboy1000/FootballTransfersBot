@@ -1700,6 +1700,15 @@
       "status": "posted",
       "recorded_at": 1798876769.781336,
       "expires_at": 1798963169.781336
+    },
+    {
+      "key": "dc13c4612389cc4fbbf1d0561c4e39a5e787d46b52e034a4232bf5bc42426fa5",
+      "title": "Transfer news LIVE: Arsenal suffer Yildiz blow, Man Utd confirm second deal, Liverpool star set for exit",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798877077.2735264,
+      "expires_at": 1798963477.2735264
     }
   ]
 }
