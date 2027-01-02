@@ -1677,6 +1677,15 @@
       "status": "duplicate",
       "recorded_at": 1798871220.9712455,
       "expires_at": 1798957620.9712455
+    },
+    {
+      "key": "049800c7e314618fbe1c515b9585a368617758752da769d2effae881cee02b0a",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798871837.2943532,
+      "expires_at": 1798958237.2943532
     }
   ]
 }
