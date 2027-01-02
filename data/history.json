@@ -1710,6 +1710,15 @@
       "status": "posted",
       "recorded_at": 1798886057.6472356,
       "expires_at": 1798972457.6472356
+    },
+    {
+      "key": "75aac985cf2427b47d80a3fbc7b397b31b7352bb8ee45b9e5e300d9d84ddefad",
+      "title": "Premier League LIVE: Man United travel to Brighton on talkSPORT, Arsenal and Liverpool in action at 3pm",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798886364.767954,
+      "expires_at": 1798972764.767954
     }
   ]
 }
