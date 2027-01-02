@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "b4bb3ca8c1596c3cc6f6c32a8b3ebe18cdd1b68177cb1e118c94cf4c77db4ae3",
-      "title": "Premier League team news: predicted lineups for the weekend action",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798823745.2624474,
-      "expires_at": 1798910145.2624474
-    },
-    {
-      "key": "878f97c8a1733f5fdc8a894351d523b8783d744a1fefed732c1d64031f3c1e0a",
-      "title": "West Ham battle to late win at Bristol City",
-      "summary": "West Ham beat Bristol City 2-1 at Ashton Gate as Aaron Ramsey lost his first game in charge of the Robins. Taty Castellanos headed the Hammers ahead early, Elijah Morrison equalised with his first senior goal, but substitute Mohamadou Kante struck the winner six minutes from time. West Ham stay sixth in the Championship. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798823749.525508,
-      "expires_at": 1798910149.525508
-    },
-    {
       "key": "ca76368350eaad864749ffea930e436ff23070b101c43bb8744070714a916b5c",
       "title": "Harvey Elliott lined up for shock January switch amid poor loan spell at Valencia",
       "summary": "Hull City are interested in signing Liverpool winger Harvey Elliott, with manager Sergej Jakirovic driving the move, according to talkSPORT. Elliott has started just three games on loan at Valencia, all in the Copa del Rey, and has no La Liga goal contributions. Any deal would require Valencia to terminate the season-long loan, and Liverpool are reported to have had no contact from the Spanish club about an early exit. ⚽",
@@ -1862,6 +1844,30 @@
       "status": "posted",
       "recorded_at": 1798909952.8442514,
       "expires_at": 1798996352.8442514
+    },
+    {
+      "key": "1fb6771f8020013f20cf58bccdaa12b8e22f2c94ef5af41d8ab613fbf86043ab",
+      "title": "Brighton score four again to move second in the table",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798910259.4687893,
+      "expires_at": 1798996659.4687893
+    },
+    {
+      "key": "c09c2699ffc5769088acacfb3c0e3c4f66b14fc18d220be8cdcbb6e3d42e5264",
+      "title": "Liverpool come from behind to beat Coventry",
+      "summary": "Liverpool came from behind to beat Coventry City 2-1 at Anfield, with Trey Nyoni equalising after Victor Torp had capitalised on an Alisson error to put the visitors ahead. Alexis Mac Allister headed in Dominik Szoboszlai's corner in stoppage time to seal the win. The result lifts Liverpool to third, while Coventry sit just above the relegation zone. ⚽",
+      "poll": {
+        "question": "Was Alisson's error a one-off or a growing concern?",
+        "options": [
+          "One-off",
+          "Growing concern"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798910263.3220093,
+      "expires_at": 1798996663.3220093
     }
   ]
 }
