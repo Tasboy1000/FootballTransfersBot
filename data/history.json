@@ -1866,6 +1866,30 @@
       "status": "posted",
       "recorded_at": 1798918920.9584537,
       "expires_at": 1799005320.9584537
+    },
+    {
+      "key": "a2fd8f4c3f4dfd16f2f927698ab24e0e8488a648888abd1afd208d4cda10b2f4",
+      "title": "Arbeloa under huge pressure after Fulham lose at 10-man Nottingham Forest",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798919536.3368213,
+      "expires_at": 1799005936.3368213
+    },
+    {
+      "key": "a60c95f29c50c52b642dd011f576f70cec4be29c00ca4009efba8e005ea5e458",
+      "title": "Liverpool told they won’t see the best of Alexander Isak this season after record goal drought",
+      "summary": "Alexander Isak's goalless run extended to nine Premier League games as Liverpool came from behind to beat Coventry 2-1, with both goals arriving after he was substituted in the 67th minute. Pundit Jason Cundy said Isak, who joined from Newcastle for £125m in September 2025, does not look up to speed after a disrupted campaign and suggested resting him. ⚽",
+      "poll": {
+        "question": "Should Liverpool rest Alexander Isak?",
+        "options": [
+          "Yes, take him out of the firing line",
+          "No, keep starting him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798919540.1319993,
+      "expires_at": 1799005940.1319993
     }
   ]
 }
