@@ -1717,6 +1717,24 @@
       "status": "duplicate",
       "recorded_at": 1798894120.869007,
       "expires_at": 1798980520.869007
+    },
+    {
+      "key": "6104408713416d756814a29973281dad64e13239daa0979dd1620db3cc00f88d",
+      "title": "Former Liverpool and Chelsea boss Rafa Benitez makes shock Premier League return five years after Everton exit",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798894739.5832233,
+      "expires_at": 1798981139.5832233
+    },
+    {
+      "key": "289cbc9c412c82f40e1fb1dc96a6301d92f084eb14607219ece4d94780f6ebcd",
+      "title": "Kieran Trippier responds to fans criticising trip to World Darts Championship hours after Wolves loss",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798894739.5990705,
+      "expires_at": 1798981139.5990705
     }
   ]
 }
