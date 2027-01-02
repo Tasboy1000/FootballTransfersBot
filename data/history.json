@@ -1911,6 +1911,15 @@
       "status": "posted",
       "recorded_at": 1798919854.3635147,
       "expires_at": 1799006254.3635147
+    },
+    {
+      "key": "6a4c37a7c37a615afdd24ee4d0f7fdcc07f6006ea796f333b378973ec4cefca4",
+      "title": "Bournemouth and Villa play out entertaining draw with goalkeeping masterclasses",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798920179.2765477,
+      "expires_at": 1799006579.2765477
     }
   ]
 }
