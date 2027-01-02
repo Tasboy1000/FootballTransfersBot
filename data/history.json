@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7a3c52eec14b15d3bc3260f44b1bdd4d53a3c81124bb9f3bdd199532ce577fd6",
-      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
-      "summary": "Leeds United doubled their lead over Everton at Elland Road on New Year's Day through a stunning Longstaff strike, after Noah Okafor had given them an early opener. Leeds were dominating the fixture as they looked to build on their strong start. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798836792.347149,
-      "expires_at": 1798923192.347149
-    },
-    {
       "key": "585d5002ea8fca571a45cad6f607f170a5bba66fc47ace40ff92f7b9fa0478b4",
       "title": "Arsenal make initial enquiries for €100m-rated PSG target admired by Arteta",
       "summary": "",
@@ -2063,6 +2054,15 @@
       "status": "posted",
       "recorded_at": 1798922975.9119895,
       "expires_at": 1799009375.9119895
+    },
+    {
+      "key": "c8e0ebcee14b8f088c45cf3797a918916c984d114753eab77a8063e231a4879f",
+      "title": "Man United suffer travel chaos after Brighton loss as flight home is diverted to Liverpool",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798923283.8482168,
+      "expires_at": 1799009683.8482168
     }
   ]
 }
