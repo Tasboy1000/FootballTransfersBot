@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "508c529254930e42b8a939d50bb1daf3f8e9b8762ee01368a7ec17e0c173781e",
-      "title": "Tottenham identify PL winner as one of four potential January attacking signings",
-      "summary": "Tottenham are reportedly considering a January move for Liverpool forward Cody Gakpo as Roberto De Zerbi looks to strengthen his attack. Former Spurs scout Bryan King named Gakpo among four forward targets, alongside Marcus Thuram, Samu Aghehowa and Younes Ebnoutalib. Liverpool would be reluctant to lose Gakpo mid-season. ⚽",
-      "poll": {
-        "question": "Which forward should Tottenham prioritise in January?",
-        "options": [
-          "Cody Gakpo",
-          "Marcus Thuram",
-          "Samu Aghehowa",
-          "Younes Ebnoutalib"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798835857.9096382,
-      "expires_at": 1798922257.9096382
-    },
-    {
       "key": "5de4e4ee0dca7c5bb7ef789d9650775cc49352add0b52e1093a05cb96900fde7",
       "title": "Man Utd weigh up move for seven-goal striker as January recruitment plans take shape",
       "summary": "Manchester United are reportedly interested in signing Darwin Nunez as they look to add a striker in January. The 27-year-old, on loan at Al Diriyah from Al Hilal, has seven goals and two assists this season but is said to be reluctant to leave Saudi Arabia mid-season. United are seeking attacking cover with Benjamin Sesko sidelined. ⚽",
@@ -1990,6 +1973,87 @@
       "status": "posted",
       "recorded_at": 1798922038.989129,
       "expires_at": 1799008438.989129
+    },
+    {
+      "key": "c477421d7b43e2b9b898537b2f9f763a8af58ba4ce347573087b0a5e7e6bc56d",
+      "title": "Spurs shuffle the mood music under De Zerbi and show the value of vibes | Jonathan Wilson",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798922345.818969,
+      "expires_at": 1799008745.818969
+    },
+    {
+      "key": "bd6d213360c162daadcf0e9ab41b9c57465b94662808ec7fd0f409878c34acb2",
+      "title": "Listen: Reaction to Saturday's Premiership drama",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798922347.2469947,
+      "expires_at": 1799008747.2469947
+    },
+    {
+      "key": "1b5ef5cd7a03e3b91b1421172aad3cc702faaee22e85679a7419f402c7f6fc7a",
+      "title": "Disasi’s last-gasp equaliser saves Crystal Palace in dramatic 4-4 draw at Brentford",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798922348.844026,
+      "expires_at": 1799008748.844026
+    },
+    {
+      "key": "e223273ae1b46a56f0cb814439a924b29850f1be4c02620949ca476255a80b37",
+      "title": "Alexis Mac Allister snatches late comeback win for Liverpool against spirited Coventry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798922350.2364874,
+      "expires_at": 1799008750.2364874
+    },
+    {
+      "key": "980c102106673eb6e04976c0321cf2c095f346bd5a5845e1c0aec300409a0714",
+      "title": "Hull return to winning ways after Ajayi header deflates struggling Sunderland",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798922351.405143,
+      "expires_at": 1799008751.405143
+    },
+    {
+      "key": "8be101f3bdce56c7521ed69d3f6675086a390b366b5ba745baed3122c42fa036",
+      "title": "Ødegaard double extends Arsenal lead with win over Ipswich as Benítez watches on",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798922352.8054588,
+      "expires_at": 1799008752.8054588
+    },
+    {
+      "key": "577032783c5a2d621103a6d98bc387f447f909af1ab28e194bb650d62721340d",
+      "title": "Palace score 99th-min equaliser in eight-goal thriller at Brentford",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798922352.8235793,
+      "expires_at": 1799008752.8235793
+    },
+    {
+      "key": "57ccc20cc24775830e0db31552d95db208cb2f37395829e57e5c75500bd8eadf",
+      "title": "Alexis Mac Allister spares Liverpool blushes with last-gasp winner but frustrations remain",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798922353.941801,
+      "expires_at": 1799008753.941801
+    },
+    {
+      "key": "c2ef6935292d1281d7d06a254b1ef5eeb7b3872c1b0c40836d62819d31dc691d",
+      "title": "New year, same old story: Man Utd's defensive cracks exposed again",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798922356.1340542,
+      "expires_at": 1799008756.1340542
     }
   ]
 }
