@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
-      "title": "EFL latest: Former Brighton winger March joins Charlton",
-      "summary": "Bristol City have appointed Aaron Ramsey as their new head coach on a three-and-a-half-year deal. The 36-year-old former Arsenal and Wales midfielder leaves Oxford United, where he had been in charge for six months, and is joined at Ashton Gate by assistants Tom Hutton and Chris Gunter. City sit second bottom of the Championship after a 3-0 home defeat to Stoke. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798803689.0500233,
-      "expires_at": 1798890089.0500233
-    },
-    {
       "key": "ca0eff69b0acc7fdf19a054ef3998f03dd6bc400a4e8406fe7f6c8fae18ad9e3",
       "title": "Man City latest: 'No one has asked to leave club,' says Maresca",
       "summary": "",
@@ -1765,6 +1756,15 @@
       "status": "duplicate",
       "recorded_at": 1798889479.7951794,
       "expires_at": 1798975879.7951794
+    },
+    {
+      "key": "bd1d0b841ad40802d386c34ce33b80e2d44ee6614637d3f06b3f3c4b6aef162a",
+      "title": "Man United tipped as potential suitors for £35m Tottenham star",
+      "summary": "Manchester United have been tipped as a potential destination for Tottenham midfielder Conor Gallagher. The suggestion comes from a Tottenham-focused account owner, who believes Spurs are overstocked in midfield and could sell for the £35m they paid. A reunion with Mauricio Pochettino is floated as a possible fit. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798890104.120969,
+      "expires_at": 1798976504.120969
     }
   ]
 }
