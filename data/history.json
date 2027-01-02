@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "1d70ec738bf146eb622d82c1b49ce2cf6606e295ed061a5fd993fc37315cfdd8",
-      "title": "Juventus: 2026 in review – Boardroom change, Europa League and a December revival",
-      "summary": "Juventus finished sixth in Serie A in 2026 and missed out on the Champions League, but ended the year top of their Europa League group under Luciano Spalletti. The club changed chief executive, with Giovanni Carnevali replacing Damien Comolli, and announced a capital increase of up to €250m after a €66m loss. Juventus spent around €168m in the summer, including €41.2m on Randal Kolo Muani, and a December revival lifted them to within six points of the top four. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798819441.8847523,
-      "expires_at": 1798905841.8847523
-    },
-    {
       "key": "b063c8fa168409df7bbd4583ab0463b3e2df89c2b54b9072b07b9565101c8885",
       "title": "PL Predictions: How will your team fare tonight?",
       "summary": "",
@@ -1810,6 +1801,22 @@
       "status": "posted",
       "recorded_at": 1798905621.2389457,
       "expires_at": 1798992021.2389457
+    },
+    {
+      "key": "e0a243aa776b28e3e682ed6b6bbe3904809a708c13ca5ab5b79d35c0824951dc",
+      "title": "Serie A | Fiorentina 5-2 Lazio: Leaders suffer first painful defeat",
+      "summary": "Fiorentina beat Serie A leaders Lazio 5-2, handing them their first league defeat of the season. Mateo Pellegrino scored twice and Wilfried Gnonto netted on his debut as the Viola moved clear, with Lazio's late penalty a consolation. ⚽",
+      "poll": {
+        "question": "Can Lazio bounce back from their first defeat?",
+        "options": [
+          "Yes, they'll win the title",
+          "Yes, but Inter will catch them",
+          "No, the title race is open"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798905931.09366,
+      "expires_at": 1798992331.09366
     }
   ]
 }
