@@ -1853,6 +1853,15 @@
       "status": "posted",
       "recorded_at": 1798908715.0182145,
       "expires_at": 1798995115.0182145
+    },
+    {
+      "key": "c8c60ea2ceac6595ad91c0778fe0c7a69fb3551999ab3bd84439befd6b91867a",
+      "title": "European football: Fiorentina stun leaders Lazio; Atlético edge past Rayo",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798909022.9126358,
+      "expires_at": 1798995422.9126358
     }
   ]
 }
