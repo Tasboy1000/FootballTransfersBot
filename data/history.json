@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "934236c8b562b6c1421f6a143d38f95f1e4871af6e1673127fc743af095fd282",
-      "title": "The 10 Man Utd transfers set to happen this month if Mauricio Pochettino gets his way",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798785511.5080464,
-      "expires_at": 1798871911.5080464
-    },
-    {
       "key": "7a19deb0683e8ee2cb3b6f6f4116c26ac8109a4457ba9f905493ecf9322b5484",
       "title": "35 G/A star makes decision on Manchester United or Tottenham transfer",
       "summary": "Benfica striker Vangelis Pavlidis is reportedly unwilling to leave the club in January despite interest from Manchester United, Tottenham and Barcelona. The Greece international has scored 30 goals in each of his last two seasons and already has 30 goals in 28 games this term. Benfica are also reluctant to lose their top scorer mid-season, with a summer move seen as more likely. ⚽",
@@ -1686,6 +1677,15 @@
       "status": "non_news",
       "recorded_at": 1798871837.2943532,
       "expires_at": 1798958237.2943532
+    },
+    {
+      "key": "16df931f3ef487ed5748de0920b451564e7a0d2dcd06bbb81fd2a533d5cb8c88",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798872145.5458324,
+      "expires_at": 1798958545.5458324
     }
   ]
 }
