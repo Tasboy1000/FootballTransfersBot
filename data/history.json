@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "77e24610230fcb9881b2aadffe40c6767e68ff16c245dffe435b388e837202ad",
-      "title": "Andoni Iraola admits Liverpool star could leave in January in new transfer statement",
-      "summary": "Liverpool manager Andoni Iraola says Federico Chiesa may look to leave in January after another frustrating spell with limited playing time. Chiesa has featured for just 31 minutes in the Premier League this season, though he scored off the bench in the 5-2 win over Aston Villa. Iraola said players who are not playing often want to leave and that a decision will be made on what is best for the player and the team. ⚽",
-      "poll": {
-        "question": "Should Liverpool let Federico Chiesa leave in January?",
-        "options": [
-          "Yes, let him go",
-          "No, keep him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798820979.9090908,
-      "expires_at": 1798907379.9090908
-    },
-    {
       "key": "afcd3ac76f37459f53ec9180d020ff3f2d5e67002483a1cde941e63f59c7c1a7",
       "title": "Man Utd, Chelsea and Liverpool join Tottenham in race for 21-year-old midfield talent",
       "summary": "Newcastle United are reportedly monitoring CSKA Moscow midfielder Matvey Kislyak, with Manchester United, Chelsea, Liverpool, Tottenham and Brighton also said to be watching the 21-year-old. CSKA are understood to value him at around €35m, while Galatasaray are exploring a loan deal worth €20m-€25m with an option to buy. Premier League clubs could face complications due to UK government sanctions on transactions involving Russian clubs. ⚽",
@@ -1834,6 +1819,24 @@
       "status": "non_news",
       "recorded_at": 1798907167.9825697,
       "expires_at": 1798993567.9825697
+    },
+    {
+      "key": "6627bd24997d6977dd0be3e6e7f478ae16f6fe9d82d76a40a16a2ea1800dca52",
+      "title": "Watch Open all Mics",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798907477.7423964,
+      "expires_at": 1798993877.7423964
+    },
+    {
+      "key": "bd854cd7edab3def4864665ec2195a09d1ec8bd8431a6f5434875bce20d354d7",
+      "title": "Spalletti: ‘Nobody asked Juventus for Kenan Yildiz, he might start with Bologna’",
+      "summary": "Juventus coach Luciano Spalletti says Kenan Yildiz is available to start against Bologna after illness and insists no club has formally approached the Bianconeri for the forward. Spalletti said any decision on a sale would be made by the club, amid reported interest from Paris Saint-Germain and Arsenal. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798907481.0060349,
+      "expires_at": 1798993881.0060349
     }
   ]
 }
