@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "123ebdb5e33b533e8091886ab61540b0efdd269ec1f715fe2bdf51bbc1ed2d13",
-      "title": "Millwall vs Wolves LIVE!",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798805243.3249786,
-      "expires_at": 1798891643.3249786
-    },
-    {
-      "key": "9cdb3b1ec5cb616cdddb86ced922db2884b6bb80f0f60b0fc95416b60236e0c3",
-      "title": "Real Madrid start 2027 without Courtois and Endrick after training-ground injuries",
-      "summary": "Real Madrid will start 2027 without Thibaut Courtois and Endrick after both were injured in training. Courtois suffered a grade-two ankle sprain and is expected to miss three to four weeks, while Endrick has a broken foot requiring surgery and faces three to five months out. Madrid, eight points behind Barcelona, host Getafe on 3 January. ⚽",
-      "poll": {
-        "question": "Who should start in goal for Real Madrid while Courtois is out?",
-        "options": [
-          "Lunin",
-          "Another option"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798805246.5958774,
-      "expires_at": 1798891646.5958774
-    },
-    {
       "key": "f36ef9bf0d55393eb418f04e91461eb32fa43e707e67f4a5d25728b06d189610",
       "title": "Enzo Maresca drops Man City transfer hint - 'need to adjust'",
       "summary": "Enzo Maresca says Manchester City must be ready to act in the January window if unhappy players ask to leave. He said the squad is dynamic and that City may need to \"adjust\" in every transfer window, though no specific targets have been identified. Rayan Ait-Nouri is seen as the most likely departure after playing no Premier League minutes this season. ⚽",
@@ -1725,6 +1701,22 @@
       "status": "posted",
       "recorded_at": 1798891341.3769217,
       "expires_at": 1798977741.3769217
+    },
+    {
+      "key": "6d2585c92db99f9b165ee0104a303261ca9bf6f4eeea3f6877995e6aafa425f1",
+      "title": "Sutton: First time in recent memory I feel Rangers will beat Celtic",
+      "summary": "Rangers host Celtic at Ibrox on Sunday with Derek McInnes' side four points clear at the top of the Scottish Premiership and on a 21-game unbeaten run in all competitions. Celtic are dealing with an injury crisis, with seven players out before Benjamin Nygren suffered a hamstring injury in the win over Dundee United. Chris Sutton says it is the first time in recent memory he expects Rangers to win, while Kris Boyd called Rangers heavy favourites. ⚽",
+      "poll": {
+        "question": "Who will win the Old Firm at Ibrox?",
+        "options": [
+          "Rangers",
+          "Celtic",
+          "Draw"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798891958.9399502,
+      "expires_at": 1798978358.9399502
     }
   ]
 }
