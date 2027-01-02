@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
-      "title": "Villa latest: Emery hopeful club can continue progression in 2027",
-      "summary": "Aston Villa midfielder John McGinn says his side must be smarter after their 10-man collapse in a 5-2 defeat to Liverpool. Villa led 2-0 through Pau Torres and McGinn before Tyrone Mings was sent off in the 40th minute, and Liverpool scored five times to run away with the game. McGinn warned that heavy defeats could prove costly on goal difference at the end of the season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798810822.7816586,
-      "expires_at": 1798897222.7816586
-    },
-    {
-      "key": "51d0ed9fc7fa309afb30153f57f27a3edd28af55136a620d56d18e67fb3eae6d",
-      "title": "Jose Mourinho in major Trent Alexander-Arnold U-turn after green lighting transfer",
-      "summary": "Marca reports that Real Madrid coach Jose Mourinho is preparing to use Trent Alexander-Arnold in midfield, a reversal of his earlier stance that the England international is not a midfielder. Alexander-Arnold has made just 12 appearances this season and only two minutes of La Liga football since late November. Mourinho has said he does not expect the 28-year-old to leave in January. ⚽",
-      "poll": {
-        "question": "Where is Trent Alexander-Arnold best used?",
-        "options": [
-          "Right-back",
-          "Midfield"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798811130.3200629,
-      "expires_at": 1798897530.3200629
-    },
-    {
       "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
       "title": "Sunderland latest: Le Bris boosted by five fit-again players",
       "summary": "Sunderland head coach Regis Le Bris says striker Wilson Isidor should be ready to start against Manchester United after returning from a hamstring issue. Sunderland remain without captain Granit Xhaka and will be missing Thomas Meunier, while Nilson Angulo is suspended. Enzo Le Fee could return to the squad, but Chris Rigg is unlikely to feature. ⚽",
@@ -1745,6 +1721,15 @@
       "status": "posted",
       "recorded_at": 1798897230.8444812,
       "expires_at": 1798983630.8444812
+    },
+    {
+      "key": "f51eb4a97986146ab6a507a3ee6b4d5bced17295ea64367b06459c9b69b1f8f7",
+      "title": "Arsenal v Ipswich Town, Liverpool v Coventry City, and more: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798897538.0278757,
+      "expires_at": 1798983938.0278757
     }
   ]
 }
