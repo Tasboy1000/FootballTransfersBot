@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "51bd29806a651b504ea0a3c015ee50b62c4bf739ebef7741d94fec2196e58d60",
-      "title": "Sergej Jakirovic has not seen Hull player since before Christmas as January decision looms",
-      "summary": "Hull City manager Sergej Jakirovic says he has not seen on-loan Roma forward Robinio Vaz since 19 December and does not know where the 19-year-old is. Jakirovic confirmed Vaz will return to Roma in the January window after making just six appearances, none of them Premier League starts. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798802765.5981176,
-      "expires_at": 1798889165.5981176
-    },
-    {
       "key": "00a6dae8ae997982a22a2c370e0731ecb646c4356c78fee32355bf43ccdfb8bf",
       "title": "EFL latest: Former Brighton winger March joins Charlton",
       "summary": "Bristol City have appointed Aaron Ramsey as their new head coach on a three-and-a-half-year deal. The 36-year-old former Arsenal and Wales midfielder leaves Oxford United, where he had been in charge for six months, and is joined at Ashton Gate by assistants Tom Hutton and Chris Gunter. City sit second bottom of the Championship after a 3-0 home defeat to Stoke. ⚽",
@@ -1747,6 +1738,33 @@
       "status": "posted",
       "recorded_at": 1798889169.4763107,
       "expires_at": 1798975569.4763107
+    },
+    {
+      "key": "a3928726acb3febb1d50bd48765fa232c0ceb29e9eec13c5ef37dce45613130a",
+      "title": "Liverpool legend Rafa Benitez BACK in the Premier League as new Ipswich Town boss",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798889477.461714,
+      "expires_at": 1798975877.461714
+    },
+    {
+      "key": "afc7f2e9c2fce1fe0371b2d8b40e9c3234d950d780f264ba0e97859fef1e3aef",
+      "title": "'Is this a joke?!' - O'Hara left stunned at Benitez live Ipswich announcement!",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798889478.4201918,
+      "expires_at": 1798975878.4201918
+    },
+    {
+      "key": "90991ae340abdeda6a9e36401bb4d07f1d221fee5cb78238ef81ce52c754e627",
+      "title": "Ipswich appoint Benitez as manager",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798889479.7951794,
+      "expires_at": 1798975879.7951794
     }
   ]
 }
