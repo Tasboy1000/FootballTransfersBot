@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "7129f87fe4643c7871899fbfdab28a8dbde1a92c8e3431a3e8c0e8101537b60f",
-      "title": "Tottenham eye €85m-rated Frenchman as contract negotiations hit stumbling block",
-      "summary": "Tottenham are reportedly monitoring Inter Milan forward Marcus Thuram after contract negotiations between the player and the Italian club stalled. Thuram is said to be seeking a salary increase closer to captain Lautaro Martinez's, while Inter favour performance-related bonuses. The 29-year-old has an €85m release clause in a deal running to 2028. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798839577.0165677,
-      "expires_at": 1798925977.0165677
-    },
-    {
       "key": "9fd40dc19e9f4d707d4048c9f08207e8fbf118cc6f1f0bc35a4c7e7832d385b3",
       "title": "Everton explore January move for 30-year-old PL ace after submitting opening proposal",
       "summary": "Everton have reportedly submitted an opening offer worth €15m, including €10m guaranteed and €5m in add-ons, for Nottingham Forest right-back Ola Aina. David Moyes is looking to strengthen at right-back, where Ainsley Maitland-Niles has struggled to establish himself. Aina's involvement at Forest has been reduced since Daniel Muñoz arrived. ⚽",
@@ -2072,6 +2063,22 @@
       "status": "posted",
       "recorded_at": 1798925744.0604992,
       "expires_at": 1799012144.0604992
+    },
+    {
+      "key": "23b1d8ebdb9d012254fdfec8645be7fc3467c5301fd929b6dd5354b079aaac82",
+      "title": "Serie A | Monza 2-3 Milan: Rossoneri revive Scudetto race for new year",
+      "summary": "AC Milan beat Monza 3-2 in Serie A, with Omari Hutchinson, Goncalo Ramos and Christian Pulisic scoring to close the gap on leaders Lazio to four points. Matteo Pessina's penalty and a late Exequiel Zeballos goal made it a tense finish. Milan were without several injured players, including Adrien Rabiot and Mario Gila. ⚽",
+      "poll": {
+        "question": "Can Milan catch Lazio in the Scudetto race?",
+        "options": [
+          "Yes, they will win the title",
+          "No, Lazio will hold on",
+          "It will go to the final day"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798926053.3612127,
+      "expires_at": 1799012453.3612127
     }
   ]
 }
