@@ -1686,6 +1686,21 @@
       "status": "non_news",
       "recorded_at": 1798872145.5458324,
       "expires_at": 1798958545.5458324
+    },
+    {
+      "key": "eb7c3f16ffe358f96a900d2fd9422b9a82f98309a5a4eb9ee14a6c3e6eb05336",
+      "title": "Xabi Alonso’s former player open to Chelsea reunion & Liverpool also eyeing transfer",
+      "summary": "Chelsea and Liverpool are reportedly interested in Real Madrid left-back Alvaro Carreras, who is struggling for playing time following Marc Cucurella's arrival. The 23-year-old is said to be open to a move, though Real Madrid will not sell in January and any transfer would have to wait until the summer. A Chelsea move could reunite Carreras with former Real Madrid boss Xabi Alonso. ⚽",
+      "poll": {
+        "question": "Where would Alvaro Carreras be the better signing?",
+        "options": [
+          "Chelsea",
+          "Liverpool"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798872763.5240483,
+      "expires_at": 1798959163.5240483
     }
   ]
 }
