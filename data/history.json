@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "295c62b6d093fafde36ec46a7f88e4a5077ed488115b71d36f8404062e1a8cef",
-      "title": "Manning double steers Southampton past Cardiff",
-      "summary": "Southampton returned to winning ways with a 2-1 victory over Cardiff at St Mary's, with captain Ryan Manning scoring twice. Leo Scienza missed a first-half penalty for the Saints, while Chris Willock pulled one back late for Cardiff. Southampton held on despite a nervy finish to move back into form under Tonda Eckert. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798824366.7839143,
-      "expires_at": 1798910766.7839143
-    },
-    {
       "key": "27465ec3d188cc9de0047458a72a552c68345f7bc6b99afd28f997f0fc849dfc",
       "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
       "summary": "",
@@ -1859,6 +1850,24 @@
       "status": "posted",
       "recorded_at": 1798910263.3220093,
       "expires_at": 1798996663.3220093
+    },
+    {
+      "key": "0b8e3e48a53afb474802fc587170e45192f1405261a9a471f0149c041dd73764",
+      "title": "Odegaard scores brace to put Arsenal seven clear at top again",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798910877.9649541,
+      "expires_at": 1798997277.9649541
+    },
+    {
+      "key": "257c8d1f3318997076d3fc16232f8c2018265f53cd0d53722b04c4450d8f6ad6",
+      "title": "Martin Odegaard fires tedious Arsenal to Ipswich win but fans make voices heard",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798910879.2063105,
+      "expires_at": 1798997279.2063105
     }
   ]
 }
