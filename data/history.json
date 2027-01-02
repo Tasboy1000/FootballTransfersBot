@@ -1685,6 +1685,21 @@
       "status": "duplicate",
       "recorded_at": 1798873996.9856737,
       "expires_at": 1798960396.9856737
+    },
+    {
+      "key": "8562b04372f32f463b7a26f441af63c53f66f3799c9b648aec9c16c74782e1d6",
+      "title": "“Going well” – Fabrizio Romano expects Liverpool talks could lead to “here we go” for deal soon",
+      "summary": "Liverpool are in talks with Alisson Becker over a new contract, with Fabrizio Romano reporting that negotiations are progressing well. Romano suggested an agreement could be reached in early 2027, while playing down reported interest from Inter Milan. Alisson's current deal is set to expire at the end of the season. ⚽",
+      "poll": {
+        "question": "Should Alisson remain Liverpool's number one?",
+        "options": [
+          "Yes, keep him as No.1",
+          "No, promote Mamardashvili"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798875536.3746696,
+      "expires_at": 1798961936.3746696
     }
   ]
 }
