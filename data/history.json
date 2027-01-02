@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "fac1a300a2804a76865fa7d90339f174cb0c1cd9dd94fe867e5e9c4462544e49",
-      "title": "“Better chance of getting him now” – Arsenal tipped to pull off ambitious January transfer",
-      "summary": "Former player Clinton Morrison has suggested Arsenal could have a better chance of signing Real Madrid's Vinicius Junior now than in the summer, floating the possibility of a January loan move. Morrison said on BBC 5 Live that he thinks a big deal could happen at Arsenal, though he does not believe they will definitely get the Brazilian. Vinicius signed a new contract at Real Madrid after being linked with the Gunners.",
-      "poll": {
-        "question": "Would a January loan move for Vinicius Junior be realistic for Arsenal?",
-        "options": [
-          "Yes, it could happen",
-          "No, Real Madrid won't let him go",
-          "Only a permanent deal makes sense"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798802454.9397,
-      "expires_at": 1798888854.9397
-    },
-    {
       "key": "51bd29806a651b504ea0a3c015ee50b62c4bf739ebef7741d94fec2196e58d60",
       "title": "Sergej Jakirovic has not seen Hull player since before Christmas as January decision looms",
       "summary": "Hull City manager Sergej Jakirovic says he has not seen on-loan Roma forward Robinio Vaz since 19 December and does not know where the 19-year-old is. Jakirovic confirmed Vaz will return to Roma in the January window after making just six appearances, none of them Premier League starts. ⚽",
@@ -1736,6 +1720,33 @@
       "status": "posted",
       "recorded_at": 1798888858.6127162,
       "expires_at": 1798975258.6127162
+    },
+    {
+      "key": "d3df4078d56d5ceab19508c88f743507e76906863e5a65e583466b40ed666785",
+      "title": "Benitez appointed new Ipswich boss",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798889165.931595,
+      "expires_at": 1798975565.931595
+    },
+    {
+      "key": "8d55fd6d30171c10df8e82c974419ba7bf0079a87870257ef3ac5e05094e5b5c",
+      "title": "Ipswich reject Forest's bid for defender Davis",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798889167.320832,
+      "expires_at": 1798975567.320832
+    },
+    {
+      "key": "68fb5d37854206b5e6d400c5604206c57e3fb08c3b4b82e14c1554cc6b1a4dc8",
+      "title": "Martinez and Dalot return to Man Utd XI at Brighton LIVE!",
+      "summary": "Manchester United have recalled Lisandro Martinez and Diogo Dalot to their starting XI for Saturday's Premier League trip to Brighton. Mauricio Pochettino's side are seeking a first away win of the season after back-to-back victories, while Brighton sit third in the table. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798889169.4763107,
+      "expires_at": 1798975569.4763107
     }
   ]
 }
