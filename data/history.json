@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "8a0c6d1d4dab55aeccd592ae404d860ce22af9639b4dd1458c67934a7e4216bf",
-      "title": "Chelsea and Manchester United told to go all out for 11-cap England star",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798816985.0967808,
-      "expires_at": 1798903385.0967808
-    },
-    {
-      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
-      "title": "Spurs latest: Richarlison arrives in Turkey ahead of move to Trabzonspor",
-      "summary": "Richarlison has arrived in Turkey ahead of a move to Trabzonspor, according to reports. The Tottenham forward is set to leave the north London club, with the transfer expected to be finalised shortly. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798816988.2916462,
-      "expires_at": 1798903388.2916462
-    },
-    {
       "key": "2ab1b3c62f7d7acf212df7395f387ce6fddcf78f17c2906c8410461a2f2f0dac",
       "title": "Former England manager responds to wild rule change proposal from Alessandro Del Piero",
       "summary": "",
@@ -1774,6 +1756,24 @@
       "status": "posted",
       "recorded_at": 1798903146.3016458,
       "expires_at": 1798989546.3016458
+    },
+    {
+      "key": "a97e67625ae034433b9a50d74cb8a30300b2980ec3fd7077c6bae7d560e39a61",
+      "title": "Marcus Rashford’s impressive stats against Brighton show why Man United must keep him this January",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798903454.6341078,
+      "expires_at": 1798989854.6341078
+    },
+    {
+      "key": "690f2038a0ff4b25df725b5032b3847c419692027ddba702f38c28d90355f447",
+      "title": "Spurs latest: De Zerbi would welcome hiring of Ausilio as sporting director",
+      "summary": "Roberto De Zerbi says he would welcome Tottenham appointing Piero Ausilio as sporting director, calling it a potential \"great improvement\" for the club. Spurs have held detailed talks over the Inter Milan executive, with Johan Lange staying on and the pair sharing responsibilities. De Zerbi added that he is happy with his current squad despite Tottenham's January plans. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798903457.840735,
+      "expires_at": 1798989857.840735
     }
   ]
 }
