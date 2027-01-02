@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "fbbcbce0218783ba315852bec1c1d4605c63d4e860013931a25f1d70563e040e",
-      "title": "Inside Brighton’s rise with shrewd transfer plan, set-piece dominance and manager faith",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798808945.4106567,
-      "expires_at": 1798895345.4106567
-    },
-    {
-      "key": "57c08c71a2c7c3b3fabbd17f112c6b9c28dc1445c68954e6a58a0fa1cbdee58c",
-      "title": "What a goal! Millwall open scoring with stunner vs Wolves",
-      "summary": "Millwall took the lead against Wolves with a stunning goal on New Year's Day, with an early Servais double putting the hosts in control. The Championship side were looking to cause an upset in the Friday fixture. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798808948.6136723,
-      "expires_at": 1798895348.6136723
-    },
-    {
       "key": "b2d30e2adc28b402f3a3bc3ccff84c5604dab492d220d1bdbdd262ec261a12db",
       "title": "“Massive” interest in Manchester United star as Fabrizio Romano shares major update",
       "summary": "Bruno Fernandes has paused contract talks with Manchester United, according to Fabrizio Romano, despite the club activating an extension to keep him until 2028. Romano says interest in the Portugal midfielder from Italy, Turkey and the Saudi Pro League remains strong, and a summer 2027 exit should not be underestimated. United are still trying to agree a new deal before the end of the season. ⚽",
@@ -1753,6 +1735,15 @@
       "status": "non_news",
       "recorded_at": 1798895054.6930144,
       "expires_at": 1798981454.6930144
+    },
+    {
+      "key": "1660f34770d319d48b9051ce6f2875c5681b5ca1328a46b6634956c08afa82c2",
+      "title": "Man City have three top teenage talents primed for breakthrough 2027",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798895363.655631,
+      "expires_at": 1798981763.655631
     }
   ]
 }
