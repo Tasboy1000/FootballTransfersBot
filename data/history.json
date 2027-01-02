@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6d6cee9cccb5d1a99c1d25a40e46a527369b46ebbce229d2b5304c60802941ad",
-      "title": "Man Utd's January state of play: striker transfer and Luke Shaw call as priority shifts",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798813903.2505393,
-      "expires_at": 1798900303.2505393
-    },
-    {
       "key": "1c7dadd898a55e4162aef0a97437e7582a998148fc8243de526d58ff8bdd5aa7",
       "title": "Ipswich latest: Caretaker Aluko has not lost belief in survival bid",
       "summary": "Huddersfield Town manager Martin Drury has reaffirmed his commitment to the club after reports linked him with a role as Ipswich Town's new assistant manager. Drury, who worked with Carlos Corberan at West Brom and Valencia, said he speaks to Corberan regularly but is focused on his ambition with Huddersfield. Sky Sports News understands Corberan is in talks with Ipswich. ⚽",
@@ -1696,6 +1687,33 @@
       "status": "posted",
       "recorded_at": 1798900022.7080107,
       "expires_at": 1798986422.7080107
+    },
+    {
+      "key": "9b9bbcb634e8531129ff60eeb08e17d500c0d31f40e6ce47ab1b3e050f52e318",
+      "title": "Who shone on 100th appearance and who was rusty? Brighton v Man Utd player ratings",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798900329.051453,
+      "expires_at": 1798986729.051453
+    },
+    {
+      "key": "5677ae968e6c1d47422e9c0e2c29bdb41bffdd0bad84e1cab264c6de76fd3550",
+      "title": "Mikel Arteta bizarrely leaves Myles Lewis-Skelly out of Arsenal squad again in clear transfer signal",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798900331.08036,
+      "expires_at": 1798986731.08036
+    },
+    {
+      "key": "8186a245463da972efbe07a58e2eb2f4f63c4596762e410f6b93a12711b8dd66",
+      "title": "Man Utd outgunned in Brighton thriller as transfer reality bites for Mauricio Pochettino",
+      "summary": "Brighton beat Manchester United 4-2 on the south coast, with Diego Gomez and Jack Hinshelwood scoring for the Seagulls and Pascal Struijk putting through his own net. Marcus Rashford and Bryan Mbeumo were on target for United, who remain close to the bottom three after a fifth straight away defeat. Luke Shaw missed the game through illness as United's defensive problems continued. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798900336.0672534,
+      "expires_at": 1798986736.0672534
     }
   ]
 }
