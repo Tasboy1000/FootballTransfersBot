@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "48118e4d26c6d59bc6ab89fd63c14f085a49153ba9864f996628de2973628c1e",
-      "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798810184.1584437,
-      "expires_at": 1798896584.1584437
-    },
-    {
       "key": "1d22998efa86b541ee25131c182e032adc85996851af90a629896ab5d53765c4",
       "title": "Arsenal & Man United both transfer suitors for €50m Premier League star",
       "summary": "Arsenal and Manchester United are reportedly tracking Brentford defender Sepp van den Berg, according to journalist Ekrem Konur. Brentford are said to want around €50m for the 25-year-old Dutch centre-back, who has impressed since rebuilding his career after a spell at Liverpool. ⚽",
@@ -1733,6 +1724,15 @@
       "status": "posted",
       "recorded_at": 1798896295.610564,
       "expires_at": 1798982695.610564
+    },
+    {
+      "key": "d3ba39a06e7a4ea58a9c49faffcd010acb107ecc0de3ed1118f1eaba88625e40",
+      "title": "Serie A | Cagliari 2-1 Genoa: Sugamele nets match-winning brace on full debut",
+      "summary": "Cagliari beat Genoa 2-1 in Serie A as 19-year-old Alessandro Sugamele scored twice on his first league start. Djibril Sow had given Genoa the lead with a long-range strike before Sugamele equalised and then put Cagliari ahead early in the second half. The win lifts Cagliari to 11th on 20 points, while Genoa sit 14th on 17. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798896609.1959977,
+      "expires_at": 1798983009.1959977
     }
   ]
 }
