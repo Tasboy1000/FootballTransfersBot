@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "bf5a1be3bd81f226a5d9db8680e2de9bff21768b4200ddc878ee5d1f3d67e51d",
-      "title": "Journalist tips Mikel Arteta to be replaced by this Arsenal legend in bold 2027 prediction",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798796888.7668018,
-      "expires_at": 1798883288.7668018
-    },
-    {
       "key": "9c4ec587a9cf5d5d3a82414a60447aba63861f53c1c00f54f658f0b18dee9744",
       "title": "Europe's overperformers - who will last the pace?",
       "summary": "Lazio lead Serie A by five points under Gennaro Gattuso after an unbeaten start to the season, though Opta's expected points model suggests they are overperforming. Bayer Leverkusen top the Bundesliga ahead of Freiburg, Borussia Dortmund and Bayern Munich, while Paris FC sit in a Champions League place in Ligue 1 and Sevilla are fifth in La Liga. ⚽",
@@ -1691,6 +1682,32 @@
       "status": "posted",
       "recorded_at": 1798882625.0041292,
       "expires_at": 1798969025.0041292
+    },
+    {
+      "key": "f1a6aff72dd20ca92acdf17dd76ffc548454934a996ea7e2fcf3a461233b1c4e",
+      "title": "Serie A: Monza vs. Milan – Probable line-ups and where to watch on TV",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798883546.0495832,
+      "expires_at": 1798969946.0495832
+    },
+    {
+      "key": "b353cfeed760fc031c5fdcbe94f652ce2e1ed9f931533e38c7f0de6c699a0d15",
+      "title": "Three clubs on alert as Chelsea already open to letting summer signing leave",
+      "summary": "Chelsea are reportedly open to letting summer signing Valentin Barco leave on loan in January after limited playing time. Marseille, Lazio and Napoli are said to be interested in the 22-year-old, who can play in midfield or at left-back. Chelsea are said to prefer a loan rather than a permanent sale. ⚽",
+      "poll": {
+        "question": "Where should Valentin Barco go on loan?",
+        "options": [
+          "Marseille",
+          "Lazio",
+          "Napoli",
+          "Stay at Chelsea"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798883550.631718,
+      "expires_at": 1798969950.631718
     }
   ]
 }
