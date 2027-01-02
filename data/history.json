@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6246adc3c8591e6124feb4edbfa0a4c78cb2cd41ef0a485bd9043f6d9716fe33",
-      "title": "Charlton sign former Brighton winger March",
-      "summary": "Charlton Athletic have signed former Brighton winger Solly March on a short-term deal. March made 300 appearances for Brighton, including 194 in the Premier League, before his release at the end of last season. Addicks boss Nathan Jones previously worked with the 32-year-old as a coach at Brighton. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798809876.625746,
-      "expires_at": 1798896276.625746
-    },
-    {
       "key": "48118e4d26c6d59bc6ab89fd63c14f085a49153ba9864f996628de2973628c1e",
       "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
       "summary": "",
@@ -1727,6 +1718,21 @@
       "status": "posted",
       "recorded_at": 1798895677.842738,
       "expires_at": 1798982077.842738
+    },
+    {
+      "key": "5f00feb89f3e4ea18da9e51f500d3a2e6760a592556cbd775f81bcbb9230e131",
+      "title": "Talks held: Arsenal chief has recently met with Chelsea & Liverpool transfer target",
+      "summary": "Arsenal sporting director Andrea Berta has reportedly met with Martin Zubimendi amid interest from Chelsea, Liverpool, Real Madrid, Barcelona and Atletico Madrid. Arsenal are said to want the 27-year-old midfielder to stay despite his reduced role following Bruno Guimaraes' summer arrival. ⚽",
+      "poll": {
+        "question": "Should Arsenal keep Martin Zubimendi or sell him?",
+        "options": [
+          "Keep him",
+          "Sell him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798896295.610564,
+      "expires_at": 1798982695.610564
     }
   ]
 }
