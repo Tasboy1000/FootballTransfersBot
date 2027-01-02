@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f481476e8dc8d8acc2ea3a93abcb4d4f6ddac6d8a8ded36ccc3f4b1adad77ce3",
-      "title": "Man Utd confirm second decision of January transfer window with another imminent",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798833992.9702282,
-      "expires_at": 1798920392.9702282
-    },
-    {
       "key": "c1ee882237762945e97eb49270a73726a45d8a0039c00073aa14b4b411802f53",
       "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
       "summary": "",
@@ -1920,6 +1911,33 @@
       "status": "duplicate",
       "recorded_at": 1798920179.2765477,
       "expires_at": 1799006579.2765477
+    },
+    {
+      "key": "c89cdb3551934a04aed19518cbda3e4de22b6d5ba89e963c4e7d909824e929a9",
+      "title": "Mac Allister scores again to give Liverpool late win over Coventry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798920488.547187,
+      "expires_at": 1799006888.547187
+    },
+    {
+      "key": "ff672dd4ac655f63503d73b278be8235053811baee9926391618f346d7c13acd",
+      "title": "Odegaard scores direct from corner as Arsenal beat Ipswich",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798920489.7454216,
+      "expires_at": 1799006889.7454216
+    },
+    {
+      "key": "95f51972959ff110586a385360cdea58c0f0965b8177a4d536ce37e82772e382",
+      "title": "Palace score 99th-minute leveller in eight-goal thriller at Brentford",
+      "summary": "Crystal Palace scored in the ninth minute of stoppage time to earn a 4-4 draw away at Brentford in the Premier League. The late leveller rescued an unlikely point for Palace in an eight-goal thriller. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798920491.885395,
+      "expires_at": 1799006891.885395
     }
   ]
 }
