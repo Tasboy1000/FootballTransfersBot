@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "107084c6695cb03e68f70982eb8dfd1e3a2dc69bdbc15233560d59a9208b424c",
-      "title": "Servais double leads Millwall to a comfortable victory over Wolves",
-      "summary": "Millwall beat Wolves on New Year's Day, with Servais scoring twice to put the Championship side in control. The result saw Millwall progress past Wolves in the Friday fixture. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798814829.5766344,
-      "expires_at": 1798901229.5766344
-    },
-    {
       "key": "be406b8076d4f814dce79649a28d7ebf9a362a1f2df5dcccaeafe80eea176ce3",
       "title": "Servais double steers Millwall past Wolves",
       "summary": "",
@@ -1732,6 +1723,21 @@
       "status": "posted",
       "recorded_at": 1798900959.150325,
       "expires_at": 1798987359.150325
+    },
+    {
+      "key": "00c1ddc076a59049404158a46b2144d77e78a6f8b5c25d53bc14e8b149d4c19b",
+      "title": "Deal close: Leeds United on alert for opportunity to sign Liverpool playmaker",
+      "summary": "Leeds United are reportedly among the clubs interested in signing Liverpool attacking midfielder Harvey Elliott on loan once his spell at Valencia is cut short. Hull City are also said to be suitors for the 23-year-old, who has barely featured in La Liga. Elliott is expected to return to England for another loan move. ⚽",
+      "poll": {
+        "question": "Where should Harvey Elliott go on loan?",
+        "options": [
+          "Leeds United",
+          "Hull City"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798901269.3827949,
+      "expires_at": 1798987669.3827949
     }
   ]
 }
