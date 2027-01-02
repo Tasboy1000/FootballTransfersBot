@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "faf69bd8e7b945ad57bb78c7d0239cdf9a3c57958b781fbfb2842a2d416011ee",
-      "title": "Lazio: 2026 in review – Gattuso turns crisis into a title race",
-      "summary": "Lazio ended 2026 top of Serie A, five points clear of Inter, after Gennaro Gattuso turned around a turbulent year that began with fan protests and Maurizio Sarri's exit. Lazio beat Inter 2-1 in the Supercoppa Italiana in December, with Gustav Isaksen scoring twice. Their January transfer window has been blocked again, leaving Gattuso to defend top spot with his current squad. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798830582.3695896,
-      "expires_at": 1798916982.3695896
-    },
-    {
       "key": "790cac54034d6590360415852d83f99ff0281445cdbf718149f26562ce9fed49",
       "title": "Premier League star 'hasn't been seen' since before Christmas after going AWOL",
       "summary": "",
@@ -1830,6 +1821,24 @@
       "status": "posted",
       "recorded_at": 1798916756.0305414,
       "expires_at": 1799003156.0305414
+    },
+    {
+      "key": "903bcb37b014a2096ae50669ddbb83c91538c5a4aea9ca30fb1364da0c37a04c",
+      "title": "Nyoni sparks Liverpool comeback - but Isak fails to fire again",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798917062.8706326,
+      "expires_at": 1799003462.8706326
+    },
+    {
+      "key": "40259f85c9f919b002363e5d226e700018e7b6f7a8f7f6de5b6725dbd8a6a9b3",
+      "title": "'I will be fighting until my last day at Fulham' - Arbeloa still defiant",
+      "summary": "Fulham manager Alvaro Arbeloa says he will keep fighting for his future after a 1-0 defeat at Nottingham Forest left the club winless in 11 Premier League games and second bottom. Arbeloa said he understands supporters' frustration and accepts responsibility, adding that Fulham need attacking reinforcements in January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798917065.159668,
+      "expires_at": 1799003465.159668
     }
   ]
 }
