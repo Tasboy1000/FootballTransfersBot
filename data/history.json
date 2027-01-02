@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "380d2b3cf0726b062bddaeb0d82b59b5b8c358e43d258623d6e277e1c5560455",
-      "title": "15 players could miss Brighton vs Man United as Mauricio Pochettino set for double boost",
-      "summary": "Manchester United could be boosted by the returns of Lisandro Martinez and Matthijs de Ligt for Saturday's trip to Brighton, though Mason Mount is out for a few weeks with a small injury. Matheus Cunha, Benjamin Sesko, Manuel Ugarte, Leny Yoro and Carlos Baleba remain sidelined. Brighton are without Kaoru Mitoma, Evan Ferguson and others, but Olivier Boscagli could return and Lewis Dunk is racing to be fit. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798815444.7520018,
-      "expires_at": 1798901844.7520018
-    },
-    {
       "key": "821c7c7cc37c6e6de79a1cc1545c51addf91d62a8413b1ab91aa287e04287c22",
       "title": "Roma: 2026 in review – Gasperini brings the Champions League back to the capital",
       "summary": "",
@@ -1783,6 +1774,21 @@
       "status": "duplicate",
       "recorded_at": 1798901584.3124018,
       "expires_at": 1798987984.3124018
+    },
+    {
+      "key": "40299ac779abe33267c39ed79166e817519cbcc3639cf43fefe3836df97f23a3",
+      "title": "PSV’s latest De Bruyne offer not enough to convince Napoli into selling",
+      "summary": "PSV Eindhoven's latest offer for Kevin De Bruyne has been rejected by Napoli, according to reports. The bid was worth €4m plus €1m in bonuses, while Napoli are holding out for around €7m for the 35-year-old. De Bruyne's contract expires at the end of the season and PSV are expected to return with an improved offer. ⚽",
+      "poll": {
+        "question": "Should Napoli sell Kevin De Bruyne to PSV in January?",
+        "options": [
+          "Yes, take the money",
+          "No, keep him until summer"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798901896.615645,
+      "expires_at": 1798988296.615645
     }
   ]
 }
