@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "457eb803828db1b6d48f67468ad8e89e6f68afd2b55fd68279c9c79c693c8ba7",
-      "title": "Fleetwood Town player has contract terminated due to gross misconduct",
-      "summary": "Fleetwood Town have terminated the contract of midfielder Harrison Neal on the grounds of gross misconduct. The club said Neal had been suspended since the beginning of December following a non-football-related incident and that an internal disciplinary process has now concluded. Neal, 25, joined Fleetwood from Carlisle United in January 2025 and made 95 appearances for the club. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798797820.2374818,
-      "expires_at": 1798884220.2374818
-    },
-    {
       "key": "524636b7e6202f7982bd15ac2f29d5f4495c0b2bffd72333bbdae37054f1a090",
       "title": "Busy start to 2027 in Serie A: Biggest games to watch",
       "summary": "",
@@ -1716,6 +1707,15 @@
       "status": "posted",
       "recorded_at": 1798883898.272076,
       "expires_at": 1798970298.272076
+    },
+    {
+      "key": "4498f4230fb93806ca926a02614140304c377d46bbb3511c68239286680e87e5",
+      "title": "Man United deal ripped up as player accused of refusing to follow rules - 'Had to step in'",
+      "summary": "Willem II manager Jurgen Streppel has explained that Chido Obi was sidelined for refusing to follow club rules, including leaving the training ground without permission. Manchester United activated an early termination clause to recall the 19-year-old striker, who made seven substitute appearances without a goal or assist. Obi has returned to Carrington and could head out on another loan. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798884513.1647742,
+      "expires_at": 1798970913.1647742
     }
   ]
 }
