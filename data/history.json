@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
-      "title": "Hull latest: Jakirovic has not seen striker since before Christmas",
-      "summary": "Hull City manager Sergej Jakirovic faces a selection shortage for Saturday's trip to Sunderland, with Lewie Coyle a doubt after a head injury and Nobel Mendy ruled out for four weeks with a hamstring problem. Brooke Norton-Cuffy and Lucas Gourna-Douath return from suspension, while Charlie Hughes made his Premier League debut in the 5-0 defeat to Leeds. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798813288.7160652,
-      "expires_at": 1798899688.7160652
-    },
-    {
       "key": "5d920307235ac89a4af0af855bf8e2c465f1e76dcd76a7db2a1a9bbd99fc8adc",
       "title": "Fabrizio Romano names Arsenal’s “ideal” transfer target as he predicts “absolute madness” for 2027",
       "summary": "Fabrizio Romano says Arsenal view RB Leipzig winger Antonio Nusa as their ideal target for the position. However, Leipzig are unwilling to sell in January, with a summer deal potentially costing more than €100m. ⚽",
@@ -1696,6 +1687,15 @@
       "status": "posted",
       "recorded_at": 1798899404.6954126,
       "expires_at": 1798985804.6954126
+    },
+    {
+      "key": "f0f38beb0056cdb038a254e04e778ef31c9a4afc9be4e3f64ab8bf700cbd7eb9",
+      "title": "Ecuador World Cup star Jordy Alcívar's wife shot dead just 15 days after their wedding",
+      "summary": "The wife of Ecuador international Jordy Alcívar, Georka Heilyn Martínez García, was shot dead in Manta on New Year's Day, 15 days after the couple married. Alcívar, who featured at the 2026 World Cup, was not present at the time. Independiente del Valle and the Ecuadorian Football Federation have issued statements of condolence.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798899712.9209726,
+      "expires_at": 1798986112.9209726
     }
   ]
 }
