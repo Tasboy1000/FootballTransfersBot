@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "19094abcfd1585069d771a0d40620a860888605868c4d38f679722b1c8b55a44",
-      "title": "Transfer window opens, full EFL programme, Premier League news and more: football – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798795962.8676136,
-      "expires_at": 1798882362.8676136
-    },
-    {
       "key": "2ae18af423b0d3b240090e4c766f5cf2360fb75b609c36063d5c20a6fc260ede",
       "title": "Premier League predictor - play and see how the table could look!",
       "summary": "",
@@ -1691,6 +1682,24 @@
       "status": "non_news",
       "recorded_at": 1798882313.5079062,
       "expires_at": 1798968713.5079062
+    },
+    {
+      "key": "86f031e12dbb0bea099bdb5a1973c6aea5a8abf02fecc405f065e03af47321ec",
+      "title": "Serie A: Roma vs. Frosinone – Probable line-ups and where to watch on TV",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798882621.3353498,
+      "expires_at": 1798969021.3353498
+    },
+    {
+      "key": "f9da39dc67573b1f7eaf901fd5ebba0c0ac4382a5628b7cd8df673e41af53d66",
+      "title": "Newcastle latest: 'Bamba needs time to adjust,' says Jaissle",
+      "summary": "Newcastle boss Matthias Jaissle says players want to join the club in January but warned that deals may not be possible in the winter window. He said the club only want to make \"smart\" signings, with sporting director Ross Wilson leading recruitment. Jaissle acknowledged Newcastle lack a back-up for Lewis Hall at left-back, though strengthening the forward options is understood to be the priority. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798882625.0041292,
+      "expires_at": 1798969025.0041292
     }
   ]
 }
