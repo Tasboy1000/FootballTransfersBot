@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "9c4ec587a9cf5d5d3a82414a60447aba63861f53c1c00f54f658f0b18dee9744",
-      "title": "Europe's overperformers - who will last the pace?",
-      "summary": "Lazio lead Serie A by five points under Gennaro Gattuso after an unbeaten start to the season, though Opta's expected points model suggests they are overperforming. Bayer Leverkusen top the Bundesliga ahead of Freiburg, Borussia Dortmund and Bayern Munich, while Paris FC sit in a Champions League place in Ligue 1 and Sevilla are fifth in La Liga. ⚽",
-      "poll": {
-        "question": "Which surprise contender is most likely to sustain their title challenge?",
-        "options": [
-          "Lazio",
-          "Bayer Leverkusen",
-          "Paris FC",
-          "Sevilla"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798797202.1836638,
-      "expires_at": 1798883602.1836638
-    },
-    {
       "key": "457eb803828db1b6d48f67468ad8e89e6f68afd2b55fd68279c9c79c693c8ba7",
       "title": "Fleetwood Town player has contract terminated due to gross misconduct",
       "summary": "Fleetwood Town have terminated the contract of midfielder Harrison Neal on the grounds of gross misconduct. The club said Neal had been suspended since the beginning of December following a non-football-related incident and that an internal disciplinary process has now concluded. Neal, 25, joined Fleetwood from Carlisle United in January 2025 and made 95 appearances for the club. ⚽",
@@ -1724,6 +1707,15 @@
       "status": "posted",
       "recorded_at": 1798883589.5510733,
       "expires_at": 1798969989.5510733
+    },
+    {
+      "key": "45e5de7e5a6131ee4b8a1b7e56ab7fbaa2a36193ec5138ee900089c5054e434c",
+      "title": "Barcelona plan a calm January as Yuste backs Balde and lines up Martín and Fariñas renewals",
+      "summary": "Barcelona sporting vice-president Rafa Yuste says the club expect a calm January transfer window and are very happy with Alejandro Balde, who will stay. Contract renewals are the priority, with Marc Bernal's new deal announced and Gerard Martín and Brian Fariñas next in line. Barcelona lead LaLiga ahead of a busy run of league, cup and European fixtures. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798883898.272076,
+      "expires_at": 1798970298.272076
     }
   ]
 }
