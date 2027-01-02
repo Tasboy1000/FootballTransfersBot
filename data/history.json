@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "0c45b188c4adda24243cab4834a79ce23028da2ccbac0586f11ed80f8106c011",
-      "title": "Harry Kane injury update given as huge Bayern Munich declaration made",
-      "summary": "Bayern Munich supervisory board member Uli Hoeness says Harry Kane could return from his ankle injury sooner than expected. Kane has been out since suffering a syndesmosis tear in November that required surgery. Hoeness also said Bayern would be open to a six-month loan for an attacker in January, with the club fourth in the Bundesliga. ⚽",
-      "poll": {
-        "question": "Should Bayern sign an attacker on loan in January?",
-        "options": [
-          "Yes, they need cover",
-          "No, wait for Kane"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798823131.3164601,
-      "expires_at": 1798909531.3164601
-    },
-    {
       "key": "6f3f114c7bd9b872b5096bbf45fb3c508473d1aa77e257e6d17da5b523b89fb0",
       "title": "Euro outfit rejects fresh Man Utd enquiry for 23-year-old as January transfer hopes take a hit",
       "summary": "Bayer Leverkusen have rejected fresh enquiries from Manchester United for defender Jarell Quansah and have no intention of selling the 23-year-old in January, according to TEAMtalk. United had again explored a move for the former Liverpool centre-back, who has also impressed at right-back this season. Liverpool hold a buy-back clause expected to activate in the summer. ⚽",
@@ -1853,6 +1838,15 @@
       "status": "duplicate",
       "recorded_at": 1798909022.9126358,
       "expires_at": 1798995422.9126358
+    },
+    {
+      "key": "9622a4e47bc4f198e1542546d8bb9d4db03358bf31550324817d7020db59386c",
+      "title": "Gattuso: ‘Lazio were horrible and become vulnerable when not aggressive’",
+      "summary": "Gennaro Gattuso admitted Lazio produced a \"horrible\" performance in their 5-2 Serie A defeat at Fiorentina, saying his side were second to every ball. The result ended Lazio's unbeaten league start and left them five points clear at the top ahead of Wednesday's clash with Inter. Gattuso said the loss showed that when Lazio are not aggressive they become vulnerable. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798909641.329156,
+      "expires_at": 1798996041.329156
     }
   ]
 }
