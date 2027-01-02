@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "66c196d6cdc7c82311506e3fcada3a2ff3ab0488fb556adef70da4156528e7b0",
-      "title": "Ipswich reject £20million offer for Leif Davis from Premier League rivals",
-      "summary": "Ipswich Town have rejected a £20m offer from Nottingham Forest for left-back Leif Davis, according to talkSPORT. Forest are expected to return with an improved bid for the 26-year-old, who has impressed despite Ipswich's struggles this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798827773.1289027,
-      "expires_at": 1798914173.1289027
-    },
-    {
       "key": "31a88c89d6fdc2de452c103dd4f1ee082e61b0ddb648156f67d7fc5fb5260449",
       "title": "Leeds vs Everton team news LIVE!",
       "summary": "",
@@ -1839,6 +1830,15 @@
       "status": "posted",
       "recorded_at": 1798913973.6999257,
       "expires_at": 1799000373.6999257
+    },
+    {
+      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
+      "title": "Liverpool latest: Iraola confirms Jacquet hamstring injury",
+      "summary": "Liverpool manager Andoni Iraola says he expects \"some movement\" in the January transfer window and wants to finish the month with a stronger squad. He added that players not getting minutes, including Federico Chiesa, may want to leave, but said no decisions have been made. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798914282.8402913,
+      "expires_at": 1799000682.8402913
     }
   ]
 }
