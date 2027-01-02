@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "f146234b8b591055870187939f684736af3cea4bd75784be1cfd27f74f2ad464",
-      "title": "James Trafford will take over as England’s number one in 2027, these numbers prove why",
-      "summary": "talkSPORT pundit Alex Crook has claimed James Trafford will become England's number one in 2027, pointing to his 80.6% save percentage and eight clean sheets for Leeds United this season. Trafford, who joined Leeds from Manchester City for an initial £40m in the summer, started England's 3-2 win in Spain in November. Crook also suggested City may regret selling him after Gianluigi Donnarumma was dropped for the draw at Everton. ⚽",
-      "poll": {
-        "question": "Who should be England's number one?",
-        "options": [
-          "Jordan Pickford",
-          "James Trafford"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798816677.3990824,
-      "expires_at": 1798903077.3990824
-    },
-    {
       "key": "8a0c6d1d4dab55aeccd592ae404d860ce22af9639b4dd1458c67934a7e4216bf",
       "title": "Chelsea and Manchester United told to go all out for 11-cap England star",
       "summary": "",
@@ -1780,6 +1765,15 @@
       "status": "posted",
       "recorded_at": 1798902838.409537,
       "expires_at": 1798989238.409537
+    },
+    {
+      "key": "ceb526ebb8770e68ca134ff9c56131b958d6e0ab133c821b55e17cd99e694639",
+      "title": "Myles Lewis-Skelly absence explained as Man Utd target left out of Arsenal squad again",
+      "summary": "Mikel Arteta has confirmed Myles Lewis-Skelly missed Arsenal's game against Ipswich through injury, saying he wanted to start the defender but he had been feeling pain in recent weeks. The 20-year-old has not completed a Premier League 90 minutes since the opening game of the season, and Arteta has insisted he will not be leaving in January. Manchester United were linked with Lewis-Skelly in the summer.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798903146.3016458,
+      "expires_at": 1798989546.3016458
     }
   ]
 }
