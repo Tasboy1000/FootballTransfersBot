@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "key": "621db9b953220a652e8db4c17ba926c1145599dab7c35cc1c051a12f80776ca1",
-      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798812977.9772737,
-      "expires_at": 1798899377.9772737
-    },
-    {
-      "key": "c5f134c2abc399a290dc31254c5339c39b5eff9d5c6840d0fbe3337268193f1c",
-      "title": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798812979.0304818,
-      "expires_at": 1798899379.0304818
-    },
-    {
-      "key": "bf5aa41720a577224196d5d13ae10fc23de48ca6714aae4eebe13bf7a252e560",
-      "title": "Manchester United injury latest as Matheus Cunha update issued ahead of Brighton",
-      "summary": "Matheus Cunha has returned to individual training at Manchester United but is expected to miss Saturday's trip to Brighton. Mason Mount is set for a couple of weeks out, while Lisandro Martinez has resumed training. Leny Yoro, Matthijs de Ligt, Carlos Baleba, Manuel Ugarte and Benjamin Sesko remain sidelined. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798812981.0925977,
-      "expires_at": 1798899381.0925977
-    },
-    {
       "key": "3b6ac9b237bc51c7acd4e428c638d79329cd915df4045593c9a02324de1c5fc7",
       "title": "Hull latest: Jakirovic has not seen striker since before Christmas",
       "summary": "Hull City manager Sergej Jakirovic faces a selection shortage for Saturday's trip to Sunderland, with Lewie Coyle a doubt after a head injury and Nobel Mendy ruled out for four weeks with a hamstring problem. Brooke Norton-Cuffy and Lucas Gourna-Douath return from suspension, while Charlie Hughes made his Premier League debut in the 5-0 defeat to Leeds. ⚽",
@@ -1708,6 +1681,21 @@
       "status": "posted",
       "recorded_at": 1798899093.2939436,
       "expires_at": 1798985493.2939436
+    },
+    {
+      "key": "418500b3fe53eab9628222070ad413dac9c3986fdae6835ec9e735f7c1592ee2",
+      "title": "New boss Rafael Benitez faces immediate battle to keep Ipswich star",
+      "summary": "Rafael Benitez faces an immediate fight to keep Julio Enciso at Ipswich Town, with Fenerbahce showing strong interest in the Paraguay midfielder. Enciso, who joined permanently in August on a five-year deal, has two goals and three assists this season. Ipswich also rejected a £20m bid from Nottingham Forest for left-back Leif Davis. ⚽",
+      "poll": {
+        "question": "Can Ipswich keep Julio Enciso this month?",
+        "options": [
+          "Yes, he stays",
+          "No, Fenerbahce sign him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798899404.6954126,
+      "expires_at": 1798985804.6954126
     }
   ]
 }
