@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c6ad6dd04e2da7c97f90f8c7e4f3904b4cb385e4785bf70fab72e70408e4f6f4",
-      "title": "Sunderland latest: Le Bris boosted by five fit-again players",
-      "summary": "Sunderland head coach Regis Le Bris says striker Wilson Isidor should be ready to start against Manchester United after returning from a hamstring issue. Sunderland remain without captain Granit Xhaka and will be missing Thomas Meunier, while Nilson Angulo is suspended. Enzo Le Fee could return to the squad, but Chris Rigg is unlikely to feature. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798811438.0330932,
-      "expires_at": 1798897838.0330932
-    },
-    {
       "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
       "title": "Liverpool latest: Iraola anticipating 'some movement' in window",
       "summary": "Liverpool are weighing up a January move for Monaco holding midfielder Lamine Camara, with Sky Sports reporting the club may accelerate a deal but would likely need to sell a player first. Andoni Iraola is short of midfield options with Wataru Endo out of favour and Ryan Gravenberch troubled by a heel issue. ⚽",
@@ -1730,6 +1721,15 @@
       "status": "non_news",
       "recorded_at": 1798897538.0278757,
       "expires_at": 1798983938.0278757
+    },
+    {
+      "key": "608e1e3a150f3fcd37e057f796f45432b7095059977642830d18a33048960686",
+      "title": "Video: David Ornstein provides update on two exciting Arsenal transfer targets",
+      "summary": "David Ornstein says Arsenal remain keen to strengthen their attack, with RB Leipzig winger Antonio Nusa their top target. He added that a move for Vinicius Junior could be explored as a loan with an obligation to buy, but no deal is developing, and suggested Arsenal may revisit both targets in the summer if nothing is done in January. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798897850.1739774,
+      "expires_at": 1798984250.1739774
     }
   ]
 }
