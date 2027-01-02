@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "22e55c18bdd0dd45e4dae67b0253b40a13e230555800a84da827ef6d5088180e",
-      "title": "Liverpool in line to make 9 transfers this month as Andoni Iraola hatches plan",
-      "summary": "Liverpool are expected to be active in the January window, with Andoni Iraola seeking a left-back and midfield cover for the injured Ryan Gravenberch. Alvaro Carreras, Alejandro Balde, David Raum and Rayan Ait-Nouri are among the left-back options discussed, while Federico Chiesa, Wataru Endo and Cody Gakpo are among those linked with exits. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798783983.7866647,
-      "expires_at": 1798870383.7866647
-    },
-    {
       "key": "ca0d993eb94ad02e38b5002c25ce562962cfb79bd08ecf1be3ef6dae2937b999",
       "title": "Latest update on Chelsea star making surprise potential transfer to Manchester United",
       "summary": "Chelsea reportedly have no plans to let Danny Welbeck leave in January despite links with Manchester United. The Telegraph reports Chelsea value the 36-year-old's experience around their young squad, while United sources have played down talk of a move for their former striker. ⚽",
@@ -1677,6 +1668,15 @@
       "status": "posted",
       "recorded_at": 1798866923.8680115,
       "expires_at": 1798953323.8680115
+    },
+    {
+      "key": "ff719e5c0f857e7ec020aaf5b917bb57776c43cbe92342ecada3a8da62ee18ea",
+      "title": "15 players could miss Brighton vs Man Utd as Mauricio Pochettino gives Matheus Cunha update",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798870605.1400273,
+      "expires_at": 1798957005.1400273
     }
   ]
 }
