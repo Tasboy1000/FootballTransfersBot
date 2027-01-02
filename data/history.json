@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "key": "205f7478d15bd65a7e2ca72cbdfe1771f3a53eca7d07a2dbf6801f370bedd666",
-      "title": "Jamie Carragher's Alexander Isak concern flagged as fan feeling sums up Liverpool struggles",
-      "summary": "Jamie Carragher has raised concerns over Alexander Isak's form at Liverpool, saying the striker looks fatigued and does not generate the anticipation from fans that top centre-forwards usually do. Isak has scored 10 times this season but is on an eight-match Premier League goal drought, with Hugo Ekitike's return set to increase competition for his place. ⚽",
-      "poll": {
-        "question": "Should Liverpool rest Alexander Isak?",
-        "options": [
-          "Yes, he needs a break",
-          "No, keep playing him",
-          "Start Ekitike instead"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798800291.214388,
-      "expires_at": 1798886691.214388
-    },
-    {
       "key": "3a953ea4e6548eed3c9926c450824ae6322c05b4adaa5c514d00f7b299e14668",
       "title": "All done deals from January 2027",
       "summary": "",
@@ -1703,6 +1687,15 @@
       "status": "non_news",
       "recorded_at": 1798886364.767954,
       "expires_at": 1798972764.767954
+    },
+    {
+      "key": "3ad126cba6a8712ab9560dc7db9d5d6241277c919a6a3991a094a9ff94e0d14c",
+      "title": "Liverpool star discharged from hospital after suffering heart scare during match",
+      "summary": "Liverpool winger Kieran Morrison has been discharged from hospital after experiencing palpitations and dizziness during his loan spell at Sheffield Wednesday. The 20-year-old was withdrawn in the 74th minute of Wednesday's 1-1 draw with Huddersfield and taken for tests, which have now been completed. Morrison will be monitored by medical staff from both clubs over the coming days. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798886983.0175102,
+      "expires_at": 1798973383.0175102
     }
   ]
 }
