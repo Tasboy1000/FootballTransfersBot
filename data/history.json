@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ebdb8059b9b569c0b05d92d550b8893c54265074374c820daa779d37b5b2ef3e",
-      "title": "Steve Stacey, first footballer of African-American heritage to play in England, dies aged 82",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798800908.3518453,
-      "expires_at": 1798887308.3518453
-    },
-    {
       "key": "ed0b2c3860642ad8780a9ebe6c98b659a59bb46f9ffd4df9a76ee2b7eb4332ff",
       "title": "Three players to watch for potential free Serie A transfers in 2027",
       "summary": "",
@@ -1705,6 +1696,15 @@
       "status": "non_news",
       "recorded_at": 1798887292.1575344,
       "expires_at": 1798973692.1575344
+    },
+    {
+      "key": "2404a9fc2054f41f0633e424a9edf09f6cb4c2a92f915891178e49a3e20f7a38",
+      "title": "Fleetwood release statement amid fresh allegations from banished player’s ex-teammate",
+      "summary": "Fleetwood Town have released further details on the termination of midfielder Harrison Neal's contract, saying an alleged incident of discriminatory behaviour in early December led to his suspension and a report to the FA, EFL and PFA. The club said a full internal investigation and disciplinary hearing resulted in dismissal for gross misconduct. Neal has since joined Cheltenham Town, and a former teammate has posted allegations of racial abuse on social media.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798887604.692359,
+      "expires_at": 1798974004.692359
     }
   ]
 }
