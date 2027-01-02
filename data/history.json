@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "524636b7e6202f7982bd15ac2f29d5f4495c0b2bffd72333bbdae37054f1a090",
-      "title": "Busy start to 2027 in Serie A: Biggest games to watch",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798798128.1117144,
-      "expires_at": 1798884528.1117144
-    },
-    {
       "key": "6a6f6fffd19d3ba43871cd91b16ae32313bf233c96a9f2d4bdffff9e1a91ec20",
       "title": "“Unhappy” Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
       "summary": "Myles Lewis-Skelly is reportedly unsettled at Arsenal after being left out of the matchday squad for the last three Premier League games. The 20-year-old's representatives have asked the club for an explanation, with Chelsea, Liverpool, Manchester United and Manchester City said to be monitoring his situation. Mikel Arteta has previously insisted the defender is not for sale. ⚽",
@@ -1716,6 +1707,15 @@
       "status": "posted",
       "recorded_at": 1798884513.1647742,
       "expires_at": 1798970913.1647742
+    },
+    {
+      "key": "d8ccaf279c936ec7fa92a8a4d975160b67eb0aee1d3459f204c027b09d6efe56",
+      "title": "Endrick transfer ruled out for Milan after serious injury diagnosis",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798884820.8755283,
+      "expires_at": 1798971220.8755283
     }
   ]
 }
