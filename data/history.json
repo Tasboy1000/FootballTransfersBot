@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "ce4b8b2a4acf9b6e71e25d910950ec43570c8abc8fddb6a304cfc2b9c1444d1d",
-      "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
-      "summary": "Fabio Capello says injuries to key players are the only thing that can stop Serie A leaders Lazio from winning the 2026-27 Scudetto. In his La Gazzetta dello Sport column, he also named Inter, Milan and Roma as title contenders and said Inter's priority is a new central defender. ⚽",
-      "poll": {
-        "question": "Who will win the 2026-27 Serie A title?",
-        "options": [
-          "Lazio",
-          "Inter",
-          "Milan",
-          "Roma"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798794114.1262505,
-      "expires_at": 1798880514.1262505
-    },
-    {
       "key": "5ded7ecd4a44c730b00e41d01912e858bd877052b5880709ebe261040694b089",
       "title": "Manchester United could face Bruno Fernandes and Bryan Mbeumo January nightmare",
       "summary": "Bruno Fernandes and Bryan Mbeumo are both one yellow card away from suspension ahead of Manchester United's trip to Brighton on Saturday. A booking for either would rule them out of the midweek clash with Newcastle, with Andrey Santos already suspended and several senior players injured. ⚽",
@@ -1707,6 +1690,15 @@
       "status": "posted",
       "recorded_at": 1798879851.0324233,
       "expires_at": 1798966251.0324233
+    },
+    {
+      "key": "364ac57e61dd9bab27719d88ce92251bf3ac9ed0f81e039adf245d7b87663c2f",
+      "title": "Brighton vs Manchester United LIVE early team news plus injury latest and how to watch",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798880769.6248705,
+      "expires_at": 1798967169.6248705
     }
   ]
 }
