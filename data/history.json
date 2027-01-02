@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "fda4fbed8af7eae621fe7543e205d0448f2dcef36dad7bbcd3263cdd7eaa0313",
-      "title": "Man Utd ‘close in on transfer’ as Mauricio Pochettino intervenes in PSG revenge mission",
-      "summary": "Manchester United are reportedly in talks to sign 17-year-old Paris FC centre-back Mohamed Sylla, according to L'Equipe. Paris Saint-Germain are also interested in the France U17 international, but United are said to be making progress on a deal. Sylla would likely join United's academy initially rather than the first team. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798795655.3350537,
-      "expires_at": 1798882055.3350537
-    },
-    {
       "key": "19094abcfd1585069d771a0d40620a860888605868c4d38f679722b1c8b55a44",
       "title": "Transfer window opens, full EFL programme, Premier League news and more: football – live",
       "summary": "",
@@ -1691,6 +1682,15 @@
       "status": "non_news",
       "recorded_at": 1798881388.9272127,
       "expires_at": 1798967788.9272127
+    },
+    {
+      "key": "0b73c92f793ca5aa28eb64a92e4e5abe29c9de40a513a6f67a9f8288863d7740",
+      "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798882313.5079062,
+      "expires_at": 1798968713.5079062
     }
   ]
 }
