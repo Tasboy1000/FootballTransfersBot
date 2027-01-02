@@ -1696,6 +1696,22 @@
       "status": "non_news",
       "recorded_at": 1798888221.0668113,
       "expires_at": 1798974621.0668113
+    },
+    {
+      "key": "f9388b59da259ebb4303c4e4d5d0149edaa68b1b5fb4e21ca7e2e0941fcf1085",
+      "title": "£100m star is genuine Arsenal transfer target and casts doubt over future of three Gunners players",
+      "summary": "Arsenal reportedly hold a genuine interest in Bournemouth midfielder Alex Scott, though any deal would likely require a significant sale. The Telegraph reports Bournemouth could demand around £100m, with Myles Lewis-Skelly, Martin Zubimendi or Mikel Merino among those struggling for regular minutes. ⚽",
+      "poll": {
+        "question": "Should Arsenal prioritise Alex Scott or a new attacker?",
+        "options": [
+          "Sign Alex Scott",
+          "Sign an attacker",
+          "Neither"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798888536.8844378,
+      "expires_at": 1798974936.8844378
     }
   ]
 }
