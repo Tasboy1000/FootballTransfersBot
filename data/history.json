@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5ded7ecd4a44c730b00e41d01912e858bd877052b5880709ebe261040694b089",
-      "title": "Manchester United could face Bruno Fernandes and Bryan Mbeumo January nightmare",
-      "summary": "Bruno Fernandes and Bryan Mbeumo are both one yellow card away from suspension ahead of Manchester United's trip to Brighton on Saturday. A booking for either would rule them out of the midweek clash with Newcastle, with Andrey Santos already suspended and several senior players injured. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798794422.938737,
-      "expires_at": 1798880822.938737
-    },
-    {
       "key": "394885c8b7ec51b35582615275465621ab35c058094d66620d395af12760538b",
       "title": "“Direct calls” held as Fabrizio Romano names potential transfer destinations for Chelsea misfit",
       "summary": "Alejandro Garnacho is reportedly set to leave Aston Villa this month after an unsuccessful loan spell, having played just seven games in all competitions. Fabrizio Romano says Roma have held two direct calls with his representatives and he is high on their shortlist, with clubs in Saudi Arabia and Turkey also interested. Chelsea have no plans to bring him back. ⚽",
@@ -1699,6 +1690,15 @@
       "status": "non_news",
       "recorded_at": 1798880769.6248705,
       "expires_at": 1798967169.6248705
+    },
+    {
+      "key": "a0dc1e20b7cdbd96d31254ce4f21fa6b642cfef41beeead1bffb8a3855592638",
+      "title": "Today’s Papers: Yildiz negotiations underway, Endrick dream over for Milan",
+      "summary": "Italian papers report PSG have opened talks with Juventus over Kenan Yildiz, with an initial verbal offer well below Juve's €100m-plus valuation. Milan's hopes of signing Endrick are over after the Real Madrid forward suffered a metatarsal injury, and the club are now pursuing Manchester United's Amad Diallo. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798881082.9500558,
+      "expires_at": 1798967482.9500558
     }
   ]
 }
