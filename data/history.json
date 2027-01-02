@@ -1700,6 +1700,15 @@
       "status": "non_news",
       "recorded_at": 1798877385.5907881,
       "expires_at": 1798963785.5907881
+    },
+    {
+      "key": "91ef3125616c8356368d1fb0401ddc968f4e90e8c3d6674fcdf057556a71911f",
+      "title": "Man United lose top target to replace Jason Wilcox as immediate agreement reached",
+      "summary": "Manchester United have missed out on Piero Ausilio in their search for a new director of football, with the Inter Milan executive agreeing to join Tottenham instead. Ausilio reportedly rejected United's approach and will move to Spurs immediately. United have also been linked with Paul Mitchell, Dougie Freedman and Tiago Pinto following Jason Wilcox's departure.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798879232.1900005,
+      "expires_at": 1798965632.1900005
     }
   ]
 }
