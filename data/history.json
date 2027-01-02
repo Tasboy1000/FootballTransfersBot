@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "afcd3ac76f37459f53ec9180d020ff3f2d5e67002483a1cde941e63f59c7c1a7",
-      "title": "Man Utd, Chelsea and Liverpool join Tottenham in race for 21-year-old midfield talent",
-      "summary": "Newcastle United are reportedly monitoring CSKA Moscow midfielder Matvey Kislyak, with Manchester United, Chelsea, Liverpool, Tottenham and Brighton also said to be watching the 21-year-old. CSKA are understood to value him at around €35m, while Galatasaray are exploring a loan deal worth €20m-€25m with an option to buy. Premier League clubs could face complications due to UK government sanctions on transactions involving Russian clubs. ⚽",
-      "poll": {
-        "question": "Which club would be the best move for Matvey Kislyak?",
-        "options": [
-          "Newcastle",
-          "Manchester United",
-          "Chelsea",
-          "Liverpool"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798821594.7987983,
-      "expires_at": 1798907994.7987983
-    },
-    {
       "key": "63bf0dc07afdf5745a84e5f0aaf8ae2256807151cdd66b04eaa013972b45fab5",
       "title": "Brazilian footballer Arthur Sales dies aged 24 after suffering head injury in training",
       "summary": "Mamelodi Sundowns forward Arthur Sales has died aged 24 after suffering a head injury in a collision during training. The Brazilian was hospitalised in Cape Town on 19 December and underwent multiple surgeries before his death was announced by the club on New Year's Day. Sales joined the African champions in 2024 after spells with Vasco da Gama, Bahia, Lommel and Pacos de Ferreira. ⚽",
@@ -1846,6 +1829,21 @@
       "status": "posted",
       "recorded_at": 1798907789.8091438,
       "expires_at": 1798994189.8091438
+    },
+    {
+      "key": "9ee1e064ca27668b52b1e97ce1219d5bd79044fbfbf4d7e648d790b148868a38",
+      "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+      "summary": "Brighton moved up to second in the Premier League after a 4-2 win over Manchester United, their sixth game this season scoring four or more goals. Pascal Gross and Jack Hinshelwood, who marked his 100th appearance with a goal, have led the charge as Fabian Hurzeler's side sit four points behind leaders Arsenal. ⚽",
+      "poll": {
+        "question": "Can Brighton win the Premier League title this season?",
+        "options": [
+          "Yes, they can go all the way",
+          "No, top four only"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798908098.4501705,
+      "expires_at": 1798994498.4501705
     }
   ]
 }
