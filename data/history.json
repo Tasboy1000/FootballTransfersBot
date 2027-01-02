@@ -1717,6 +1717,15 @@
       "status": "posted",
       "recorded_at": 1798892273.3293922,
       "expires_at": 1798978673.3293922
+    },
+    {
+      "key": "29219b87a3272b623029cc0edec666e80f5664a306bb823225bdc0e5604d4231",
+      "title": "'Flabbergasted!' - Merse reacts to Ipswich's Benitez appointment",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798892887.788033,
+      "expires_at": 1798979287.788033
     }
   ]
 }
