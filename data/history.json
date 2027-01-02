@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "09a64e8013d2285cf726594d9f35fc1f3c038602a6c7fe0ab4883806d27b01b7",
-      "title": "5 Man Utd stars now free to leave club as transfer talks get green light",
-      "summary": "Five Manchester United players are now free to negotiate with overseas clubs as they enter the final six months of their contracts, including Luke Shaw, Lisandro Martinez, Harry Maguire, Tom Heaton and Harry Amass. Shaw and Maguire are not expected to be offered new deals, while Martinez has been linked with Atletico Madrid, Napoli, Barcelona and Inter Milan. United are expected to prioritise a centre-back and a striker in January. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798780314.3095431,
-      "expires_at": 1798866714.3095431
-    },
-    {
       "key": "e01551a14f91c5c793d8c490ec0fa7e2da970c26f3ec4a63c44ff49564e2abda",
       "title": "What to expect from Man City in the January transfer window",
       "summary": "Manchester City are not expected to make major signings in the January window, with the club insisting it is business as usual despite uncertainty following the guilty verdict in the 115 case. Rayan Cherki, Gianluigi Donnarumma and Mateo Kovacic are all expected to stay, while Rayan Ait-Nouri will be allowed to leave. Nico O'Reilly is set to sign a new contract, and any other activity is likely to involve loan recalls for young players. ⚽",
@@ -1704,6 +1695,22 @@
       "status": "duplicate",
       "recorded_at": 1798847637.7121627,
       "expires_at": 1798934037.7121627
+    },
+    {
+      "key": "86180ebf97a71bfa85fe232e2add77293d3f6b2da11f2746b89a99d75ed80a5d",
+      "title": "Phil Foden decisions do not reflect well on Man City bosses",
+      "summary": "Phil Foden has made no Premier League or Champions League starts in Manchester City's last nine games and was an unused substitute in the draw with Everton. Enzo Maresca has offered little public reassurance over the playmaker's role, with Enzo Fernandez and Rayan Cherki ahead of him. Foden signed an improved contract in the summer. ⚽",
+      "poll": {
+        "question": "Should Phil Foden be starting for Manchester City?",
+        "options": [
+          "Yes, he must start",
+          "No, keep the current XI",
+          "Only in rotation"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798866923.8680115,
+      "expires_at": 1798953323.8680115
     }
   ]
 }
