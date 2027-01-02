@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "c1ee882237762945e97eb49270a73726a45d8a0039c00073aa14b4b411802f53",
-      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798834919.8120928,
-      "expires_at": 1798921319.8120928
-    },
-    {
       "key": "dd0283dfe6fad030e2e952a5668461795039f2553819337684f30c5d1a0f7c8b",
       "title": "Okafor sends Elland Road wild with early opener against Everton",
       "summary": "Noah Okafor gave Leeds United an early lead against Everton at Elland Road on New Year's Day. The goal sent the home crowd wild as Leeds looked to build on their strong start to the fixture. ⚽",
@@ -1965,6 +1956,31 @@
       "status": "posted",
       "recorded_at": 1798921111.0261903,
       "expires_at": 1799007511.0261903
+    },
+    {
+      "key": "ba4ea4082d4bf789dbae92155ef8b186c00864cf802815c27f4feaf5e17d04a7",
+      "title": "McGinn earns Villa draw as Bournemouth drop points again",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798921417.471922,
+      "expires_at": 1799007817.471922
+    },
+    {
+      "key": "27fed21cbc21e1c36f4627e5098afd6b2354a4c96b49b5a9c10cbf38f7f8ea2d",
+      "title": "Monza: ‘Lots of Varela interest, but no official offers yet’ as Tottenham Hotspur send scouts",
+      "summary": "Tottenham Hotspur scouts watched Monza striker Gustavo Varela in the Serie A clash with Milan, according to Sky Sport Italia. Monza director Mauro Baldissoni confirmed there is strong interest from several top European clubs but said no official offers have arrived. Varela has scored 13 goals in 16 league games in his debut Serie A season, with Monza reportedly seeking around €30-40m to sell in January. ⚽",
+      "poll": {
+        "question": "Should Tottenham sign Gustavo Varela in January?",
+        "options": [
+          "Yes, move now",
+          "Wait until summer",
+          "No, look elsewhere"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798921421.0689745,
+      "expires_at": 1799007821.0689745
     }
   ]
 }
