@@ -1700,6 +1700,22 @@
       "status": "posted",
       "recorded_at": 1798879232.1900005,
       "expires_at": 1798965632.1900005
+    },
+    {
+      "key": "0658957692566feaa7aabaca278ed36f55a7cfe222bf2e1f7e0608caa046e5b2",
+      "title": "“Very clear” Manchester United stance on potential January transfer exit explained by Fabrizio Romano",
+      "summary": "Fabrizio Romano reports that Manchester United will not allow Marcus Rashford to leave on loan in January, with any exit having to be a permanent transfer or a loan with an obligation to buy. Romano says Rashford's relationship with manager Mauricio Pochettino is strong and the club are not desperate to sell after his improved form. Bayern Munich have made contact over a possible move. ⚽",
+      "poll": {
+        "question": "What should Manchester United do with Marcus Rashford?",
+        "options": [
+          "Keep him",
+          "Sell permanently",
+          "Loan with obligation"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798879851.0324233,
+      "expires_at": 1798966251.0324233
     }
   ]
 }
