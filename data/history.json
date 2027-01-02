@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "5fa9e471c10ec2b235345210877945f7df703aeac4c55a959135bbfaddfba1f0",
-      "title": "Mauricio Pochettino sends message to Paul Pogba after he hit back at Man Utd legends",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798819132.1590025,
-      "expires_at": 1798905532.1590025
-    },
-    {
       "key": "1d70ec738bf146eb622d82c1b49ce2cf6606e295ed061a5fd993fc37315cfdd8",
       "title": "Juventus: 2026 in review – Boardroom change, Europa League and a December revival",
       "summary": "Juventus finished sixth in Serie A in 2026 and missed out on the Champions League, but ended the year top of their Europa League group under Luciano Spalletti. The club changed chief executive, with Giovanni Carnevali replacing Damien Comolli, and announced a capital increase of up to €250m after a €66m loss. Juventus spent around €168m in the summer, including €41.2m on Randal Kolo Muani, and a December revival lifted them to within six points of the top four. ⚽",
@@ -1810,6 +1801,15 @@
       "status": "duplicate",
       "recorded_at": 1798905002.0276484,
       "expires_at": 1798991402.0276484
+    },
+    {
+      "key": "36f825d408ed9692cdc6a1a53a1239c4aa9839c06dd608d567c22afac7787612",
+      "title": "Serie A | Torino 2-1 Venezia: Adams seals second victory in a row",
+      "summary": "Torino beat Venezia 2-1 in Serie A for a second consecutive win, with Cesare Casadei and Che Adams scoring headers either side of Kike Perez's equaliser. Torino coach Ignazio Abate was sent off after two bookings in quick succession before half-time. Venezia remain in the bottom two. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798905621.2389457,
+      "expires_at": 1798992021.2389457
     }
   ]
 }
