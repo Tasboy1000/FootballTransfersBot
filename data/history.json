@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "f36ef9bf0d55393eb418f04e91461eb32fa43e707e67f4a5d25728b06d189610",
-      "title": "Enzo Maresca drops Man City transfer hint - 'need to adjust'",
-      "summary": "Enzo Maresca says Manchester City must be ready to act in the January window if unhappy players ask to leave. He said the squad is dynamic and that City may need to \"adjust\" in every transfer window, though no specific targets have been identified. Rayan Ait-Nouri is seen as the most likely departure after playing no Premier League minutes this season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798805555.2124135,
-      "expires_at": 1798891955.2124135
-    },
-    {
       "key": "d8f5af19d7826e605b6a15d1d4d317ee4342948a67fdfdd071a2d6d46324fd54",
       "title": "Every cancelled fixture as weather chaos sees Football League clashes postponed",
       "summary": "Swindon Town's League Two home game against Crawley Town has been postponed after match officials deemed the pitch unplayable due to heavy snow. Storm Eric has brought snow, ice and strong winds to parts of the UK on New Year's Day, with a yellow snow warning issued for east and southern England and the Midlands. Other Football League fixtures are also at risk. ⚽",
@@ -1717,6 +1708,15 @@
       "status": "posted",
       "recorded_at": 1798891958.9399502,
       "expires_at": 1798978358.9399502
+    },
+    {
+      "key": "ff674dda1e67350ac8217a7019ce26c262b855ea80d3a709bd4789f60a520f17",
+      "title": "Diallo left out by Manchester United as Milan learn January asking price",
+      "summary": "Amad Diallo was again named among the substitutes for Manchester United's trip to Brighton, extending his run without a Premier League start under Mauricio Pochettino. AC Milan have contacted the winger's representatives and reportedly learned United value him at around €50m-€60m including bonuses. Milan turned to Diallo after their move for Endrick was ruled out by the Real Madrid forward's metatarsal injury. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798892273.3293922,
+      "expires_at": 1798978673.3293922
     }
   ]
 }
