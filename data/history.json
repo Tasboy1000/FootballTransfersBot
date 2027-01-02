@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "4d9d11febf9151c3db1f57eee83a5f9fb7674a06fee4b789915ab36081b7e072",
-      "title": "Man United eye 10 January transfers as Mauricio Pochettino begins big revamp",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798790721.0524418,
-      "expires_at": 1798877121.0524418
-    },
-    {
       "key": "d2c3ee623054c57050306a173aee9b5a3f85db3f8fb56f68a7e71762fff3ad4b",
       "title": "Man City to be relegated as Man Utd learn their fate: Five John Cross predictions for 2027",
       "summary": "",
@@ -1709,6 +1700,24 @@
       "status": "duplicate",
       "recorded_at": 1798877077.2735264,
       "expires_at": 1798963477.2735264
+    },
+    {
+      "key": "46835115dcc037eb2d4ad8adb1f927009f95824db02909bdcb2dffe053577c99",
+      "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798877385.575379,
+      "expires_at": 1798963785.575379
+    },
+    {
+      "key": "3a7a63b72d396bb34438691860ec01fe11d35726147fc3b3461750f1f6371399",
+      "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798877385.5907881,
+      "expires_at": 1798963785.5907881
     }
   ]
 }
