@@ -1694,6 +1694,15 @@
       "status": "posted",
       "recorded_at": 1798873689.6913114,
       "expires_at": 1798960089.6913114
+    },
+    {
+      "key": "828dbe16653ec0bf5adcdde8c74764d9203e10c4759287bcd567f39906ec9fca",
+      "title": "Talks held: Forgotten Liverpool ace discussing Premier League loan-to-buy transfer deal",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798873996.9856737,
+      "expires_at": 1798960396.9856737
     }
   ]
 }
