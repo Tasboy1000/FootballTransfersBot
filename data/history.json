@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "d5a441ec46bdc883ab089b4bb4521b4a2e162b090028bcf6ffa655d8f06192e4",
-      "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
-      "summary": "Manchester United reportedly have a January transfer budget of around £160m and have identified Borussia Dortmund centre-back Nico Schlotterbeck as a priority target. United believe the Germany international could strengthen their defence immediately, but there is concern Dortmund will not sell mid-season, making a summer move more likely. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798801528.4032433,
-      "expires_at": 1798887928.4032433
-    },
-    {
       "key": "fac1a300a2804a76865fa7d90339f174cb0c1cd9dd94fe867e5e9c4462544e49",
       "title": "“Better chance of getting him now” – Arsenal tipped to pull off ambitious January transfer",
       "summary": "Former player Clinton Morrison has suggested Arsenal could have a better chance of signing Real Madrid's Vinicius Junior now than in the summer, floating the possibility of a January loan move. Morrison said on BBC 5 Live that he thinks a big deal could happen at Arsenal, though he does not believe they will definitely get the Brazilian. Vinicius signed a new contract at Real Madrid after being linked with the Gunners.",
@@ -1696,6 +1687,15 @@
       "status": "posted",
       "recorded_at": 1798887604.692359,
       "expires_at": 1798974004.692359
+    },
+    {
+      "key": "fba3eb212e92a98c56a21e1d62b9c8bc9e054e8c89f64951a13b62a1afe1ad7e",
+      "title": "Brighton v Manchester United: Premier League – live",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798888221.0668113,
+      "expires_at": 1798974621.0668113
     }
   ]
 }
