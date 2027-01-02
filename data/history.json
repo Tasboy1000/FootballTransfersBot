@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "a05f0c14bd68c2d94d1bcc34506750e750acb89538226fcf0a565ded5ac82bd6",
-      "title": "Man Utd latest: Poch will think long term with transfer window dealings",
-      "summary": "Mauricio Pochettino says Manchester United will not make short-term January signings, insisting any additions must have a long-term future at the club. United begin 2027 four points above the relegation zone after back-to-back wins over Nottingham Forest and Sunderland. Pochettino also said contract talks with Luke Shaw and Harry Maguire can wait until the end of the season. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798812670.610037,
-      "expires_at": 1798899070.610037
-    },
-    {
       "key": "621db9b953220a652e8db4c17ba926c1145599dab7c35cc1c051a12f80776ca1",
       "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
       "summary": "",
@@ -1708,6 +1699,15 @@
       "status": "posted",
       "recorded_at": 1798898779.3922865,
       "expires_at": 1798985179.3922865
+    },
+    {
+      "key": "caf2ef0c95c20d905e52f4cd5c4364b6e5e7fc2f0a8f30da1d535d554a3943a1",
+      "title": "Crystal Palace quoted £35m transfer fee for goal-scoring winger",
+      "summary": "Crystal Palace have reportedly been quoted a £35m fee to sign Galatasaray winger Baris Alper Yilmaz. The Eagles are 19th in the Premier League and are said to be looking to add attacking quality in January. Galatasaray are reluctant to lose the Turkey international.",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798899093.2939436,
+      "expires_at": 1798985493.2939436
     }
   ]
 }
