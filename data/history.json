@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "2ab1b3c62f7d7acf212df7395f387ce6fddcf78f17c2906c8410461a2f2f0dac",
-      "title": "Former England manager responds to wild rule change proposal from Alessandro Del Piero",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798818518.4534547,
-      "expires_at": 1798904918.4534547
-    },
-    {
       "key": "5fa9e471c10ec2b235345210877945f7df703aeac4c55a959135bbfaddfba1f0",
       "title": "Mauricio Pochettino sends message to Paul Pogba after he hit back at Man Utd legends",
       "summary": "",
@@ -1810,6 +1801,15 @@
       "status": "posted",
       "recorded_at": 1798904694.1808276,
       "expires_at": 1798991094.1808276
+    },
+    {
+      "key": "2986361c7dfe201957a21956cb432df93b94f58d040993bbb32d12f1f9e96b7e",
+      "title": "Mikel Arteta explains why Myles Lewis-Skelly was not included in Arsenal squad",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798905002.0276484,
+      "expires_at": 1798991402.0276484
     }
   ]
 }
