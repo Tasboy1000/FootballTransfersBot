@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "45967262ca1d05a051ee01970ed1324311a762aeaa40af0bb4b303cd4573fd4a",
-      "title": "Coventry owner Doug King aims dig Everton fans with provocative message",
-      "summary": "Coventry owner Doug King has urged Sky Blues fans to stay until the final whistle and support the team through difficult spells. In his New Year message, King contrasted that with Everton supporters, saying he was disappointed to see some leave early and boo during their recent game against Sunderland. Coventry are 17th in the Premier League, three points above the relegation zone. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798825603.4716117,
-      "expires_at": 1798912003.4716117
-    },
-    {
       "key": "efe9c181e1dc701e7342e380485f22379563c6b72cbdfdd4e935edd22c5e1453",
       "title": "Mauricio Pochettino thanks ex-Man United star for support during tough period",
       "summary": "",
@@ -1860,6 +1851,15 @@
       "status": "posted",
       "recorded_at": 1798911811.3501263,
       "expires_at": 1798998211.3501263
+    },
+    {
+      "key": "08ad1323f16c6c62d019e8fe3d59de121ac71b0304210b2b06435aa5dbb6314f",
+      "title": "'Their leaky defence couldn't cope' - What we learnt from Man Utd's loss to Brighton",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798912117.9113638,
+      "expires_at": 1798998517.9113638
     }
   ]
 }
