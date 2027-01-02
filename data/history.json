@@ -1717,6 +1717,15 @@
       "status": "non_news",
       "recorded_at": 1798892887.788033,
       "expires_at": 1798979287.788033
+    },
+    {
+      "key": "e4086e0d609eb430501893d5cfb1306b7360bb74c77528f2515f35ce0bd38938",
+      "title": "Fleetwood fired Neal for 'discriminatory behaviour'",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798894120.869007,
+      "expires_at": 1798980520.869007
     }
   ]
 }
