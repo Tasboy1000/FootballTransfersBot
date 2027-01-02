@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "258c9373fbe8b4113df88bfd9d1b563ff85b392893a7d571a1cd88ed9cbf2cc3",
-      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798827154.17255,
-      "expires_at": 1798913554.17255
-    },
-    {
-      "key": "3e0f956f6a2b4adfafb2e018a30d09440e7aff4a4635eabb48c4ce663c1fbbbc",
-      "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798827155.2704382,
-      "expires_at": 1798913555.2704382
-    },
-    {
       "key": "66c196d6cdc7c82311506e3fcada3a2ff3ab0488fb556adef70da4156528e7b0",
       "title": "Ipswich reject £20million offer for Leif Davis from Premier League rivals",
       "summary": "Ipswich Town have rejected a £20m offer from Nottingham Forest for left-back Leif Davis, according to talkSPORT. Forest are expected to return with an improved bid for the 26-year-old, who has impressed despite Ipswich's struggles this season. ⚽",
@@ -1839,6 +1821,15 @@
       "status": "duplicate",
       "recorded_at": 1798913046.5366278,
       "expires_at": 1798999446.5366278
+    },
+    {
+      "key": "68c21d8fffab4ca701dfd5a3f3e7ffc24149ea967d85cfb7cfb39b6716ed6e55",
+      "title": "Inter team news: Stones to miss Sassuolo clash through injury",
+      "summary": "John Stones will miss Inter's Serie A clash with Sassuolo on Sunday after suffering a minor quadriceps injury, the same problem that has already interrupted his first season in Italy. He is expected to be available for Wednesday's top-of-the-table meeting with Lazio. Reports say Stones' agents have held talks with Premier League clubs, including Manchester United, Tottenham and Aston Villa, over a January exit. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798913665.6934915,
+      "expires_at": 1799000065.6934915
     }
   ]
 }
