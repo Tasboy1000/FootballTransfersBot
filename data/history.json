@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "key": "9d9e55fec9972b28a6962e7361a935f04eaaa6b375defc8dea6fdf4029d1368e",
-      "title": "Man City star seeking January exit – months after being denied Man United move",
-      "summary": "Rayan Ait-Nouri is seeking a January exit from Manchester City after making no Premier League appearances this season, according to talkSPORT. The 25-year-old left-back has featured only five times across the Champions League and Carabao Cup, and City rejected a deadline-day enquiry from Manchester United in the summer. Juventus, Roma, Atletico Madrid and Al Ittihad are reportedly interested, with the player said to favour a move to Juventus. ⚽",
-      "poll": {
-        "question": "Where should Rayan Ait-Nouri go in January?",
-        "options": [
-          "Juventus",
-          "Atletico Madrid",
-          "Manchester United",
-          "Stay at Man City"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798829957.1612642,
-      "expires_at": 1798916357.1612642
-    },
-    {
       "key": "6371cb66a506fd12eb6a01916a33abf0580becd4f5eb351add051cd504e553bb",
       "title": "Manchester United eye 22-year-old winger after impressive 13-G/A campaign",
       "summary": "Manchester United are reportedly interested in signing PSV Eindhoven winger Ruben van Bommel in January. The 22-year-old has seven goals and six assists in 22 appearances this season, and several clubs across Europe are monitoring him. PSV are reluctant to sell mid-season and would demand a substantial fee. ⚽",
@@ -1830,6 +1813,15 @@
       "status": "posted",
       "recorded_at": 1798916137.3085735,
       "expires_at": 1799002537.3085735
+    },
+    {
+      "key": "ccae7f2b50e8fafe427a9401b536ea4eadf4c5378a235309aeb1187bb1866a66",
+      "title": "Mauricio Pochettino wants transfers who 'don't feel Man Utd pressure' as frustration clear",
+      "summary": "Mauricio Pochettino says Manchester United must target players who can handle the pressure of playing at Old Trafford and who are durable enough to stay fit. Speaking after the 4-2 defeat at Brighton, he said United will try to add the right profiles in January but admitted signing current Premier League players mid-season is difficult. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798916445.6652272,
+      "expires_at": 1799002845.6652272
     }
   ]
 }
