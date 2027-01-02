@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "95d31ec4ea8fd83b908bf6634ab01ec292f44c2e4901bced1e45a52df96534d3",
-      "title": "Handwritten note with emotional message and £20 left with Man Utd fans at bar",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798829019.6892626,
-      "expires_at": 1798915419.6892626
-    },
-    {
       "key": "f7dc29fcbf267ea229e34eb8e1af9663d569ac8341043adbd88d792fa8b14e86",
       "title": "Leeds United v Everton: Premier League – live",
       "summary": "",
@@ -1857,6 +1848,15 @@
       "status": "posted",
       "recorded_at": 1798915212.135376,
       "expires_at": 1799001612.135376
+    },
+    {
+      "key": "e6406702524264977fd68bdeeb535f769b18a85059636c3a96b40a248958e157",
+      "title": "'Shocking' disallowed goal - are United right to feel aggrieved?",
+      "summary": "Dundee United manager Jim Goodwin criticised the decision to disallow Zac Sapsford's goal in Saturday's derby draw at Dundee, calling it a \"shocking decision\" after VAR ruled out a Jesse Randall handball in the build-up. Emmanuel Agyei scored a stoppage-time equaliser for United after Dundee had gone 2-1 ahead. Dundee interim boss David Longwell called it a clear handball, while pundits were divided on the call. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798915519.6740828,
+      "expires_at": 1799001919.6740828
     }
   ]
 }
