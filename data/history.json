@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "032b25a0b935afd8e6492ac88a81504bea6728cc0224ab639a7f25de424597c6",
-      "title": "Manchester United star in line for January exit as European giants step up pursuit",
-      "summary": "AC Milan are advancing in their pursuit of Manchester United winger Amad Diallo, with Atletico Madrid and Sunderland also interested, according to talkSPORT. United are understood to be open to selling the 24-year-old in January to raise funds for incoming signings. Diallo has been an unused substitute in five of United's nine games since Mauricio Pochettino took charge. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798836482.45903,
-      "expires_at": 1798922882.45903
-    },
-    {
       "key": "7a3c52eec14b15d3bc3260f44b1bdd4d53a3c81124bb9f3bdd199532ce577fd6",
       "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
       "summary": "Leeds United doubled their lead over Everton at Elland Road on New Year's Day through a stunning Longstaff strike, after Noah Okafor had given them an early opener. Leeds were dominating the fixture as they looked to build on their strong start. ⚽",
@@ -2063,6 +2054,15 @@
       "status": "non_news",
       "recorded_at": 1798922665.7638285,
       "expires_at": 1799009065.7638285
+    },
+    {
+      "key": "e79ea131abf36c4a0abdc2d35643a4b568980a7ce3f9027ffbf36e7a5095ec42",
+      "title": "East Kilbride condemn alleged racial abuse of Balde",
+      "summary": "East Kilbride have reported an alleged incident of racial abuse towards midfielder Joao Balde to Police Scotland after their 3-2 Scottish League One win at Airdrieonians. Balde was one of three players sent off in stoppage time, and the club says he was abused as he walked towards the tunnel. East Kilbride condemned the abuse and thanked Airdrieonians for their swift response. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798922975.9119895,
+      "expires_at": 1799009375.9119895
     }
   ]
 }
