@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "6f3f114c7bd9b872b5096bbf45fb3c508473d1aa77e257e6d17da5b523b89fb0",
-      "title": "Euro outfit rejects fresh Man Utd enquiry for 23-year-old as January transfer hopes take a hit",
-      "summary": "Bayer Leverkusen have rejected fresh enquiries from Manchester United for defender Jarell Quansah and have no intention of selling the 23-year-old in January, according to TEAMtalk. United had again explored a move for the former Liverpool centre-back, who has also impressed at right-back this season. Liverpool hold a buy-back clause expected to activate in the summer. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798823439.1788538,
-      "expires_at": 1798909839.1788538
-    },
-    {
       "key": "b4bb3ca8c1596c3cc6f6c32a8b3ebe18cdd1b68177cb1e118c94cf4c77db4ae3",
       "title": "Premier League team news: predicted lineups for the weekend action",
       "summary": "",
@@ -1847,6 +1838,30 @@
       "status": "posted",
       "recorded_at": 1798909641.329156,
       "expires_at": 1798996041.329156
+    },
+    {
+      "key": "909b1e093b5e542fe215b1a8cfd09e0b1694ab487e03e891ec580cb8fca54457",
+      "title": "World Cup player’s wife murdered in gun attack 15 days after wedding",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798909949.164302,
+      "expires_at": 1798996349.164302
+    },
+    {
+      "key": "d4ef753ff2a55e74b83d6ac3fb346bbdfa99377e966d8d34ffeb2a28ce3a3ec9",
+      "title": "Odegaard leads Arsenal to win over Ipswich as Benitez watches on",
+      "summary": "Arsenal moved seven points clear at the top of the Premier League with a 2-0 win over Ipswich, Martin Odegaard scoring twice after half-time. Odegaard's long-range strike and a corner that beat goalkeeper Christian Walton sealed the victory, with Bukayo Saka returning from the bench. Incoming Ipswich manager Rafael Benitez watched from the director's box hours after his appointment. ⚽",
+      "poll": {
+        "question": "Can Ipswich survive under Rafael Benitez?",
+        "options": [
+          "Yes, they will stay up",
+          "No, they will be relegated"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798909952.8442514,
+      "expires_at": 1798996352.8442514
     }
   ]
 }
