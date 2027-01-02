@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "b2d30e2adc28b402f3a3bc3ccff84c5604dab492d220d1bdbdd262ec261a12db",
-      "title": "“Massive” interest in Manchester United star as Fabrizio Romano shares major update",
-      "summary": "Bruno Fernandes has paused contract talks with Manchester United, according to Fabrizio Romano, despite the club activating an extension to keep him until 2028. Romano says interest in the Portugal midfielder from Italy, Turkey and the Saudi Pro League remains strong, and a summer 2027 exit should not be underestimated. United are still trying to agree a new deal before the end of the season. ⚽",
-      "poll": {
-        "question": "Should Manchester United keep Bruno Fernandes or cash in?",
-        "options": [
-          "Keep him",
-          "Sell him"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798809257.6210082,
-      "expires_at": 1798895657.6210082
-    },
-    {
       "key": "c7377bc1a287260ab980a7231c4e655773732f2f11aaa8b83a8f59af79baba34",
       "title": "Alexander Isak told he must learn trait Darwin Nunez had to end Liverpool goal drought",
       "summary": "",
@@ -1744,6 +1729,22 @@
       "status": "non_news",
       "recorded_at": 1798895363.655631,
       "expires_at": 1798981763.655631
+    },
+    {
+      "key": "336c96587843d662210d79465b79dc88c37d274fac888b7d4bdbbe1692f3e655",
+      "title": "Phil Foden among three Premier League players who must move in January",
+      "summary": "talkSPORT pundit Tony Cascarino has said Phil Foden, Tammy Abraham and Amad Diallo should all look to leave their clubs in January. He argued Foden has been pushed aside at Manchester City, Abraham is third-choice at Aston Villa and Diallo has been marginalised at Manchester United. ⚽",
+      "poll": {
+        "question": "Which player most needs a January move?",
+        "options": [
+          "Phil Foden",
+          "Tammy Abraham",
+          "Amad Diallo"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798895677.842738,
+      "expires_at": 1798982077.842738
     }
   ]
 }
