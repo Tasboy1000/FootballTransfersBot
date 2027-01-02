@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "9c269057c07511a477f007dc754d682c7c5b05cd3287240bc2e94c7290178337",
-      "title": "Mauricio Pochettino hints at contract talks for Manchester United duo",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798816060.5306137,
-      "expires_at": 1798902460.5306137
-    },
-    {
       "key": "f146234b8b591055870187939f684736af3cea4bd75784be1cfd27f74f2ad464",
       "title": "James Trafford will take over as England’s number one in 2027, these numbers prove why",
       "summary": "talkSPORT pundit Alex Crook has claimed James Trafford will become England's number one in 2027, pointing to his 80.6% save percentage and eight clean sheets for Leeds United this season. Trafford, who joined Leeds from Manchester City for an initial £40m in the summer, started England's 3-2 win in Spain in November. Crook also suggested City may regret selling him after Gianluigi Donnarumma was dropped for the draw at Everton. ⚽",
@@ -1771,6 +1762,15 @@
       "status": "posted",
       "recorded_at": 1798901896.615645,
       "expires_at": 1798988296.615645
+    },
+    {
+      "key": "48b4b199ce1bfda3869660ae15f47c329106004a458eaa9676105c7c24fa1d52",
+      "title": "35-year-old Gross ageing like good wine - Hurzeler",
+      "summary": "Brighton manager Fabian Hurzeler has likened 35-year-old midfielder Pascal Gross to \"good wine\" after another impressive performance in the 4-2 win over Manchester United. Gross, who returned to Brighton in the summer, continues to feature prominently for the Seagulls. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798902529.903668,
+      "expires_at": 1798988929.903668
     }
   ]
 }
