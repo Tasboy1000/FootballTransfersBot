@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "3a953ea4e6548eed3c9926c450824ae6322c05b4adaa5c514d00f7b299e14668",
-      "title": "All done deals from January 2027",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798800598.112061,
-      "expires_at": 1798886998.112061
-    },
-    {
       "key": "ebdb8059b9b569c0b05d92d550b8893c54265074374c820daa779d37b5b2ef3e",
       "title": "Steve Stacey, first footballer of African-American heritage to play in England, dies aged 82",
       "summary": "",
@@ -1696,6 +1687,24 @@
       "status": "posted",
       "recorded_at": 1798886983.0175102,
       "expires_at": 1798973383.0175102
+    },
+    {
+      "key": "cd3a435f622be8bcd564b1e283384c9f71badba8835fa20f2a8b59a465884949",
+      "title": "Dominic Calvert-Lewin reveals death threats after Everton exit as Leeds beat old club",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798887290.0591912,
+      "expires_at": 1798973690.0591912
+    },
+    {
+      "key": "95e861d43cc5d21de05b87c964d445499fb18a7b3acbb3a19014148674caf19a",
+      "title": "Serie A: Cagliari vs. Genoa – Confirmed line-ups and updates",
+      "summary": "",
+      "poll": null,
+      "status": "non_news",
+      "recorded_at": 1798887292.1575344,
+      "expires_at": 1798973692.1575344
     }
   ]
 }
