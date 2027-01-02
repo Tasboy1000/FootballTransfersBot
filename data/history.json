@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "1d22998efa86b541ee25131c182e032adc85996851af90a629896ab5d53765c4",
-      "title": "Arsenal & Man United both transfer suitors for €50m Premier League star",
-      "summary": "Arsenal and Manchester United are reportedly tracking Brentford defender Sepp van den Berg, according to journalist Ekrem Konur. Brentford are said to want around €50m for the 25-year-old Dutch centre-back, who has impressed since rebuilding his career after a spell at Liverpool. ⚽",
-      "poll": {
-        "question": "Which club needs Sepp van den Berg more?",
-        "options": [
-          "Arsenal",
-          "Manchester United"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798810804.348582,
-      "expires_at": 1798897204.348582
-    },
-    {
       "key": "82c9bc8fbe920222636cfd290739f482b96817d0f566655aaaeef1c83025da95",
       "title": "Villa latest: Emery hopeful club can continue progression in 2027",
       "summary": "Aston Villa midfielder John McGinn says his side must be smarter after their 10-man collapse in a 5-2 defeat to Liverpool. Villa led 2-0 through Pau Torres and McGinn before Tyrone Mings was sent off in the 40th minute, and Liverpool scored five times to run away with the game. McGinn warned that heavy defeats could prove costly on goal difference at the end of the season. ⚽",
@@ -1751,6 +1736,15 @@
       "status": "non_news",
       "recorded_at": 1798896917.3519733,
       "expires_at": 1798983317.3519733
+    },
+    {
+      "key": "092eac4d76857e1738d9b7e62907b639220f67e2c17609cc4e11b7c29380a5fe",
+      "title": "Vanoli: ‘Fiorentina fans angry, Mastantuono case is closed’ after controversy",
+      "summary": "Fiorentina coach Paolo Vanoli says fans are right to be angry at the club's poor form, with the Viola near the bottom of Serie A. Vanoli insisted the Franco Mastantuono situation is a closed case despite leaving the Real Madrid loanee out again against Lazio. He also said Marin Pongracic's return from injury gives him a tactical option. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798897230.8444812,
+      "expires_at": 1798983630.8444812
     }
   ]
 }
