@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "3b77e5724a76859dd887cb6ca91855f0fb76c119ca30fb3aff88143bc313f730",
-      "title": "West Ham have approach to sign EFL star turned down by Championship rivals",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798835543.612524,
-      "expires_at": 1798921943.612524
-    },
-    {
-      "key": "33f5b402e06549617b8f9d7e3c982e4ac143c2bffed0a9c509da2c2191a3bb04",
-      "title": "Man Utd launch fresh pursuit of versatile French international ahead of January window",
-      "summary": "Manchester United have reportedly opened talks to sign Inter Milan defender Benjamin Pavard ahead of the January window. The 30-year-old France international, who can play centre-back and right-back, is said to prefer staying at Inter, where he is under contract until 2028. United are expected to continue pursuing a deal despite the player's stance. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798835546.961655,
-      "expires_at": 1798921946.961655
-    },
-    {
       "key": "508c529254930e42b8a939d50bb1daf3f8e9b8762ee01368a7ec17e0c173781e",
       "title": "Tottenham identify PL winner as one of four potential January attacking signings",
       "summary": "Tottenham are reportedly considering a January move for Liverpool forward Cody Gakpo as Roberto De Zerbi looks to strengthen his attack. Former Spurs scout Bryan King named Gakpo among four forward targets, alongside Marcus Thuram, Samu Aghehowa and Younes Ebnoutalib. Liverpool would be reluctant to lose Gakpo mid-season. ⚽",
@@ -1999,6 +1981,15 @@
       "status": "posted",
       "recorded_at": 1798921730.9626465,
       "expires_at": 1799008130.9626465
+    },
+    {
+      "key": "5e7fe8908840c14cf85844ce9c3ee818495fbb910168672e7e40cc4049796209",
+      "title": "Paul Merson destroys Arsenal star Viktor Gyokeres with brutal live TV response",
+      "summary": "Paul Merson admitted he did not realise Viktor Gyokeres was playing during Arsenal's 2-0 win over Ipswich, initially thinking the striker was on the bench. Merson said Gyokeres has had too few opportunities and needs more minutes, noting the Swede has started only three of Arsenal's 19 Premier League games. Gyokeres is yet to score in the league this season, with his three goals coming in the Champions League. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798922038.989129,
+      "expires_at": 1799008438.989129
     }
   ]
 }
