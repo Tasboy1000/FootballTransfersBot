@@ -1712,6 +1712,30 @@
       "status": "posted",
       "recorded_at": 1798888536.8844378,
       "expires_at": 1798974936.8844378
+    },
+    {
+      "key": "fd504a6beba61b12c7f9b133fd66a05f92acdfb8ddf5884e5757eaa498c310ac",
+      "title": "Iraola admits ‘it’s normal’ for Chiesa to want to leave Liverpool: ‘Players need to play’",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798888845.1795416,
+      "expires_at": 1798975245.1795416
+    },
+    {
+      "key": "a4e9eb44e80f0ea68dfc9d0002835adaee34d9b7fb028c181df035b0b2b7f607",
+      "title": "Rafael Benitez appointed Ipswich manager in shock Premier League return",
+      "summary": "Ipswich Town have appointed Rafael Benitez as their new manager, with the Spaniard returning to the Premier League for the first time since leaving Everton in January 2022. Benitez, most recently in charge of Panathinaikos, replaces Gary O'Neil, who was sacked on 20 December. Ipswich are bottom of the Premier League and travel to Arsenal on Saturday, with Benitez set to take charge of his first game against Coventry on Wednesday. ⚽",
+      "poll": {
+        "question": "Can Rafael Benitez keep Ipswich Town in the Premier League?",
+        "options": [
+          "Yes, he will keep them up",
+          "No, they will be relegated"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798888858.6127162,
+      "expires_at": 1798975258.6127162
     }
   ]
 }
