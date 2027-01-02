@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "4736d3a04fcce88747fc35b954b1185f1a924341cc166e170100225fb96b4ae5",
-      "title": "Enzo Maresca delivers Gianluigi Donnarumma update after Man City axe",
-      "summary": "Enzo Maresca says he has not yet decided whether Gianluigi Donnarumma will return to the Manchester City side for Sunday's game against Tottenham. Donnarumma was dropped for the draw at Everton, with Geronimo Rulli starting in his place. Maresca said both goalkeepers are ready and he will choose after two more training sessions. ⚽",
-      "poll": {
-        "question": "Who should start in goal for Manchester City against Tottenham?",
-        "options": [
-          "Gianluigi Donnarumma",
-          "Geronimo Rulli"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798804625.8337736,
-      "expires_at": 1798891025.8337736
-    },
-    {
       "key": "cc7969a20b852c9b50384e26cac64092db650877c37021f5a3b51891e536de58",
       "title": "Mikel Arteta should leave Arsenal after title win and make way for obvious replacement",
       "summary": "",
@@ -1740,6 +1725,15 @@
       "status": "posted",
       "recorded_at": 1798890721.8231046,
       "expires_at": 1798977121.8231046
+    },
+    {
+      "key": "67c729113e04fac9e3112d135e32a391504fa1b8e4e9b97789079bdb377a12da",
+      "title": "“Bite their hand off” – Tottenham urged to sell first-team star",
+      "summary": "Former Tottenham scout Bryan King has suggested Spurs should consider selling Lucas Bergvall and Dejan Kulusevski if suitable offers arrive in January. King questioned Bergvall's impact, saying the midfielder lacks the quality to be a regular starter. Tottenham are currently 12th in the Premier League. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798891341.3769217,
+      "expires_at": 1798977741.3769217
     }
   ]
 }
