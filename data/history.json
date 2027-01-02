@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "efe9c181e1dc701e7342e380485f22379563c6b72cbdfdd4e935edd22c5e1453",
-      "title": "Mauricio Pochettino thanks ex-Man United star for support during tough period",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798825910.8298612,
-      "expires_at": 1798912310.8298612
-    },
-    {
-      "key": "901e2e88455f30fa79bfc30a572b42ff9e52ebde0698f318f5c53bf99533f40c",
-      "title": "Donovan doubles Sheffield Utd's lead with STUNNER!",
-      "summary": "Sheffield United doubled their lead against Preston with a stunning strike from Donovan. The Blades had taken an early lead through Ayew as they looked to extend their advantage at the top of the Championship. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798825917.2529728,
-      "expires_at": 1798912317.2529728
-    },
-    {
       "key": "e71d53a2be9b7ad20f20608c973ec2f25b997677e943f1ccfcacc9af88de3aba",
       "title": "Fifty-three seconds on the clock! Ayew fires Blades into early lead",
       "summary": "Sheffield United took an early lead against Preston through Ayew, who struck inside the first minute. The Blades were looking to extend their advantage at the top of the Championship. ⚽",
@@ -1860,6 +1842,21 @@
       "status": "non_news",
       "recorded_at": 1798912117.9113638,
       "expires_at": 1798998517.9113638
+    },
+    {
+      "key": "2fe112dca23780d1eb6d5e927f259728cb050ef6060f52f33cbb19267de8514f",
+      "title": "Gianluigi Donnarumma 'reaches agreement' as transfer away from Man City accelerates",
+      "summary": "Gianluigi Donnarumma has reportedly agreed personal terms on a move to Inter Milan, according to Gazzetta dello Sport. The Manchester City goalkeeper has been dropped after a series of errors, with Geronimo Rulli keeping a clean sheet at Everton. Inter are said to be willing to commit financially, though no deal with City has been agreed and a move may wait until the summer. ⚽",
+      "poll": {
+        "question": "Should Man City sell Donnarumma to Inter?",
+        "options": [
+          "Yes, sell him",
+          "No, keep him"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798912429.0172684,
+      "expires_at": 1798998829.0172684
     }
   ]
 }
