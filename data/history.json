@@ -1708,6 +1708,22 @@
       "status": "posted",
       "recorded_at": 1798883550.631718,
       "expires_at": 1798969950.631718
+    },
+    {
+      "key": "48e63075d74a4630694b8eff66b63c34c86e51d598e0ec63dff83996d6a7e900",
+      "title": "Liverpool 'win £47m Lamine Camara transfer battle' as star snubs Chelsea move",
+      "summary": "Liverpool are reportedly leading the race to sign Monaco midfielder Lamine Camara, with the 23-year-old said to have told the club he wants to join the Reds. Chelsea had hoped to revive a £47m deal for Camara after their summer move collapsed, but are now said to be trailing Liverpool. Liverpool boss Andoni Iraola has said he expects \"some movement\" in the January window. ⚽",
+      "poll": {
+        "question": "Who should Liverpool prioritise in midfield this month?",
+        "options": [
+          "Lamine Camara",
+          "Alex Scott",
+          "No signing needed"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798883589.5510733,
+      "expires_at": 1798969989.5510733
     }
   ]
 }
