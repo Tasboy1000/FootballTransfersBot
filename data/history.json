@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "43447c69f09e9bd0777a9807535edb1f1b33d44a30aab3abd09c905db34402c1",
-      "title": "Man United transfer news LIVE: £132m double deal, John Stones latest, Amad twist",
-      "summary": "Amad Diallo's Manchester United future is in doubt, with the winger reportedly open to leaving after falling down the pecking order under Mauricio Pochettino. AC Milan could turn to Amad after Endrick was ruled out for at least three months with a serious injury. No formal approach has been made and United's stance on a sale is unclear. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798789497.603864,
-      "expires_at": 1798875897.603864
-    },
-    {
       "key": "4d9d11febf9151c3db1f57eee83a5f9fb7674a06fee4b789915ab36081b7e072",
       "title": "Man United eye 10 January transfers as Mauricio Pochettino begins big revamp",
       "summary": "",
@@ -1691,6 +1682,15 @@
       "status": "posted",
       "recorded_at": 1798875536.3746696,
       "expires_at": 1798961936.3746696
+    },
+    {
+      "key": "43447c69f09e9bd0777a9807535edb1f1b33d44a30aab3abd09c905db34402c1",
+      "title": "Man United transfer news: £132m double deal, John Stones latest, Amad twist",
+      "summary": "Mikel Arteta has said Myles Lewis-Skelly will not be leaving Arsenal, insisting the defender remains part of his plans despite being left out of recent matchday squads. Arteta said the 20-year-old's omission was down to squad competition and the profile needed for specific opponents, adding that Lewis-Skelly will play games this season. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798876153.3453507,
+      "expires_at": 1798962553.3453507
     }
   ]
 }
