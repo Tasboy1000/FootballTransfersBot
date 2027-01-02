@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "key": "f7dc29fcbf267ea229e34eb8e1af9663d569ac8341043adbd88d792fa8b14e86",
-      "title": "Leeds United v Everton: Premier League – live",
-      "summary": "",
-      "poll": null,
-      "status": "non_news",
-      "recorded_at": 1798829330.04666,
-      "expires_at": 1798915730.04666
-    },
-    {
-      "key": "d28683fb40cace2a7b287d0dd8ff20fe6c46461557b047ab1f685eee1c77d352",
-      "title": "West Ham latest: 'Cardiff reject approach from Hammers for Moylan'",
-      "summary": "Cardiff have rejected an approach from West Ham for midfielder Moylan, according to reports. West Ham manager Scott Parker, six weeks into the job, said he is working tirelessly to get the Championship club where they need to be. Parker has previously won promotion with Fulham, Bournemouth and Burnley. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798829333.5810416,
-      "expires_at": 1798915733.5810416
-    },
-    {
       "key": "cb7779b96c0b36f1c2350a42fb4ab10503d5a51eabb49150c71b37160d24cb7a",
       "title": "Forest latest: 'Offer rejected for Premier League defender'",
       "summary": "",
@@ -1857,6 +1839,15 @@
       "status": "posted",
       "recorded_at": 1798915519.6740828,
       "expires_at": 1799001919.6740828
+    },
+    {
+      "key": "d81386a62cc45adfdc2805b05e49a237dd01c86c4384fdd0d8963452d8e088d5",
+      "title": "Man United ‘encounter flight issues’ on return from Brighton and don’t land in Manchester",
+      "summary": "Manchester United's flight back from Brighton was reportedly diverted to Liverpool due to fog in the north west. The team were said to be aware of the issue before departing, with a bus trip to Manchester possible if conditions do not improve. The travel disruption followed United's 4-2 Premier League defeat at Brighton. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798915828.1916454,
+      "expires_at": 1799002228.1916454
     }
   ]
 }
