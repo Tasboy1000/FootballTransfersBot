@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "06b0d11b08b5a18e26b09ebbaec0069b01c24a3370db1ba0f330e6cbe5b7e005",
-      "title": "Liverpool latest: Iraola anticipating 'some movement' in window",
-      "summary": "Liverpool are weighing up a January move for Monaco holding midfielder Lamine Camara, with Sky Sports reporting the club may accelerate a deal but would likely need to sell a player first. Andoni Iraola is short of midfield options with Wataru Endo out of favour and Ryan Gravenberch troubled by a heel issue. ⚽",
-      "poll": {
-        "question": "Should Liverpool prioritise signing a defensive midfielder in January?",
-        "options": [
-          "Yes, sign Camara now",
-          "No, wait until summer"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798811746.2435033,
-      "expires_at": 1798898146.2435033
-    },
-    {
       "key": "bc4b0f86878380a9e1b4deddc0e58f8d688b54a9a975ff424707c5e6c3622128",
       "title": "Milan: 2026 in review – Collapse, clear-out and the Amorim revolution",
       "summary": "AC Milan ended 2026 third in Serie A under new coach Ruben Amorim, seven points behind leaders Lazio, after a summer overhaul that followed a late-season collapse and a fifth-place finish. RedBird spent around €165m on players including club-record signing Goncalo Ramos, Diego Moreira and Mario Gila, while Rafael Leao left for Galatasaray. Milan also revived their Europa League hopes with wins over Olympiacos and Sunderland. ⚽",
@@ -1730,6 +1715,15 @@
       "status": "posted",
       "recorded_at": 1798897850.1739774,
       "expires_at": 1798984250.1739774
+    },
+    {
+      "key": "b831f4a057aa49e9d727b282d7ad05a146929efbda6c2cd8f1df037b3b137b3e",
+      "title": "Gattuso: ‘Lazio and fans must find common ground, boycott hurting everyone’",
+      "summary": "Gennaro Gattuso has urged Lazio and their protesting ultras to find common ground and end the boycott of home games, warning that the dispute is hurting everyone. The Lazio coach also said his side must prove themselves again ahead of the Serie A trip to Fiorentina. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798898160.5596318,
+      "expires_at": 1798984560.5596318
     }
   ]
 }
