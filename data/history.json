@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "ac5136dc16aebf38b3bc1569c427aa594edd12631ccbc10de2cdcff1c8ecd4df",
-      "title": "Burnley match 2026 home win total with New Year's Day fightback",
-      "summary": "",
-      "poll": null,
-      "status": "duplicate",
-      "recorded_at": 1798833368.5178666,
-      "expires_at": 1798919768.5178666
-    },
-    {
       "key": "6ef479c82644d37a832b3371aad1088cc316d43d2ee7048c6e8dbeffe4c19416",
       "title": "Frank Lampard interested in Coventry reunion with ex-Chelsea star",
       "summary": "Coventry City manager Frank Lampard is targeting a January move for Aston Villa striker Tammy Abraham, according to talkSPORT. Abraham, who scored 15 league goals under Lampard at Chelsea in 2019-20, has started just once for Villa this season and has been told he can leave. Coventry sit 17th in the Premier League, three points above the relegation zone. ⚽",
@@ -1890,6 +1881,51 @@
       "status": "posted",
       "recorded_at": 1798919540.1319993,
       "expires_at": 1799005940.1319993
+    },
+    {
+      "key": "977ae8d8466110148f54a5097e8aa208a80fb08013ccf7bd3365ff498b8040d4",
+      "title": "McGinn rescues point as Aston Villa battle back for draw at Bournemouth",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798919846.859407,
+      "expires_at": 1799006246.859407
+    },
+    {
+      "key": "edfe730948b715b6a97bd0f0d66bd185d3d988f39d079116729ee807103fd6cd",
+      "title": "'New signing' Odegaard inspires Arsenal, ageless Gross shines on",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798919848.7518058,
+      "expires_at": 1799006248.7518058
+    },
+    {
+      "key": "b0509203e7f6b9c2422c009a0afb2ce1836433dda5cc9d1455a3db1eead473ae",
+      "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798919850.5519152,
+      "expires_at": 1799006250.5519152
+    },
+    {
+      "key": "0363b97234c95700c0e666b819e23a8a673a17e1dbc4586e3ae657935b4e6376",
+      "title": "Liverpool complete late comeback to secure victory over Coventry",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798919851.8897042,
+      "expires_at": 1799006251.8897042
+    },
+    {
+      "key": "de6c868de60b8ae48d83e82b0e47cc565aeb1bf0a420055d972e158adf5c6f26",
+      "title": "Ten-man Forest beat Fulham to raise pressure on Arbeloa",
+      "summary": "Nottingham Forest beat Fulham 1-0 at the City Ground despite playing with ten men, increasing the pressure on Fulham manager Alvaro Arbeloa. The result leaves Fulham winless in 11 Premier League games and second from bottom. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798919854.3635147,
+      "expires_at": 1799006254.3635147
     }
   ]
 }
