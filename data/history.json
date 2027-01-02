@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "key": "dd0283dfe6fad030e2e952a5668461795039f2553819337684f30c5d1a0f7c8b",
-      "title": "Okafor sends Elland Road wild with early opener against Everton",
-      "summary": "Noah Okafor gave Leeds United an early lead against Everton at Elland Road on New Year's Day. The goal sent the home crowd wild as Leeds looked to build on their strong start to the fixture. ⚽",
-      "poll": null,
-      "status": "posted",
-      "recorded_at": 1798835232.6654131,
-      "expires_at": 1798921632.6654131
-    },
-    {
       "key": "3b77e5724a76859dd887cb6ca91855f0fb76c119ca30fb3aff88143bc313f730",
       "title": "West Ham have approach to sign EFL star turned down by Championship rivals",
       "summary": "",
@@ -1981,6 +1972,33 @@
       "status": "posted",
       "recorded_at": 1798921421.0689745,
       "expires_at": 1799007821.0689745
+    },
+    {
+      "key": "d0adfba0a549b8b410fe7a004423c157b73d18c2f0295548dc16cff89c2378e3",
+      "title": "Brighton go second after entertaining win over Man Utd",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798921727.8618026,
+      "expires_at": 1799008127.8618026
+    },
+    {
+      "key": "ba329ee366cc6736a305a7f64edaea6e3b30d109b6475aae4ae3aafe765fd8d4",
+      "title": "Fulham lose at 10-man Forest as pressure on Arbeloa grows",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798921728.965169,
+      "expires_at": 1799008128.965169
+    },
+    {
+      "key": "1e4054720ac14f507af22f65df9af3ad1cfa91a7cb3d4f61ee3f1b982ff152f7",
+      "title": "Hull into top half with gritty win away at Sunderland",
+      "summary": "Hull City beat Sunderland 1-0 at the Stadium of Light to claim their first win in four games. The result moves Hull into ninth place in the Premier League. ⚽",
+      "poll": null,
+      "status": "posted",
+      "recorded_at": 1798921730.9626465,
+      "expires_at": 1799008130.9626465
     }
   ]
 }
