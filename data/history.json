@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "key": "a0ef798816dfd6e894f94b8f11b5993e64ffbbc33ac42cf87288fad4196e6931",
-      "title": "Tottenham handed major transfer concern as Euro giants make enquiry for key star",
-      "summary": "Barcelona have reportedly made enquiries about Tottenham defender Micky van de Ven as they search for a left-sided centre-back in January. The 25-year-old Netherlands international is under a long-term contract at Spurs, who are said to be reluctant to consider a sale. Barcelona are also assessing other defensive options, including Alessandro Bastoni, Nico Schlotterbeck and Josko Gvardiol. ⚽",
-      "poll": {
-        "question": "Should Tottenham sell Micky van de Ven to Barcelona?",
-        "options": [
-          "Yes, for the right price",
-          "No, he is untouchable"
-        ]
-      },
-      "status": "posted",
-      "recorded_at": 1798824985.7313101,
-      "expires_at": 1798911385.7313101
-    },
-    {
       "key": "a82770378f3305acad066835c3fbded4c6a0947eca72ac74d23ac21f5019e6e5",
       "title": "Derby hold Blackburn in front of possible new owner Alalshikh",
       "summary": "Derby County drew 1-1 with Blackburn Rovers in the Championship as prospective owner Turki Alalshikh watched from the stands at Pride Park. Todd Cantwell's first-half penalty put Blackburn ahead, but Eiran Cashin equalised in the 74th minute to extend Derby's unbeaten run to eight matches. ⚽",
@@ -1850,6 +1835,31 @@
       "status": "duplicate",
       "recorded_at": 1798910879.2063105,
       "expires_at": 1798997279.2063105
+    },
+    {
+      "key": "802c38db16aa7d230ac97bd877f8ad358ef7f9d89c02f98325afcb5768c929d8",
+      "title": "Vanoli after Fiorentina 5-2 Lazio: ‘I told the lads you need courage’",
+      "summary": "",
+      "poll": null,
+      "status": "duplicate",
+      "recorded_at": 1798911498.0752752,
+      "expires_at": 1798997898.0752752
+    },
+    {
+      "key": "6218bd1064f3bd0c1b38f38be753d0b8e1642c2ca40f5e8c256ccbb9eb5b269f",
+      "title": "Kieran McKenna emerges as potential David Moyes successor at Everton",
+      "summary": "Kieran McKenna is emerging as a potential successor to David Moyes at Everton, according to talkSPORT. The Everton board have backed Moyes despite a nine-match winless run, but a succession plan is reportedly being put in place, with Vitor Pereira also among the names. Any move is complicated by the Friedkin Group's plans to sell the club by the summer. ⚽",
+      "poll": {
+        "question": "Who should Everton appoint if they replace David Moyes?",
+        "options": [
+          "Kieran McKenna",
+          "Vitor Pereira",
+          "Keep Moyes"
+        ]
+      },
+      "status": "posted",
+      "recorded_at": 1798911502.4728608,
+      "expires_at": 1798997902.4728608
     }
   ]
 }
